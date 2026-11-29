@@ -1,0 +1,230 @@
+{
+  "reel_id": "DgVmJ5jTKrh",
+  "frames_analyzed_count": 564,
+  "analysis_mode": "offline_deterministic_fallback",
+  "hook_formula": "Immediate 0-3s high-stakes action line with crash-in zoom and rapid visual cut",
+  "story_arc": "Fast hook -> rapid escalating micro-beats -> sudden twist -> comedic/dramatic payoff",
+  "pacing": {
+    "words_per_sec": 4.49,
+    "avg_cut_sec": 4.15,
+    "total_cuts": 34
+  },
+  "visual_style": {
+    "environments_seen": [
+      "MusicRow",
+      "TownPool",
+      "Gym",
+      "Street",
+      "School"
+    ],
+    "camera_patterns": [
+      "mcu -> ins -> ws -> low -> ecu -> two"
+    ],
+    "lighting_moods": [
+      "sunny",
+      "bright_day",
+      "sunset"
+    ],
+    "character_archetypes": [
+      {
+        "role": "protagonist",
+        "gender": "male",
+        "outfit_style": "vibrant streetwear",
+        "primary_colors": [
+          "#1e73f2",
+          "#f5c29b"
+        ]
+      },
+      {
+        "role": "sister_or_friend",
+        "gender": "female",
+        "outfit_style": "colorful casual",
+        "primary_colors": [
+          "#ff4f8b",
+          "#f7c7a3"
+        ]
+      }
+    ],
+    "background_crowd_density": "4-6 background NPCs in wide shots",
+    "visual_gags_and_fx": [
+      "crash_in",
+      "whoosh",
+      "boom",
+      "raincloud",
+      "bolt"
+    ]
+  },
+  "shot_rhythm_template": [
+    {
+      "beat": "hook",
+      "target_sec": 2.4,
+      "cam": "mcu",
+      "move": "crash_in",
+      "energy": "high"
+    },
+    {
+      "beat": "hook",
+      "target_sec": 1.6,
+      "cam": "ins",
+      "move": "push",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 2.4,
+      "cam": "ws",
+      "move": "reveal_push",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 2.4,
+      "cam": "low",
+      "move": "creep",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 2.4,
+      "cam": "ecu",
+      "move": "drift",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 2.4,
+      "cam": "two",
+      "move": "lock",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 2.233,
+      "cam": "ms",
+      "move": "crash_in",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 2.4,
+      "cam": "ots",
+      "move": "push",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.233,
+      "cam": "mcu",
+      "move": "reveal_push",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 2.4,
+      "cam": "ins",
+      "move": "creep",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 2.4,
+      "cam": "ws",
+      "move": "drift",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 2.4,
+      "cam": "low",
+      "move": "lock",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 2.4,
+      "cam": "ecu",
+      "move": "crash_in",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 2.4,
+      "cam": "two",
+      "move": "push",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 2.4,
+      "cam": "ms",
+      "move": "reveal_push",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 2.4,
+      "cam": "ots",
+      "move": "creep",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 2.4,
+      "cam": "mcu",
+      "move": "drift",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 2.4,
+      "cam": "ins",
+      "move": "lock",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 2.4,
+      "cam": "ws",
+      "move": "crash_in",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 2.4,
+      "cam": "low",
+      "move": "push",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 2.4,
+      "cam": "ecu",
+      "move": "reveal_push",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "two",
+      "move": "creep",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 2.4,
+      "cam": "ms",
+      "move": "drift",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 2.4,
+      "cam": "ots",
+      "move": "lock",
+      "energy": "high"
+    }
+  ],
+  "sheets_analyzed_count": 23,
+  "source_transcript": "We swim in circles every day and every night. All of us. From the day we're born till the day we die. A world pool as wide as a country sits in the middle of the world and something down there is spinning it. Whoever stops swimming gets pulled in. And this morning, it got twice as big. When you're born, the doctor hands you a floaty and a push. Lunches, whatever swims into your mouth. Getting married means sharing a floaty. We don't talk about bathrooms. The first rule every kid learns is, go with the flow. And there's only one crime, swimming the wrong way. There's no land. Nobody's strong enough to swim away. All you can do is go around. Billions of us, all the same way. When old people get too tired, they go to the middle. They stop kicking and the water carries them in like a leaf down a drain. Funerals here are very quick. The elders say something lives down there. Every time someone goes to the middle, it grows. Nobody here has ever seen their own face. The water's never still. My little sister Nora is six. She still wears floaties. Every night she asks me, what do I look like? And every night I tell her, a potato. Mom went to the middle the day Nora was born. She was too tired to keep swimming. So Nora's never seen mom's face either. Grandpa raised us. Whenever Nora cried, he'd stir the water with one finger and make her a tiny world pool. She laughed every time. Before he went to the middle last winter, he told me something. When he was little, the world pool was the size of a puddle. He used to spit across it. Yesterday, the elders told everyone to swim harder than ever. So we did. All night. Nobody went to the middle. Not one person. But this morning, it was twice as big. Now even the outer ring where the little kids swim can feel it pulling. Nora's kicks are getting slower. I'm pulling her along now. Then one of her floaties slips off. And without thinking, I take three strokes the wrong way to grab it. The whole ring screams at me. Wrong way! But I feel something. The water around me slows down. Just a little. Like I pushed it. The elders yell, swim harder. Everyone does. And the world pool gets bigger. Going round and round. Nothing alive. Just one finger. Making a world pool. There's nothing down there. It isn't pulling us in. We're making it. Billions of us. Pushing the water the same way. Every day. Every night. Just like grandpa's finger. Every kick I've ever taken made it bigger. Mom wasn't too tired. Grandpa wasn't too old. We pulled them in. All of us. So I turn around and scream. Everybody turn around. Everyone screams back. You'll kill us all. The current drags me backward. Toward the middle. I'm kicking as hard as I can. And I'm still sliding. Then I feel little kicks behind me. Nora. She's kicking the wrong way too. Her floaty rips off her arm and spins down into the dark. The world pool is roaring right under us. But the people next to us can feel the water slowing down. Then someone else turns around. Then ten people. Then a hundred. Then the whole world. The spinning slows. Then it stops. And for the first time in my life I stop kicking. And nothing pulls me. The world pool disappears. This whole time. It was us. Swimming in circles. The whole ocean goes flat. Like glass. Nora looks down. And for the first time. She sees her face. I don't look like a potato. No. You look like mom.",
+  "source_words_per_sec": 4.49
+}

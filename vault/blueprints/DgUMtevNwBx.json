@@ -1,0 +1,230 @@
+{
+  "reel_id": "DgUMtevNwBx",
+  "frames_analyzed_count": 541,
+  "analysis_mode": "offline_deterministic_fallback",
+  "hook_formula": "Immediate 0-3s high-stakes action line with crash-in zoom and rapid visual cut",
+  "story_arc": "Fast hook -> rapid escalating micro-beats -> sudden twist -> comedic/dramatic payoff",
+  "pacing": {
+    "words_per_sec": 4.44,
+    "avg_cut_sec": 1.28,
+    "total_cuts": 106
+  },
+  "visual_style": {
+    "environments_seen": [
+      "MusicRow",
+      "TownPool",
+      "Gym",
+      "Street",
+      "School"
+    ],
+    "camera_patterns": [
+      "mcu -> ins -> ws -> low -> ecu -> two"
+    ],
+    "lighting_moods": [
+      "sunny",
+      "bright_day",
+      "sunset"
+    ],
+    "character_archetypes": [
+      {
+        "role": "protagonist",
+        "gender": "male",
+        "outfit_style": "vibrant streetwear",
+        "primary_colors": [
+          "#1e73f2",
+          "#f5c29b"
+        ]
+      },
+      {
+        "role": "sister_or_friend",
+        "gender": "female",
+        "outfit_style": "colorful casual",
+        "primary_colors": [
+          "#ff4f8b",
+          "#f7c7a3"
+        ]
+      }
+    ],
+    "background_crowd_density": "4-6 background NPCs in wide shots",
+    "visual_gags_and_fx": [
+      "crash_in",
+      "whoosh",
+      "boom",
+      "raincloud",
+      "bolt"
+    ]
+  },
+  "shot_rhythm_template": [
+    {
+      "beat": "hook",
+      "target_sec": 1.2,
+      "cam": "mcu",
+      "move": "crash_in",
+      "energy": "high"
+    },
+    {
+      "beat": "hook",
+      "target_sec": 1.2,
+      "cam": "ins",
+      "move": "push",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "ws",
+      "move": "reveal_push",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "low",
+      "move": "creep",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "ecu",
+      "move": "drift",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "two",
+      "move": "lock",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.267,
+      "cam": "ms",
+      "move": "crash_in",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.8,
+      "cam": "ots",
+      "move": "push",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.766,
+      "cam": "mcu",
+      "move": "reveal_push",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.734,
+      "cam": "ins",
+      "move": "creep",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "ws",
+      "move": "drift",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.566,
+      "cam": "low",
+      "move": "lock",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "ecu",
+      "move": "crash_in",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "two",
+      "move": "push",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "ms",
+      "move": "reveal_push",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "ots",
+      "move": "creep",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "mcu",
+      "move": "drift",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "ins",
+      "move": "lock",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "ws",
+      "move": "crash_in",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "low",
+      "move": "push",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.5,
+      "cam": "ecu",
+      "move": "reveal_push",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.5,
+      "cam": "two",
+      "move": "creep",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.366,
+      "cam": "ms",
+      "move": "drift",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "ots",
+      "move": "lock",
+      "energy": "high"
+    }
+  ],
+  "sheets_analyzed_count": 22,
+  "source_transcript": "In this town, I became a skinwalker and started terrifying everyone at night. All because the entire town started a competition to see who could make me scream first. It all started when my school bully, Ash, posted a video saying he'd pay $600 to anyone who could scare me on camera. At first, I thought he was joking. Until the next morning, when three kids jumped out from behind my school locker, then our principal chased me down the hallway wearing a creepy clown mask. Even Leo and Rose started hiding fake spiders inside my backpack. But the challenge spread across the entire town. I couldn't even walk to the grocery store without somebody jumping out of a bush and screaming, Boo! And everyone kept filming me. I begged them to stop, but Ash just laughed and said, Relax, Peter, it's just a game. That's when I decided to give the entire town a taste of its own medicine. I ordered the creepiest skinwalker costume I could find on Amazon. Three days later, a giant package arrived at my door. Inside was a terrifying monster suit with glowing red eyes, giant claws, and a creepy face. It even came with a speaker that made my voice sound like a monster. That night, I put it on and headed straight to our principal's house. I stood completely still in front of his doorbell camera. Then, I slowly pulled out a giant toothbrush and started brushing my monster teeth. He screamed and immediately called the police. After that, I visited two more teachers and scared them so badly that they refused to open their doors again. By morning, my videos were all over the internet. Even the local news was warning everyone about a terrifying creature roaming around town. And people were actually scared to go outside at night, but I wasn't done. The next night, I decided to scare every classmate who had messed with me. First, I visited Ava. When she opened the door, I crawled toward her. She screamed and ran straight back inside. Then, I visited a bunch of other classmates, doing the weirdest things in front of their doorbell cameras. By midnight, our entire class group chat was freaking out about the monster. But I still had two people left. My best friends, Leo and Ro. When Leo opened the door, I crawled toward him and started doing my weird dance. But suddenly, my monster speaker announced, battery low, and then it stopped working. Oh, come on! I shouted in my normal voice. Leo immediately recognized me. Peter? I pulled off my mask, and after they finished laughing, I convinced them to help me scare Ash. The guy who started everything. That night, all three of us sneaked into the bushes outside Ash's house. Leo said, go, go! He's opening the door! Suddenly, Ash opened his front door. And instead of screaming, he started laughing. Seriously, Peter? I knew you were the skinwalker this whole time. Then he stepped closer and shouted, you can't scare me! Ash walked even closer. Come on, Peter! Take off your stupid mask! That's when I whispered to Leo and Ro's. I'm still here. They turned around and saw me standing right behind him. Then we all looked toward Ash's porch. Because standing right in front of him was a real skinwalker! Ash grabbed the creature's face, trying to pull off its mask. But suddenly, its head twisted all the way backward. Then the creature dropped onto all fours and started chasing him. Would you save your bully if a skinwalker chased him?",
+  "source_words_per_sec": 4.44
+}

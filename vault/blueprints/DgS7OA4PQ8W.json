@@ -1,0 +1,230 @@
+{
+  "reel_id": "DgS7OA4PQ8W",
+  "frames_analyzed_count": 693,
+  "analysis_mode": "offline_deterministic_fallback",
+  "hook_formula": "Immediate 0-3s high-stakes action line with crash-in zoom and rapid visual cut",
+  "story_arc": "Fast hook -> rapid escalating micro-beats -> sudden twist -> comedic/dramatic payoff",
+  "pacing": {
+    "words_per_sec": 4.26,
+    "avg_cut_sec": 1.64,
+    "total_cuts": 106
+  },
+  "visual_style": {
+    "environments_seen": [
+      "MusicRow",
+      "TownPool",
+      "Gym",
+      "Street",
+      "School"
+    ],
+    "camera_patterns": [
+      "mcu -> ins -> ws -> low -> ecu -> two"
+    ],
+    "lighting_moods": [
+      "sunny",
+      "bright_day",
+      "sunset"
+    ],
+    "character_archetypes": [
+      {
+        "role": "protagonist",
+        "gender": "male",
+        "outfit_style": "vibrant streetwear",
+        "primary_colors": [
+          "#1e73f2",
+          "#f5c29b"
+        ]
+      },
+      {
+        "role": "sister_or_friend",
+        "gender": "female",
+        "outfit_style": "colorful casual",
+        "primary_colors": [
+          "#ff4f8b",
+          "#f7c7a3"
+        ]
+      }
+    ],
+    "background_crowd_density": "4-6 background NPCs in wide shots",
+    "visual_gags_and_fx": [
+      "crash_in",
+      "whoosh",
+      "boom",
+      "raincloud",
+      "bolt"
+    ]
+  },
+  "shot_rhythm_template": [
+    {
+      "beat": "hook",
+      "target_sec": 1.2,
+      "cam": "mcu",
+      "move": "crash_in",
+      "energy": "high"
+    },
+    {
+      "beat": "hook",
+      "target_sec": 1.633,
+      "cam": "ins",
+      "move": "push",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.6,
+      "cam": "ws",
+      "move": "reveal_push",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.4,
+      "cam": "low",
+      "move": "creep",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "ecu",
+      "move": "drift",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.366,
+      "cam": "two",
+      "move": "lock",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.8,
+      "cam": "ms",
+      "move": "crash_in",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.734,
+      "cam": "ots",
+      "move": "push",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "mcu",
+      "move": "reveal_push",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.633,
+      "cam": "ins",
+      "move": "creep",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "ws",
+      "move": "drift",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.3,
+      "cam": "low",
+      "move": "lock",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "ecu",
+      "move": "crash_in",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "two",
+      "move": "push",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.5,
+      "cam": "ms",
+      "move": "reveal_push",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.433,
+      "cam": "ots",
+      "move": "creep",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.433,
+      "cam": "mcu",
+      "move": "drift",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.7,
+      "cam": "ins",
+      "move": "lock",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "ws",
+      "move": "crash_in",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 2.266,
+      "cam": "low",
+      "move": "push",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "ecu",
+      "move": "reveal_push",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "two",
+      "move": "creep",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 2.134,
+      "cam": "ms",
+      "move": "drift",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "ots",
+      "move": "lock",
+      "energy": "high"
+    }
+  ],
+  "sheets_analyzed_count": 28,
+  "source_transcript": "My little brother said, SIX SEVEN! And a giant hand dragged him under the street. In my town, you could say six. You could say seven, but never those two numbers together. Say, six, seven, or even sixty-seven, and something beneath the ground would come for you. You see, at school we counted one, two, three, four, five, eight, nine, ten. Our houses went from number 66 straight to 68. When grandma turned 67, we put 68 candles on her cake. And if something cost $67, the shopkeeper charged 68. Even elevators skipped floor 67. Everyone followed the rule, until my brother did the six-seven dance in the town square. I tried to stop him, the pavement split. SIX enormous fingers burst through the stones, and he vanished. All I managed to catch was his scarf. Nobody would help me. They just covered the crack and walked away. But here's the weird part. That night I heard voices beneath the clock tower. Hundreds of voices. One sounded exactly like my brother. I wrapped his thick scarf around my ears, stood in the square and shouted the forbidden words. SIX SEVEN! The hand came back. It dragged me through a tunnel onto a moving metal belt. Deep underground. Below our beautiful town was another city. An enormous cavern of bridges, glowing pipes, factories, and thousands of people in perfect rows. All moved their hands up and down. Their voices shook the cave. Gears began turning. Machines lit up. The monster was building a kingdom underground, with empty streets waiting for the next people it captured. And at the far end, something enormous stood up. It had six fingers on one hand, seven on the other, and glowing numbers across its chest. Its gigantic arms moved up and down like the same dance. Each time the crowd chanted, energy rushed into its body. It grew taller. Its head nearly touched the ceiling. Then I spotted my brother. His eyes were blank. His arms kept moving. I grabbed his wrists. But as soon as the next chant began, he pulled away and joined the others. I thought the monster was making everyone chant. Then I noticed two gigantic bronze horns above the crowd. The first boomed, six. The second answered, seven. Everyone was repeating what they heard. And between those words, my brother blinked and looked straight at me. One corner of my scarf slipped loose and my arm began copying the crowd. I quickly covered my ear again. That's when I remembered how we counted at school. We didn't say six, seven. We jumped straight to eight. I climbed a chain beside the horns. The monster spotted me and reached up with its seven finger hand. Just as the first horn shouted, six. I grabbed its speaking tube and yelled, eight rows of people stopped moving. Their eyes opened. My brother called my name. But the monster slammed its fist against the machinery, trying to restart the rhythm. The horns began swinging back into place. I couldn't break the enormous seven horn myself. So I ran straight across the narrow bridge above it. The monster lunged for me. I waited until its hand was almost touching my back. Then I jumped. Its fist smashed through the horn instead. The sound stopped. Thousands of people went silent. The glowing pipes went dark and the monster began shrinking. But instead of attacking again, it backed away, trembling. That's when I realized. Without those voices, it couldn't survive. I pointed toward the tunnel above us. You can still hear six, seven. I told it. But you have to let everyone go. The monster stared at the crowd. Then it slowly opened its enormous hand. My brother climbed into its palm. I followed him. It lifted us through the tunnel and placed us gently in the town square. Then it brought everyone else home. For the first time, the monster wasn't taking people. It was helping them. And when everyone was safe, my brother looked up at it and smiled. Six, seven! The monster's glowing numbers lit up again. It smiled. Soon the whole town was shouting six, seven together. Not because they had to, because they wanted to. The monster stayed with us and nobody ever disappeared again. Now it even helps put up the Christmas lights. Well, most of them. Last week, it accidentally pulled the clock tower off the ground.",
+  "source_words_per_sec": 4.26
+}

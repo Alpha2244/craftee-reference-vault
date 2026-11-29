@@ -1,0 +1,230 @@
+{
+  "reel_id": "DgVDdtLujvy",
+  "frames_analyzed_count": 520,
+  "analysis_mode": "offline_deterministic_fallback",
+  "hook_formula": "Immediate 0-3s high-stakes action line with crash-in zoom and rapid visual cut",
+  "story_arc": "Fast hook -> rapid escalating micro-beats -> sudden twist -> comedic/dramatic payoff",
+  "pacing": {
+    "words_per_sec": 4.06,
+    "avg_cut_sec": 1.07,
+    "total_cuts": 122
+  },
+  "visual_style": {
+    "environments_seen": [
+      "MusicRow",
+      "TownPool",
+      "Gym",
+      "Street",
+      "School"
+    ],
+    "camera_patterns": [
+      "mcu -> ins -> ws -> low -> ecu -> two"
+    ],
+    "lighting_moods": [
+      "sunny",
+      "bright_day",
+      "sunset"
+    ],
+    "character_archetypes": [
+      {
+        "role": "protagonist",
+        "gender": "male",
+        "outfit_style": "vibrant streetwear",
+        "primary_colors": [
+          "#1e73f2",
+          "#f5c29b"
+        ]
+      },
+      {
+        "role": "sister_or_friend",
+        "gender": "female",
+        "outfit_style": "colorful casual",
+        "primary_colors": [
+          "#ff4f8b",
+          "#f7c7a3"
+        ]
+      }
+    ],
+    "background_crowd_density": "4-6 background NPCs in wide shots",
+    "visual_gags_and_fx": [
+      "crash_in",
+      "whoosh",
+      "boom",
+      "raincloud",
+      "bolt"
+    ]
+  },
+  "shot_rhythm_template": [
+    {
+      "beat": "hook",
+      "target_sec": 1.233,
+      "cam": "mcu",
+      "move": "crash_in",
+      "energy": "high"
+    },
+    {
+      "beat": "hook",
+      "target_sec": 1.367,
+      "cam": "ins",
+      "move": "push",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.5,
+      "cam": "ws",
+      "move": "reveal_push",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.233,
+      "cam": "low",
+      "move": "creep",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.267,
+      "cam": "ecu",
+      "move": "drift",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "two",
+      "move": "lock",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "ms",
+      "move": "crash_in",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "ots",
+      "move": "push",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "mcu",
+      "move": "reveal_push",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "ins",
+      "move": "creep",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "ws",
+      "move": "drift",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "low",
+      "move": "lock",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "ecu",
+      "move": "crash_in",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.433,
+      "cam": "two",
+      "move": "push",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "ms",
+      "move": "reveal_push",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "ots",
+      "move": "creep",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "mcu",
+      "move": "drift",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "ins",
+      "move": "lock",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "ws",
+      "move": "crash_in",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "low",
+      "move": "push",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "ecu",
+      "move": "reveal_push",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "two",
+      "move": "creep",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.433,
+      "cam": "ms",
+      "move": "drift",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "ots",
+      "move": "lock",
+      "energy": "high"
+    }
+  ],
+  "sheets_analyzed_count": 21,
+  "source_transcript": "In this town, if your parents don't sign your report card, your grades come to life and start haunting you. Last week, a kid got an F and hit his report card from his parents. That giant letter F chased him through Walmart all day. It only disappeared when his mom finally signed his report card. But today, I heard our principal screaming from his office. Seven F's, Milo? You failed every subject, even PE. Milo yelled, but I finished the mile run. You did it on an electric bike. Then the principal handed him his report card. Get your mom's signature by tonight, suddenly. Seven giant letter F's crawled out of the paper. Milo came running straight to my room. Peter, bro, I'm cooked. One F was chewing my controller, and another was doing the gritty on my desk. And this was bad, because mom had warned us that if we failed because of gaming all night, she'd take away both our consoles. So I locked the F's inside my closet and immediately called Leo. Bro, I need you to turn seven F's into seven A-plus's. Leo yelled, why do you keep asking me to do this? Just print it! Leo copied his own perfect report card, changed the name to Milo, and replaced the school's phone number with his own. Meanwhile, I copied mom's signature onto Milo's real report card. But suddenly, one F started banging on the closet door. Fake signature, nice try! Milo stared at me. Peter, why are you so good at copying mom's signature? We quickly took the fake report card downstairs. Mom nearly dropped her coffee. Seven A-plus's? Milo, last week your math test said prove this is a triangle. And you wrote, trust me, bro. Mom, I locked in! But mom looked suspicious. I'm calling your principal my heart dropped. Luckily, she dialed the number on the fake report card. And Leo answered using a deep voice changer. Hello! Principal Bald, uh, I mean, Thompson speaking. Mom asked, did Milo really get straight A's? Absolutely! That kid is an academic black! But suddenly, Leo's voice changer glitched, and his next sentence came out in his normal teenage voice. And he totally deserves a new PS5 Pro Max Ultra Plus. Mom froze. Principal, why do you sound 14? Uh, reverse puberty, ma'am. Very rare. Mom smiled strangely. Wonderful, let me sign that. She signed the fake report card. But upstairs, the seven Fs started screaming. Wrong paper, wrong paper! And suddenly, ding dong, I opened the front door. It was the real principal. Mom had secretly called the real school number. He pulled out Milo's actual report card. Seven Fs, ma'am. But then, he pulled out another report card. Unfortunately, Peter also failed every single subject. Milo slowly turned toward me. Wait, you failed too? And suddenly, seven more giant Fs burst out from under my bed. Turns out, I've been using fake straight A report cards and forging mom's signature on my real ones for two years. Congratulations, boys. You both earned one more letter. G for grounded. Have you ever gotten an F on a test?",
+  "source_words_per_sec": 4.06
+}

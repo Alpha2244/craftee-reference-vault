@@ -1,0 +1,230 @@
+{
+  "reel_id": "DgU-V8_vmkG",
+  "frames_analyzed_count": 634,
+  "analysis_mode": "offline_deterministic_fallback",
+  "hook_formula": "Immediate 0-3s high-stakes action line with crash-in zoom and rapid visual cut",
+  "story_arc": "Fast hook -> rapid escalating micro-beats -> sudden twist -> comedic/dramatic payoff",
+  "pacing": {
+    "words_per_sec": 4.48,
+    "avg_cut_sec": 1.26,
+    "total_cuts": 126
+  },
+  "visual_style": {
+    "environments_seen": [
+      "MusicRow",
+      "TownPool",
+      "Gym",
+      "Street",
+      "School"
+    ],
+    "camera_patterns": [
+      "mcu -> ins -> ws -> low -> ecu -> two"
+    ],
+    "lighting_moods": [
+      "sunny",
+      "bright_day",
+      "sunset"
+    ],
+    "character_archetypes": [
+      {
+        "role": "protagonist",
+        "gender": "male",
+        "outfit_style": "vibrant streetwear",
+        "primary_colors": [
+          "#1e73f2",
+          "#f5c29b"
+        ]
+      },
+      {
+        "role": "sister_or_friend",
+        "gender": "female",
+        "outfit_style": "colorful casual",
+        "primary_colors": [
+          "#ff4f8b",
+          "#f7c7a3"
+        ]
+      }
+    ],
+    "background_crowd_density": "4-6 background NPCs in wide shots",
+    "visual_gags_and_fx": [
+      "crash_in",
+      "whoosh",
+      "boom",
+      "raincloud",
+      "bolt"
+    ]
+  },
+  "shot_rhythm_template": [
+    {
+      "beat": "hook",
+      "target_sec": 1.2,
+      "cam": "mcu",
+      "move": "crash_in",
+      "energy": "high"
+    },
+    {
+      "beat": "hook",
+      "target_sec": 1.533,
+      "cam": "ins",
+      "move": "push",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 2.0,
+      "cam": "ws",
+      "move": "reveal_push",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.467,
+      "cam": "low",
+      "move": "creep",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.3,
+      "cam": "ecu",
+      "move": "drift",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.533,
+      "cam": "two",
+      "move": "lock",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 2.4,
+      "cam": "ms",
+      "move": "crash_in",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 2.0,
+      "cam": "ots",
+      "move": "push",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "mcu",
+      "move": "reveal_push",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "ins",
+      "move": "creep",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "ws",
+      "move": "drift",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 2.4,
+      "cam": "low",
+      "move": "lock",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "ecu",
+      "move": "crash_in",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "two",
+      "move": "push",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.4,
+      "cam": "ms",
+      "move": "reveal_push",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.633,
+      "cam": "ots",
+      "move": "creep",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "mcu",
+      "move": "drift",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 2.0,
+      "cam": "ins",
+      "move": "lock",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.9,
+      "cam": "ws",
+      "move": "crash_in",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.466,
+      "cam": "low",
+      "move": "push",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.567,
+      "cam": "ecu",
+      "move": "reveal_push",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "two",
+      "move": "creep",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "ms",
+      "move": "drift",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "ots",
+      "move": "lock",
+      "energy": "high"
+    }
+  ],
+  "sheets_analyzed_count": 26,
+  "source_transcript": "I chose to be a sun kid, but my best friend Max chose the moon, and suddenly, seeing him again was against the law. In this world, there are two kingdoms. In one, the sun never sets. In the other, the moon never moves. They fought for 300 years over Twilight Valley where day and night meet. You see, sun kids fry eggs on window sills, wear sunglasses to school and sleep behind black curtains. Moon kids sail across Silver Lakes, grow glowing flowers and follow the stars home. But Sun City is burning hot, and Moon City is freezing cold. Twilight Valley has the only comfortable air, so both kingdoms want it. Sun soldiers say the moon froze their bridges. Moon soldiers say the sun burned their gardens. Nobody remembers who attacked first. On choosing day, every 13-year-old touches the golden sun or the silver moon. I chose the sun to stay with Mom. Max chose the moon where his dad lived. From then on, the guards wouldn't let us meet. We still had a secret. An old metal pipe ran through the border gate. Three knocks meant, I'm here. Every evening I knocked, and Max answered from the other side. Until one day, the flags above the gate stopped moving. But here's the weird part. For the first time in my life, the wind had stopped. The sun king covered the walls cracks with gold to keep out the cold. The moon queen sealed the other side with ice to keep out the heat. At first, everyone cheered. Then our fountains boiled, and Mom's little flower shop caught fire. Across the wall, the silver lake froze. Boats cracked in half, and ice crushed people's homes. Instead of opening the border, both rulers blamed each other and sent their armies to Twilight Valley. I climbed a watchtower and spotted Max through a little window. He was helping families escape the ice. Then he looked up and saw me. That's when I understood. The wind had always carried cool air to us and warm air to them. We had been keeping each other alive without even knowing it. I tried to warn our captain. He pointed at the moon army and shouted, They're attacking! Sunarchers fired burning arrows. Moon soldiers answered with giant ice spears. One blast smashed a bridge. Another set the market on fire. Families fled toward the ancient border gate right between the armies. I raced down the tower steps as another volley struck the wall. The gate had two enormous wheels. One gold, one silver. Both had to turn together. Nobody had opened it in centuries. I reached the golden wheel. Max grabbed the silver one on the other side. I knocked on the pipe three times. Three knocks came back. We pushed together. Nothing moved. A rusty pin held my wheel in place. I climbed the frame and kicked it. Nothing. A burning arrow hit the beam beside my head. Below families screamed as the soldiers prepared to fire again. I swung from a hanging chain and kicked with both feet. The pin broke loose. Max threw his whole weight against the silver wheel. I pushed mine and the gate finally began to rise. Then both armies fired at once. A wall of wind burst through the opening, sweeping the burning arrows and ice spears into the sky. The gate locked open just as the old platform under my feet snapped in half. I fell and caught a chain, but my hands were slipping. Max ran across the open gate and reached for me. I jumped. He caught my wrist, braced his feet against the stone and pulled me up just before the chain fell. Cool air rushed into Sun City. Warm air spread into Moon City. The fires died down. The ice stopped growing. And families from both kingdoms ran past the soldiers into Twilight Valley. Nobody ordered the gate closed. Now the Sun Kingdom still has daylight and the Moon Kingdom still has stars. But Twilight Valley belongs to everyone. Max and I can finally meet whenever we want. Every weekend the soldiers have snowball fights instead of wars. The Sun soldiers always lose. Their snowballs melt before they can throw them.",
+  "source_words_per_sec": 4.48
+}

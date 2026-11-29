@@ -1,0 +1,230 @@
+{
+  "reel_id": "DgUzTKMNwaz",
+  "frames_analyzed_count": 579,
+  "analysis_mode": "offline_deterministic_fallback",
+  "hook_formula": "Immediate 0-3s high-stakes action line with crash-in zoom and rapid visual cut",
+  "story_arc": "Fast hook -> rapid escalating micro-beats -> sudden twist -> comedic/dramatic payoff",
+  "pacing": {
+    "words_per_sec": 5.09,
+    "avg_cut_sec": 1.93,
+    "total_cuts": 75
+  },
+  "visual_style": {
+    "environments_seen": [
+      "MusicRow",
+      "TownPool",
+      "Gym",
+      "Street",
+      "School"
+    ],
+    "camera_patterns": [
+      "mcu -> ins -> ws -> low -> ecu -> two"
+    ],
+    "lighting_moods": [
+      "sunny",
+      "bright_day",
+      "sunset"
+    ],
+    "character_archetypes": [
+      {
+        "role": "protagonist",
+        "gender": "male",
+        "outfit_style": "vibrant streetwear",
+        "primary_colors": [
+          "#1e73f2",
+          "#f5c29b"
+        ]
+      },
+      {
+        "role": "sister_or_friend",
+        "gender": "female",
+        "outfit_style": "colorful casual",
+        "primary_colors": [
+          "#ff4f8b",
+          "#f7c7a3"
+        ]
+      }
+    ],
+    "background_crowd_density": "4-6 background NPCs in wide shots",
+    "visual_gags_and_fx": [
+      "crash_in",
+      "whoosh",
+      "boom",
+      "raincloud",
+      "bolt"
+    ]
+  },
+  "shot_rhythm_template": [
+    {
+      "beat": "hook",
+      "target_sec": 1.6,
+      "cam": "mcu",
+      "move": "crash_in",
+      "energy": "high"
+    },
+    {
+      "beat": "hook",
+      "target_sec": 1.933,
+      "cam": "ins",
+      "move": "push",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 2.233,
+      "cam": "ws",
+      "move": "reveal_push",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "low",
+      "move": "creep",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.5,
+      "cam": "ecu",
+      "move": "drift",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 2.166,
+      "cam": "two",
+      "move": "lock",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.934,
+      "cam": "ms",
+      "move": "crash_in",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "ots",
+      "move": "push",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 2.4,
+      "cam": "mcu",
+      "move": "reveal_push",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.766,
+      "cam": "ins",
+      "move": "creep",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 2.4,
+      "cam": "ws",
+      "move": "drift",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.6,
+      "cam": "low",
+      "move": "lock",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 2.4,
+      "cam": "ecu",
+      "move": "crash_in",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.5,
+      "cam": "two",
+      "move": "push",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 2.4,
+      "cam": "ms",
+      "move": "reveal_push",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 2.067,
+      "cam": "ots",
+      "move": "creep",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 2.333,
+      "cam": "mcu",
+      "move": "drift",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 2.4,
+      "cam": "ins",
+      "move": "lock",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "ws",
+      "move": "crash_in",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.733,
+      "cam": "low",
+      "move": "push",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.834,
+      "cam": "ecu",
+      "move": "reveal_push",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "two",
+      "move": "creep",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.5,
+      "cam": "ms",
+      "move": "drift",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 2.4,
+      "cam": "ots",
+      "move": "lock",
+      "energy": "high"
+    }
+  ],
+  "sheets_analyzed_count": 24,
+  "source_transcript": "In this world, when a pet dies, whoever it was named after dies the same night. My uncle named his goldfish after his boss. As a joke, the fish died on a Tuesday, and his boss never came in on Wednesday. So in our town, nobody names a pet after a person. You name them cookie or socks or button. My cat is called Duchess. She's fat and orange, and she hates everybody except me. Every morning, she leaves me a present on my pillow, a mouse, a bird. Once a sock, she stole from the neighbors. Mom says it's how she says, I love you. When I had the flu last winter, she lay on my chest for three days. She hissed at anyone who came near me. In September, a new kid named Wes moved into the grey house at the end of our street. He was skinny and pale, and he never talked to anybody. Kids called him the ghost because he ate his lunch in the bathroom. One day, I sat with him in a cafeteria just because nobody else would. He didn't say a single word. He just stared at me like I was a superhero. After that, Wes was everywhere I went. He waited at my bus stop. He sat behind me in every class. He drew me in his notebook hundreds of times on every single page. He knew my locker number, my birthday, and what I had for breakfast. Mom said he was just lonely. She said to be nice to him, so I was nice. Once I woke up at two in the morning and he was standing in our yard, staring at my window. In November, Wes showed up at our door holding a little cage. Inside was a tiny grey hamster, shaking in the corner. Wes was smiling bigger than I'd ever seen anyone smile. I named him after you. He said, now we're connected forever. I couldn't breathe. There was a strip of tape on the cage with my name on it. Hamsters only live about two years. Sometimes a lot less. Mom ran down to his house and screamed at his mom. His mom just shrugged and shut the door in her face. Wes didn't understand why I was scared. He said he'd take care of him like he was made of glass. But I had seen Wes's house. Three big brothers, a dog named Tank, and a front door that never closed. The next day, I walked past his window after school. His brothers were throwing the cage back and forth like a football. Tank was jumping for it, barking every time it flew. The biggest brother saw me at the window and laughed. Relax, he said. It's just a rat with your name on it. That night, I climbed through Wes's bedroom window and took the cage. At home, I put the hamster in a glass tank with a heavy lid. I bought him the best food, a wheel, and a little heat lamp. I read every website about hamsters twice. One night, he stopped eating and I sat up until morning, watching his tiny chest go up and down. At six, he climbed on his wheel and ran and I cried into my pillow. And every night, I locked my bedroom door because of Duchess. She sat outside it all night long, scratching at the wood. Wes found out the next morning. I thought he'd be furious. Instead, he hugged me in the hallway in front of everyone. You're taking care of yourself now. He whispered, that's even better. For three weeks, everything was fine. The hamster got fat. I got used to him. I even started to like him because he squeaked every time I came home. Then on Thursday, Mom came in early to wake me up for the dentist. She left my door open a crack when she went downstairs. I closed my eyes again for five minutes, just five minutes. When I opened them, Duchess was sitting on the end of my bed, purring. The lid of the tank was on the floor. And on my pillow, right next to my face, she had left me a present. In this world, when a pet dies, whoever it was named after dies the same night. It's eight o'clock in the morning, and the sun goes down at five.",
+  "source_words_per_sec": 5.09
+}
