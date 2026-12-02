@@ -1,0 +1,230 @@
+{
+  "reel_id": "DgbfcrvBJPJ",
+  "frames_analyzed_count": 419,
+  "analysis_mode": "offline_deterministic_fallback",
+  "hook_formula": "Immediate 0-3s high-stakes action line with crash-in zoom and rapid visual cut",
+  "story_arc": "Fast hook -> rapid escalating micro-beats -> sudden twist -> comedic/dramatic payoff",
+  "pacing": {
+    "words_per_sec": 4.38,
+    "avg_cut_sec": 1.33,
+    "total_cuts": 79
+  },
+  "visual_style": {
+    "environments_seen": [
+      "MusicRow",
+      "TownPool",
+      "Gym",
+      "Street",
+      "School"
+    ],
+    "camera_patterns": [
+      "mcu -> ins -> ws -> low -> ecu -> two"
+    ],
+    "lighting_moods": [
+      "sunny",
+      "bright_day",
+      "sunset"
+    ],
+    "character_archetypes": [
+      {
+        "role": "protagonist",
+        "gender": "male",
+        "outfit_style": "vibrant streetwear",
+        "primary_colors": [
+          "#1e73f2",
+          "#f5c29b"
+        ]
+      },
+      {
+        "role": "sister_or_friend",
+        "gender": "female",
+        "outfit_style": "colorful casual",
+        "primary_colors": [
+          "#ff4f8b",
+          "#f7c7a3"
+        ]
+      }
+    ],
+    "background_crowd_density": "4-6 background NPCs in wide shots",
+    "visual_gags_and_fx": [
+      "crash_in",
+      "whoosh",
+      "boom",
+      "raincloud",
+      "bolt"
+    ]
+  },
+  "shot_rhythm_template": [
+    {
+      "beat": "hook",
+      "target_sec": 1.3,
+      "cam": "mcu",
+      "move": "crash_in",
+      "energy": "high"
+    },
+    {
+      "beat": "hook",
+      "target_sec": 1.2,
+      "cam": "ins",
+      "move": "push",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "ws",
+      "move": "reveal_push",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "low",
+      "move": "creep",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.4,
+      "cam": "ecu",
+      "move": "drift",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.333,
+      "cam": "two",
+      "move": "lock",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.267,
+      "cam": "ms",
+      "move": "crash_in",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "ots",
+      "move": "push",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.333,
+      "cam": "mcu",
+      "move": "reveal_push",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.934,
+      "cam": "ins",
+      "move": "creep",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.8,
+      "cam": "ws",
+      "move": "drift",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.733,
+      "cam": "low",
+      "move": "lock",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 2.0,
+      "cam": "ecu",
+      "move": "crash_in",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.333,
+      "cam": "two",
+      "move": "push",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "ms",
+      "move": "reveal_push",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.534,
+      "cam": "ots",
+      "move": "creep",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.366,
+      "cam": "mcu",
+      "move": "drift",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.6,
+      "cam": "ins",
+      "move": "lock",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.634,
+      "cam": "ws",
+      "move": "crash_in",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 2.4,
+      "cam": "low",
+      "move": "push",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "ecu",
+      "move": "reveal_push",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "two",
+      "move": "creep",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.3,
+      "cam": "ms",
+      "move": "drift",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.266,
+      "cam": "ots",
+      "move": "lock",
+      "energy": "high"
+    }
+  ],
+  "sheets_analyzed_count": 17,
+  "source_transcript": "In this town, everyone is scared of my mom. Even my billionaire dad. Last week, the mayor saw my mom carrying a box of cookies and jumped inside a trash can. My dad owns half the town, so nobody dares to tell my mom that her cooking sucks. And now she thinks she's the best chef in America. On my birthday, she made a cake out of broccoli. My dad took one bite and started crying. Aww, is it that good? Yeah, honey. Whenever my mom turned on the blender, I texted our secret family group chat. Code green! Last time, I hid inside my closet and found my dad eating a big mash. Your mom thinks I'm at the gym. But one day, Leo and Rose came over for dinner for the first time. I warned them about my mom. Leo laughed. Bro, how bad can it be? Then my mom brought out a giant cabbage shaped like a turkey. Milo pulled off one of its leg. Mom, this is an eggplant. My mom pulled out a wooden spoon. Milo immediately started eating. Mmm, tastes just like chicken. Meanwhile, Leo took a bite of a cookie. Wait, are these chocolate chips? No, sweetheart, those are peas. Leo immediately started gagging. Do you like them? Yes, so my mom dumped 20 more cookies onto his plate. Rose started laughing until my mom handed her a glass of bitter melon juice. She took one sip and almost threw up. What's wrong, sweetheart? Nothing, I'm just really happy. My mom brought her an even bigger glass. I asked my mom why she wasn't eating with us. Oh, honey, I already ate. The second she went into the kitchen, Leo started spitting everything into a napkin. Rose dumped her juice into a flower pot. And I caught my dad stuffing his vegetables into Mia's hoodie. Dad, she's coming. We all started chewing absolutely nothing. Then my mom looked at our empty plates. Wow, who wants seconds? My dad immediately grabbed the trash bag. Kids, we're taking out the trash. Why all six of you? It's really heavy. We ran outside and my dad unlocked the house next door. I couldn't believe my eyes. My principal was eating pizza. The police chief was eating fries. And the mayor was holding an actual turkey leg. My dad had bought an entire house so everyone could secretly eat food. But suddenly, the front door opened. It was my mom. Everyone froze. My dad dropped his pizza. Honey, you eat here too? My mom pulled out her wooden spoon. And my billionaire dad started running around the house, screaming, honey, please, I can explain. I'd never seen my dad run that fast in my entire life.",
+  "source_words_per_sec": 4.38
+}

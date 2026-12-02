@@ -1,0 +1,230 @@
+{
+  "reel_id": "DgYgoR4PZif",
+  "frames_analyzed_count": 475,
+  "analysis_mode": "offline_deterministic_fallback",
+  "hook_formula": "Immediate 0-3s high-stakes action line with crash-in zoom and rapid visual cut",
+  "story_arc": "Fast hook -> rapid escalating micro-beats -> sudden twist -> comedic/dramatic payoff",
+  "pacing": {
+    "words_per_sec": 4.49,
+    "avg_cut_sec": 1.29,
+    "total_cuts": 92
+  },
+  "visual_style": {
+    "environments_seen": [
+      "MusicRow",
+      "TownPool",
+      "Gym",
+      "Street",
+      "School"
+    ],
+    "camera_patterns": [
+      "mcu -> ins -> ws -> low -> ecu -> two"
+    ],
+    "lighting_moods": [
+      "sunny",
+      "bright_day",
+      "sunset"
+    ],
+    "character_archetypes": [
+      {
+        "role": "protagonist",
+        "gender": "male",
+        "outfit_style": "vibrant streetwear",
+        "primary_colors": [
+          "#1e73f2",
+          "#f5c29b"
+        ]
+      },
+      {
+        "role": "sister_or_friend",
+        "gender": "female",
+        "outfit_style": "colorful casual",
+        "primary_colors": [
+          "#ff4f8b",
+          "#f7c7a3"
+        ]
+      }
+    ],
+    "background_crowd_density": "4-6 background NPCs in wide shots",
+    "visual_gags_and_fx": [
+      "crash_in",
+      "whoosh",
+      "boom",
+      "raincloud",
+      "bolt"
+    ]
+  },
+  "shot_rhythm_template": [
+    {
+      "beat": "hook",
+      "target_sec": 1.2,
+      "cam": "mcu",
+      "move": "crash_in",
+      "energy": "high"
+    },
+    {
+      "beat": "hook",
+      "target_sec": 1.7,
+      "cam": "ins",
+      "move": "push",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "ws",
+      "move": "reveal_push",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "low",
+      "move": "creep",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "ecu",
+      "move": "drift",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.8,
+      "cam": "two",
+      "move": "lock",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.6,
+      "cam": "ms",
+      "move": "crash_in",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "ots",
+      "move": "push",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.933,
+      "cam": "mcu",
+      "move": "reveal_push",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "ins",
+      "move": "creep",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.567,
+      "cam": "ws",
+      "move": "drift",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "low",
+      "move": "lock",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "ecu",
+      "move": "crash_in",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.266,
+      "cam": "two",
+      "move": "push",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.6,
+      "cam": "ms",
+      "move": "reveal_push",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.3,
+      "cam": "ots",
+      "move": "creep",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "mcu",
+      "move": "drift",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.633,
+      "cam": "ins",
+      "move": "lock",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 2.333,
+      "cam": "ws",
+      "move": "crash_in",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "low",
+      "move": "push",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "ecu",
+      "move": "reveal_push",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.6,
+      "cam": "two",
+      "move": "creep",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "ms",
+      "move": "drift",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.8,
+      "cam": "ots",
+      "move": "lock",
+      "energy": "high"
+    }
+  ],
+  "sheets_analyzed_count": 19,
+  "source_transcript": "In this town, girls can blame boys for literally anything. And the boys get hunted. No proof, no questions. Because apparently, girls never lie. And Karen was having the time of her life. One day, she accused Ash of staring at her. Pro was literally looking at the clock behind her. But the teacher still gave him detention. Then Karen accused me of stealing her fries. She was still chewing them. And somehow, I had to buy her more. But there was one boy who wasn't scared of Karen. One day, Karen walked up to our lunch table. Get out of my seat, Leo! Or I'll tell the teacher you pushed me! Leo smiled. Of course you're majesty. Then he stood up and looked at us. Guys, the queen needs her own table. We all grabbed our lunch and moved to another table. Now, Karen had an entire table to herself. And absolutely nobody to talk to. The kids around us started laughing. Karen screamed, you think you're funny? Leo replied, a little. And that's when Karen made Leo her number one enemy. The next morning, Karen accidentally knocked Leo's backpack off a bench. She quickly picked it up and handed it back with a smile. I thought she'd finally gotten over it. Boy, was I wrong. At lunch, Karen suddenly screamed, this creep won't stop following me. Leo looked confused. Bro, you just walked over here. Karen immediately started crying. He's making me feel unsafe. And just like that, Leo got detention. So Leo decided to stay as far away from Karen as possible. He went to the library. Karen showed up. He went to the gym. Karen showed up again. At one point, Leo literally ran away when he saw her. And Karen reported him for acting suspiciously. Eventually, the principal called Leo's mom. One more complaint and your son will be expelled. By the next morning, someone had written creep on Leo's locker. Nobody wanted to sit with him anymore. The same Leo who used to laugh at everything wasn't even smiling anymore. Peter, what am I supposed to do? My own mom doesn't believe me. But then Rose asked me something. How does Karen always know where Leo is? Suddenly, I realized every time Karen found us, she was looking at her phone. So Rose checked Leo's backpack and hidden inside a tiny pocket, she found a tracker. That's when I remembered Karen picking up his backpack. But if we accused her, she'd simply deny everything. So Rose came up with a brilliant plan. She took the tracker out of Leo's backpack and asked the principal to keep Leo in his office for 10 minutes. Meanwhile, Rose secretly carried the tracker into the girl's bathroom. Just a few minutes later, Karen burst into the principal's office. Leo just followed me into the girl's bathroom. The principal asked, you actually saw him? Yes, with my own eyes. Then Leo stood up from his chair. Hey, Karen, Karen's jaw dropped. You see, our principal had made that stupid rule after a girl was badly bullied. And nobody believed her. Because he thought boys were always the bully. How would you solve this problem?",
+  "source_words_per_sec": 4.49
+}

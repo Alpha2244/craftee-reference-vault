@@ -1,0 +1,230 @@
+{
+  "reel_id": "DgZxfXQB3ZZ",
+  "frames_analyzed_count": 703,
+  "analysis_mode": "offline_deterministic_fallback",
+  "hook_formula": "Immediate 0-3s high-stakes action line with crash-in zoom and rapid visual cut",
+  "story_arc": "Fast hook -> rapid escalating micro-beats -> sudden twist -> comedic/dramatic payoff",
+  "pacing": {
+    "words_per_sec": 4.23,
+    "avg_cut_sec": 1.37,
+    "total_cuts": 128
+  },
+  "visual_style": {
+    "environments_seen": [
+      "MusicRow",
+      "TownPool",
+      "Gym",
+      "Street",
+      "School"
+    ],
+    "camera_patterns": [
+      "mcu -> ins -> ws -> low -> ecu -> two"
+    ],
+    "lighting_moods": [
+      "sunny",
+      "bright_day",
+      "sunset"
+    ],
+    "character_archetypes": [
+      {
+        "role": "protagonist",
+        "gender": "male",
+        "outfit_style": "vibrant streetwear",
+        "primary_colors": [
+          "#1e73f2",
+          "#f5c29b"
+        ]
+      },
+      {
+        "role": "sister_or_friend",
+        "gender": "female",
+        "outfit_style": "colorful casual",
+        "primary_colors": [
+          "#ff4f8b",
+          "#f7c7a3"
+        ]
+      }
+    ],
+    "background_crowd_density": "4-6 background NPCs in wide shots",
+    "visual_gags_and_fx": [
+      "crash_in",
+      "whoosh",
+      "boom",
+      "raincloud",
+      "bolt"
+    ]
+  },
+  "shot_rhythm_template": [
+    {
+      "beat": "hook",
+      "target_sec": 1.9,
+      "cam": "mcu",
+      "move": "crash_in",
+      "energy": "high"
+    },
+    {
+      "beat": "hook",
+      "target_sec": 2.3,
+      "cam": "ins",
+      "move": "push",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "ws",
+      "move": "reveal_push",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.3,
+      "cam": "low",
+      "move": "creep",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.3,
+      "cam": "ecu",
+      "move": "drift",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "two",
+      "move": "lock",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "ms",
+      "move": "crash_in",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.633,
+      "cam": "ots",
+      "move": "push",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "mcu",
+      "move": "reveal_push",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "ins",
+      "move": "creep",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.233,
+      "cam": "ws",
+      "move": "drift",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "low",
+      "move": "lock",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "ecu",
+      "move": "crash_in",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "two",
+      "move": "push",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "ms",
+      "move": "reveal_push",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "ots",
+      "move": "creep",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.533,
+      "cam": "mcu",
+      "move": "drift",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "ins",
+      "move": "lock",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.6,
+      "cam": "ws",
+      "move": "crash_in",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "low",
+      "move": "push",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "ecu",
+      "move": "reveal_push",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "two",
+      "move": "creep",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "ms",
+      "move": "drift",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "ots",
+      "move": "lock",
+      "energy": "high"
+    }
+  ],
+  "sheets_analyzed_count": 29,
+  "source_transcript": "In this world, everyone can upgrade their Iron Man suit, except me. Mine was an old rusty suit called Mark Zero. Yesterday, everyone flew to school. Meanwhile, I walked to school wearing an Iron Man suit. Ash landed right beside me. Bro, did you get that thing from a junkyard? I pressed my flying button. I went about two inches into the air and fell back down. Then, our bald principal made an announcement. Today is your final Iron Man exam. The best student will become our town's number one superhero. But if you fail, you're not allowed to use your suit anymore. Ash immediately looked at me. Enjoy walking for the rest of your life here. Unfortunately, I couldn't get another suit. My grandpa had passed away, and I had no family laugh. This suit was all he'd left me. Anyone could upgrade their Iron Man suit by scanning an element. But everyone could only choose one element. So I desperately needed to find mine. At lunch time, Leo accidentally scanned a flame from the cafeteria stove. His armor turned red, and giant rocket boosters unfolded from his back. He became fire Iron Man. Leo immediately tried testing his new rockets. But they were so powerful that he flew straight into the cafeteria ceiling. OK, how do I turn these things off? I scanned the flame too. Upgrade successful. But my armor looked exactly the same. What did you even upgrade? Meanwhile, Leo's flames set off every sprinkler in the cafeteria. Rose quickly scanned the water. Her armor turned blue, and every drop of water started floating around her. She became water Iron Man. She sent a giant wave toward Leo's flame. But Leo Duck and Ash was standing right behind him. He flew straight outside and landed in a pile of dirt. Since my fire upgrade didn't work, I decided to scan the water too. Upgrade successful. A blue light appeared on my chest. But I couldn't even move a single drop of water. Then Ash scanned the dirt. His armor grew three times bigger, with massive rock covered arms. He had an Earth Hulkbuster. When he tried walking back inside to show everyone, he ripped the entire door frame out. Our principal screamed. Ash looked at him. You should probably get bigger doors. I immediately scanned the dirt. But this time, my helmet displayed a different message. Power lock. Bro, what is wrong with this suit? Finally, the exam began. The principal told us to lift the heaviest weight we could. But Ash looked at the practice weights and started laughing. These are for babies. I'll lift that entire mountain. He flew toward the mountain and grabbed a huge rock at the bottom. But when he pulled it out, the rocks above it started falling. Within seconds, the entire mountain side began collapsing. And thousands of huge rocks were coming straight toward our school. Leo tried pushing the rocks back with his rocket boosters. Rose created a massive water shield. But the rocks smashed straight through it. A giant rock knocked Leo out of the sky. Everybody run. But I saw Leo lying directly in the path of the falling rocks. I ran toward him and covered him with my rusty armor. I held up both hands. Come on, mark zero. Just work once. Suddenly, my helmet flag. Worthy pilot detected. Cosmic mode unlocked. The rust started falling off my armor. Underneath was a black and gold suit, with entire galaxies moving across it. I raised one hand. And all the falling rocks froze in mid-air. Then I closed my fist. And every single rock turned into cosmic dust. I opened my other hand. And rebuilt the entire mountain. Everyone stared at me in shock. Suddenly, an old recording of grandpa appeared inside my helmet. Peter, I invented the world's first Iron Man suit. I made yours look like junk. So nobody would ever steal my most powerful creation. Then I checked my ability. Fire, water, earth, lightning. Every single element was unlocked. All my upgrades had been working this entire time. But I wasn't just able to control the elements. I could control gravity, space, and even time itself. Our principal looked at me. Peter, you're our new number one superhero. But then I discovered what my suit was truly capable of. I could create entire worlds or destroy an entire universe. What would you do with this suit?",
+  "source_words_per_sec": 4.23
+}

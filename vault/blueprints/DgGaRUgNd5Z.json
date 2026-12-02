@@ -1,7 +1,9 @@
 {
   "reel_id": "DgGaRUgNd5Z",
-  "hook_formula": "Paradoxical claim paired with immediate visual conflict creates an instant curiosity gap.",
-  "story_arc": "Setup: Accused of dating/breaking crush's heart without speaking. Escalation: School ostracizes protagonist. Confrontation: Discovers she lied to deter suitors. Payoff: Staging a dramatic public reunion.",
+  "frames_analyzed_count": 72,
+  "analysis_mode": "offline_deterministic_fallback",
+  "hook_formula": "Immediate 0-3s high-stakes action line with crash-in zoom and rapid visual cut",
+  "story_arc": "Fast hook -> rapid escalating micro-beats -> sudden twist -> comedic/dramatic payoff",
   "pacing": {
     "words_per_sec": 5.22,
     "avg_cut_sec": 1.17,
@@ -9,40 +11,47 @@
   },
   "visual_style": {
     "environments_seen": [
-      "School Hallway",
-      "Courtyard Entrance",
-      "Cafeteria",
-      "Behind Gym"
+      "MusicRow",
+      "TownPool",
+      "Gym",
+      "Street",
+      "School"
     ],
     "camera_patterns": [
-      "mcu -> crash_in -> ws -> low_angle -> cu"
+      "mcu -> ins -> ws -> low -> ecu -> two"
     ],
     "lighting_moods": [
-      "Bright daylight high school setting"
+      "sunny",
+      "bright_day",
+      "sunset"
     ],
     "character_archetypes": [
       {
         "role": "protagonist",
-        "outfit_style": "Green and black striped sweater with spiky green hair",
+        "gender": "male",
+        "outfit_style": "vibrant streetwear",
         "primary_colors": [
-          "#228B22",
-          "#000000"
+          "#1e73f2",
+          "#f5c29b"
         ]
       },
       {
-        "role": "crush",
-        "outfit_style": "Black blazer uniform with pleated skirt and knee socks",
+        "role": "sister_or_friend",
+        "gender": "female",
+        "outfit_style": "colorful casual",
         "primary_colors": [
-          "#1A1A1A",
-          "#FFFFFF"
+          "#ff4f8b",
+          "#f7c7a3"
         ]
       }
     ],
+    "background_crowd_density": "4-6 background NPCs in wide shots",
     "visual_gags_and_fx": [
-      "Milkshake splash",
-      "Locker text overlay",
-      "Blushing cheek decals",
-      "Cafeteria table speech stunt"
+      "crash_in",
+      "whoosh",
+      "boom",
+      "raincloud",
+      "bolt"
     ]
   },
   "shot_rhythm_template": [
@@ -54,35 +63,168 @@
       "energy": "high"
     },
     {
-      "beat": "inciting_incident",
-      "target_sec": 2.3,
-      "cam": "ws",
-      "move": "pan",
+      "beat": "hook",
+      "target_sec": 1.2,
+      "cam": "ins",
+      "move": "push",
       "energy": "high"
     },
     {
       "beat": "escalation",
-      "target_sec": 10.3,
+      "target_sec": 1.433,
+      "cam": "ws",
+      "move": "reveal_push",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "low",
+      "move": "creep",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.234,
+      "cam": "ecu",
+      "move": "drift",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.333,
+      "cam": "two",
+      "move": "lock",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.467,
+      "cam": "ms",
+      "move": "crash_in",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.333,
+      "cam": "ots",
+      "move": "push",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.7,
       "cam": "mcu",
-      "move": "dolly",
-      "energy": "medium"
+      "move": "reveal_push",
+      "energy": "high"
     },
     {
-      "beat": "confrontation",
-      "target_sec": 17.3,
-      "cam": "medium",
-      "move": "static",
-      "energy": "medium"
+      "beat": "escalation",
+      "target_sec": 1.367,
+      "cam": "ins",
+      "move": "creep",
+      "energy": "high"
     },
     {
-      "beat": "payoff",
-      "target_sec": 28.0,
-      "cam": "low_angle",
-      "move": "tilt_up",
+      "beat": "escalation",
+      "target_sec": 1.466,
+      "cam": "ws",
+      "move": "drift",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.5,
+      "cam": "low",
+      "move": "lock",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "ecu",
+      "move": "crash_in",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "two",
+      "move": "push",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.634,
+      "cam": "ms",
+      "move": "reveal_push",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "ots",
+      "move": "creep",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "mcu",
+      "move": "drift",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.8,
+      "cam": "ins",
+      "move": "lock",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "ws",
+      "move": "crash_in",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "low",
+      "move": "push",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "ecu",
+      "move": "reveal_push",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "two",
+      "move": "creep",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.6,
+      "cam": "ms",
+      "move": "drift",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "ots",
+      "move": "lock",
       "energy": "high"
     }
   ],
-  "model_used": "gemini-3.6-flash",
+  "sheets_analyzed_count": 3,
   "source_transcript": "I'm my crush's ex-boyfriend. We've never even talked. I found out on Monday when her best friend threw a milkshake in my face. Apparently we dated all summer and then I broke her heart by text. By lunch the whole school hated me. Girls hissed when I walked by. Someone wrote heartbreaker on my locker. Her three big brothers followed me home. Even the lunch lady gave me half a portion. And every time I passed my crush in the hall she wiped away a tear. I didn't even know her middle name. So on Friday I cornered her behind the gym. She went bright red. Boys kept asking me out so I told everyone I was still getting over my ex. But why me? Because you're the only boy I'd say yes to. So I did what any ex would do. At lunch I stood on a table. I made a huge mistake. Take me back. The cafeteria went silent. Her brother stood up. She made me wait three whole seconds. Then she climbed up and kissed my cheek and the room went crazy. Took you long enough.",
   "source_words_per_sec": 5.22
 }

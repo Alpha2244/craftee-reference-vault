@@ -1,0 +1,230 @@
+{
+  "reel_id": "DgaC3AQB5mL",
+  "frames_analyzed_count": 697,
+  "analysis_mode": "offline_deterministic_fallback",
+  "hook_formula": "Immediate 0-3s high-stakes action line with crash-in zoom and rapid visual cut",
+  "story_arc": "Fast hook -> rapid escalating micro-beats -> sudden twist -> comedic/dramatic payoff",
+  "pacing": {
+    "words_per_sec": 4.27,
+    "avg_cut_sec": 1.25,
+    "total_cuts": 140
+  },
+  "visual_style": {
+    "environments_seen": [
+      "MusicRow",
+      "TownPool",
+      "Gym",
+      "Street",
+      "School"
+    ],
+    "camera_patterns": [
+      "mcu -> ins -> ws -> low -> ecu -> two"
+    ],
+    "lighting_moods": [
+      "sunny",
+      "bright_day",
+      "sunset"
+    ],
+    "character_archetypes": [
+      {
+        "role": "protagonist",
+        "gender": "male",
+        "outfit_style": "vibrant streetwear",
+        "primary_colors": [
+          "#1e73f2",
+          "#f5c29b"
+        ]
+      },
+      {
+        "role": "sister_or_friend",
+        "gender": "female",
+        "outfit_style": "colorful casual",
+        "primary_colors": [
+          "#ff4f8b",
+          "#f7c7a3"
+        ]
+      }
+    ],
+    "background_crowd_density": "4-6 background NPCs in wide shots",
+    "visual_gags_and_fx": [
+      "crash_in",
+      "whoosh",
+      "boom",
+      "raincloud",
+      "bolt"
+    ]
+  },
+  "shot_rhythm_template": [
+    {
+      "beat": "hook",
+      "target_sec": 1.334,
+      "cam": "mcu",
+      "move": "crash_in",
+      "energy": "high"
+    },
+    {
+      "beat": "hook",
+      "target_sec": 1.466,
+      "cam": "ins",
+      "move": "push",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "ws",
+      "move": "reveal_push",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "low",
+      "move": "creep",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.267,
+      "cam": "ecu",
+      "move": "drift",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.4,
+      "cam": "two",
+      "move": "lock",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.466,
+      "cam": "ms",
+      "move": "crash_in",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "ots",
+      "move": "push",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "mcu",
+      "move": "reveal_push",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.567,
+      "cam": "ins",
+      "move": "creep",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.233,
+      "cam": "ws",
+      "move": "drift",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "low",
+      "move": "lock",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "ecu",
+      "move": "crash_in",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "two",
+      "move": "push",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "ms",
+      "move": "reveal_push",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "ots",
+      "move": "creep",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "mcu",
+      "move": "drift",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.266,
+      "cam": "ins",
+      "move": "lock",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "ws",
+      "move": "crash_in",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "low",
+      "move": "push",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "ecu",
+      "move": "reveal_push",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.367,
+      "cam": "two",
+      "move": "creep",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "ms",
+      "move": "drift",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "ots",
+      "move": "lock",
+      "energy": "high"
+    }
+  ],
+  "sheets_analyzed_count": 28,
+  "source_transcript": "In this town, the worst thing that can happen to you is getting sent to Camp Buttercup. You see, Camp Buttercup is a camp deep in the woods for kids who are too much trouble. All your parents have to do is write one letter, and the next morning, a yellow bus shows up outside your house. But nobody who gets on that bus has ever come back. Ever since my dad left, I've been getting into fights. And Mom said one more, and she'd write the letter. Then a kid at school said my dad left because of me. So I hit him. That night, I heard Mom crying in the kitchen and a pen scratching on paper. The next morning, the bus took me away. But when we finally pulled through the trees, it was beautiful. A blue lake, log cabins, and a giant campfire. Waiting for us was a huge man with a beard and a wide ranger hat. Welcome home, kiddo! Call me Ranger! That night, he told us the camp legend. Stay out of the woods after dark. That's where the burning one lives. Then he laughed. Just a story. Every night, he tucked us in himself, carrying his old iron lantern. Sleep tight, kiddo. And he never took off that hat. Every night, I missed home a little less. And the summer just kept going. New kids kept showing up on that bus. Even the bus looked newer every time. And the kids looked different every time. Weird haircuts, weird shoes, talking about songs I'd never heard. And none of us ever got any taller. Then one night, a new kid asked me my mom's name. And for some reason, I couldn't answer. I couldn't remember her name, her face, not even our house. So I tore my bunk apart. And under my mattress, carved in my own handwriting, it said, stay awake. Under it were rows and rows of tally marks, hundreds of them. I'd found this over and over, and forgotten every time. So that night, I lay in my bunk, pretending to sleep. At midnight, something ducked through the door on two legs. Its body was black, burnt wood, with moss growing out of the cracks. Green fire crawled up its arms, and its head was the skull of a giant deer. With huge antlers, two crooked tusks, and green flames in its eye holes. In its hand was an old iron lantern. It held it over a sleeping kid, and a thin green thread of light pulled out of his forehead, into the lantern, and curled into a tiny flame. Inside that flame, I could see his mom waving from a porch. Then it pressed the flame into its chest, and its fire roared bigger. Bunk by bunk, until it was standing over me. It held up the lantern, and nothing came out. It tilted its skull, and moved on. That's when I got it. It can only take from you while you're asleep. So I stayed awake all day. And the next night, I made sure nobody slept. At midnight, I climbed the bell tower, and rang it as hard as I could. Dong, dong, dong! Kids poured out of every cabin, and the burning one came crashing out of the woods. It held its lantern up to kid after kid, nothing came out. And every time, its fire got smaller. Then it climbed the tower after me. Go to sleep, kiddo. It hissed in Ranger's voice. It grabbed my ankle. I kept ringing. Its fire sputtered and went out. It fell and smashed on the ground, and lying in the ash was Ranger. With two burnt antler stumps on his head. Then he crumbled away. Thousands of tiny green flames rose out of the ash, and drifted back into every kid. Kids started screaming their parents names, and the years they got sent here. 1974, 1989, 2001, and mine came back too. Mom, young, standing in our kitchen. At sunrise, every kid in camp ran down that dirt road. Nobody stopped us. But town wasn't how I left it. Paved roads, new houses, cars I'd never seen. My house was the only thing I recognized. An old woman was sitting on the porch. Sorry, I said. I'm looking for my mom. She stared at me. Baby, it was her. My mother. Mom. How long was I gone? Over 50 years, darling. Welcome home.",
+  "source_words_per_sec": 4.27
+}

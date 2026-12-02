@@ -1,0 +1,230 @@
+{
+  "reel_id": "DgZucdet7WP",
+  "frames_analyzed_count": 705,
+  "analysis_mode": "offline_deterministic_fallback",
+  "hook_formula": "Immediate 0-3s high-stakes action line with crash-in zoom and rapid visual cut",
+  "story_arc": "Fast hook -> rapid escalating micro-beats -> sudden twist -> comedic/dramatic payoff",
+  "pacing": {
+    "words_per_sec": 4.2,
+    "avg_cut_sec": 1.92,
+    "total_cuts": 92
+  },
+  "visual_style": {
+    "environments_seen": [
+      "MusicRow",
+      "TownPool",
+      "Gym",
+      "Street",
+      "School"
+    ],
+    "camera_patterns": [
+      "mcu -> ins -> ws -> low -> ecu -> two"
+    ],
+    "lighting_moods": [
+      "sunny",
+      "bright_day",
+      "sunset"
+    ],
+    "character_archetypes": [
+      {
+        "role": "protagonist",
+        "gender": "male",
+        "outfit_style": "vibrant streetwear",
+        "primary_colors": [
+          "#1e73f2",
+          "#f5c29b"
+        ]
+      },
+      {
+        "role": "sister_or_friend",
+        "gender": "female",
+        "outfit_style": "colorful casual",
+        "primary_colors": [
+          "#ff4f8b",
+          "#f7c7a3"
+        ]
+      }
+    ],
+    "background_crowd_density": "4-6 background NPCs in wide shots",
+    "visual_gags_and_fx": [
+      "crash_in",
+      "whoosh",
+      "boom",
+      "raincloud",
+      "bolt"
+    ]
+  },
+  "shot_rhythm_template": [
+    {
+      "beat": "hook",
+      "target_sec": 2.4,
+      "cam": "mcu",
+      "move": "crash_in",
+      "energy": "high"
+    },
+    {
+      "beat": "hook",
+      "target_sec": 1.2,
+      "cam": "ins",
+      "move": "push",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 2.4,
+      "cam": "ws",
+      "move": "reveal_push",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 2.4,
+      "cam": "low",
+      "move": "creep",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 2.4,
+      "cam": "ecu",
+      "move": "drift",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 2.1,
+      "cam": "two",
+      "move": "lock",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.667,
+      "cam": "ms",
+      "move": "crash_in",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 2.2,
+      "cam": "ots",
+      "move": "push",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.833,
+      "cam": "mcu",
+      "move": "reveal_push",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.4,
+      "cam": "ins",
+      "move": "creep",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "ws",
+      "move": "drift",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.767,
+      "cam": "low",
+      "move": "lock",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.4,
+      "cam": "ecu",
+      "move": "crash_in",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.333,
+      "cam": "two",
+      "move": "push",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 2.034,
+      "cam": "ms",
+      "move": "reveal_push",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "ots",
+      "move": "creep",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "mcu",
+      "move": "drift",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.567,
+      "cam": "ins",
+      "move": "lock",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.633,
+      "cam": "ws",
+      "move": "crash_in",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.967,
+      "cam": "low",
+      "move": "push",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 2.4,
+      "cam": "ecu",
+      "move": "reveal_push",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 2.4,
+      "cam": "two",
+      "move": "creep",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.6,
+      "cam": "ms",
+      "move": "drift",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 2.4,
+      "cam": "ots",
+      "move": "lock",
+      "energy": "high"
+    }
+  ],
+  "sheets_analyzed_count": 29,
+  "source_transcript": "At the top of our mountain lives a giant fluffy monster who grants any wish, but then you have to babysit her kids for a whole year. She has a hundred of them, and none of them ever sleeps. People say whoever comes back down sleeps for a month straight, so almost nobody goes up there. Not even for the biggest wishes. A year ago, my dad left a note on the table, back in one year. Don't look for me. Mom cried, but she never told us where he went. Today, it was exactly one year. I waited at the window since morning, and dad didn't come. And that evening, my six-year-old sister Emma took her unicorn backpack and walked off toward the mountain alone. I ran after her and caught her by the hood. Dad's up there, she said. I'm going to wish him back. Then you'll owe her a year too. She twisted free and kept walking. So I had to reach the monster before she did. The snow came up to my knees, so I put her on my back. Then I saw tracks, small and round like soup bowls, hundreds of them, all going up. We followed them to a frozen waterfall, 60 feet of solid ice. I kicked my boot into the ice, and it held. Halfway up, the ice cracked under my boot. I threw a sideways onto a rock ledge. The whole sheet of ice crashed down where we had just been. At the top was a cave with warm light and a lot of squeaking. Inside, a hundred fluffy babies the size of basketball bounced off the walls. Two of them pulled my scarf, and three pulled Emma's the other way. In the middle sat a man with a beard down to his waist. Babies hung from both his shoulders. Dad? He jumped up, and a baby slid off his head. You two have to leave before she wakes up. I wish Emma started. I slapped my hand over her mouth. Don't wish for anything in here. Then the back wall of the cave stood up. She was as big as a school bus, all white fur. His year is over, I said. Let him go. The year is over, she said. But I do not leave crying children. He goes when all of them sleep at the same time. In a whole year they never have. Not once, Dad said. Now there are three of you, she said, and rolled a boulder across the way out. I shoved the boulder, and it didn't move an inch. Dad, what did you even wish for? I asked. Last winter Emma got lost in the blizzard. We searched all night, so I ran up here and wished her home. In the morning we had found her asleep on our porch. Then we get them all to sleep tonight, I said. I tied my scarf into a hammock and rocked six at a time. Dad walked in circles with 10 in his arms. 20 asleep, then 40. Then one squeaked in his sleep, and 30 woke up bouncing. I needed something that worked on all of them at once. I blew out Dad's lantern, and all 100 started crying in the dark. Dad lit it again fast. Emma, tell them a story. Once there was a dad who climbed a mountain for his little girl. She whispered. One by one, they tipped over and snored. I tiptoed between them and counted. By the time I got to 99, light was coming in around the boulder. I counted again, and one was missing. Then Emma's unicorn backpack wiggled. I unzipped it slowly. The smallest one, no bigger than a snowball, sat on her sandwich with his eyes wide open. I rocked him, and he chewed my scarf. Emma restarted her story, and his squeak made two sleepers twitch. Dad picked him up fast. Lie down, he told me. When Emma was a baby, she only fell asleep one way. He laid the little one on my chest. I breathed slow. His eyes drooped open, drooped again. A sleeper behind me rolled over, and I froze. The little one yawned and curled up under my chin. 100 babies, all asleep at once. The monster rolled the boulder away without a sound. And Dad walked out into the sun for the first time in a year.",
+  "source_words_per_sec": 4.2
+}

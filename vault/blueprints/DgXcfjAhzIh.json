@@ -1,0 +1,230 @@
+{
+  "reel_id": "DgXcfjAhzIh",
+  "frames_analyzed_count": 615,
+  "analysis_mode": "offline_deterministic_fallback",
+  "hook_formula": "Immediate 0-3s high-stakes action line with crash-in zoom and rapid visual cut",
+  "story_arc": "Fast hook -> rapid escalating micro-beats -> sudden twist -> comedic/dramatic payoff",
+  "pacing": {
+    "words_per_sec": 4.1,
+    "avg_cut_sec": 3.02,
+    "total_cuts": 51
+  },
+  "visual_style": {
+    "environments_seen": [
+      "MusicRow",
+      "TownPool",
+      "Gym",
+      "Street",
+      "School"
+    ],
+    "camera_patterns": [
+      "mcu -> ins -> ws -> low -> ecu -> two"
+    ],
+    "lighting_moods": [
+      "sunny",
+      "bright_day",
+      "sunset"
+    ],
+    "character_archetypes": [
+      {
+        "role": "protagonist",
+        "gender": "male",
+        "outfit_style": "vibrant streetwear",
+        "primary_colors": [
+          "#1e73f2",
+          "#f5c29b"
+        ]
+      },
+      {
+        "role": "sister_or_friend",
+        "gender": "female",
+        "outfit_style": "colorful casual",
+        "primary_colors": [
+          "#ff4f8b",
+          "#f7c7a3"
+        ]
+      }
+    ],
+    "background_crowd_density": "4-6 background NPCs in wide shots",
+    "visual_gags_and_fx": [
+      "crash_in",
+      "whoosh",
+      "boom",
+      "raincloud",
+      "bolt"
+    ]
+  },
+  "shot_rhythm_template": [
+    {
+      "beat": "hook",
+      "target_sec": 2.4,
+      "cam": "mcu",
+      "move": "crash_in",
+      "energy": "high"
+    },
+    {
+      "beat": "hook",
+      "target_sec": 1.9,
+      "cam": "ins",
+      "move": "push",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 2.4,
+      "cam": "ws",
+      "move": "reveal_push",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.666,
+      "cam": "low",
+      "move": "creep",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.367,
+      "cam": "ecu",
+      "move": "drift",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 2.233,
+      "cam": "two",
+      "move": "lock",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "ms",
+      "move": "crash_in",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 2.334,
+      "cam": "ots",
+      "move": "push",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 2.4,
+      "cam": "mcu",
+      "move": "reveal_push",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 2.4,
+      "cam": "ins",
+      "move": "creep",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 2.4,
+      "cam": "ws",
+      "move": "drift",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.367,
+      "cam": "low",
+      "move": "lock",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.7,
+      "cam": "ecu",
+      "move": "crash_in",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.967,
+      "cam": "two",
+      "move": "push",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 2.4,
+      "cam": "ms",
+      "move": "reveal_push",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "ots",
+      "move": "creep",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.3,
+      "cam": "mcu",
+      "move": "drift",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.667,
+      "cam": "ins",
+      "move": "lock",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.533,
+      "cam": "ws",
+      "move": "crash_in",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 2.2,
+      "cam": "low",
+      "move": "push",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.667,
+      "cam": "ecu",
+      "move": "reveal_push",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.6,
+      "cam": "two",
+      "move": "creep",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "ms",
+      "move": "drift",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 2.134,
+      "cam": "ots",
+      "move": "lock",
+      "energy": "high"
+    }
+  ],
+  "sheets_analyzed_count": 25,
+  "source_transcript": "I had just mowed my neighbor's whole front lawn for $20 when he looked at my open hand and said, I don't pay for something that's gone in a week. I asked, gone how? He smiled. The grass grows back anyway, kid. I said, your hair grows back too, sir, and you pay your barber. He said, a barber isn't a kid with a lawn mower. I kept my hand where it was. $20, sir. That was the deal. He pointed past my hand at the backyard. The deal isn't done. Mow the back too. I've got a barbecue at six and my guests have to see a perfect lawn. Then pay me for the front first. Finish it all, and then we'll talk. Talk? Or pay? Talking is free, kid. That's why I like it. I couldn't take the front lawn back, but the backyard wasn't cut yet. So I said, okay, I'll make you something that won't be gone so fast. I pushed the mower around the house. The grass back there stood a foot high. Above it hung his deck with a table set for 12. I looked from the grass up to the deck and started in the far corner. I cut around big letters and left them standing, six feet tall each. From the ground, they just looked like spots I had missed. The neighbor came out with a bag of buns and stopped. You missed a spot. You missed 20 spots. Those aren't misses, sir. That's a design. A design? Stadiums have them. Golf courses have them. Now you have one. A designer lawn. And how much extra is that? Nothing. It's all inside the 20. He grinned. The 20 I'm not paying. Then you're getting it at a great price, sir. I cut around the last two shapes and shut the mower off. He turned to the deck stairs. Let me see it from up top. If he read it now, he had an hour to make me mow it flat. I rolled the mower across the bottom step. Save it for the guests, sir. It reads better with an audience. Reads? Looks. The house. And your burgers are smoking. He ran for the grill, and I walked after him. Last offer, sir. $20, and I tell you what the design is. He flipped a black burger. Kid, in a week I'll have the same grass, and you'll have a lesson. One of us will, sir. I wanted to be there when somebody read it. So I took a rake and raked by the deck stairs. Very slowly. At six, he led all his guests up onto the deck. He stood with his back to the yard and spread his arms. Take a look at my lawn. I did the whole thing myself. A woman at the rail read it out loud. Hey, Rocco, $20. He spun around so fast his apron flew up. A man asked, who's Rocco? I raised the rake. That's me, sir. I did the whole thing myself. The neighbor yelled, it's a design. Stadiums have them. I said, stadiums pay the guy who mows, sir. Then mow it out right now. That's a second job. You still owe me for the first. The woman turned to him. You didn't pay the boy? He shouted, the grass grows back anyway. I leaned the rake on the rail and climbed the stairs. I held out my hand in front of all 12 guests. $20, sir. Same deal as before. Read to the ears, he pulled out his wallet and put a 20 in my hand while everybody watched. I said, thank you. And don't worry about the word, sir. They'll be gone in a week because the grass grows back anyway.",
+  "source_words_per_sec": 4.1
+}

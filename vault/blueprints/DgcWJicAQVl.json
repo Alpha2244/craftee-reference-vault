@@ -1,0 +1,230 @@
+{
+  "reel_id": "DgcWJicAQVl",
+  "frames_analyzed_count": 389,
+  "analysis_mode": "offline_deterministic_fallback",
+  "hook_formula": "Immediate 0-3s high-stakes action line with crash-in zoom and rapid visual cut",
+  "story_arc": "Fast hook -> rapid escalating micro-beats -> sudden twist -> comedic/dramatic payoff",
+  "pacing": {
+    "words_per_sec": 4.77,
+    "avg_cut_sec": 0.98,
+    "total_cuts": 99
+  },
+  "visual_style": {
+    "environments_seen": [
+      "MusicRow",
+      "TownPool",
+      "Gym",
+      "Street",
+      "School"
+    ],
+    "camera_patterns": [
+      "mcu -> ins -> ws -> low -> ecu -> two"
+    ],
+    "lighting_moods": [
+      "sunny",
+      "bright_day",
+      "sunset"
+    ],
+    "character_archetypes": [
+      {
+        "role": "protagonist",
+        "gender": "male",
+        "outfit_style": "vibrant streetwear",
+        "primary_colors": [
+          "#1e73f2",
+          "#f5c29b"
+        ]
+      },
+      {
+        "role": "sister_or_friend",
+        "gender": "female",
+        "outfit_style": "colorful casual",
+        "primary_colors": [
+          "#ff4f8b",
+          "#f7c7a3"
+        ]
+      }
+    ],
+    "background_crowd_density": "4-6 background NPCs in wide shots",
+    "visual_gags_and_fx": [
+      "crash_in",
+      "whoosh",
+      "boom",
+      "raincloud",
+      "bolt"
+    ]
+  },
+  "shot_rhythm_template": [
+    {
+      "beat": "hook",
+      "target_sec": 1.233,
+      "cam": "mcu",
+      "move": "crash_in",
+      "energy": "high"
+    },
+    {
+      "beat": "hook",
+      "target_sec": 1.2,
+      "cam": "ins",
+      "move": "push",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "ws",
+      "move": "reveal_push",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "low",
+      "move": "creep",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "ecu",
+      "move": "drift",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "two",
+      "move": "lock",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "ms",
+      "move": "crash_in",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "ots",
+      "move": "push",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "mcu",
+      "move": "reveal_push",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 2.4,
+      "cam": "ins",
+      "move": "creep",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "ws",
+      "move": "drift",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "low",
+      "move": "lock",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "ecu",
+      "move": "crash_in",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "two",
+      "move": "push",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.867,
+      "cam": "ms",
+      "move": "reveal_push",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "ots",
+      "move": "creep",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.267,
+      "cam": "mcu",
+      "move": "drift",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "ins",
+      "move": "lock",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "ws",
+      "move": "crash_in",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "low",
+      "move": "push",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "ecu",
+      "move": "reveal_push",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "two",
+      "move": "creep",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "ms",
+      "move": "drift",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "ots",
+      "move": "lock",
+      "energy": "high"
+    }
+  ],
+  "sheets_analyzed_count": 16,
+  "source_transcript": "In this town, a turtle once beat an old man in a raid. Yeah, that's my grandpa. And last weekend, we went to visit him. My grandpa hates my mom's cooking. So when mom brought him a homemade cheeseburger, he immediately checked under the bun. There was a giant mushroom inside. Where's the beef? It's a mushroom burger. You drove two hours to feed me a mushroom? He handed me 10 bucks. Peter, go get me a real burger. Mom snatched the money out of my hand. Later, we took grandpa to the mall. I was helping him walk past a donut shop when he tapped me with his walking stick. Hey, back up, grandpa. Mom said no. I'm 78. What's she gonna do? Ground me? Suddenly, the fire alarm went off. Everyone started running. Dad came out a footlocker wearing two different shoes, and Milo dropped his ice cream and ran back for it. I let go of grandpa's arm to grab Milo. But when I turned around, grandpa was gone. Dad, we lost grandpa. Security rushed us outside, and mom was about to run back in when I spotted grandpa across the parking lot. He was sitting on a bench with his walking stick, eating a chocolate donut. Peter, go get me a coffee. Dad thanked the security guard next to him. Sir, he was already here when I got outside. So Dad secretly attached an air tag to grandpa's walking stick. The next day, we went to the county fair. But while we were there, a massive bull broke loose. It knocked over a hot dog stand. Everyone started screaming, and Dad got his shorts stuck while climbing a fence. While mom was trying to get him down, I noticed something. Guys, grandpa's gone again. Dad handed me his phone while still hanging from the fence. I checked the air tag. Grandpa was already near the exit. I saw a golf cart driving away and immediately ran after it. Hey, is my grandpa on there? But there was nobody in the back. I checked the phone again. He was already in the parking lot. I called grandpa. Grandpa, are you okay? Hang on, I'm chewing. And he hung up. We found him sitting next to a food truck, eating BBQ ribs. Mom told me to help grandpa walk back to the car. Peter, do not let go of him. But just then, a food vendor yelled, last three bacon cheeseburgers. They're free. A kid on a bicycle immediately raced toward the truck. Grandpa saw him. Oh no, you don't. He shoved his walking stick into my hand and suddenly took off. He was running faster than the kid on his bike. Bro was leaving his entire family to die for food.",
+  "source_words_per_sec": 4.77
+}

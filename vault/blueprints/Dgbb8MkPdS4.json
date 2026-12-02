@@ -1,0 +1,230 @@
+{
+  "reel_id": "Dgbb8MkPdS4",
+  "frames_analyzed_count": 585,
+  "analysis_mode": "offline_deterministic_fallback",
+  "hook_formula": "Immediate 0-3s high-stakes action line with crash-in zoom and rapid visual cut",
+  "story_arc": "Fast hook -> rapid escalating micro-beats -> sudden twist -> comedic/dramatic payoff",
+  "pacing": {
+    "words_per_sec": 4.87,
+    "avg_cut_sec": 1.7,
+    "total_cuts": 86
+  },
+  "visual_style": {
+    "environments_seen": [
+      "MusicRow",
+      "TownPool",
+      "Gym",
+      "Street",
+      "School"
+    ],
+    "camera_patterns": [
+      "mcu -> ins -> ws -> low -> ecu -> two"
+    ],
+    "lighting_moods": [
+      "sunny",
+      "bright_day",
+      "sunset"
+    ],
+    "character_archetypes": [
+      {
+        "role": "protagonist",
+        "gender": "male",
+        "outfit_style": "vibrant streetwear",
+        "primary_colors": [
+          "#1e73f2",
+          "#f5c29b"
+        ]
+      },
+      {
+        "role": "sister_or_friend",
+        "gender": "female",
+        "outfit_style": "colorful casual",
+        "primary_colors": [
+          "#ff4f8b",
+          "#f7c7a3"
+        ]
+      }
+    ],
+    "background_crowd_density": "4-6 background NPCs in wide shots",
+    "visual_gags_and_fx": [
+      "crash_in",
+      "whoosh",
+      "boom",
+      "raincloud",
+      "bolt"
+    ]
+  },
+  "shot_rhythm_template": [
+    {
+      "beat": "hook",
+      "target_sec": 1.267,
+      "cam": "mcu",
+      "move": "crash_in",
+      "energy": "high"
+    },
+    {
+      "beat": "hook",
+      "target_sec": 1.2,
+      "cam": "ins",
+      "move": "push",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "ws",
+      "move": "reveal_push",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 2.233,
+      "cam": "low",
+      "move": "creep",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.767,
+      "cam": "ecu",
+      "move": "drift",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "two",
+      "move": "lock",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "ms",
+      "move": "crash_in",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.733,
+      "cam": "ots",
+      "move": "push",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.367,
+      "cam": "mcu",
+      "move": "reveal_push",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "ins",
+      "move": "creep",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.633,
+      "cam": "ws",
+      "move": "drift",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.267,
+      "cam": "low",
+      "move": "lock",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.866,
+      "cam": "ecu",
+      "move": "crash_in",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 2.067,
+      "cam": "two",
+      "move": "push",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 2.1,
+      "cam": "ms",
+      "move": "reveal_push",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 2.4,
+      "cam": "ots",
+      "move": "creep",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "mcu",
+      "move": "drift",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "ins",
+      "move": "lock",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "ws",
+      "move": "crash_in",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "low",
+      "move": "push",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "ecu",
+      "move": "reveal_push",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "two",
+      "move": "creep",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 2.4,
+      "cam": "ms",
+      "move": "drift",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.333,
+      "cam": "ots",
+      "move": "lock",
+      "energy": "high"
+    }
+  ],
+  "sheets_analyzed_count": 24,
+  "source_transcript": "In this world, whenever you die, whatever killed you is what you become. And I'm the only kid in town who hasn't died yet. You see, drowned kids come back blue with gills behind their ears, and they live out on the lake. Burned kids come back red, with embers in the cracks, and they hold fire in their bare hands. Bitten kids were killed by the wolves, and they come back with yellow eyes and run on all fours. So they're the soldiers. You get one death. The second one is forever. And once in a hundred years, lightning kills a kid. He comes back with sparks in his hair and lightning in his hands, and he runs the town. At ten, if you haven't died yet, your family picks for you. Fishers use the lake. Smiths, the forge. There's cake. At my choosing, Dad held me under the lake for an hour, and I didn't drown. I just lay there, looking up at him. The next year, they put me in the forge, and the fire went round me like I was a rock in a river. The year after, the wolves sniffed me and walked away. Even death doesn't want him, old marrow said. No gills, no embers, no street, no table. Mom came from the island in the middle of the lake. When I was a baby, she rode out past the buoys where nobody goes and didn't come back. Then, in a storm, lightning killed a hill kid in the square, and he stood up with sparks in his hair. The bitten knelt. His name was vain, and he's the only kind that can kill anyone he likes from across a room. By sundown, the town was his. The choosing was a week away. Forty ten-year-olds. My friend reads little brother with them. Vane said there'd be no lake and no forge this year. They were all going up the tower and coming down struck, and they'd all be his. And the one nobody wants, he said, looking at me. Him too. I wasn't going to be his. If I was going to get a death, I'd pick it. That night, I rode out past the buoys with a stone in my arms, and went over the side. The lake wouldn't take me. I lay on the bottom in the dark, breathing, and waited to see what would. Something came up out of the dark under me, and I, the size of the boat. Then it opened the rest of itself, and I died in a mouth. I woke up on the island at dawn, scales down the backs of my arms, dark as the lake at night. Eyes with no white in them, and the water was wrong. It leaned toward me. It followed me up the beach like a dog. Whatever kills you is what you become. Choosing morning, Vane was on top of the tower, holding the first ten-year-old up over his head toward the storm. I walked up out of the lake into the square, and the lake came with me. Ankle deep, round everyone's feet. Vane laughed and hit me with lightning. It hit the water and died, hissing. You can't strike a lake. He tried again, and I lifted my hand, and the water stood up between us in a wall with fish in it. Then the deep part of the lake rose behind the town, higher than the tower, and an eye the size of a boat opened over the rooftops and looked at Vane. Put him down, I said. He put him down. Dad told the rest. Mom's people, the island people, never died at a choosing either. So one by one, they rode out past the buoys, and the thing in the deep gave them their death, and they became it. The last to go out was my mother. It wasn't hunting me. It was the only death that could take me. The 40 went home dry. Vane sat on the wall, and nobody knelt. Dad rose me past the buoys every evening now. The eye comes up beside the boat, and he talks to it. Everybody's always wondered what's down there. It's my family.",
+  "source_words_per_sec": 4.87
+}

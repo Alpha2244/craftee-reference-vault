@@ -1,0 +1,230 @@
+{
+  "reel_id": "DgcCPiyJ8Zt",
+  "frames_analyzed_count": 557,
+  "analysis_mode": "offline_deterministic_fallback",
+  "hook_formula": "Immediate 0-3s high-stakes action line with crash-in zoom and rapid visual cut",
+  "story_arc": "Fast hook -> rapid escalating micro-beats -> sudden twist -> comedic/dramatic payoff",
+  "pacing": {
+    "words_per_sec": 3.87,
+    "avg_cut_sec": 1.1,
+    "total_cuts": 127
+  },
+  "visual_style": {
+    "environments_seen": [
+      "MusicRow",
+      "TownPool",
+      "Gym",
+      "Street",
+      "School"
+    ],
+    "camera_patterns": [
+      "mcu -> ins -> ws -> low -> ecu -> two"
+    ],
+    "lighting_moods": [
+      "sunny",
+      "bright_day",
+      "sunset"
+    ],
+    "character_archetypes": [
+      {
+        "role": "protagonist",
+        "gender": "male",
+        "outfit_style": "vibrant streetwear",
+        "primary_colors": [
+          "#1e73f2",
+          "#f5c29b"
+        ]
+      },
+      {
+        "role": "sister_or_friend",
+        "gender": "female",
+        "outfit_style": "colorful casual",
+        "primary_colors": [
+          "#ff4f8b",
+          "#f7c7a3"
+        ]
+      }
+    ],
+    "background_crowd_density": "4-6 background NPCs in wide shots",
+    "visual_gags_and_fx": [
+      "crash_in",
+      "whoosh",
+      "boom",
+      "raincloud",
+      "bolt"
+    ]
+  },
+  "shot_rhythm_template": [
+    {
+      "beat": "hook",
+      "target_sec": 1.2,
+      "cam": "mcu",
+      "move": "crash_in",
+      "energy": "high"
+    },
+    {
+      "beat": "hook",
+      "target_sec": 1.2,
+      "cam": "ins",
+      "move": "push",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.6,
+      "cam": "ws",
+      "move": "reveal_push",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "low",
+      "move": "creep",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "ecu",
+      "move": "drift",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "two",
+      "move": "lock",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.233,
+      "cam": "ms",
+      "move": "crash_in",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "ots",
+      "move": "push",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "mcu",
+      "move": "reveal_push",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.666,
+      "cam": "ins",
+      "move": "creep",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "ws",
+      "move": "drift",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "low",
+      "move": "lock",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.4,
+      "cam": "ecu",
+      "move": "crash_in",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "two",
+      "move": "push",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "ms",
+      "move": "reveal_push",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 2.0,
+      "cam": "ots",
+      "move": "creep",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "mcu",
+      "move": "drift",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "ins",
+      "move": "lock",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.467,
+      "cam": "ws",
+      "move": "crash_in",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.467,
+      "cam": "low",
+      "move": "push",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.266,
+      "cam": "ecu",
+      "move": "reveal_push",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "two",
+      "move": "creep",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "ms",
+      "move": "drift",
+      "energy": "high"
+    },
+    {
+      "beat": "escalation",
+      "target_sec": 1.2,
+      "cam": "ots",
+      "move": "lock",
+      "energy": "high"
+    }
+  ],
+  "sheets_analyzed_count": 23,
+  "source_transcript": "In my town, when you turn 10, a machine gives you a rank. S is the best, then A, then B, and it goes down to F. I got Z. They didn't even know it had a Z. They went to get the manual, and the last page was stuck shut with gum. So everybody figured Z was the worst one. Your rank decides everything here. S ranks get a couch at lunch. B ranks get chairs. F ranks share a chair. I eat outside by the dumpster with a raccoon. And the raccoon is a C. Or there's VIP rank. That's for people who like, subscribe, and share this video. You sit anywhere you want, and the raccoon has to call you Sir. The test is just punching a pad. Brock Carter punched it so hard it rang, and he got S. I only tapped it because I break stuff. I've always broken stuff. Doorknobs come off in my hand. I haven't high-fived anybody since first grade. I tapped it with one finger, and every light in town went out, and it printed a Z. They said I broke the machine. The only other Z is Mr. Pel, the janitor. He's about 90. He spends all day in the basement leaning on this big steel door. I asked him why he never goes home, and he said, somebody's got to get the door. I thought it was stuck. Then in May, he sneezed. That's all it was. He let go for one second, and the door flew off, and something came up through the gym floor. It was taller than the school. All the S ranks ran right at it. They had capes and everything. It flicked Brock into a tree. There were S ranks in every tree on Maple Street. Then it picked up the lunch couch, and it picked up a school bus, and it looked down at my raccoon. I didn't know what to do. Mr. Pel was sitting in all the bricks with his hat crooked, and he said, kid, you know how you're always careful? I said, yeah, he said, don't be. So I walked up to it. My hands were shaking. Everybody was yelling, he's a Z! Get him out of there! And I hid it one time, for real. I'd never done that before. It went over the school. It went over the lake. The clouds had a hole in them, and it was the shape of meat punching. Nobody said anything. The bus came down, and I caught it, and I was really gentle with it. Then the manual landed at my feet, and the last page had come open. It said, Z, stop testing. There isn't anything higher. Mr. Pel started to cry. He said, I've been waiting 60 years for another one. I asked him what he wanted, and he stuck his hand up. He hadn't high-fived anybody in 60 years either. We broke every window in town. So now he gets the whole couch, and I eat by the basement door with my raccoon. They tested him again, too, since the machine's fixed. He put his paw on it, and all the lights went out.",
+  "source_words_per_sec": 3.87
+}
