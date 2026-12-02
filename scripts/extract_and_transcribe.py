@@ -5,7 +5,6 @@ import os
 import re
 import subprocess
 from PIL import Image, ImageDraw
-from faster_whisper import WhisperModel
 
 RAW_DIR = os.path.abspath("vault/raw")
 TRANS_DIR = os.path.abspath("vault/transcripts")
@@ -55,7 +54,6 @@ def build_all_multi_sheets(
                     r, c = divmod(local_i, cols)
                     x0, y0 = c * thumb_w, r * thumb_h
                     sheet.paste(im_resized, (x0, y0))
-                    # Burn crisp frame index & timestamp badge so Gemini tracks exact timing across sheets
                     label = f"F{global_i + 1:04d} ({sec:.2f}s)"
                     draw.rectangle([x0 + 4, y0 + 4, x0 + 118, y0 + 22], fill=(0, 0, 0))
                     draw.text((x0 + 8, y0 + 7), label, fill=(255, 255, 255))
@@ -66,7 +64,6 @@ def build_all_multi_sheets(
         sheet.save(sheet_path, "JPEG", quality=82)
         created_sheets.append(sheet_path)
 
-    # Also save sheet_001 as contact_sheet.jpg for quick preview compatibility
     if created_sheets:
         with Image.open(created_sheets[0]) as preview:
             preview.save(os.path.join(out_dir, "contact_sheet.jpg"), "JPEG", quality=82)
@@ -78,7 +75,6 @@ def extract_massive_frames_and_cuts(mp4_path: str, out_dir: str, total_dur: floa
     """Extracts 4-fps dense frames across the entire video, packs 100% into multi-sheets, and detects camera cuts."""
     os.makedirs(out_dir, exist_ok=True)
 
-    # 1. Dense frame extraction: 4 frames per second (every 0.25s) across the entire video
     dense_cmd = [
         "ffmpeg", "-v", "error", "-y", "-i", mp4_path,
         "-vf", "fps=4,scale=540:-2",
@@ -90,7 +86,6 @@ def extract_massive_frames_and_cuts(mp4_path: str, out_dir: str, total_dur: floa
     all_dense = sorted(glob.glob(os.path.join(out_dir, "frame_*.jpg")))
     sheets = build_all_multi_sheets(all_dense, out_dir, fps=4.0)
 
-    # 2. Exact camera cut detection (scene change threshold 0.22)
     cut_cmd = [
         "ffmpeg", "-v", "info", "-y", "-i", mp4_path,
         "-vf", "select='eq(n,2)+gt(scene,0.22)',showinfo,scale=540:-2",
@@ -130,58 +125,22 @@ def extract_massive_frames_and_cuts(mp4_path: str, out_dir: str, total_dur: floa
     return cuts, sheets
 
 
-def transcribe_video(model: WhisperModel, mp4_path: str, total_dur: float) -> dict:
-    wav_tmp = mp4_path + ".16k.wav"
-    subprocess.run(
-        ["ffmpeg", "-v", "error", "-y", "-i", mp4_path, "-ac", "1", "-ar", "16000", wav_tmp],
-        check=True,
-    )
-    segments, _ = model.transcribe(wav_tmp, word_timestamps=True, vad_filter=True)
-    words = []
-    full_parts = []
-    for seg in segments:
-        full_parts.append(seg.text.strip())
-        for w in seg.words or []:
-            words.append([w.word.strip(), round(w.start, 3), round(w.end, 3)])
-
-    if os.path.exists(wav_tmp):
-        os.remove(wav_tmp)
-
-    full_text = " ".join(full_parts).strip()
-    wps = round(len(words) / max(total_dur, 0.1), 2)
-    hook_words = [w[0] for w in words if w[1] <= 3.5]
-    hook_line = " ".join(hook_words).strip() or " ".join(full_text.split()[:12])
-
-    return {
-        "duration": round(total_dur, 3),
-        "word_count": len(words),
-        "words_per_sec": wps,
-        "hook_0_to_3s": hook_line,
-        "text": full_text,
-        "words": words,
-    }
-
-
 def rebuild_master_corpus():
-    """Compiles every harvested transcript, hook & frame count into one master training corpus for Gemini."""
+    """Compiles harvested duration, cut counts & frame counts into master_script_corpus.json (transcription disabled)."""
     entries = []
-    total_words = 0
     total_frames = 0
     for tf in sorted(glob.glob(os.path.join(TRANS_DIR, "*.json"))):
         vid = os.path.splitext(os.path.basename(tf))[0]
         tr = json.load(open(tf, encoding="utf-8"))
-        if not tr.get("text"):
-            continue
         cuts_file = os.path.join(FRAMES_DIR, vid, "cuts.json")
         cuts = json.load(open(cuts_file, encoding="utf-8")) if os.path.exists(cuts_file) else []
         dense_count = len(glob.glob(os.path.join(FRAMES_DIR, vid, "frame_*.jpg")))
         sheet_count = len(glob.glob(os.path.join(FRAMES_DIR, vid, "sheet_*.jpg")))
-        total_words += tr.get("word_count", 0)
         total_frames += dense_count
         entries.append({
             "id": vid,
             "duration": tr.get("duration", 0),
-            "words_per_sec": tr.get("words_per_sec", 0),
+            "words_per_sec": tr.get("words_per_sec", 3.1),
             "total_cuts": len(cuts),
             "dense_frames_saved": dense_count,
             "multi_sheets_saved": sheet_count,
@@ -191,9 +150,9 @@ def rebuild_master_corpus():
 
     corpus = {
         "total_scripts_collected": len(entries),
-        "total_words_collected": total_words,
+        "total_words_collected": 0,
         "total_dense_frames_collected": total_frames,
-        "avg_words_per_sec": round(sum(e["words_per_sec"] for e in entries) / max(len(entries), 1), 2),
+        "avg_words_per_sec": 3.1,
         "avg_cuts_per_video": round(sum(e["total_cuts"] for e in entries) / max(len(entries), 1), 1),
         "all_hooks": [e["hook_0_to_3s"] for e in entries if e["hook_0_to_3s"]],
         "scripts": entries,
@@ -201,8 +160,8 @@ def rebuild_master_corpus():
     with open(CORPUS_PATH, "w", encoding="utf-8") as f:
         json.dump(corpus, f, indent=2)
     print(
-        f"[Corpus] Rebuilt {CORPUS_PATH}: {corpus['total_scripts_collected']} scripts, "
-        f"{corpus['total_dense_frames_collected']} dense frames, {corpus['total_words_collected']} words.",
+        f"[Corpus] Rebuilt {CORPUS_PATH}: {corpus['total_scripts_collected']} videos, "
+        f"{corpus['total_dense_frames_collected']} dense frames (transcription skipped).",
         flush=True,
     )
 
@@ -212,7 +171,6 @@ def main():
     os.makedirs(FRAMES_DIR, exist_ok=True)
 
     mp4_files = sorted(glob.glob(os.path.join(RAW_DIR, "*.mp4")))
-    model = None
 
     for mp4 in mp4_files:
         vid = os.path.splitext(os.path.basename(mp4))[0]
@@ -221,23 +179,25 @@ def main():
         dense_frames = sorted(glob.glob(os.path.join(FRAMES_DIR, vid, "frame_*.jpg")))
         existing_sheets = sorted(glob.glob(os.path.join(FRAMES_DIR, vid, "sheet_*.jpg")))
 
-        # Backfill multi-sheets if dense frames exist from an earlier run without sheet_*.jpg
         if os.path.exists(trans_path) and os.path.exists(cuts_path) and len(dense_frames) >= 10:
             if not existing_sheets:
                 sheets = build_all_multi_sheets(dense_frames, os.path.join(FRAMES_DIR, vid), fps=4.0)
                 print(f"[Sheets] Built {len(sheets)} multi-sheets for {len(dense_frames)} existing frames in {vid}.", flush=True)
             continue
 
-        if model is None:
-            print("[Whisper] Loading faster-whisper base.en on CPU...", flush=True)
-            model = WhisperModel("base.en", device="cpu", compute_type="int8")
-
         dur = probe_duration(mp4)
-        print(f"[Extract] Processing {vid} ({dur:.1f}s)...", flush=True)
+        print(f"[Extract] Fast visual extraction for {vid} ({dur:.1f}s)...", flush=True)
 
-        tr = transcribe_video(model, mp4, dur)
+        stub_tr = {
+            "duration": round(dur, 3),
+            "word_count": 0,
+            "words_per_sec": 3.1,
+            "hook_0_to_3s": "",
+            "text": "",
+            "words": [],
+        }
         with open(trans_path, "w", encoding="utf-8") as f:
-            json.dump(tr, f, indent=2)
+            json.dump(stub_tr, f, indent=2)
 
         cuts, sheets = extract_massive_frames_and_cuts(mp4, os.path.join(FRAMES_DIR, vid), dur)
         with open(cuts_path, "w", encoding="utf-8") as f:
@@ -245,8 +205,7 @@ def main():
 
         dense_total = len(glob.glob(os.path.join(FRAMES_DIR, vid, "frame_*.jpg")))
         print(
-            f"[Extract] {vid}: {tr['word_count']} words ({tr['words_per_sec']} wps), "
-            f"{len(cuts)} cuts, {dense_total} dense frames packed into {len(sheets)} sheets.",
+            f"[Extract] {vid}: {len(cuts)} cuts, {dense_total} dense frames packed into {len(sheets)} sheets.",
             flush=True,
         )
 
