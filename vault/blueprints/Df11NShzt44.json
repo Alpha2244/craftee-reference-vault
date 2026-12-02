@@ -1,74 +1,125 @@
 {
   "reel_id": "Df11NShzt44",
-  "hook_formula": "The 'In this town, nothing grew' opening establishes a high-stakes mystery and a 'curse' narrative, creating immediate curiosity about why the protagonist defies the impossible.",
-  "story_arc": "Setup: Theo's obsession with the barren hill. Escalation: Decades of ridicule and persistent planting. Twist/Payoff: The hill saves the town from a mudslide, revealing Rosa as the secret benefactor who supported him all along.",
+  "hook_formula": "Visual hook in 0-3s showing a barren hill in a Roblox town with a narrative voiceover setting up an underdog perseverance story.",
+  "story_arc": "Visual plot progression tracking Theo over decades as he plants pine trees on a barren hill despite constant mockery from the town, culminating in the trees saving the town from a massive mudslide during a severe storm, earning the silent respect of his neighbors.",
   "pacing": {
     "words_per_sec": 4.13,
     "avg_cut_sec": 1.91,
     "total_cuts": 50
   },
+  "locations_and_objects": [
+    {
+      "location_name": "Hill_Barren",
+      "season": "summer",
+      "weather": "sunny",
+      "floor_color": "#8b5a2b",
+      "wall_color": "#4da6ff",
+      "objects": [
+        "PineTree",
+        "Sapling",
+        "Shovel",
+        "WoodenBridge",
+        "WhiteFence"
+      ]
+    },
+    {
+      "location_name": "Street_Town",
+      "season": "summer",
+      "weather": "sunny",
+      "floor_color": "#708090",
+      "wall_color": "#4da6ff",
+      "objects": [
+        "BlueHouse",
+        "GreenHouse",
+        "WoodenFence",
+        "RedStairs",
+        "PicnicTable",
+        "BirthdayCake",
+        "Candle",
+        "WateringCan"
+      ]
+    },
+    {
+      "location_name": "School_Prom",
+      "season": "spring",
+      "weather": "clear",
+      "floor_color": "#d2b48c",
+      "wall_color": "#800000",
+      "objects": [
+        "StringLights",
+        "SchoolBanner",
+        "Backpack",
+        "Radio"
+      ]
+    },
+    {
+      "location_name": "Hill_Storm",
+      "season": "autumn",
+      "weather": "raining",
+      "floor_color": "#654321",
+      "wall_color": "#2f4f4f",
+      "objects": [
+        "PineTree",
+        "WoodenSticks",
+        "MudslideFX",
+        "WateringCan"
+      ]
+    }
+  ],
   "visual_style": {
     "environments_seen": [
-      "Barren hill",
-      "Suburban street",
-      "River bridge",
-      "School prom venue",
-      "Storm-ravaged hillside"
+      "Hill_Barren",
+      "Street_Town",
+      "School_Prom",
+      "Hill_Storm"
     ],
-    "background_details": "Stylized Roblox-aesthetic suburban homes, a river with a wooden bridge, and a hill that transitions from brown/barren to lush green.",
+    "seasons_and_weather": [
+      "summer",
+      "spring",
+      "autumn",
+      "sunny",
+      "raining",
+      "storm"
+    ],
+    "all_objects_seen": [
+      "PineTree",
+      "Sapling",
+      "Shovel",
+      "WoodenBridge",
+      "WhiteFence",
+      "BlueHouse",
+      "GreenHouse",
+      "WoodenFence",
+      "RedStairs",
+      "PicnicTable",
+      "BirthdayCake",
+      "Candle",
+      "WateringCan",
+      "StringLights",
+      "SchoolBanner",
+      "Backpack",
+      "Radio",
+      "WoodenSticks",
+      "MudslideFX"
+    ],
     "camera_patterns": [
-      "ws -> mcu -> ecu -> tracking_shot -> low_angle -> static_wide"
+      "ws -> mcu -> ecu -> tracking -> wide -> close_up"
     ],
     "lighting_moods": [
       "bright_day",
       "sunny",
-      "stormy_dark",
-      "dusk"
-    ],
-    "character_archetypes": [
-      {
-        "role": "protagonist",
-        "gender": "male",
-        "skin_hex": "#f2b58d",
-        "hair_style": "short",
-        "outfit_style": "green overalls over shirt",
-        "primary_colors": [
-          "#00ff00",
-          "#000000"
-        ]
-      },
-      {
-        "role": "sister/rival",
-        "gender": "female",
-        "skin_hex": "#8d5524",
-        "hair_style": "long",
-        "outfit_style": "red top, dark skirt",
-        "primary_colors": [
-          "#ff0000",
-          "#333333"
-        ]
-      }
-    ],
-    "character_interactions": [
-      "Characters are often framed in wide shots to emphasize isolation or in groups to show social pressure."
+      "sunset",
+      "night",
+      "storm_dark"
     ],
     "visual_gags_and_fx": [
-      "Rusty watering can, cake with age markers, rain particles, mud textures, text-overlay emphasis."
+      "rain",
+      "mudslide",
+      "birthday_cake_zoom",
+      "watering_can_carving"
     ]
   },
-  "shot_rhythm_template": [
-    {
-      "beat": "hook",
-      "target_sec": 1.6,
-      "cam": "mcu",
-      "move": "crash_in",
-      "energy": "high"
-    }
-  ],
-  "model_used": "gemini-3.1-flash-lite",
-  "vision_transport": "gemini_files_api_100pct",
-  "frames_analyzed_count": 381,
-  "sheets_analyzed_count": 16,
-  "source_transcript": "In this town, nothing grew on the hill, not grass, not weeds, nothing. Every seed anyone ever planted up there was dead in a week. So an eight-year-old Theo carried a tiny pine tree up that hill. The whole street laughed at him. Theo didn't argue. He just went home, got another seed, and planted that one too. That became his rule. Every time somebody laughed at him, he planted another tree. And the loudest laugh always came from Rosa, the girl next door. She laughed at every single one, always right when he was about to give up. At 12, Theo had 40 trees, and 39 of them were dead. But one was alive, nobody could explain it. Not even Theo. At 18, the whole school laughed when he skipped prom to carry buckets up the hill. That night, he planted six more. At 30, the town laughed when he spent his savings on baby trees. He planted every single one. Rosa laughed so hard she had to sit down. At 50, people stopped laughing. They just shook their heads. So he planted one for every head shake. And by 70, Theo's hill was the only green thing anyone could see from town. Then the storm came. It rained for three days straight. The river jumped the bridge. And on the third night, the hill above the town started to slide. Theo was up there alone, in the dark. Tying his youngest trees to six, so the water wouldn't rip them out. The mud was up to his knees. He slipped twice. He kept the time. Down below, everyone ran out into the street, staring up at that hill, waiting for the mud to come down on their houses. It never came. Thousands of roots were holding that hill together. The water just ran down slow and brown, between the trees and into the river. The next morning, the whole town climbed the hill. The same people who'd laughed at him for 60 years stood there in the mud and didn't say a word. Theo walked past all of them, up to the very first tree that ever lived. Leaning against it was an old rusty watering can. The same can that had been sitting there, full, every morning since he was 12. Scratched into the side was one word, Rosa.",
-  "source_words_per_sec": 4.13
+  "model_used": "gemini-3.5-flash-lite",
+  "frames_analyzed_count": 59,
+  "sheets_analyzed_count": 16
 }

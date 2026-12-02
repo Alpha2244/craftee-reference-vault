@@ -1,162 +1,205 @@
 {
   "reel_id": "Df3ST5WhQwt",
-  "hook_formula": "High-stakes supernatural exile premise paired with fast action immediately pulls viewers into the narrative.",
-  "story_arc": "Setup: An exiled goddess moves in with the town's worst kid. Escalation: Misunderstandings and magic ruin his attempts at good deeds. Twist: The goddess deliberately sabotaged him to avoid returning to Heaven. Payoff: He intentionally breaks rules to stay with her.",
+  "hook_formula": "A heavenly goddess character gets kicked out of heaven and unexpectedly ends up in a kid's room.",
+  "story_arc": "A goddess gets banished from heaven, moves into a boy's room, causes chaos by turning his homework into origami birds and blowing up his lunchbox, leading him to try and be a good person so she leaves\u2014only to discover she did it all on purpose just to stay with him.",
   "pacing": {
     "words_per_sec": 5.55,
     "avg_cut_sec": 1.13,
     "total_cuts": 32
   },
+  "locations_and_objects": [
+    {
+      "location_name": "Heaven",
+      "season": "bright_day",
+      "weather": "sunny",
+      "floor_color": "#ffffff",
+      "wall_color": "#ffffff",
+      "objects": [
+        "GoldenGates",
+        "CloudPlatform",
+        "Halo",
+        "PinkSuitcase",
+        "ClassicalPillars"
+      ]
+    },
+    {
+      "location_name": "House_Bedroom",
+      "season": "summer",
+      "weather": "sunny",
+      "floor_color": "#8b5a2b",
+      "wall_color": "#e0e0e0",
+      "objects": [
+        "Bed",
+        "GreenCheckeredBlanket",
+        "Pillow",
+        "WindowBlinds",
+        "AlarmClock",
+        "Desk",
+        "Laptop",
+        "Backpack",
+        "Chair",
+        "PaperStack",
+        "OrigamiBird",
+        "Roof"
+      ]
+    },
+    {
+      "location_name": "Classroom",
+      "season": "summer",
+      "weather": "sunny",
+      "floor_color": "#d2b48c",
+      "wall_color": "#2e8b57",
+      "objects": [
+        "Desk",
+        "Chalkboard",
+        "Chair",
+        "Books"
+      ]
+    },
+    {
+      "location_name": "Library",
+      "season": "summer",
+      "weather": "sunny",
+      "floor_color": "#d2b48c",
+      "wall_color": "#8b0000",
+      "objects": [
+        "Bookshelf",
+        "Chandelier",
+        "LibrarianDesk",
+        "OpenBook",
+        "Stamp",
+        "OverdueNotice"
+      ]
+    },
+    {
+      "location_name": "SchoolCafeteria",
+      "season": "summer",
+      "weather": "sunny",
+      "floor_color": "#e0f8f8",
+      "wall_color": "#ffffff",
+      "objects": [
+        "CafeteriaTable",
+        "LunchBox",
+        "Sandwich",
+        "JuiceBox",
+        "RocketProp"
+      ]
+    },
+    {
+      "location_name": "Shop_PizzaPalace",
+      "season": "summer",
+      "weather": "sunny",
+      "floor_color": "#d2b48c",
+      "wall_color": "#8b0000",
+      "objects": [
+        "PizzaBoxes",
+        "CondimentBottles",
+        "Counter",
+        "Sign"
+      ]
+    },
+    {
+      "location_name": "Street_Day",
+      "season": "summer",
+      "weather": "sunny",
+      "floor_color": "#333333",
+      "wall_color": "#ffffff",
+      "objects": [
+        "Crosswalk",
+        "StreetLight",
+        "HouseFacade",
+        "Hedge"
+      ]
+    },
+    {
+      "location_name": "Shop_DogShelter",
+      "season": "summer",
+      "weather": "sunny",
+      "floor_color": "#d2b48c",
+      "wall_color": "#4682b4",
+      "objects": [
+        "PiggyBank",
+        "DogCage",
+        "Puppy",
+        "Counter"
+      ]
+    }
+  ],
   "visual_style": {
     "environments_seen": [
-      "Heaven Gates",
-      "Kid Bedroom",
-      "Library",
-      "School Cafeteria",
+      "Heaven",
+      "House_Bedroom",
       "Classroom",
-      "Pizza Palace",
-      "Suburban Roof",
-      "Suburban Crosswalk",
-      "Dog Shelter"
+      "Library",
+      "SchoolCafeteria",
+      "Shop_PizzaPalace",
+      "Street_Day",
+      "Shop_DogShelter"
     ],
-    "background_details": "Simple low-poly Roblox environments featuring basic furniture, window blinds, storefront signs, and minimal crowd assets.",
+    "seasons_and_weather": [
+      "bright_day",
+      "sunny",
+      "night"
+    ],
+    "all_objects_seen": [
+      "GoldenGates",
+      "CloudPlatform",
+      "Halo",
+      "PinkSuitcase",
+      "ClassicalPillars",
+      "Bed",
+      "GreenCheckeredBlanket",
+      "Pillow",
+      "WindowBlinds",
+      "AlarmClock",
+      "Desk",
+      "Laptop",
+      "Backpack",
+      "Chair",
+      "PaperStack",
+      "OrigamiBird",
+      "Roof",
+      "Chalkboard",
+      "Books",
+      "Bookshelf",
+      "Chandelier",
+      "LibrarianDesk",
+      "OpenBook",
+      "Stamp",
+      "OverdueNotice",
+      "CafeteriaTable",
+      "LunchBox",
+      "Sandwich",
+      "JuiceBox",
+      "RocketProp",
+      "PizzaBoxes",
+      "CondimentBottles",
+      "Counter",
+      "Sign",
+      "Crosswalk",
+      "StreetLight",
+      "HouseFacade",
+      "Hedge",
+      "PiggyBank",
+      "DogCage",
+      "Puppy"
+    ],
     "camera_patterns": [
-      "mcu",
-      "ins",
-      "ws",
-      "low",
-      "ecu",
-      "two_shot"
+      "ws -> mcu -> ins -> cu -> two -> low -> wide"
     ],
     "lighting_moods": [
       "bright_day",
-      "night",
-      "warm_indoor",
-      "heavenly_glow"
-    ],
-    "character_archetypes": [
-      {
-        "role": "protagonist",
-        "gender": "male",
-        "skin_hex": "#FFE0BD",
-        "hair_style": "spiky",
-        "outfit_style": "Green and black long-sleeve striped sweater with dark pants",
-        "primary_colors": [
-          "#00FF66",
-          "#000000"
-        ]
-      },
-      {
-        "role": "goddess",
-        "gender": "female",
-        "skin_hex": "#FFE0BD",
-        "hair_style": "long",
-        "outfit_style": "White divine robes with gold embellishments and a floating yellow halo",
-        "primary_colors": [
-          "#FFFFFF",
-          "#FFD700"
-        ]
-      },
-      {
-        "role": "bully",
-        "gender": "male",
-        "skin_hex": "#FFE0BD",
-        "hair_style": "cap",
-        "outfit_style": "Red top and white backwards cap",
-        "primary_colors": [
-          "#FF0000",
-          "#FFFFFF"
-        ]
-      }
-    ],
-    "character_interactions": [
-      "Front-facing medium two-shots during dialogue, tight inserts on shared props, and symmetrical side-by-side roof seating for emotional intimacy."
+      "sunny",
+      "night"
     ],
     "visual_gags_and_fx": [
-      "Floating gold halo glow",
-      "Paper homework transforming into a flying bird",
-      "Exploding lunchbox spark FX",
-      "Digital clock time-skip",
-      "Overdue library book stamp",
-      "Blushing cheek overlays"
+      "crown_zoom",
+      "explosion",
+      "origami_transform",
+      "halo_glow"
     ]
   },
-  "shot_rhythm_template": [
-    {
-      "beat": "hook",
-      "target_sec": 1.167,
-      "cam": "mcu",
-      "move": "crash_down",
-      "energy": "high"
-    },
-    {
-      "beat": "inciting_incident",
-      "target_sec": 2.733,
-      "cam": "two_shot",
-      "move": "static",
-      "energy": "medium"
-    },
-    {
-      "beat": "lore_setup",
-      "target_sec": 4.7,
-      "cam": "ins",
-      "move": "zoom_in",
-      "energy": "medium"
-    },
-    {
-      "beat": "roommate_conflict",
-      "target_sec": 7.733,
-      "cam": "low",
-      "move": "static",
-      "energy": "medium"
-    },
-    {
-      "beat": "magic_gag_1",
-      "target_sec": 10.7,
-      "cam": "mcu",
-      "move": "pan_up",
-      "energy": "high"
-    },
-    {
-      "beat": "magic_gag_2",
-      "target_sec": 13.267,
-      "cam": "medium",
-      "move": "static",
-      "energy": "high"
-    },
-    {
-      "beat": "bonding_montage",
-      "target_sec": 20.267,
-      "cam": "ecu",
-      "move": "static",
-      "energy": "low"
-    },
-    {
-      "beat": "attempted_good_deeds",
-      "target_sec": 27.267,
-      "cam": "ws",
-      "move": "pan_left",
-      "energy": "medium"
-    },
-    {
-      "beat": "climax_twist",
-      "target_sec": 30.067,
-      "cam": "ecu",
-      "move": "zoom_in",
-      "energy": "high"
-    },
-    {
-      "beat": "heartfelt_payoff",
-      "target_sec": 36.036,
-      "cam": "two_shot",
-      "move": "static",
-      "energy": "medium"
-    }
-  ],
-  "model_used": "gemini-3.6-flash",
-  "vision_transport": "gemini_files_api_100pct",
-  "frames_analyzed_count": 143,
-  "sheets_analyzed_count": 6,
-  "source_transcript": "A goddess got kicked out of Heaven. She can only go back when I become a good person. Heaven's list says I'm the worst kid in town. I once forgot to return a library book, so she moved into my room. She took my bed. I took the floor. She made me do my homework. It turned into a bird and flew away. She made me share my lunch with the bully. It exploded in his face. She sent me to bed early. I woke up the next afternoon. Every time I got in trouble, her halo glowed a little brighter and she smiled. She tried pizza for the first time. She ate eleven slices. She sat with me on the roof every night counting stars. I didn't want her to leave, but a goddess belongs in Heaven. So I tried my hardest. I helped every old lady cross the street. I gave my piggy bank to the dog shelter. That night I caught her turning my homework into a bird. She'd been doing it all along. She never wanted to go back. Heaven doesn't have pizza or me. Now I forget to return a library book every single week.",
-  "source_words_per_sec": 5.55
+  "model_used": "gemini-3.5-flash-lite",
+  "frames_analyzed_count": 34,
+  "sheets_analyzed_count": 6
 }
