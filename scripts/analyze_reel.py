@@ -101,11 +101,11 @@ def delete_gemini_uploaded_files(api_key: str, uploaded_files: list[dict]):
             pass
 
 
-def build_offline_blueprint(vid: str, tr: dict, cuts: list[dict], dense_count: int) -> dict:
+def build_offline_blueprint(vid: str, tr: dict, cuts: list[dict], cut_count: int) -> dict:
     avg_cut = round(tr["duration"] / max(len(cuts), 1), 2)
     return {
         "reel_id": vid,
-        "frames_analyzed_count": dense_count,
+        "frames_analyzed_count": cut_count,
         "analysis_mode": "offline_deterministic_fallback",
         "hook_formula": "Immediate 0-3s high-stakes visual hook with crash-in zoom",
         "story_arc": "Fast hook -> escalating micro-beats -> sudden twist -> payoff",
@@ -212,11 +212,11 @@ def synthesize_master_visual_bible(api_key: str):
     cam_patterns = []
     hooks = []
     arcs = []
-    total_frames_analyzed = 0
+    total_cuts_analyzed = 0
     vision_verified_count = 0
 
     for bp in blueprints:
-        total_frames_analyzed += bp.get("frames_analyzed_count", 0)
+        total_cuts_analyzed += bp.get("frames_analyzed_count", 0)
         if bp.get("model_used"):
             vision_verified_count += 1
 
@@ -265,12 +265,12 @@ def synthesize_master_visual_bible(api_key: str):
             "appearances": info["appearances"],
         }
 
-    total_disk_frames = len(glob.glob(os.path.join(FRAMES_DIR, "*", "frame_*.jpg")))
+    total_disk_cuts = len(glob.glob(os.path.join(FRAMES_DIR, "*", "cut_*.jpg")))
     bible = {
         "total_reels_trained_on": len(blueprints),
         "vision_verified_reels": vision_verified_count,
-        "total_dense_frames_indexed": total_disk_frames,
-        "total_frames_analyzed_by_vision": max(total_frames_analyzed, total_disk_frames),
+        "total_unique_cuts_indexed": total_disk_cuts,
+        "total_cuts_analyzed_by_vision": max(total_cuts_analyzed, total_disk_cuts),
         "canonical_cast_universe": CANONICAL_CAST_UNIVERSE,
         "master_world_blueprint": serialized_world,
         "learned_environments": sorted(serialized_world.keys()),
@@ -303,14 +303,14 @@ def main():
     for trans_file in trans_files:
         vid = os.path.splitext(os.path.basename(trans_file))[0]
         bp_path = os.path.join(BLUEPRINT_DIR, f"{vid}.json")
-        dense_frames = sorted(glob.glob(os.path.join(FRAMES_DIR, vid, "frame_*.jpg")))
+        cut_frames = sorted(glob.glob(os.path.join(FRAMES_DIR, vid, "cut_*.jpg")))
         sheets = sorted(glob.glob(os.path.join(FRAMES_DIR, vid, "sheet_*.jpg")))
 
         if os.path.exists(bp_path):
             try:
                 existing = json.load(open(bp_path, encoding="utf-8"))
                 already_vision = bool(existing.get("model_used")) and existing.get("analysis_mode") != "offline_deterministic_fallback"
-                if already_vision and existing.get("locations_and_objects") and existing.get("frames_analyzed_count", 0) >= len(dense_frames):
+                if already_vision and existing.get("locations_and_objects") and existing.get("frames_analyzed_count", 0) >= len(cut_frames):
                     continue
             except Exception:
                 pass
@@ -321,12 +321,12 @@ def main():
 
         if not api_key or vision_calls_this_run >= MAX_VISION_REELS_PER_RUN:
             if not os.path.exists(bp_path):
-                bp = build_offline_blueprint(vid, tr, cuts, len(dense_frames))
+                bp = build_offline_blueprint(vid, tr, cuts, len(cut_frames))
                 with open(bp_path, "w", encoding="utf-8") as f:
                     json.dump(bp, f, indent=2)
             continue
 
-        prompt = f"""Inspect ALL {len(dense_frames)} chronological frames (across {len(sheets)} contact sheets) of this @craftee_films Roblox 3D storytelling Reel.
+        prompt = f"""Inspect ALL {len(cut_frames)} unique camera-cut frames (packed onto {len(sheets)} contact sheet(s)) of this @craftee_films Roblox 3D storytelling Reel.
 Your goal is to inventory EVERY SINGLE location, indoor room, outdoor street/park/place, season, weather condition, lighting palette, and EVERY foreground/background object/prop/vehicle/furniture item so we can build an exact Roblox Studio replica of this entire world.
 
 DETECTED CAMERA CUTS ({len(cuts)} cuts):
@@ -362,15 +362,15 @@ Return ONLY valid JSON:
   }}
 }}"""
 
-        print(f"[Analyze] Deep world-inventory pass ({vision_calls_this_run + 1}/{MAX_VISION_REELS_PER_RUN}) on {vid}...", flush=True)
+        print(f"[Analyze] Deep world-inventory pass ({vision_calls_this_run + 1}/{MAX_VISION_REELS_PER_RUN}) on {vid} ({len(cut_frames)} unique cuts)...", flush=True)
         try:
             bp = call_gemini_vision_full_frames(api_key, prompt, sheets)
             vision_calls_this_run += 1
         except Exception as e:
             print(f"[WARN] Vision fallback for {vid} ({e})", flush=True)
-            bp = build_offline_blueprint(vid, tr, cuts, len(dense_frames))
+            bp = build_offline_blueprint(vid, tr, cuts, len(cut_frames))
 
-        bp["frames_analyzed_count"] = len(dense_frames)
+        bp["frames_analyzed_count"] = len(cut_frames)
         bp["sheets_analyzed_count"] = len(sheets)
         with open(bp_path, "w", encoding="utf-8") as f:
             json.dump(bp, f, indent=2)
