@@ -71,11 +71,9 @@ def extract_unique_scene_cuts(mp4_path: str, out_dir: str, total_dur: float) -> 
     """Extracts ONLY 1 frame per camera cut (no duplicate 4-fps frames)."""
     os.makedirs(out_dir, exist_ok=True)
 
-    # Remove any old redundant frame_*.jpg if re-running
     for old_f in glob.glob(os.path.join(out_dir, "frame_*.jpg")):
         os.remove(old_f)
 
-    # Extract 1 frame at the start + 1 frame every time the scene/camera cuts (threshold 0.24)
     cut_cmd = [
         "ffmpeg", "-v", "info", "-y", "-i", mp4_path,
         "-vf", "select='eq(n,3)+gt(scene,0.24)',showinfo,scale=540:-2",
