@@ -1,120 +1,220 @@
 {
   "reel_id": "Df53MLxuXqa",
-  "hook_formula": "Absurd romantic premise ('brought her the moon') immediately driving action and curiosity.",
-  "story_arc": "Setup: Protagonist seeks moon for crush -> Escalation: Failed DIY rocket launches -> Climax: Lunar landing in dad's car -> Twist: Rescued her missing cat 'Moon' eating his lunches.",
+  "hook_formula": "Boy builds rockets to impress his crush by bringing her the moon.",
+  "story_arc": "A boy attempts multiple rocket builds to travel to the moon for his crush, eventually flying his dad's car to space, bringing back a moon rock and accidentally rescuing her lost cat named Moon.",
   "pacing": {
     "words_per_sec": 5.19,
     "avg_cut_sec": 1.08,
     "total_cuts": 35
   },
+  "locations_and_objects": [
+    {
+      "location_name": "Street_Night",
+      "season": "summer",
+      "weather": "night",
+      "floor_color": "#3B5336",
+      "wall_color": "#1C243B",
+      "objects": [
+        "Fence",
+        "House",
+        "Moon",
+        "Grass",
+        "Window"
+      ]
+    },
+    {
+      "location_name": "Garage",
+      "season": "bright_day",
+      "weather": "clear",
+      "floor_color": "#E5D4C0",
+      "wall_color": "#F3EAD8",
+      "objects": [
+        "Rocket",
+        "Desk",
+        "Chair",
+        "Paper",
+        "Barrel"
+      ]
+    },
+    {
+      "location_name": "School_Hallway",
+      "season": "bright_day",
+      "weather": "clear",
+      "floor_color": "#E3ECED",
+      "wall_color": "#3478C6",
+      "objects": [
+        "Lockers",
+        "TrashCan",
+        "Door"
+      ]
+    },
+    {
+      "location_name": "Outdoor_Lawn",
+      "season": "bright_day",
+      "weather": "sunny",
+      "floor_color": "#438234",
+      "wall_color": "#76B3E8",
+      "objects": [
+        "LawnChair",
+        "Fireworks",
+        "Fence",
+        "WoodenTower"
+      ]
+    },
+    {
+      "location_name": "Pool_Area",
+      "season": "summer",
+      "weather": "sunny",
+      "floor_color": "#C8D0D6",
+      "wall_color": "#75B4EA",
+      "objects": [
+        "SwimmingPool",
+        "Fence",
+        "Water"
+      ]
+    },
+    {
+      "location_name": "School_Rooftop",
+      "season": "bright_day",
+      "weather": "sunny",
+      "floor_color": "#5E9B8D",
+      "wall_color": "#7BBBEF",
+      "objects": [
+        "SodaBottles",
+        "Cage",
+        "Ladder"
+      ]
+    },
+    {
+      "location_name": "Street_Town",
+      "season": "bright_day",
+      "weather": "clear",
+      "floor_color": "#818C99",
+      "wall_color": "#7FB6E4",
+      "objects": [
+        "LostCatPoster",
+        "StreetLight",
+        "StoreFront",
+        "Car"
+      ]
+    },
+    {
+      "location_name": "Kitchen",
+      "season": "bright_day",
+      "weather": "clear",
+      "floor_color": "#E5D9C4",
+      "wall_color": "#FAF6EE",
+      "objects": [
+        "Lunchbox",
+        "TunaSandwich",
+        "Cabinet",
+        "Countertop",
+        "Window",
+        "Toaster"
+      ]
+    },
+    {
+      "location_name": "Driveway",
+      "season": "bright_day",
+      "weather": "sunny",
+      "floor_color": "#7C8897",
+      "wall_color": "#7BB7EB",
+      "objects": [
+        "Car",
+        "Rockets",
+        "House",
+        "Tree"
+      ]
+    },
+    {
+      "location_name": "Moon_Space",
+      "season": "bright_day",
+      "weather": "clear",
+      "floor_color": "#5B646B",
+      "wall_color": "#0B0C10",
+      "objects": [
+        "MoonRock",
+        "AstronautHelmet",
+        "Car",
+        "Earth"
+      ]
+    },
+    {
+      "location_name": "Backyard_BBQ",
+      "season": "summer",
+      "weather": "sunny",
+      "floor_color": "#5B9646",
+      "wall_color": "#7BBBEF",
+      "objects": [
+        "BBQGrill",
+        "Fence",
+        "StringLights",
+        "Car",
+        "Cat",
+        "Helmet",
+        "LostDogPoster",
+        "DogHouse"
+      ]
+    }
+  ],
   "visual_style": {
     "environments_seen": [
-      "Suburban street",
+      "Street_Night",
       "Garage",
-      "School hallway",
-      "School roof",
-      "Principal's pool",
+      "School_Hallway",
+      "Outdoor_Lawn",
+      "Pool_Area",
+      "School_Rooftop",
+      "Street_Town",
       "Kitchen",
-      "Moon surface",
-      "Backyard"
+      "Driveway",
+      "Moon_Space",
+      "Backyard_BBQ"
     ],
-    "background_details": "Simple low-poly Roblox builds featuring lockers, brick school walls, residential fences, and a backyard grill.",
+    "seasons_and_weather": [
+      "summer",
+      "night",
+      "sunny",
+      "clear",
+      "bright_day"
+    ],
+    "all_objects_seen": [
+      "Rocket",
+      "Desk",
+      "Chair",
+      "Lockers",
+      "LawnChair",
+      "Fireworks",
+      "SwimmingPool",
+      "SodaBottles",
+      "LostCatPoster",
+      "StreetLight",
+      "Lunchbox",
+      "TunaSandwich",
+      "Car",
+      "MoonRock",
+      "AstronautHelmet",
+      "BBQGrill",
+      "StringLights",
+      "Cat",
+      "LostDogPoster",
+      "DogHouse"
+    ],
     "camera_patterns": [
-      "two -> mcu -> ws -> ins -> mcu -> low -> ecu -> two"
+      "mcu -> ins -> ws -> low -> ecu -> two"
     ],
     "lighting_moods": [
       "night",
       "bright_day",
-      "space_darkness"
+      "sunny"
     ],
-    "character_archetypes": [
-      {
-        "role": "protagonist",
-        "gender": "male",
-        "skin_hex": "#FFE0BD",
-        "hair_style": "spiky",
-        "outfit_style": "green and black striped sweater with dark pants",
-        "primary_colors": [
-          "#34A853",
-          "#1A1A1A"
-        ]
-      },
-      {
-        "role": "crush",
-        "gender": "female",
-        "skin_hex": "#FFE0BD",
-        "hair_style": "long with bangs",
-        "outfit_style": "school uniform with dark blazer and pleated skirt",
-        "primary_colors": [
-          "#1A1A1A",
-          "#FFFFFF"
-        ]
-      }
-    ],
-    "character_interactions": "Over-the-shoulder framing during dialogue, close-up object reveals, and tight side-by-side hugs.",
     "visual_gags_and_fx": [
-      "Lawn chair rocket with fireworks",
-      "Soda bottle propulsion",
-      "Flying car spaceflight",
-      "Miniature space helmet on cat",
-      "Anger symbol visual effect"
+      "car_crash_onto_bbq",
+      "flying_car_launch",
+      "cat_wearing_helmet"
     ]
   },
-  "shot_rhythm_template": [
-    {
-      "beat": "hook",
-      "target_sec": 0.9,
-      "cam": "two",
-      "move": "static",
-      "energy": "high"
-    },
-    {
-      "beat": "setup",
-      "target_sec": 1.3,
-      "cam": "mcu",
-      "move": "zoom_in",
-      "energy": "medium"
-    },
-    {
-      "beat": "failed_attempt_1",
-      "target_sec": 1.0,
-      "cam": "ws",
-      "move": "pan_up",
-      "energy": "high"
-    },
-    {
-      "beat": "failed_attempt_2",
-      "target_sec": 1.2,
-      "cam": "mcu",
-      "move": "static",
-      "energy": "medium"
-    },
-    {
-      "beat": "climax_launch",
-      "target_sec": 1.5,
-      "cam": "ws",
-      "move": "tracking",
-      "energy": "high"
-    },
-    {
-      "beat": "twist_reveal",
-      "target_sec": 1.1,
-      "cam": "ecu",
-      "move": "static",
-      "energy": "medium"
-    },
-    {
-      "beat": "payoff",
-      "target_sec": 1.4,
-      "cam": "two",
-      "move": "static",
-      "energy": "high"
-    }
-  ],
   "model_used": "gemini-3.6-flash",
-  "vision_transport": "gemini_files_api_100pct",
-  "frames_analyzed_count": 75,
-  "sheets_analyzed_count": 3,
-  "source_transcript": "My crush said she'd go out with whoever brought her the moon, so I built a rocket in my garage. I've liked her for years. She has no idea. She'd been crying all week. She must really want the moon. My first rocket was a lawn chair and a hundred fireworks. I landed in the principal's pool. My second was 2000 soda bottles. I landed on the school roof. Lost cat posters were all over town. I was too busy to read them. Every launch my mom packed me a tuna sandwich. Every landing it was gone. My third rocket was my dad's car. Don't tell him. It worked. I made it to the moon and grabbed a moon rock. I crashed, landed in her backyard right on her dad's barbecue. She ran out. I held up the rock. I brought you the moon. She didn't look at it. She was looking behind me. A cat in a tiny helmet climbed out of my rocket. It was her cat. His name is Moon. He'd been eating my tuna all week. She hugged Moon, then me. Oh and her dog is missing too. His name is Sun.",
-  "source_words_per_sec": 5.19
+  "frames_analyzed_count": 37,
+  "sheets_analyzed_count": 3
 }

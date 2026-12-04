@@ -2,7 +2,7 @@
   "total_reels_trained_on": 70,
   "vision_verified_reels": 34,
   "total_unique_cuts_indexed": 4484,
-  "total_cuts_analyzed_by_vision": 18993,
+  "total_cuts_analyzed_by_vision": 17248,
   "canonical_cast_universe": {
     "Leo": {
       "role": "main_character",
@@ -78,6 +78,57 @@
     }
   },
   "master_world_blueprint": {
+    "Alphabet_Restaurant_Street": {
+      "seasons": [
+        "bright_day"
+      ],
+      "weather": [
+        "clear"
+      ],
+      "floor_color": "#708090",
+      "wall_color": "#4682B4",
+      "objects": [
+        "BalloonWarningSign",
+        "BoardedDoor",
+        "Cake",
+        "Chocolate",
+        "ColoredDoors",
+        "Cookies",
+        "Hamburger",
+        "HotDog",
+        "Lasagna",
+        "Lemonade",
+        "LetterSigns",
+        "Pancakes",
+        "Pizza",
+        "Plate",
+        "Popcorn",
+        "SmallTable",
+        "SpiderWebs",
+        "StreetSidewalk",
+        "WoodenPlanks"
+      ],
+      "appearances": 1
+    },
+    "Arcade_Room": {
+      "seasons": [
+        "bright_day"
+      ],
+      "weather": [
+        "clear"
+      ],
+      "floor_color": "#3B2A68",
+      "wall_color": "#1E1238",
+      "objects": [
+        "ArcadeCabinet",
+        "BlueBeanbag",
+        "HeartDecals",
+        "PhotoPolaroids",
+        "PinkBeanbag",
+        "SodaCan"
+      ],
+      "appearances": 1
+    },
     "Auditorium": {
       "seasons": [
         "winter"
@@ -96,6 +147,27 @@
         "Runway",
         "SeatingRows",
         "Signs"
+      ],
+      "appearances": 1
+    },
+    "Backyard_BBQ": {
+      "seasons": [
+        "summer"
+      ],
+      "weather": [
+        "sunny"
+      ],
+      "floor_color": "#5B9646",
+      "wall_color": "#7BBBEF",
+      "objects": [
+        "BBQGrill",
+        "Car",
+        "Cat",
+        "DogHouse",
+        "Fence",
+        "Helmet",
+        "LostDogPoster",
+        "StringLights"
       ],
       "appearances": 1
     },
@@ -137,6 +209,23 @@
       ],
       "appearances": 2
     },
+    "Driveway": {
+      "seasons": [
+        "bright_day"
+      ],
+      "weather": [
+        "sunny"
+      ],
+      "floor_color": "#7C8897",
+      "wall_color": "#7BB7EB",
+      "objects": [
+        "Car",
+        "House",
+        "Rockets",
+        "Tree"
+      ],
+      "appearances": 1
+    },
     "Fairground": {
       "seasons": [
         "summer"
@@ -155,6 +244,45 @@
         "Kite",
         "Tent",
         "VaultingPole"
+      ],
+      "appearances": 1
+    },
+    "Garage": {
+      "seasons": [
+        "bright_day"
+      ],
+      "weather": [
+        "clear"
+      ],
+      "floor_color": "#E5D4C0",
+      "wall_color": "#F3EAD8",
+      "objects": [
+        "Barrel",
+        "Chair",
+        "Desk",
+        "Paper",
+        "Rocket"
+      ],
+      "appearances": 1
+    },
+    "GiantMonster_Hills": {
+      "seasons": [
+        "summer"
+      ],
+      "weather": [
+        "raining"
+      ],
+      "floor_color": "#556B2F",
+      "wall_color": "#708090",
+      "objects": [
+        "Clouds",
+        "ColossalStoneMonster",
+        "GiantElbows",
+        "GreenHills",
+        "MonsterFoot",
+        "StoneWall",
+        "Trees",
+        "TurretTower"
       ],
       "appearances": 1
     },
@@ -211,6 +339,27 @@
       ],
       "appearances": 1
     },
+    "House_Backyard": {
+      "seasons": [
+        "summer"
+      ],
+      "weather": [
+        "sunny"
+      ],
+      "floor_color": "#568C38",
+      "wall_color": "#8C8C8C",
+      "objects": [
+        "Balloons",
+        "BirthdayCake",
+        "BlueCap",
+        "GiftBox",
+        "PartyHats",
+        "PicnicTable",
+        "StoneWall",
+        "WoodenFence"
+      ],
+      "appearances": 1
+    },
     "House_Bedroom": {
       "seasons": [
         "bright_day",
@@ -252,6 +401,25 @@
       ],
       "appearances": 3
     },
+    "House_Exterior": {
+      "seasons": [
+        "summer"
+      ],
+      "weather": [
+        "sunny"
+      ],
+      "floor_color": "#5B8C3E",
+      "wall_color": "#8A8D8F",
+      "objects": [
+        "BlueCap",
+        "RedFlowers",
+        "RedHairBow",
+        "SchoolUniform",
+        "StoneWall",
+        "Window"
+      ],
+      "appearances": 1
+    },
     "House_Staircase": {
       "seasons": [
         "winter"
@@ -267,6 +435,48 @@
         "RobloxAvatar",
         "Robot",
         "Staircase"
+      ],
+      "appearances": 1
+    },
+    "Ice_Cream_Stand_Park": {
+      "seasons": [
+        "summer"
+      ],
+      "weather": [
+        "sunny"
+      ],
+      "floor_color": "#4D7C0F",
+      "wall_color": "#87CEEB",
+      "objects": [
+        "Easel",
+        "IceCreamCart",
+        "IceCreamCone",
+        "LawDocument",
+        "LetterSignI",
+        "LetterSignP",
+        "Trees",
+        "Umbrella",
+        "WhiteBoard",
+        "WroughtIronFence"
+      ],
+      "appearances": 1
+    },
+    "Kitchen": {
+      "seasons": [
+        "bright_day"
+      ],
+      "weather": [
+        "clear"
+      ],
+      "floor_color": "#E5D9C4",
+      "wall_color": "#FAF6EE",
+      "objects": [
+        "Cabinet",
+        "Countertop",
+        "Lunchbox",
+        "Toaster",
+        "TunaSandwich",
+        "Window"
       ],
       "appearances": 1
     },
@@ -289,6 +499,91 @@
       ],
       "appearances": 1
     },
+    "MedievalCity_Overview": {
+      "seasons": [
+        "bright_day"
+      ],
+      "weather": [
+        "clear"
+      ],
+      "floor_color": "#6B8E23",
+      "wall_color": "#87CEEB",
+      "objects": [
+        "CityWall",
+        "Clouds",
+        "GiantFloatingEye",
+        "GreenHills",
+        "MedievalCity",
+        "RedTiledRoofs",
+        "TurretTower"
+      ],
+      "appearances": 1
+    },
+    "MedievalTown_Street": {
+      "seasons": [
+        "bright_day"
+      ],
+      "weather": [
+        "sunny"
+      ],
+      "floor_color": "#5A5E63",
+      "wall_color": "#8B7D6B",
+      "objects": [
+        "BakeryTray",
+        "CityWall",
+        "CobblestoneRoad",
+        "FlowerDecoration",
+        "GiantFloatingEye",
+        "HotBreadRolls",
+        "MedievalHouse",
+        "RainFX",
+        "SignBoard",
+        "SteamFX",
+        "StoneStatue",
+        "StreetLight",
+        "TerracottaRoof",
+        "TurretTower",
+        "WeddingArch",
+        "WoodenBeam",
+        "WoodenChair",
+        "WoodenLadder"
+      ],
+      "appearances": 1
+    },
+    "Moon_Space": {
+      "seasons": [
+        "bright_day"
+      ],
+      "weather": [
+        "clear"
+      ],
+      "floor_color": "#5B646B",
+      "wall_color": "#0B0C10",
+      "objects": [
+        "AstronautHelmet",
+        "Car",
+        "Earth",
+        "MoonRock"
+      ],
+      "appearances": 1
+    },
+    "Outdoor_Lawn": {
+      "seasons": [
+        "bright_day"
+      ],
+      "weather": [
+        "sunny"
+      ],
+      "floor_color": "#438234",
+      "wall_color": "#76B3E8",
+      "objects": [
+        "Fence",
+        "Fireworks",
+        "LawnChair",
+        "WoodenTower"
+      ],
+      "appearances": 1
+    },
     "Park_Sunset": {
       "seasons": [
         "autumn"
@@ -303,6 +598,64 @@
         "Lanterns",
         "ParkBench",
         "Trees"
+      ],
+      "appearances": 1
+    },
+    "Park_Walkway": {
+      "seasons": [
+        "summer"
+      ],
+      "weather": [
+        "sunny"
+      ],
+      "floor_color": "#A8A8A8",
+      "wall_color": "#618A3E",
+      "objects": [
+        "Goose",
+        "IceCreamCone",
+        "ParkBench",
+        "PineTree",
+        "StoneWall"
+      ],
+      "appearances": 1
+    },
+    "Pool_Area": {
+      "seasons": [
+        "summer"
+      ],
+      "weather": [
+        "sunny"
+      ],
+      "floor_color": "#C8D0D6",
+      "wall_color": "#75B4EA",
+      "objects": [
+        "Fence",
+        "SwimmingPool",
+        "Water"
+      ],
+      "appearances": 1
+    },
+    "Restaurant_E_DiningRoom": {
+      "seasons": [
+        "bright_day"
+      ],
+      "weather": [
+        "clear"
+      ],
+      "floor_color": "#D27D2D",
+      "wall_color": "#FFF8DC",
+      "objects": [
+        "BirthdayCandle",
+        "BoiledEgg",
+        "Eggplant",
+        "FriedEgg",
+        "LetterSignE",
+        "MenuBoard",
+        "PartyHat",
+        "Plate",
+        "Shelves",
+        "WoodenChair",
+        "WoodenTable"
       ],
       "appearances": 1
     },
@@ -344,6 +697,47 @@
       ],
       "appearances": 1
     },
+    "School_Cafeteria": {
+      "seasons": [
+        "bright_day"
+      ],
+      "weather": [
+        "clear"
+      ],
+      "floor_color": "#708090",
+      "wall_color": "#FFF8DC",
+      "objects": [
+        "FriedEgg",
+        "Hamburger",
+        "LunchClock",
+        "LunchSign",
+        "MetalTrays",
+        "MilkCarton",
+        "PicnicBench",
+        "PlasticTable",
+        "Plate",
+        "ServingCounter",
+        "SoupPots"
+      ],
+      "appearances": 1
+    },
+    "School_Classroom": {
+      "seasons": [
+        "bright_day"
+      ],
+      "weather": [
+        "clear"
+      ],
+      "floor_color": "#D2B48C",
+      "wall_color": "#4A607A",
+      "objects": [
+        "Chair",
+        "Crown",
+        "Desk",
+        "Notebook"
+      ],
+      "appearances": 1
+    },
     "School_Courtyard": {
       "seasons": [
         "bright_day"
@@ -364,21 +758,71 @@
       ],
       "appearances": 1
     },
+    "School_Exterior": {
+      "seasons": [
+        "bright_day"
+      ],
+      "weather": [
+        "clear"
+      ],
+      "floor_color": "#D6D6D6",
+      "wall_color": "#9A5B42",
+      "objects": [
+        "Archway",
+        "BlueAwning",
+        "BrickColumns",
+        "SchoolBuilding",
+        "Windows"
+      ],
+      "appearances": 1
+    },
+    "School_Gymnasium": {
+      "seasons": [
+        "bright_day"
+      ],
+      "weather": [
+        "clear"
+      ],
+      "floor_color": "#DEB887",
+      "wall_color": "#6B2D5C",
+      "objects": [
+        "CeilingSpotlight",
+        "Crown",
+        "GymBenches",
+        "Microphone",
+        "Podium",
+        "Stage",
+        "WallClock"
+      ],
+      "appearances": 1
+    },
     "School_Hallway": {
       "seasons": [
         "bright_day"
       ],
       "weather": [
+        "clear",
         "sunny"
       ],
       "floor_color": "#d7ccc8",
       "wall_color": "#90caf9",
       "objects": [
         "Backpack",
+        "Banner",
+        "BlueLockers",
+        "CeilingLight",
+        "CeilingLights",
+        "Crown",
+        "Door",
         "FireKid",
-        "Lockers"
+        "Lockers",
+        "SchoolUniform",
+        "TrashCan",
+        "WallClock",
+        "WindowFrame",
+        "WoodenBench"
       ],
-      "appearances": 1
+      "appearances": 4
     },
     "School_Prom": {
       "seasons": [
@@ -394,6 +838,22 @@
         "Radio",
         "SchoolBanner",
         "StringLights"
+      ],
+      "appearances": 1
+    },
+    "School_Rooftop": {
+      "seasons": [
+        "bright_day"
+      ],
+      "weather": [
+        "sunny"
+      ],
+      "floor_color": "#5E9B8D",
+      "wall_color": "#7BBBEF",
+      "objects": [
+        "Cage",
+        "Ladder",
+        "SodaBottles"
       ],
       "appearances": 1
     },
@@ -465,14 +925,36 @@
       "wall_color": "#ffffff",
       "objects": [
         "Bench",
+        "BrickBuilding",
         "Car",
         "Crosswalk",
         "Hedge",
         "HouseFacade",
+        "Skateboard",
         "StreetLight",
-        "TrashCan"
+        "TrashCan",
+        "Tree",
+        "YellowCurb"
       ],
-      "appearances": 2
+      "appearances": 3
+    },
+    "Street_Night": {
+      "seasons": [
+        "summer"
+      ],
+      "weather": [
+        "night"
+      ],
+      "floor_color": "#3B5336",
+      "wall_color": "#1C243B",
+      "objects": [
+        "Fence",
+        "Grass",
+        "House",
+        "Moon",
+        "Window"
+      ],
+      "appearances": 1
     },
     "Street_PurpleSide": {
       "seasons": [
@@ -519,9 +1001,11 @@
     },
     "Street_Town": {
       "seasons": [
+        "bright_day",
         "summer"
       ],
       "weather": [
+        "clear",
         "sunny"
       ],
       "floor_color": "#708090",
@@ -530,13 +1014,17 @@
         "BirthdayCake",
         "BlueHouse",
         "Candle",
+        "Car",
         "GreenHouse",
+        "LostCatPoster",
         "PicnicTable",
         "RedStairs",
+        "StoreFront",
+        "StreetLight",
         "WateringCan",
         "WoodenFence"
       ],
-      "appearances": 1
+      "appearances": 2
     },
     "TowerExterior": {
       "seasons": [
@@ -578,38 +1066,280 @@
         "Window"
       ],
       "appearances": 1
+    },
+    "Tower_Balcony_Platform": {
+      "seasons": [
+        "bright_day"
+      ],
+      "weather": [
+        "clear"
+      ],
+      "floor_color": "#7a7a7a",
+      "wall_color": "#87ceeb",
+      "objects": [
+        "DrawingBoard",
+        "HeavyVaultDoor",
+        "SteelRailing",
+        "SteelTruss",
+        "TensionCable",
+        "ValveWheel"
+      ],
+      "appearances": 1
+    },
+    "Tower_Battlefield": {
+      "seasons": [
+        "bright_day"
+      ],
+      "weather": [
+        "clear"
+      ],
+      "floor_color": "#5c6b3c",
+      "wall_color": "#87ceeb",
+      "objects": [
+        "BlueArrowShield",
+        "BlueBanner",
+        "Boulder",
+        "Catapult",
+        "RedBanner",
+        "RedShield",
+        "StopSignShield",
+        "TensionCables",
+        "WhiteRocketTower",
+        "WoodenFence",
+        "WoodenStage"
+      ],
+      "appearances": 1
+    },
+    "Tower_Interior_Amphitheater": {
+      "seasons": [
+        "bright_day"
+      ],
+      "weather": [
+        "clear"
+      ],
+      "floor_color": "#e0e0e0",
+      "wall_color": "#ffffff",
+      "objects": [
+        "CeilingSkylight",
+        "CircularBalcony",
+        "TieredSeating",
+        "WhiteBench",
+        "WhiteColumn"
+      ],
+      "appearances": 1
+    },
+    "Town_Hall_Exterior": {
+      "seasons": [
+        "bright_day"
+      ],
+      "weather": [
+        "clear"
+      ],
+      "floor_color": "#D3D3D3",
+      "wall_color": "#B22222",
+      "objects": [
+        "Balcony",
+        "BalloonCatcherNet",
+        "ClockTower",
+        "GlassWindow",
+        "LetterSignP",
+        "MetalPoles",
+        "Podium",
+        "RedBrickWall",
+        "SpiderWebs",
+        "Stairs"
+      ],
+      "appearances": 1
+    },
+    "Town_Museum": {
+      "seasons": [
+        "bright_day"
+      ],
+      "weather": [
+        "clear"
+      ],
+      "floor_color": "#5C4033",
+      "wall_color": "#B22222",
+      "objects": [
+        "BabyPicture",
+        "BronzeStatue",
+        "GlassDisplayCase",
+        "GoldenStanchions",
+        "LawBook",
+        "MarbleColumns",
+        "PictureFrame",
+        "Plaque",
+        "Plinth",
+        "RedCarpet"
+      ],
+      "appearances": 1
+    },
+    "Town_Square_Feast": {
+      "seasons": [
+        "summer"
+      ],
+      "weather": [
+        "sunny"
+      ],
+      "floor_color": "#4D7C0F",
+      "wall_color": "#87CEEB",
+      "objects": [
+        "BuntingFlags",
+        "CherryPie",
+        "EggLawPaper",
+        "LongFeastTable",
+        "PancakeStack",
+        "Pizza",
+        "QuillPen",
+        "RedThrone",
+        "SliceOfPie",
+        "Trees",
+        "WhiteTablecloth",
+        "WroughtIronFence",
+        "Zucchini"
+      ],
+      "appearances": 1
+    },
+    "Treehouse": {
+      "seasons": [
+        "summer"
+      ],
+      "weather": [
+        "sunny"
+      ],
+      "floor_color": "#5C8C38",
+      "wall_color": "#7B5738",
+      "objects": [
+        "Fence",
+        "PineTree",
+        "Table",
+        "WoodenPlanks",
+        "WoodenSeats"
+      ],
+      "appearances": 1
+    },
+    "Village_Blacksmith": {
+      "seasons": [
+        "bright_day"
+      ],
+      "weather": [
+        "clear"
+      ],
+      "floor_color": "#3e3228",
+      "wall_color": "#4a3b32",
+      "objects": [
+        "Anvil",
+        "Forge",
+        "IronGrille",
+        "Sword",
+        "WoodenBarrel",
+        "WoodenPost"
+      ],
+      "appearances": 1
+    },
+    "Village_Schoolyard": {
+      "seasons": [
+        "bright_day"
+      ],
+      "weather": [
+        "clear"
+      ],
+      "floor_color": "#4a3c2c",
+      "wall_color": "#7ec0ee",
+      "objects": [
+        "Chalkboard",
+        "Grindstone",
+        "ShieldRack",
+        "StopSignShield",
+        "WoodenBench",
+        "WoodenFence",
+        "WoodenHouse"
+      ],
+      "appearances": 1
+    },
+    "Village_Street": {
+      "seasons": [
+        "bright_day"
+      ],
+      "weather": [
+        "clear"
+      ],
+      "floor_color": "#554b42",
+      "wall_color": "#87ceeb",
+      "objects": [
+        "Banner",
+        "StopSignShield",
+        "StreetLamp",
+        "WoodenBuilding"
+      ],
+      "appearances": 1
     }
   },
   "learned_environments": [
+    "Alphabet_Restaurant_Street",
+    "Arcade_Room",
     "Auditorium",
+    "Backyard_BBQ",
     "City_Street",
     "Classroom",
+    "Driveway",
     "Fairground",
+    "Garage",
+    "GiantMonster_Hills",
     "Heaven",
     "Hill_Barren",
     "Hill_Storm",
+    "House_Backyard",
     "House_Bedroom",
+    "House_Exterior",
     "House_Staircase",
+    "Ice_Cream_Stand_Park",
+    "Kitchen",
     "Library",
+    "MedievalCity_Overview",
+    "MedievalTown_Street",
+    "Moon_Space",
+    "Outdoor_Lawn",
     "Park_Sunset",
+    "Park_Walkway",
+    "Pool_Area",
+    "Restaurant_E_DiningRoom",
     "Rooftop_Megaphone",
     "SchoolCafeteria",
+    "School_Cafeteria",
+    "School_Classroom",
     "School_Courtyard",
+    "School_Exterior",
+    "School_Gymnasium",
     "School_Hallway",
     "School_Prom",
+    "School_Rooftop",
     "Shop_DogShelter",
     "Shop_PizzaPalace",
     "Street_City",
     "Street_Day",
+    "Street_Night",
     "Street_PurpleSide",
     "Street_SplitWorld",
     "Street_Town",
     "TowerExterior",
-    "TowerInterior"
+    "TowerInterior",
+    "Tower_Balcony_Platform",
+    "Tower_Battlefield",
+    "Tower_Interior_Amphitheater",
+    "Town_Hall_Exterior",
+    "Town_Museum",
+    "Town_Square_Feast",
+    "Treehouse",
+    "Village_Blacksmith",
+    "Village_Schoolyard",
+    "Village_Street"
   ],
   "learned_seasons_and_weather": [
     "autumn",
     "bright_day",
+    "clear",
+    "cloudy",
     "night",
     "raining",
     "spring",
@@ -622,111 +1352,239 @@
   ],
   "master_object_inventory": [
     "AlarmClock",
+    "Anvil",
+    "ArcadeCabinet",
+    "Archway",
+    "AstronautHelmet",
     "Audience",
+    "BBQGrill",
+    "BabyPicture",
     "Backpack",
+    "BakeryTray",
+    "Balcony",
+    "BalloonCatcherNet",
+    "BalloonWarningSign",
+    "Balloons",
+    "Banner",
     "Banners",
+    "Barrel",
     "BeachBall",
     "Bed",
     "Bench",
     "Billboards",
     "BirthdayCake",
+    "BirthdayCandle",
     "Blanket",
+    "BlueArrowShield",
+    "BlueAwning",
+    "BlueBanner",
+    "BlueBeanbag",
+    "BlueCap",
     "BlueCar",
     "BlueHouse",
+    "BlueLockers",
     "BlueTank",
+    "BoardedDoor",
+    "BoiledEgg",
     "Books",
     "Bookshelf",
+    "Boulder",
+    "BrickBuilding",
+    "BrickColumns",
     "Bridge",
+    "BronzeStatue",
     "Broomstick",
+    "BuntingFlags",
     "Bus",
     "BusStop",
+    "Cabinet",
     "CafeteriaTable",
+    "Cage",
+    "Cake",
     "Candle",
     "Car",
     "CardboardCar",
+    "Cat",
     "Catapult",
     "CeilingLight",
+    "CeilingLights",
+    "CeilingSkylight",
+    "CeilingSpotlight",
     "Chains",
     "Chair",
     "Chalkboard",
     "Chandelier",
+    "CherryPie",
+    "Chocolate",
+    "CircularBalcony",
+    "CityWall",
     "ClassicalPillars",
+    "ClockTower",
     "Closet",
     "CloudPlatform",
+    "Clouds",
+    "CobblestoneRoad",
     "ColorBalloon",
+    "ColoredDoors",
+    "ColossalStoneMonster",
     "CondimentBottles",
     "ConditionerBottle",
+    "Cookies",
     "Counter",
+    "Countertop",
     "Crosswalk",
     "Crowd",
+    "Crown",
     "Desk",
     "DogCage",
+    "DogHouse",
     "Door",
     "Doormat",
+    "DrawingBoard",
+    "Earth",
+    "Easel",
+    "EggLawPaper",
+    "Eggplant",
     "Elevator",
     "Fence",
     "FireKid",
+    "Fireworks",
     "Flashlights",
+    "FlowerDecoration",
+    "Forge",
     "Fountain",
+    "FriedEgg",
+    "GiantElbows",
+    "GiantFloatingEye",
     "GiantMegaphone",
     "GiantScale",
     "GiantStatue",
     "GiantVillain",
+    "GiftBox",
+    "GlassDisplayCase",
+    "GlassWindow",
     "GoldenGates",
+    "GoldenStanchions",
+    "Goose",
+    "Grass",
     "GreenCheckeredBlanket",
+    "GreenHills",
     "GreenHouse",
+    "Grindstone",
+    "GymBenches",
     "HairBraidPile",
     "Halo",
+    "Hamburger",
     "HayBale",
     "HayCart",
+    "HeartDecals",
+    "HeavyVaultDoor",
     "Hedge",
+    "Helmet",
     "Horse",
+    "HotBreadRolls",
+    "HotDog",
     "House",
     "HouseFacade",
+    "IceCreamCart",
+    "IceCreamCone",
+    "IronGrille",
     "JuiceBox",
     "Kite",
     "Ladder",
     "Lamp",
     "Lanterns",
     "Laptop",
+    "Lasagna",
     "LaserGoggles",
+    "LawBook",
+    "LawDocument",
+    "LawnChair",
     "LeafBlower",
+    "Lemonade",
+    "LetterSignE",
+    "LetterSignI",
+    "LetterSignP",
+    "LetterSigns",
     "LibrarianDesk",
     "Lockers",
+    "LongFeastTable",
     "LongHairBraid",
+    "LostCatPoster",
+    "LostDogPoster",
     "LunchBox",
+    "LunchClock",
+    "LunchSign",
+    "Lunchbox",
+    "MarbleColumns",
+    "MedievalCity",
     "MedievalHouse",
+    "MenuBoard",
+    "MetalPoles",
+    "MetalTrays",
     "Microphone",
+    "MilkCarton",
+    "MonsterFoot",
+    "Moon",
+    "MoonRock",
     "MudslideFX",
     "Nightstand",
+    "Notebook",
     "OpenBook",
     "OrigamiBird",
     "OverdueNotice",
+    "PancakeStack",
+    "Pancakes",
+    "Paper",
     "PaperStack",
     "ParkBench",
+    "PartyHat",
+    "PartyHats",
     "Phone",
+    "PhotoPolaroids",
+    "PicnicBench",
     "PicnicTable",
     "PictureFrame",
     "PiggyBank",
     "Pillow",
     "PineTree",
+    "PinkBeanbag",
     "PinkCar",
     "PinkSuitcase",
     "PinkTank",
+    "Pizza",
     "PizzaBoxes",
+    "Plaque",
+    "PlasticTable",
+    "Plate",
+    "Plinth",
+    "Podium",
+    "Popcorn",
     "Poster",
     "Puppy",
     "PurpleHouse",
     "PurpleTank",
+    "QuillPen",
     "Radio",
     "Railing",
     "RainDrops",
+    "RainFX",
+    "RedBanner",
+    "RedBrickWall",
+    "RedCarpet",
+    "RedFlowers",
+    "RedHairBow",
+    "RedShield",
     "RedStairs",
+    "RedThrone",
+    "RedTiledRoofs",
     "River",
     "RobloxAvatar",
     "RobloxCharacter",
     "Robot",
+    "Rocket",
     "RocketProp",
+    "Rockets",
     "Roof",
     "Rope",
     "Rug",
@@ -735,38 +1593,99 @@
     "Sandwich",
     "Sapling",
     "SchoolBanner",
+    "SchoolBuilding",
     "SchoolBus",
+    "SchoolUniform",
     "SeatingRows",
+    "ServingCounter",
+    "Shelves",
+    "ShieldRack",
     "Shovel",
     "Sign",
+    "SignBoard",
     "Signs",
+    "Skateboard",
     "Skyscraper",
     "SkyscraperBackdrop",
     "Skyscrapers",
+    "SliceOfPie",
+    "SmallTable",
+    "SodaBottles",
+    "SodaCan",
+    "SoupPots",
+    "SpiderWebs",
+    "Stage",
     "Staircase",
     "Stairs",
     "Stamp",
+    "SteamFX",
+    "SteelRailing",
+    "SteelTruss",
+    "StoneStatue",
     "StoneTower",
+    "StoneWall",
+    "StopSignShield",
+    "StoreFront",
+    "StreetLamp",
     "StreetLight",
+    "StreetSidewalk",
     "StringLights",
     "StudentDesk",
+    "SwimmingPool",
+    "Sword",
+    "Table",
     "TargetBoards",
+    "TensionCable",
+    "TensionCables",
     "Tent",
+    "TerracottaRoof",
+    "TieredSeating",
+    "Toaster",
     "TrashCan",
     "Tree",
     "Trees",
+    "TunaSandwich",
+    "TurretTower",
+    "Umbrella",
+    "ValveWheel",
     "VaultingPole",
+    "WallClock",
     "WallNotes",
     "WantedPoster",
+    "Water",
     "WateringCan",
+    "WeddingArch",
+    "WhiteBench",
+    "WhiteBoard",
+    "WhiteColumn",
     "WhiteFence",
+    "WhiteRocketTower",
+    "WhiteTablecloth",
     "Window",
     "WindowBlinds",
+    "WindowFrame",
+    "Windows",
+    "WoodenBarrel",
+    "WoodenBeam",
+    "WoodenBench",
     "WoodenBridge",
+    "WoodenBuilding",
+    "WoodenChair",
     "WoodenDoor",
     "WoodenFence",
+    "WoodenHouse",
+    "WoodenLadder",
+    "WoodenPlanks",
+    "WoodenPost",
+    "WoodenSeats",
+    "WoodenStage",
     "WoodenSticks",
-    "WordCounter"
+    "WoodenTable",
+    "WoodenTower",
+    "WordCounter",
+    "WroughtIronFence",
+    "YellowCurb",
+    "Zucchini"
   ],
   "learned_camera_patterns": [
     "mcu",
@@ -783,10 +1702,10 @@
     "high_angle",
     "two_shot",
     "ws -> mcu -> ins -> cu -> two -> low -> wide",
-    "overhead_wide",
-    "tilt_up",
-    "two -> mcu -> ws -> ins -> mcu -> low -> ecu -> two",
-    "ecu -> mcu -> low -> wide -> aerial -> ecu -> mcu -> pan",
+    "high",
+    "birds_eye -> low_angle -> extreme_close_up -> whip_pan -> tracking_shot -> wide_shot",
+    "mcu -> ins -> ws -> low -> ecu -> two",
+    "ecu -> mcu -> low -> wide -> ins -> two -> high_angle",
     "ms",
     "pov",
     "medium_full",
@@ -802,12 +1721,12 @@
     "Whoever reaches the top of the tower gets to marry the girl inside.",
     "A creepy white robot stands over a sleeping Roblox father in a dim bedroom, whispering a chilling morning greeting as a word counter ticks down.",
     "A heavenly goddess character gets kicked out of heaven and unexpectedly ends up in a kid's room.",
-    "Establishes a high-stakes secret dynamic immediately ('My crush's twin brother has been my best friend for a year') using a close two-shot and snappy subtitle pacing to trigger instant curiosity about identity and deception.",
-    "High-concept world-building rule delivered instantly in the first 1.5 seconds ('At my school, whatever your t-shirt says, you are'), pairing a striking visual (Roblox character wearing a crown and plain blue shirt) with immediate intrigue about societal rules.",
-    "In this world, you can only eat foods that start with the first letter of your name. (Establishes an absurd, high-stakes absolute rule in under 3 seconds using direct visual demonstration of eggs, preventing scroll-away by introducing instant surrealism).",
-    "High-stakes mystery countdown paired with epic army conflict forces immediate curiosity about the white tower's secret.",
-    "Absurd romantic premise ('brought her the moon') immediately driving action and curiosity.",
-    "Presents a high-stakes supernatural constraint ('We only move when the eye blinks') combined with an extreme close-up of a giant floating eye to instantly trigger curiosity.",
+    "Shocking identity twist about a crush and best friend revealed at a birthday party",
+    "Visual hook in 0-3s introducing school shirt rules and character crown dynamics",
+    "In a world where you can only eat foods starting with the first letter of your name, a boy stuck eating eggs every day uncovers the mayor's secret.",
+    "High-angle bird's-eye view of a massive rocket tower splitting two opposing color-coded armies.",
+    "Boy builds rockets to impress his crush by bringing her the moon.",
+    "High-concept suspense hook introducing a terrifying visual world rule (We only move when the eye blinks)",
     "Absurdist paradox hook pairing high-stakes tragedy with instant comedic denial to prevent scrolling.",
     "Instant absurd transformation hook (witch curses crush into a 90yo grandma with a walker at school), pairing immediate visual contradiction with high-stakes teenage romance.",
     "Subverted childhood game nostalgia ('Heads Up, Seven Up') turned into high-stakes psychological horror within 0-3 seconds; immediate visual shock of an ink-black tally-covered giant looming over obediently bowed children.",
@@ -829,12 +1748,12 @@
     "A dedicated boy tries numerous methods (climbing trees, using hair, kites, pole vaults, etc.) to climb a tall tower to reach a girl. After countless failures, he sits by the door, notices the doormat says 'Please Knock', knocks instead of climbing, and discovers the door was never locked, allowing them to finally meet.",
     "In a dystopian society where people are allotted only 10,000 words for their entire lives, a robot visits its father who has spent almost all his words. The son runs out into the rainy city streets, boards a bus, visits a grand auditorium of silent citizens, and finally climbs a massive skyscraper to reach a giant broadcasting megaphone where he uses his last words to say goodbye.",
     "A goddess gets banished from heaven, moves into a boy's room, causes chaos by turning his homework into origami birds and blowing up his lunchbox, leading him to try and be a good person so she leaves\u2014only to discover she did it all on purpose just to stay with him.",
-    "Setup: Protagonist befriends the twin brother of his crush while struggling to talk to the girl at school. Escalation: Daily conversations about the crush reveal oddly specific inside knowledge, high voice, pulled-down cap, and dropped objects. Climax/Twist: Inviting both to a birthday party leads to the 'brother' disappearing and the crush walking out holding his cap, revealing the twin never existed and she disguised herself.",
-    "Setup (explaining the school shirt rules and eccentric classmates) -> Escalation (new principal Mr. Pickett enforces strict control via spirit shirts and hidden text) -> Climax/Twist (students lift Mr. Pickett, his blazer opens revealing 'PRINCIPAL', then protagonist orchestrates mass rebellion by turning shirts inside out at three o'clock, stripping the principal of his power and restoring true friendship).",
-    "Setup: Introduce the arbitrary town rule where names dictate diets and mayors must be named Pete. Escalation: Ezra highlights his miserable 3,000-day egg diet and lists three strange clues in the museum (rigged laws, unused balloon catcher, and baby Zachary Paul). Twist/Payoff: Ezra realizes it's a centuries-old political conspiracy, eats pizza in public, proves magic doesn't exist, and overthrows the mayor into a life of forced zucchini.",
-    "Two kingdoms wage endless war over a mysterious counting tower. As the countdown hits zero, a commander enters and discovers it is a space rocket holding civilized survivors who flee the warlike surface.",
-    "Setup: Protagonist seeks moon for crush -> Escalation: Failed DIY rocket launches -> Climax: Lunar landing in dad's car -> Twist: Rescued her missing cat 'Moon' eating his lunches.",
-    "Setup: A city lives under a floating eye, moving only during its blinks. Escalation: The eye stops blinking, freezing the population except the protagonist who turns around. Twist/Payoff: The eye wasn't watching them, but holding a colossal mountain monster at bay\u2014and it's about to blink.",
+    "The protagonist explains how his best friend always wore a blue cap pulled down, spoke in a high voice, and knew everything about his crush, acting as the middleman. At his birthday party, the friend runs behind the house and emerges as the crush herself holding the cap\u2014revealing the 'brother' never existed and she disguised herself to be close to him.",
+    "On the last day of school, a strict new principal wearing a blazer enforces shirt commands until the main student uses an inside-out shirt command trick to spark a school-wide rebellion and free his best friend.",
+    "Ezra is forced to eat eggs every day because his name starts with E under a town law that forces people to eat food matching their initial. Suspecting something is wrong, Ezra investigates the town museum and town hall, discovering that the mayor lied about his real name ('Zachary' instead of 'Paul') and that the swelling curse is fake. Ezra dramatically eats pizza at the town festival, inspiring the town to repeal the law and punish the corrupt mayor by forcing him to eat zucchini forever.",
+    "A boy living in a divided world under a mysterious tower discovers its inhabitants are humans on a spacecraft, leading to its sudden launch.",
+    "A boy attempts multiple rocket builds to travel to the moon for his crush, eventually flying his dad's car to space, bringing back a moon rock and accidentally rescuing her lost cat named Moon.",
+    "In a medieval city, citizens live under a floating giant eyeball that freezes anyone into stone if they move while it is open. When the eye suddenly stops blinking, the townsfolk freeze in place, but a child's fidgeting exposes that one of the surrounding hills is actually a colossal stone monster stepping over the city wall.",
     "Premise setup (fake death) -> Escalation (absurdist funeral speeches) -> Payoff (crush confession and discovery).",
     "Setup: Crush is cursed into an elderly woman struggling through normal school routines. Escalation: Hero discovers brave acts subtract one year of age and sets up stunts. Payoff: Stunts are too slow, so hero takes the ultimate brave risk by asking her out, breaking the curse instantly.",
     "Setup: A lethal ritual occurs daily at 3:00 PM where a tally-marked monster presses one thumb to abduct a sixth-grader, while the narrator survives by interlocking pinkies with best friend Nico. Escalation: Class population steadily drops from 30 to 2 as desks pile higher than the school gym; clues surface through Nico's chalk-stained hands and a classmate noting the monster's touch felt warm like a child's finger. Climax & Twist: On the final day with only two kids left, Nico sacrifices himself with a chalk mark, revealing he was forced to choose the victims every day to save the protagonist. Payoff: Protagonist looks up, breaking the fatal rule, as the monster turns toward them while Nico gives one final bittersweet smile.",

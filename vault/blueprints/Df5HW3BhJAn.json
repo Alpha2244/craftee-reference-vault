@@ -1,126 +1,129 @@
 {
   "reel_id": "Df5HW3BhJAn",
-  "hook_formula": "Presents a high-stakes supernatural constraint ('We only move when the eye blinks') combined with an extreme close-up of a giant floating eye to instantly trigger curiosity.",
-  "story_arc": "Setup: A city lives under a floating eye, moving only during its blinks. Escalation: The eye stops blinking, freezing the population except the protagonist who turns around. Twist/Payoff: The eye wasn't watching them, but holding a colossal mountain monster at bay\u2014and it's about to blink.",
+  "hook_formula": "High-concept suspense hook introducing a terrifying visual world rule (We only move when the eye blinks)",
+  "story_arc": "In a medieval city, citizens live under a floating giant eyeball that freezes anyone into stone if they move while it is open. When the eye suddenly stops blinking, the townsfolk freeze in place, but a child's fidgeting exposes that one of the surrounding hills is actually a colossal stone monster stepping over the city wall.",
   "pacing": {
-    "words_per_sec": 4.32,
+    "words_per_sec": 4.12,
     "avg_cut_sec": 5.44,
     "total_cuts": 26
   },
-  "visual_style": {
-    "environments_seen": [
-      "Medieval cobblestone city streets",
-      "Aerial city view with surrounding wall",
-      "Wedding archway",
-      "Bakery exterior",
-      "Chalkboard outdoor classroom",
-      "Perimeter wall overlooking rolling green hills"
-    ],
-    "background_details": "Stone timber-framed houses, cobblestone pavement, city perimeter walls, surrounding green hills, and dense frozen crowd statues.",
-    "camera_patterns": [
-      "ecu -> mcu -> low -> wide -> aerial -> ecu -> mcu -> pan"
-    ],
-    "lighting_moods": [
-      "bright_daylight",
-      "overcast_rain",
-      "gloomy_dramatic"
-    ],
-    "character_archetypes": [
-      {
-        "role": "protagonist",
-        "gender": "male",
-        "skin_hex": "#FFE0BD",
-        "hair_style": "spiky",
-        "outfit_style": "blue t-shirt over white long-sleeve shirt with grey trousers",
-        "primary_colors": [
-          "#3B82F6",
-          "#FFFFFF"
-        ]
-      },
-      {
-        "role": "young_neighbor_mo",
-        "gender": "male",
-        "skin_hex": "#C58C85",
-        "hair_style": "short black",
-        "outfit_style": "blue shirt with gold crest shield",
-        "primary_colors": [
-          "#2563EB",
-          "#EAB308"
-        ]
-      },
-      {
-        "role": "old_dez",
-        "gender": "male",
-        "skin_hex": "#FFE0BD",
-        "hair_style": "short grey slicked",
-        "outfit_style": "green long-sleeve sweater with grey pants",
-        "primary_colors": [
-          "#4D7C0F",
-          "#4B5563"
-        ]
-      }
-    ],
-    "character_interactions": [
-      "Protagonist physically holding young boy still",
-      "Citizens leaning against each other back-to-back",
-      "Characters frozen mid-action carrying props or mid-kiss",
-      "Whispering with closed lips while remaining motionless"
-    ],
-    "visual_gags_and_fx": [
-      "Giant animated floating eyeball with dilating pupil",
-      "Falling tear/rain FX on character faces",
-      "Colossal multi-limbed hill monster silhouette",
-      "Text captions attached to scene movement"
-    ]
-  },
-  "shot_rhythm_template": [
+  "locations_and_objects": [
     {
-      "beat": "hook",
-      "target_sec": 3.0,
-      "cam": "ecu",
-      "move": "zoom_out",
-      "energy": "high"
+      "location_name": "MedievalTown_Street",
+      "season": "bright_day",
+      "weather": "sunny",
+      "floor_color": "#5A5E63",
+      "wall_color": "#8B7D6B",
+      "objects": [
+        "GiantFloatingEye",
+        "CobblestoneRoad",
+        "MedievalHouse",
+        "TerracottaRoof",
+        "WoodenBeam",
+        "StreetLight",
+        "SignBoard",
+        "WeddingArch",
+        "FlowerDecoration",
+        "WoodenChair",
+        "BakeryTray",
+        "HotBreadRolls",
+        "SteamFX",
+        "WoodenLadder",
+        "StoneStatue",
+        "CityWall",
+        "TurretTower",
+        "RainFX"
+      ]
     },
     {
-      "beat": "world_rules",
-      "target_sec": 14.5,
-      "cam": "mcu",
-      "move": "static",
-      "energy": "medium"
+      "location_name": "MedievalCity_Overview",
+      "season": "bright_day",
+      "weather": "clear",
+      "floor_color": "#6B8E23",
+      "wall_color": "#87CEEB",
+      "objects": [
+        "GiantFloatingEye",
+        "MedievalCity",
+        "CityWall",
+        "TurretTower",
+        "RedTiledRoofs",
+        "GreenHills",
+        "Clouds"
+      ]
     },
     {
-      "beat": "inciting_incident",
-      "target_sec": 48.7,
-      "cam": "ecu",
-      "move": "crash_in",
-      "energy": "tense"
-    },
-    {
-      "beat": "street_vignettes",
-      "target_sec": 90.6,
-      "cam": "medium",
-      "move": "pan_around",
-      "energy": "building"
-    },
-    {
-      "beat": "monster_reveal",
-      "target_sec": 119.8,
-      "cam": "wide",
-      "move": "tilt_up",
-      "energy": "high"
-    },
-    {
-      "beat": "climax_payoff",
-      "target_sec": 141.4,
-      "cam": "ecu",
-      "move": "static",
-      "energy": "maximum"
+      "location_name": "GiantMonster_Hills",
+      "season": "summer",
+      "weather": "raining",
+      "floor_color": "#556B2F",
+      "wall_color": "#708090",
+      "objects": [
+        "ColossalStoneMonster",
+        "MonsterFoot",
+        "GiantElbows",
+        "StoneWall",
+        "TurretTower",
+        "GreenHills",
+        "Clouds",
+        "Trees"
+      ]
     }
   ],
+  "visual_style": {
+    "environments_seen": [
+      "MedievalTown_Street",
+      "MedievalCity_Overview",
+      "GiantMonster_Hills"
+    ],
+    "seasons_and_weather": [
+      "bright_day",
+      "sunny",
+      "raining",
+      "cloudy"
+    ],
+    "all_objects_seen": [
+      "GiantFloatingEye",
+      "CobblestoneRoad",
+      "MedievalHouse",
+      "TerracottaRoof",
+      "WoodenBeam",
+      "StreetLight",
+      "SignBoard",
+      "WeddingArch",
+      "FlowerDecoration",
+      "WoodenChair",
+      "BakeryTray",
+      "HotBreadRolls",
+      "SteamFX",
+      "WoodenLadder",
+      "StoneStatue",
+      "CityWall",
+      "TurretTower",
+      "RainFX",
+      "ColossalStoneMonster",
+      "MonsterFoot",
+      "GiantElbows",
+      "GreenHills",
+      "Clouds",
+      "Trees"
+    ],
+    "camera_patterns": [
+      "ecu -> mcu -> low -> wide -> ins -> two -> high_angle"
+    ],
+    "lighting_moods": [
+      "bright_day",
+      "overcast_rain",
+      "dramatic_shadows"
+    ],
+    "visual_gags_and_fx": [
+      "petrification_stone_freeze",
+      "giant_eye_blinking",
+      "steaming_bakery_rolls",
+      "rain_particle_fx",
+      "colossal_monster_reveal"
+    ]
+  },
   "model_used": "gemini-3.6-flash",
-  "vision_transport": "gemini_files_api_100pct",
-  "frames_analyzed_count": 565,
-  "sheets_analyzed_count": 23,
-  "source_transcript": "We only move when the eye blinks. Whoever moves while it's open turns to stone. We eat one bite per blink. A wedding lasts three blinks. A haircut lasts all year. This morning it stopped blinking. Nobody knows what it's looking at. The eye hangs over our city like a second moon. It blinks about every nine seconds. A blink is as long as a sneeze. That's when we live. Step freeze. Step freeze. We learn to talk without moving our lips before we learn to read. We sleep standing up, leaning on each other like books. Babies are born in a single blink. Don't ask. Our fastest runner has finished one race. It took him 19 days. And the streets are full of statues. Mr. Hale sneezed with the eye open. He's on third street, still sneezing. In winter, kids put a scarf on him. Mo is four. He lives next door. Four-year-olds can't hold still. So somebody has to hold them. I've held Mo still through about three million blinks. Every time the eye closes, he whispers, now I say, and he gets one wiggle. This morning I was turning around to grab him. The eye opened. It never closed. Everybody in the city is facing the eye. The way we always stop. It's polite. I'm facing the other way, with one arm out. Like I'm asking the hills to dance. Nine seconds. Nothing. An hour. Nothing. Miss Okoro was halfway into a chair. She has been sitting on air since breakfast. The baker is holding a hot tray. He's being very brave about it. Two people on Bell Street got married this morning. They're still on the kiss. Old Dez is stuck next to me, holding a ladder. Don't you twitch, kid. He said, with his lips shut. My arm hurts. Then let it hurt. Whispers crawled down the street with their lips shut. It's angry. It's sick. It's looking for somebody. By noon, my arm was shaking. Now? Mo whispered. Not yet. Then it started to rain. Out of a clear sky. A drop landed on my lip. Salt. Is he crying? Mo whispered. The eye was watering. It wasn't staring. It was trying not to blink. Why would anything try that hard not to blink? I'm the only one facing the hills. There are four hills behind our city. I've counted them my whole life. Today, there are five. The fifth one has a foot. The foot is lifted over our wall. Like somebody stopped in the middle of a step. It's as tall as the clouds. And it has too many elbows. It isn't stone. It's holding still. Same as us. It only moves when the eye is closed. Every morning of my life, the hills looked a little closer. We said the city was growing. One blink. One step. The eye was never watching us. We were just standing in front of the thing it was watching. It can't look at only one of us. So it stops everything it sees. We learn to live in the blinks. So did the thing behind us. I tried to say it without moving my lips. It's behind us. It came out as a hum. Mo Giggle only does hurt. What do you see kid? A hill with a foot. He was quiet for a long time. How close? One step. The rain is getting heavier. The lid has started to shake. Everybody I love is facing the wrong way. Mo whispers. Not now Mo, please. Not now. My whole life. I wished that thing would look away. Tonight, I'm begging it not to blink.",
-  "source_words_per_sec": 4.32
+  "frames_analyzed_count": 26,
+  "sheets_analyzed_count": 23
 }

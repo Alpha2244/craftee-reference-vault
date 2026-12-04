@@ -1,97 +1,208 @@
 {
   "reel_id": "Df3nfdDBXCX",
-  "hook_formula": "Establishes a high-stakes secret dynamic immediately ('My crush's twin brother has been my best friend for a year') using a close two-shot and snappy subtitle pacing to trigger instant curiosity about identity and deception.",
-  "story_arc": "Setup: Protagonist befriends the twin brother of his crush while struggling to talk to the girl at school. Escalation: Daily conversations about the crush reveal oddly specific inside knowledge, high voice, pulled-down cap, and dropped objects. Climax/Twist: Inviting both to a birthday party leads to the 'brother' disappearing and the crush walking out holding his cap, revealing the twin never existed and she disguised herself.",
+  "hook_formula": "Shocking identity twist about a crush and best friend revealed at a birthday party",
+  "story_arc": "The protagonist explains how his best friend always wore a blue cap pulled down, spoke in a high voice, and knew everything about his crush, acting as the middleman. At his birthday party, the friend runs behind the house and emerges as the crush herself holding the cap\u2014revealing the 'brother' never existed and she disguised herself to be close to him.",
   "pacing": {
     "words_per_sec": 5.8,
     "avg_cut_sec": 1.14,
     "total_cuts": 31
   },
+  "locations_and_objects": [
+    {
+      "location_name": "House_Exterior",
+      "season": "summer",
+      "weather": "sunny",
+      "floor_color": "#5B8C3E",
+      "wall_color": "#8A8D8F",
+      "objects": [
+        "StoneWall",
+        "Window",
+        "RedFlowers",
+        "BlueCap",
+        "SchoolUniform",
+        "RedHairBow"
+      ]
+    },
+    {
+      "location_name": "Street_Day",
+      "season": "summer",
+      "weather": "sunny",
+      "floor_color": "#4F555A",
+      "wall_color": "#6C8E42",
+      "objects": [
+        "Skateboard",
+        "YellowCurb",
+        "BrickBuilding",
+        "StreetLight",
+        "Tree"
+      ]
+    },
+    {
+      "location_name": "School_Exterior",
+      "season": "bright_day",
+      "weather": "clear",
+      "floor_color": "#D6D6D6",
+      "wall_color": "#9A5B42",
+      "objects": [
+        "SchoolBuilding",
+        "BrickColumns",
+        "Archway",
+        "Windows",
+        "BlueAwning"
+      ]
+    },
+    {
+      "location_name": "Treehouse",
+      "season": "summer",
+      "weather": "sunny",
+      "floor_color": "#5C8C38",
+      "wall_color": "#7B5738",
+      "objects": [
+        "WoodenPlanks",
+        "Table",
+        "WoodenSeats",
+        "Fence",
+        "PineTree"
+      ]
+    },
+    {
+      "location_name": "Arcade_Room",
+      "season": "bright_day",
+      "weather": "clear",
+      "floor_color": "#3B2A68",
+      "wall_color": "#1E1238",
+      "objects": [
+        "ArcadeCabinet",
+        "PinkBeanbag",
+        "BlueBeanbag",
+        "PhotoPolaroids",
+        "SodaCan",
+        "HeartDecals"
+      ]
+    },
+    {
+      "location_name": "School_Hallway",
+      "season": "bright_day",
+      "weather": "clear",
+      "floor_color": "#D8D8CF",
+      "wall_color": "#F0EDE6",
+      "objects": [
+        "BlueLockers",
+        "WoodenBench",
+        "CeilingLights",
+        "SchoolUniform"
+      ]
+    },
+    {
+      "location_name": "Park_Walkway",
+      "season": "summer",
+      "weather": "sunny",
+      "floor_color": "#A8A8A8",
+      "wall_color": "#618A3E",
+      "objects": [
+        "ParkBench",
+        "IceCreamCone",
+        "Goose",
+        "StoneWall",
+        "PineTree"
+      ]
+    },
+    {
+      "location_name": "House_Backyard",
+      "season": "summer",
+      "weather": "sunny",
+      "floor_color": "#568C38",
+      "wall_color": "#8C8C8C",
+      "objects": [
+        "BirthdayCake",
+        "PicnicTable",
+        "PartyHats",
+        "Balloons",
+        "GiftBox",
+        "WoodenFence",
+        "StoneWall",
+        "BlueCap"
+      ]
+    }
+  ],
   "visual_style": {
     "environments_seen": [
-      "Suburban street outside houses",
-      "Boys' school exterior",
-      "Treehouse interior",
-      "Arcade room with neon hearts",
-      "School hallway with blue lockers",
-      "Backyard with birthday cake and fence"
+      "House_Exterior",
+      "Street_Day",
+      "School_Exterior",
+      "Treehouse",
+      "Arcade_Room",
+      "School_Hallway",
+      "Park_Walkway",
+      "House_Backyard"
     ],
-    "background_details": "Blocky Roblox style architecture featuring voxel trees, brick textures, blue lockers, arcade cabinets, birthday decorations, and polaroid photo walls.",
+    "seasons_and_weather": [
+      "summer",
+      "sunny",
+      "bright_day",
+      "clear"
+    ],
+    "all_objects_seen": [
+      "StoneWall",
+      "Window",
+      "RedFlowers",
+      "BlueCap",
+      "SchoolUniform",
+      "RedHairBow",
+      "Skateboard",
+      "YellowCurb",
+      "BrickBuilding",
+      "StreetLight",
+      "Tree",
+      "SchoolBuilding",
+      "BrickColumns",
+      "Archway",
+      "Windows",
+      "BlueAwning",
+      "WoodenPlanks",
+      "Table",
+      "WoodenSeats",
+      "Fence",
+      "PineTree",
+      "ArcadeCabinet",
+      "PinkBeanbag",
+      "BlueBeanbag",
+      "PhotoPolaroids",
+      "SodaCan",
+      "HeartDecals",
+      "BlueLockers",
+      "WoodenBench",
+      "CeilingLights",
+      "ParkBench",
+      "IceCreamCone",
+      "Goose",
+      "BirthdayCake",
+      "PicnicTable",
+      "PartyHats",
+      "Balloons",
+      "GiftBox",
+      "WoodenFence"
+    ],
     "camera_patterns": [
       "mcu",
       "ws",
-      "mcu",
       "cu",
-      "ins",
       "two",
-      "low_angle",
-      "ecu"
+      "ins",
+      "low"
     ],
     "lighting_moods": [
       "bright_day",
       "sunny"
     ],
-    "character_archetypes": [
-      {
-        "role": "protagonist",
-        "gender": "male",
-        "skin_hex": "#f5d6b0",
-        "hair_style": "spiky",
-        "outfit_style": "black and green striped long-sleeve shirt with dark pants",
-        "primary_colors": [
-          "#00ff00",
-          "#000000"
-        ]
-      },
-      {
-        "role": "twin brother / crush disguise",
-        "gender": "male",
-        "skin_hex": "#f5d6b0",
-        "hair_style": "blue cap pulled low",
-        "outfit_style": "grey hoodie and dark pants",
-        "primary_colors": [
-          "#808080",
-          "#0000ff"
-        ]
-      },
-      {
-        "role": "crush / sister",
-        "gender": "female",
-        "skin_hex": "#f5d6b0",
-        "hair_style": "long black hair with red hair clip",
-        "outfit_style": "school uniform skirt, tie, and sweater",
-        "primary_colors": [
-          "#000000",
-          "#ffffff"
-        ]
-      }
-    ],
-    "character_interactions": [
-      "Characters stand side by side on skateboards",
-      "Sit across each other in treehouse talking or playing video games",
-      "Hold props like polaroids, gifts, ice cream, and a blue cap",
-      "Run behind fences and swap positions to simulate absence"
-    ],
     "visual_gags_and_fx": [
-      "Polaroid photo walls with heart icons",
-      "Random goose appearance",
-      "Dropping items on cue",
-      "Gift box prop holding"
+      "polaroid_zoom",
+      "disguise_reveal",
+      "scared_reaction",
+      "shocked_face"
     ]
   },
-  "shot_rhythm_template": [
-    {
-      "beat": "hook",
-      "target_sec": 1.6,
-      "cam": "mcu",
-      "move": "crash_in",
-      "energy": "high"
-    }
-  ],
-  "model_used": "gemini-3.5-flash-lite",
-  "vision_transport": "gemini_files_api_100pct",
-  "frames_analyzed_count": 140,
-  "sheets_analyzed_count": 6,
-  "source_transcript": "My crush's twin brother has been my best friend for a year. He's the only one who knows I like her. He goes to the boys' school across town. We built a tree house. He beat me at every video game. At school, his sister never said one word to me. So I asked him about her every day. Every time he said the same thing. She likes you. Just ask her idiot. He always wore his cap pull down low. His voice was kind of high. He said it hadn't broken yet. He had the same red hair clip as her. He said he was holding it for her. He knew everything about her, even that I'm scared of geese. Every time I said her name, he dropped whatever he was holding. And I'd never seen them in the same room. So for my birthday, I invited them both. He showed up alone. He said he'd go get his sister and ran behind my house. A minute later, she walked out holding his cap. She doesn't have a twin brother. She'd been too shy to talk to me for a whole year. Then she looked at me and said, just ask me, idiot.",
-  "source_words_per_sec": 5.8
+  "model_used": "gemini-3.6-flash",
+  "frames_analyzed_count": 32,
+  "sheets_analyzed_count": 6
 }
