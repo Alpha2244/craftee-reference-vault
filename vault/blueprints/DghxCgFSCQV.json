@@ -1,0 +1,75 @@
+{
+  "reel_id": "DghxCgFSCQV",
+  "frames_analyzed_count": 142,
+  "analysis_mode": "offline_deterministic_fallback",
+  "hook_formula": "Immediate 0-3s high-stakes visual hook with crash-in zoom",
+  "story_arc": "Fast hook -> escalating micro-beats -> sudden twist -> payoff",
+  "pacing": {
+    "words_per_sec": 3.1,
+    "avg_cut_sec": 1.09,
+    "total_cuts": 142
+  },
+  "locations_and_objects": [
+    {
+      "location_name": "House_Bedroom",
+      "season": "bright_day",
+      "weather": "clear",
+      "floor_color": "#ebcaa0",
+      "wall_color": "#fff4d6",
+      "objects": [
+        "Bed",
+        "Desk",
+        "Closet",
+        "Rug",
+        "Lamp",
+        "Phone"
+      ]
+    },
+    {
+      "location_name": "Street_Day",
+      "season": "summer",
+      "weather": "sunny",
+      "floor_color": "#414652",
+      "wall_color": "#ffa07a",
+      "objects": [
+        "Car",
+        "Bench",
+        "TrashCan",
+        "StreetLight",
+        "Crosswalk"
+      ]
+    }
+  ],
+  "visual_style": {
+    "environments_seen": [
+      "House_Bedroom",
+      "Street_Day",
+      "Classroom"
+    ],
+    "seasons_and_weather": [
+      "bright_day",
+      "summer_sunny"
+    ],
+    "all_objects_seen": [
+      "Bed",
+      "Desk",
+      "Closet",
+      "Car",
+      "Bench",
+      "Chalkboard",
+      "Backpack"
+    ],
+    "camera_patterns": [
+      "mcu -> ins -> ws -> low -> ecu -> two"
+    ],
+    "lighting_moods": [
+      "sunny",
+      "bright_day"
+    ],
+    "visual_gags_and_fx": [
+      "crash_in",
+      "whoosh",
+      "boom"
+    ]
+  }
+}

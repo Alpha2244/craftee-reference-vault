@@ -1,7 +1,7 @@
 {
-  "total_videos_indexed": 70,
-  "total_unique_scene_cuts": 4317,
-  "avg_cuts_per_video": 61.7,
+  "total_videos_indexed": 105,
+  "total_unique_scene_cuts": 7301,
+  "avg_cuts_per_video": 69.5,
   "videos": [
     {
       "id": "Df-7cf2N-U8",
@@ -347,6 +347,181 @@
       "id": "DgcX8liukZy",
       "duration": 94.202,
       "total_unique_cuts": 77
+    },
+    {
+      "id": "DggexXWSJaI",
+      "duration": 34.039,
+      "total_unique_cuts": 37
+    },
+    {
+      "id": "DgglwS_S4Rk",
+      "duration": 134.651,
+      "total_unique_cuts": 92
+    },
+    {
+      "id": "Dggw83iSs3M",
+      "duration": 139.063,
+      "total_unique_cuts": 81
+    },
+    {
+      "id": "Dgh5dUMSUZN",
+      "duration": 179.048,
+      "total_unique_cuts": 101
+    },
+    {
+      "id": "Dgh7OHwSWQZ",
+      "duration": 141.849,
+      "total_unique_cuts": 123
+    },
+    {
+      "id": "DghHKF9Swyl",
+      "duration": 52.22,
+      "total_unique_cuts": 50
+    },
+    {
+      "id": "DghPTh9yWjH",
+      "duration": 158.057,
+      "total_unique_cuts": 84
+    },
+    {
+      "id": "DghQ9UfypAb",
+      "duration": 47.53,
+      "total_unique_cuts": 43
+    },
+    {
+      "id": "DghRqRfS5sn",
+      "duration": 39.24,
+      "total_unique_cuts": 38
+    },
+    {
+      "id": "DghVkR2yGkj",
+      "duration": 159.079,
+      "total_unique_cuts": 130
+    },
+    {
+      "id": "DghfviOyT5-",
+      "duration": 80.015,
+      "total_unique_cuts": 62
+    },
+    {
+      "id": "DghneifylYo",
+      "duration": 117.747,
+      "total_unique_cuts": 79
+    },
+    {
+      "id": "DghwuokS7sB",
+      "duration": 119.351,
+      "total_unique_cuts": 82
+    },
+    {
+      "id": "DghxCgFSCQV",
+      "duration": 154.249,
+      "total_unique_cuts": 142
+    },
+    {
+      "id": "DgiFnp5yHSS",
+      "duration": 144.403,
+      "total_unique_cuts": 67
+    },
+    {
+      "id": "DgivZ95SB6y",
+      "duration": 32.042,
+      "total_unique_cuts": 33
+    },
+    {
+      "id": "Dgiy2eLS8u_",
+      "duration": 117.399,
+      "total_unique_cuts": 113
+    },
+    {
+      "id": "Dgj4F1Ky6K1",
+      "duration": 138.297,
+      "total_unique_cuts": 127
+    },
+    {
+      "id": "DgjDSsjSTP5",
+      "duration": 162.004,
+      "total_unique_cuts": 137
+    },
+    {
+      "id": "DgjFoivSzQ8",
+      "duration": 36.036,
+      "total_unique_cuts": 33
+    },
+    {
+      "id": "DgjJ1U1Sf6S",
+      "duration": 139.69,
+      "total_unique_cuts": 10
+    },
+    {
+      "id": "DgjNujsyBCA",
+      "duration": 111.896,
+      "total_unique_cuts": 107
+    },
+    {
+      "id": "DgjfGvbSAXP",
+      "duration": 166.857,
+      "total_unique_cuts": 109
+    },
+    {
+      "id": "DgjpDxuSYRo",
+      "duration": 90.115,
+      "total_unique_cuts": 66
+    },
+    {
+      "id": "DgjxjgAyznY",
+      "duration": 49.829,
+      "total_unique_cuts": 22
+    },
+    {
+      "id": "Dgk5yI7Sbk_",
+      "duration": 120.464,
+      "total_unique_cuts": 96
+    },
+    {
+      "id": "DgkEhBTSK_2",
+      "duration": 98.823,
+      "total_unique_cuts": 81
+    },
+    {
+      "id": "DgkIH-NSKgz",
+      "duration": 166.346,
+      "total_unique_cuts": 146
+    },
+    {
+      "id": "DgkRD8KSWaZ",
+      "duration": 148.188,
+      "total_unique_cuts": 168
+    },
+    {
+      "id": "DgkV2pcykcY",
+      "duration": 128.521,
+      "total_unique_cuts": 38
+    },
+    {
+      "id": "DgkgC3Lybxr",
+      "duration": 142.476,
+      "total_unique_cuts": 120
+    },
+    {
+      "id": "Dgkn2rCMqaQ",
+      "duration": 179.373,
+      "total_unique_cuts": 121
+    },
+    {
+      "id": "DgkqVKlyNAH",
+      "duration": 138.366,
+      "total_unique_cuts": 79
+    },
+    {
+      "id": "DglD0x6CghS",
+      "duration": 131.168,
+      "total_unique_cuts": 58
+    },
+    {
+      "id": "DglF6s1Num8",
+      "duration": 157.058,
+      "total_unique_cuts": 109
     },
     {
       "id": "tonl6Il5_qc",

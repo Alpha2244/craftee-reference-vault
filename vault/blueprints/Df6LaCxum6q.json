@@ -1,146 +1,232 @@
 {
   "reel_id": "Df6LaCxum6q",
-  "hook_formula": "Instant absurd transformation hook (witch curses crush into a 90yo grandma with a walker at school), pairing immediate visual contradiction with high-stakes teenage romance.",
-  "story_arc": "Setup: Crush is cursed into an elderly woman struggling through normal school routines. Escalation: Hero discovers brave acts subtract one year of age and sets up stunts. Payoff: Stunts are too slow, so hero takes the ultimate brave risk by asking her out, breaking the curse instantly.",
+  "hook_formula": "Witch curses crush into elderly grandma on first frame",
+  "story_arc": "Boy discovers brave acts de-age his cursed crush, orchestrating stunts until confessing his feelings breaks the spell completely.",
   "pacing": {
     "words_per_sec": 5.22,
     "avg_cut_sec": 1.12,
     "total_cuts": 32
   },
-  "visual_style": {
-    "environments_seen": [
-      "school locker hallway",
-      "school front courtyard",
-      "math classroom",
-      "athletic track field",
-      "school cafeteria lunch line",
-      "outdoor school lawn",
-      "boy's bedroom study desk",
-      "amusement park roller coaster",
-      "auditorium stage assembly",
-      "suburban residential hill"
-    ],
-    "background_details": "Red metal lockers, modular school desks, outdoor track fences, brick school facades, suburban houses, cafeteria trays, and event posters.",
-    "camera_patterns": [
-      "mcu",
-      "two_shot",
-      "ms",
-      "ecu",
-      "low_angle",
-      "tracking",
-      "pov",
-      "medium_full"
-    ],
-    "lighting_moods": [
-      "bright_daylight",
-      "fluorescent_interior",
-      "night_athletic_lights",
-      "saturated_sunlight",
-      "stage_spotlight"
-    ],
-    "character_archetypes": [
-      {
-        "role": "protagonist",
-        "gender": "male",
-        "skin_hex": "#FFE0BD",
-        "hair_style": "spiky",
-        "outfit_style": "striped long-sleeve sweater and dark trousers",
-        "primary_colors": [
-          "#2ecc71",
-          "#1a1a1a"
-        ]
-      },
-      {
-        "role": "crush / grandma",
-        "gender": "female",
-        "skin_hex": "#FFE0BD",
-        "hair_style": "long with bangs (white-grey aged, black young)",
-        "outfit_style": "prep school blazer, necktie, pleated skirt, thigh-high socks",
-        "primary_colors": [
-          "#222222",
-          "#ffffff"
-        ]
-      },
-      {
-        "role": "school bully",
-        "gender": "male",
-        "skin_hex": "#FFE0BD",
-        "hair_style": "backwards cap",
-        "outfit_style": "varsity jacket over white tee and jeans",
-        "primary_colors": [
-          "#e74c3c",
-          "#ffffff"
-        ]
-      },
-      {
-        "role": "witch",
-        "gender": "female",
-        "skin_hex": "#FFE0BD",
-        "hair_style": "pointed witch hat",
-        "outfit_style": "dark magical robes with purple trim",
-        "primary_colors": [
-          "#8e44ad",
-          "#111111"
-        ]
-      }
-    ],
-    "character_interactions": "Close two-shots maintaining 1-2 block grid spacing; grandma character hunching behind a silver walker frame; props passed hand-to-hand with sudden snap poses.",
-    "visual_gags_and_fx": [
-      "glowing floating age subtraction counters (-1, 88, 87, 86, 85)",
-      "slapstick faceplant into soup bowl",
-      "purse strike attack animation",
-      "supernatural yellow flash de-aging effect",
-      "flower bouquet pop-in"
-    ]
-  },
-  "shot_rhythm_template": [
+  "locations_and_objects": [
     {
-      "beat": "hook_curse",
-      "target_sec": 1.0,
-      "cam": "mcu",
-      "move": "static",
-      "energy": "high"
+      "location_name": "School_Hallway",
+      "season": "spring",
+      "weather": "clear",
+      "floor_color": "#D2B48C",
+      "wall_color": "#D35400",
+      "objects": [
+        "RedLockers",
+        "Walker",
+        "WitchHat",
+        "WitchRobe",
+        "FlowerBouquet",
+        "DancePoster",
+        "RestroomSign",
+        "CeilingLights"
+      ]
     },
     {
-      "beat": "school_routine_struggle",
-      "target_sec": 5.0,
-      "cam": "ms",
-      "move": "whip_pan",
-      "energy": "medium"
+      "location_name": "School_ExteriorCourtyard",
+      "season": "spring",
+      "weather": "sunny",
+      "floor_color": "#7CB342",
+      "wall_color": "#5DADE2",
+      "objects": [
+        "Walker",
+        "StreetLight",
+        "ConcretePlanter",
+        "SchoolSign",
+        "ExteriorWindow",
+        "Handbag",
+        "Bench"
+      ]
     },
     {
-      "beat": "bully_retaliation_discovery",
-      "target_sec": 2.5,
-      "cam": "two_shot",
-      "move": "punch_in",
-      "energy": "high"
+      "location_name": "School_Classroom",
+      "season": "spring",
+      "weather": "clear",
+      "floor_color": "#F5DEB3",
+      "wall_color": "#A3E4D7",
+      "objects": [
+        "StudentDesks",
+        "Chairs",
+        "OpenBook",
+        "MathExamPaper",
+        "GlassWindows",
+        "Pencil"
+      ]
     },
     {
-      "beat": "stunt_montage_countdown",
-      "target_sec": 5.5,
-      "cam": "dynamic_angles",
-      "move": "fast_cuts",
-      "energy": "very_high"
+      "location_name": "School_RunningTrack",
+      "season": "spring",
+      "weather": "sunny",
+      "floor_color": "#E74C3C",
+      "wall_color": "#5DADE2",
+      "objects": [
+        "Walker",
+        "TrackLanes",
+        "FinishRibbon",
+        "SchoolBuildingBackdrop",
+        "RefereeChair"
+      ]
     },
     {
-      "beat": "math_realization",
-      "target_sec": 1.5,
-      "cam": "cu",
-      "move": "crash_zoom",
-      "energy": "medium"
+      "location_name": "School_Cafeteria",
+      "season": "spring",
+      "weather": "clear",
+      "floor_color": "#BDC3C7",
+      "wall_color": "#E5E7E9",
+      "objects": [
+        "FoodTray",
+        "SoupBowl",
+        "MeatloafPlate",
+        "BurgerBuns",
+        "Spoons",
+        "ChefHats",
+        "ServingCounter",
+        "DiningTable"
+      ]
     },
     {
-      "beat": "confession_payoff",
-      "target_sec": 2.0,
-      "cam": "two_shot",
-      "move": "snap_out",
-      "energy": "high"
+      "location_name": "House_Bedroom",
+      "season": "spring",
+      "weather": "clear",
+      "floor_color": "#A0522D",
+      "wall_color": "#797D7F",
+      "objects": [
+        "WoodenDesk",
+        "DeskLamp",
+        "Calculator",
+        "Notebook",
+        "Chair"
+      ]
+    },
+    {
+      "location_name": "Amusement_ParkRollerCoaster",
+      "season": "summer",
+      "weather": "sunny",
+      "floor_color": "#2ECC71",
+      "wall_color": "#3498DB",
+      "objects": [
+        "RollerCoasterTrack",
+        "CoasterCar",
+        "SafetyHarnesses",
+        "SupportPillars",
+        "Balloons"
+      ]
+    },
+    {
+      "location_name": "School_AuditoriumStage",
+      "season": "spring",
+      "weather": "clear",
+      "floor_color": "#2C3E50",
+      "wall_color": "#1A5276",
+      "objects": [
+        "StagePlatform",
+        "BackdropBanner",
+        "StageLights"
+      ]
+    },
+    {
+      "location_name": "Suburban_StreetHill",
+      "season": "spring",
+      "weather": "sunny",
+      "floor_color": "#7F8C8D",
+      "wall_color": "#5DADE2",
+      "objects": [
+        "Skateboard",
+        "Handbag",
+        "SuburbanHouses",
+        "StreetLamp",
+        "PicketFence",
+        "Sidewalk"
+      ]
+    },
+    {
+      "location_name": "House_FrontPorch",
+      "season": "spring",
+      "weather": "sunny",
+      "floor_color": "#27AE60",
+      "wall_color": "#FADBD8",
+      "objects": [
+        "PorchRailings",
+        "Walker",
+        "PorchColumns",
+        "LawnGrass"
+      ]
     }
   ],
+  "visual_style": {
+    "environments_seen": [
+      "School_Hallway",
+      "School_ExteriorCourtyard",
+      "School_Classroom",
+      "School_RunningTrack",
+      "School_Cafeteria",
+      "House_Bedroom",
+      "Amusement_ParkRollerCoaster",
+      "School_AuditoriumStage",
+      "Suburban_StreetHill",
+      "House_FrontPorch"
+    ],
+    "seasons_and_weather": [
+      "spring sunny",
+      "summer sunny",
+      "clear indoor"
+    ],
+    "all_objects_seen": [
+      "Walker",
+      "RedLockers",
+      "StudentDesks",
+      "Chairs",
+      "MathExamPaper",
+      "OpenBook",
+      "FinishRibbon",
+      "TrackLanes",
+      "FoodTray",
+      "SoupBowl",
+      "MeatloafPlate",
+      "BurgerBuns",
+      "Handbag",
+      "RollerCoasterTrack",
+      "CoasterCar",
+      "Skateboard",
+      "FlowerBouquet",
+      "DancePoster",
+      "DeskLamp",
+      "Calculator",
+      "WoodenDesk",
+      "StagePlatform",
+      "StreetLamp",
+      "PicketFence"
+    ],
+    "camera_patterns": [
+      "mcu",
+      "two",
+      "ms",
+      "ecu",
+      "low",
+      "ws",
+      "pov",
+      "mcu",
+      "two"
+    ],
+    "lighting_moods": [
+      "bright_day",
+      "warm_indoor",
+      "school_fluorescent",
+      "stage_neon"
+    ],
+    "visual_gags_and_fx": [
+      "curse_transformation",
+      "floating_subtitles",
+      "age_counter_subtraction",
+      "soup_faceplant",
+      "walker_skateboarding",
+      "flash_rejuvenation"
+    ]
+  },
   "model_used": "gemini-3.8-flash",
-  "vision_transport": "gemini_files_api_100pct",
-  "frames_analyzed_count": 71,
-  "sheets_analyzed_count": 3,
-  "source_transcript": "A witch turned my crush into a grandma. She still had to come to school. I liked her since first grade. She has no idea. She was 90 and she still had to take the math test. The teacher started calling her ma'am. She ran the mile in gym with a walker. She finished on Thursday. She fell asleep in every class and once in her suit. Then the bully called her grandma. She hit him with a purse. The next morning she looked a year younger. That night I figured it out. Every time she does something brave she gets a year younger. So I made her brave. I took her on the biggest rollercoaster in the state. 88. I signed her up to sing at the school assembly. 87. She told the lunch lady the meatloaf tasted like feet. 86. She skateboarded down the steepest hill in town. 85. At this rate she'd be young again in 70 years. So I did the bravest thing I've ever done. I asked her to the dance. She said yes and was young again in one second.",
-  "source_words_per_sec": 5.22
+  "frames_analyzed_count": 34,
+  "sheets_analyzed_count": 3
 }

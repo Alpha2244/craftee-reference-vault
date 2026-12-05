@@ -1,96 +1,209 @@
 {
   "reel_id": "Df_U-EihgxF",
-  "hook_formula": "High-concept absurd premise delivered instantly ('Every time I talked to my crush, something falls from the sky') paired with an immediate visual gag (a piano crashing down), stopping the scroll by creating instant narrative curiosity and dark comedy.",
-  "story_arc": "Setup: Protagonist introduces the curse where objects fall from the sky when talking to his crush. Escalation: Objects get progressively bigger (flower pot, bathtub, piano, canoe, shopping cart) as he tries helmets and friends. Clue discovery: He notices a tiny bell and scratch marks. Twist/Payoff: He confesses anyway, looks up, and discovers her cat has been maliciously pushing objects off the roof all year; the cat drops a single rose instead of a car to seal the romance.",
+  "hook_formula": "Every time I talk to my crush, something falls from the sky",
+  "story_arc": "A boy realizes heavy objects drop from the sky whenever he interacts with his crush, escalating from flowerpots to pianos. Upon noticing scratch marks and a bell sound on every object, he confesses his feelings at her house, only to discover her mischievous pet cat on the roof pushing things off\u2014culminating in the cat nudging down a single rose.",
   "pacing": {
     "words_per_sec": 5.38,
     "avg_cut_sec": 1.12,
     "total_cuts": 32
   },
-  "visual_style": {
-    "environments_seen": [
-      "school exterior with clock tower",
-      "suburban neighborhood street and houses",
-      "protagonist's bedroom with ceiling hole",
-      "crush's modern house exterior with porch and roof"
-    ],
-    "background_details": "Roblox-style suburban homes, brick school buildings, white picket fences, green lawns, clear blue sky with fluffy clouds, street lamps, and scattered foliage.",
-    "camera_patterns": [
-      "mcu",
-      "low_angle",
-      "ws",
-      "ecu",
-      "two_shot",
-      "pan_up",
-      "pov"
-    ],
-    "lighting_moods": [
-      "bright_day",
-      "sunny"
-    ],
-    "character_archetypes": [
-      {
-        "role": "protagonist",
-        "gender": "male",
-        "skin_hex": "#f5d6b0",
-        "hair_style": "spiky",
-        "outfit_style": "green and black striped long-sleeve shirt with black pants",
-        "primary_colors": [
-          "#00cc00",
-          "#000000"
-        ]
-      },
-      {
-        "role": "crush",
-        "gender": "female",
-        "skin_hex": "#f5d6b0",
-        "hair_style": "long black hair with side bangs",
-        "outfit_style": "black blazer, white shirt, black skirt, white knee-high socks",
-        "primary_colors": [
-          "#000000",
-          "#ffffff"
-        ]
-      },
-      {
-        "role": "best friend",
-        "gender": "male",
-        "skin_hex": "#f5d6b0",
-        "hair_style": "short brown hair",
-        "outfit_style": "red tracksuit jacket and white shoes",
-        "primary_colors": [
-          "#ff0000",
-          "#ffffff"
-        ]
-      }
-    ],
-    "character_interactions": [
-      "characters stand side-by-side holding books or talking",
-      "protagonist looks up in shock while pointing",
-      "crush reacts with expressive Roblox faces and hand gestures"
-    ],
-    "visual_gags_and_fx": [
-      "crashing piano",
-      "falling bathtub",
-      "canoe landing on friend",
-      "shopping cart through ceiling",
-      "cat pushing a red car and a rose off the roof",
-      "scratch mark overlays on falling objects",
-      "tiny bell icon indicator"
-    ]
-  },
-  "shot_rhythm_template": [
+  "locations_and_objects": [
     {
-      "beat": "hook",
-      "target_sec": 1.6,
-      "cam": "mcu",
-      "move": "crash_in",
-      "energy": "high"
+      "location_name": "School_Courtyard",
+      "season": "summer",
+      "weather": "sunny",
+      "floor_color": "#9ca3af",
+      "wall_color": "#b45f48",
+      "objects": [
+        "BrickSchoolBuilding",
+        "LargeWallClock",
+        "ArchedGlassWindow",
+        "GrandPiano",
+        "FlagPole",
+        "Notebook",
+        "PavedStoneFloor",
+        "TreeTrunk",
+        "Canoe"
+      ]
+    },
+    {
+      "location_name": "Suburban_Street",
+      "season": "summer",
+      "weather": "sunny",
+      "floor_color": "#818894",
+      "wall_color": "#5b6f8a",
+      "objects": [
+        "SuburbanHouse",
+        "GarageDoor",
+        "FlowerPot",
+        "StackedHelmets",
+        "SidewalkPavement",
+        "BrickFlowerBed",
+        "DrivewayCurbs",
+        "FloatingBellIcon"
+      ]
+    },
+    {
+      "location_name": "School_OutdoorBench",
+      "season": "summer",
+      "weather": "sunny",
+      "floor_color": "#d7d3b8",
+      "wall_color": "#7bb5ea",
+      "objects": [
+        "WoodenBenchDesk",
+        "BlueFolder",
+        "Pencil"
+      ]
+    },
+    {
+      "location_name": "Outdoor_Patio",
+      "season": "summer",
+      "weather": "sunny",
+      "floor_color": "#e0dcbf",
+      "wall_color": "#76aae3",
+      "objects": [
+        "ClawfootBathtub",
+        "Bench",
+        "OutdoorLantern",
+        "WoodenTable",
+        "ScratchMarksDecal"
+      ]
+    },
+    {
+      "location_name": "RollingHills_Field",
+      "season": "summer",
+      "weather": "clear",
+      "floor_color": "#71a850",
+      "wall_color": "#8ec6f7",
+      "objects": [
+        "RollingGreenHills",
+        "FlowerPot",
+        "ClawfootBathtub",
+        "GrandPiano",
+        "MiniatureHouseModel",
+        "Daisies",
+        "CartoonClouds"
+      ]
+    },
+    {
+      "location_name": "House_Bedroom",
+      "season": "summer",
+      "weather": "sunny",
+      "floor_color": "#eed597",
+      "wall_color": "#faf0cb",
+      "objects": [
+        "BedFrame",
+        "YellowDuvet",
+        "Pillows",
+        "Smartphone",
+        "ShoppingCart",
+        "CeilingHole",
+        "SunbeamEffect",
+        "WoodenCeilingBeams",
+        "FloatingQuestionMarks"
+      ]
+    },
+    {
+      "location_name": "Girl_House_Exterior",
+      "season": "summer",
+      "weather": "sunny",
+      "floor_color": "#6aa24c",
+      "wall_color": "#eae6db",
+      "objects": [
+        "ModernTwoStoryHouse",
+        "WoodenPorchSteps",
+        "WhitePicketFence",
+        "LargeSquarePlanters",
+        "CactusPlanters",
+        "StonePaverWalkway",
+        "RedRose",
+        "HeartIcons"
+      ]
+    },
+    {
+      "location_name": "Girl_House_Rooftop",
+      "season": "summer",
+      "weather": "sunny",
+      "floor_color": "#7d8288",
+      "wall_color": "#89c5f8",
+      "objects": [
+        "RoofLedge",
+        "RedCompactCar",
+        "GingerTabbyCat",
+        "BellCollar",
+        "GrandPiano",
+        "DarkRoofTiles",
+        "RedRose"
+      ]
     }
   ],
-  "model_used": "gemini-3.5-flash-lite",
-  "vision_transport": "gemini_files_api_100pct",
-  "frames_analyzed_count": 71,
-  "sheets_analyzed_count": 3,
-  "source_transcript": "Every time I talked to my crush, something falls from the sky. Yesterday it was a piano. It started small. Hi! Gotta flower pot. Can I borrow a pencil? Gotta bathtub. Then we talked about homework for one whole minute. That was the piano. She never ran away. I almost did. The longer I talked, the bigger it gets. And I still haven't asked her out. I tried wearing three helmets. I sent my best friend to ask for me. A canoe landed on him. I called her from my bedroom. A shopping cart came through my ceiling. Two things bugged me. Right before every crash I heard a tiny bell. And everything that fell had scratch marks on it. So today I went to her house and asked anyway. Will you go out with? I heard the bell. I looked up. Her cat was on the roof pushing a car toward the edge. It had been the cat all year. She looked up too. Don't! She told the cat. I'm saying yes. The cat stared at me for a long time. Then it pushed something off the roof anyway. A rose.",
-  "source_words_per_sec": 5.38
+  "visual_style": {
+    "environments_seen": [
+      "School_Courtyard",
+      "Suburban_Street",
+      "School_OutdoorBench",
+      "Outdoor_Patio",
+      "RollingHills_Field",
+      "House_Bedroom",
+      "Girl_House_Exterior",
+      "Girl_House_Rooftop"
+    ],
+    "seasons_and_weather": [
+      "summer",
+      "sunny",
+      "clear"
+    ],
+    "all_objects_seen": [
+      "BrickSchoolBuilding",
+      "LargeWallClock",
+      "GrandPiano",
+      "Notebook",
+      "SuburbanHouse",
+      "FlowerPot",
+      "StackedHelmets",
+      "WoodenBenchDesk",
+      "Pencil",
+      "ClawfootBathtub",
+      "Lantern",
+      "TreeTrunk",
+      "Canoe",
+      "Bed",
+      "Smartphone",
+      "ShoppingCart",
+      "ModernTwoStoryHouse",
+      "WhitePicketFence",
+      "Planters",
+      "RedCompactCar",
+      "GingerTabbyCat",
+      "BellCollar",
+      "RedRose"
+    ],
+    "camera_patterns": [
+      "two_shot_medium",
+      "low_angle_tilt_up",
+      "over_the_shoulder",
+      "medium_close_up",
+      "wide_shot",
+      "high_angle_cut_in",
+      "extreme_close_up_detail",
+      "two_shot_reveal"
+    ],
+    "lighting_moods": [
+      "bright_daylight",
+      "sunny_afternoon",
+      "soft_interior_sunlight"
+    ],
+    "visual_gags_and_fx": [
+      "falling_physics_crush",
+      "object_scratch_mark_highlight",
+      "floating_bell_icon_fx",
+      "sunbeam_through_ceiling_hole",
+      "cat_pushing_car_gag",
+      "falling_rose_catch",
+      "love_heart_particle_emotes"
+    ]
+  },
+  "model_used": "gemini-3.8-flash",
+  "frames_analyzed_count": 32,
+  "sheets_analyzed_count": 3
 }
