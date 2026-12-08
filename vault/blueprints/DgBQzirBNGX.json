@@ -1,107 +1,126 @@
 {
   "reel_id": "DgBQzirBNGX",
-  "hook_formula": "The kiss cam stopped on me and my crush. 60,000 people started chanting. We'd never even talked.",
-  "story_arc": "Setup (Kiss cam locks on strangers in a massive stadium) -> Escalation (Public embarrassment, mascot intervention, players pausing the game, discovering the crush paid the camera guy) -> Twist/Payoff (Protagonist bribes camera guy for round two, mutual lean-in, interrupted by a soccer ball hitting the face for a slow-motion replay)",
+  "hook_formula": "Unplanned stadium Kiss Cam moment creates immediate romantic tension and crowd embarrassment",
+  "story_arc": "A boy gets put on the stadium Kiss Cam with his crush and panics, but later discovers she paid the cameraman to make it happen. When he tries to kiss her in the second half, a soccer ball flies into the stands and hits him in the face on live replay.",
   "pacing": {
     "words_per_sec": 5.26,
     "avg_cut_sec": 1.18,
     "total_cuts": 31
   },
+  "locations_and_objects": [
+    {
+      "location_name": "Stadium_Bleachers",
+      "season": "summer",
+      "weather": "clear",
+      "floor_color": "#2C4082",
+      "wall_color": "#749FCB",
+      "objects": [
+        "StadiumSeating",
+        "HotDog",
+        "KissCamGraphic",
+        "TigerMascotSuit",
+        "StadiumRoof",
+        "BigScreenDisplay",
+        "SoccerBall"
+      ]
+    },
+    {
+      "location_name": "Stadium_Field",
+      "season": "summer",
+      "weather": "clear",
+      "floor_color": "#8FA34E",
+      "wall_color": "#6BA4DC",
+      "objects": [
+        "SoccerPitch",
+        "SoccerGoal",
+        "SoccerBall",
+        "Floodlights",
+        "BleachersBackground"
+      ]
+    },
+    {
+      "location_name": "Stadium_ConcessionStand",
+      "season": "summer",
+      "weather": "clear",
+      "floor_color": "#E2E2E2",
+      "wall_color": "#FFFFFF",
+      "objects": [
+        "ConcessionCounter",
+        "MenuBoard",
+        "HotDogTray",
+        "StanchionRope",
+        "CashStack",
+        "BroadcastCamera",
+        "CameraBoothWindow"
+      ]
+    },
+    {
+      "location_name": "School_Hallway",
+      "season": "summer",
+      "weather": "clear",
+      "floor_color": "#D2B48C",
+      "wall_color": "#F5E6CA",
+      "objects": [
+        "MetalLockers"
+      ]
+    }
+  ],
   "visual_style": {
     "environments_seen": [
-      "football stadium seats",
-      "soccer pitch",
-      "concession stand hallway",
-      "camera booth",
-      "school hallway with lockers"
+      "Stadium_Bleachers",
+      "Stadium_Field",
+      "Stadium_ConcessionStand",
+      "School_Hallway"
     ],
-    "background_details": "Dense blocky Roblox stadium crowds wearing multi-colored shirts, blue stadium seating, green turf field, blue steel roof trusses, grey lockers in school flashbacks, concession signs with prices",
+    "seasons_and_weather": [
+      "summer / clear"
+    ],
+    "all_objects_seen": [
+      "StadiumSeating",
+      "HotDog",
+      "KissCamGraphic",
+      "TigerMascotSuit",
+      "StadiumRoof",
+      "BigScreenDisplay",
+      "SoccerPitch",
+      "SoccerGoal",
+      "SoccerBall",
+      "Floodlights",
+      "BleachersBackground",
+      "ConcessionCounter",
+      "MenuBoard",
+      "HotDogTray",
+      "StanchionRope",
+      "CashStack",
+      "BroadcastCamera",
+      "CameraBoothWindow",
+      "MetalLockers"
+    ],
     "camera_patterns": [
       "mcu",
       "ws",
-      "cu",
-      "two",
+      "mcu",
       "ecu",
+      "ws",
       "low",
-      "pov"
+      "two",
+      "cu",
+      "ins"
     ],
     "lighting_moods": [
       "bright_day",
-      "sunny"
-    ],
-    "character_archetypes": [
-      {
-        "role": "protagonist",
-        "gender": "male",
-        "skin_hex": "#f5d6b0",
-        "hair_style": "spiky",
-        "outfit_style": "green and black striped long-sleeve shirt with dark pants",
-        "primary_colors": [
-          "#00ff00",
-          "#000000"
-        ]
-      },
-      {
-        "role": "crush",
-        "gender": "female",
-        "skin_hex": "#f5d6b0",
-        "hair_style": "long dark hair",
-        "outfit_style": "black blazer, white shirt, dark skirt",
-        "primary_colors": [
-          "#000000",
-          "#ffffff"
-        ]
-      },
-      {
-        "role": "mascot",
-        "gender": "male",
-        "skin_hex": "#e5a963",
-        "hair_style": "tiger head",
-        "outfit_style": "tiger mascot costume",
-        "primary_colors": [
-          "#ffa500",
-          "#000000"
-        ]
-      },
-      {
-        "role": "camera guy",
-        "gender": "male",
-        "skin_hex": "#f5d6b0",
-        "hair_style": "brown hair with beard and headphones",
-        "outfit_style": "blue plaid flannel shirt",
-        "primary_colors": [
-          "#0000ff",
-          "#000000"
-        ]
-      }
-    ],
-    "character_interactions": [
-      "sitting side-by-side in stadium seats facing forward",
-      "facing each other across concession stand counter handing cash",
-      "leaning in close for a kiss inside pink heart overlay"
+      "sunny",
+      "night"
     ],
     "visual_gags_and_fx": [
-      "pink kiss cam heart overlay",
-      "hot dog prop",
-      "falling asleep animation",
-      "cash bills flying",
-      "soccer ball impact flash",
-      "slow motion replay red banner"
+      "kiss_cam_heart_overlay",
+      "mascot_carry",
+      "cash_bribe",
+      "ball_hit_in_face",
+      "slow_mo_replay"
     ]
   },
-  "shot_rhythm_template": [
-    {
-      "beat": "hook",
-      "target_sec": 1.6,
-      "cam": "mcu",
-      "move": "crash_in",
-      "energy": "high"
-    }
-  ],
-  "model_used": "gemini-3.5-flash-lite",
-  "vision_transport": "gemini_files_api_100pct",
-  "frames_analyzed_count": 73,
-  "sheets_analyzed_count": 3,
-  "source_transcript": "The kiss cam stopped on me and my crush. 60,000 people started chanting. We'd never even talked. I held up my hot dog, the whole stadium boo. I pretended to fall asleep. They chanted louder. I tried to sneak out. The team mascot carried me back to my seat. Then the players stopped the game to watch. She was bright red, but she didn't move an inch. Finally, the camera moved on. At halftime, I went to get more hot dogs. I saw her at the camera booth handing the camera guy $20. She paid him to stop on us. She'd been too scared to talk to me all year, so she let 60,000 people do it for her. So I gave the camera guy 40. In the second half, the heart landed on us again. She looked up at the booth. The camera guy nodded at me. This time, nobody had the chance. We leaned in. The whole stadium went quiet. Then a ball flew into the stands and hit me right in the face. 60,000 people went, oh, the big screen played it again in slow motion.",
-  "source_words_per_sec": 5.26
+  "model_used": "gemini-3.6-flash",
+  "frames_analyzed_count": 32,
+  "sheets_analyzed_count": 3
 }

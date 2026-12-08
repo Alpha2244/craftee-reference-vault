@@ -1,104 +1,113 @@
 {
   "reel_id": "DgD1WZSOwNB",
-  "hook_formula": "High-conflict personal revelation ('My crush and I got stuck in a hot spring') combining romance, awkward confinement, and taboo suspense in the first 1.5 seconds, stopping the scroll instantly.",
-  "story_arc": "Setup (school trip hot spring spa & left behind) -> Escalation (midnight heater failure, shrinking warm zone, forced proximity, physical contact) -> Twist/Payoff (slip-and-fall into compromising position right as doors slide open revealing the whole class and her strict dad).",
+  "hook_formula": "Stuck in hot spring spa overnight with crush.",
+  "story_arc": "Two students get locked inside a hot spring spa overnight. They huddle together for warmth, but get caught in an awkward position when their class and her dad arrive next morning.",
   "pacing": {
     "words_per_sec": 5.42,
     "avg_cut_sec": 1.16,
     "total_cuts": 31
   },
+  "locations_and_objects": [
+    {
+      "location_name": "HotSpring_Spa",
+      "season": "bright_day",
+      "weather": "clear",
+      "floor_color": "#7DAEA9",
+      "wall_color": "#7C5A3E",
+      "objects": [
+        "HotSpringPool",
+        "ShojiScreen",
+        "PaperLantern",
+        "NorenCurtain",
+        "WoodenDoor",
+        "RiverRock"
+      ]
+    },
+    {
+      "location_name": "Street_Exterior",
+      "season": "bright_day",
+      "weather": "sunny",
+      "floor_color": "#888888",
+      "wall_color": "#99CCFF",
+      "objects": [
+        "Bus",
+        "Road",
+        "Pavement",
+        "TraditionalBuilding"
+      ]
+    },
+    {
+      "location_name": "LockerRoom_Interior",
+      "season": "bright_day",
+      "weather": "clear",
+      "floor_color": "#D2B48C",
+      "wall_color": "#F5F5DC",
+      "objects": [
+        "Bench",
+        "Smartphone",
+        "Towel",
+        "WoodenFloor"
+      ]
+    },
+    {
+      "location_name": "ControlRoom_Wall",
+      "season": "bright_day",
+      "weather": "clear",
+      "floor_color": "#C0C0C0",
+      "wall_color": "#D3D3D3",
+      "objects": [
+        "Clock",
+        "HeaterSwitch",
+        "IndicatorLight",
+        "ControlPanel"
+      ]
+    }
+  ],
   "visual_style": {
     "environments_seen": [
-      "outdoor traditional Japanese hot spring spa (onsen)",
-      "streetside bus pickup area",
-      "locker room / interior lounge area with digital clock and heaters"
+      "HotSpring_Spa",
+      "Street_Exterior",
+      "LockerRoom_Interior",
+      "ControlRoom_Wall"
     ],
-    "background_details": "Wooden sliding doors with blue hot spring curtains (onsen banners), stone pathways, steam rising from water, traditional Japanese architecture, blue tour bus, digital clock panels with status lights.",
+    "seasons_and_weather": [
+      "bright_day",
+      "night",
+      "clear"
+    ],
+    "all_objects_seen": [
+      "HotSpringPool",
+      "ShojiScreen",
+      "PaperLantern",
+      "NorenCurtain",
+      "WoodenDoor",
+      "RiverRock",
+      "Bus",
+      "Road",
+      "Pavement",
+      "TraditionalBuilding",
+      "Bench",
+      "Smartphone",
+      "Towel",
+      "Clock",
+      "HeaterSwitch",
+      "IndicatorLight"
+    ],
     "camera_patterns": [
-      "wide -> medium -> close-up -> insert -> tracking -> two-shot -> low-angle -> wide reveal"
+      "ms -> ws -> cu -> mcu -> low -> ecu"
     ],
     "lighting_moods": [
       "bright_day",
-      "sunset",
-      "midnight_dark",
-      "morning_light"
-    ],
-    "character_archetypes": [
-      {
-        "role": "protagonist",
-        "gender": "male",
-        "skin_hex": "#f5d6b0",
-        "hair_style": "spiky",
-        "outfit_style": "dark blue traditional yukata/robe",
-        "primary_colors": [
-          "#1b263b",
-          "#22334b"
-        ]
-      },
-      {
-        "role": "crush",
-        "gender": "female",
-        "skin_hex": "#f5d6b0",
-        "hair_style": "long black hair with hair clip",
-        "outfit_style": "pink yukata with floral accents",
-        "primary_colors": [
-          "#ffb3c6",
-          "#ffffff"
-        ]
-      },
-      {
-        "role": "dad / teacher",
-        "gender": "male",
-        "skin_hex": "#e0ac69",
-        "hair_style": "short brown hair with mustache",
-        "outfit_style": "suit and tie / school uniform",
-        "primary_colors": [
-          "#1d3557",
-          "#ffffff"
-        ]
-      }
-    ],
-    "character_interactions": [
-      "sitting at opposite ends of the hot spring",
-      "creeping inward until shoulders touch",
-      "leaning on shoulder",
-      "accidental slip and landing on top with faces an inch apart",
-      "confrontation pose facing the class and dad"
+      "night",
+      "interior_warm"
     ],
     "visual_gags_and_fx": [
-      "dynamic subtitle pop-ups synchronized with speech",
-      "clock time-lapse animation",
-      "steam particle effects over hot spring",
-      "crash zoom into accidental embrace"
+      "light_fade",
+      "water_steam",
+      "door_slide_open"
     ]
   },
-  "shot_rhythm_template": [
-    {
-      "beat": "hook",
-      "target_sec": 1.5,
-      "cam": "wide_to_medium",
-      "move": "push_in",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.2,
-      "cam": "close_up",
-      "move": "static",
-      "energy": "medium"
-    },
-    {
-      "beat": "climax",
-      "target_sec": 0.9,
-      "cam": "low_angle",
-      "move": "crash_zoom",
-      "energy": "explosive"
-    }
-  ],
-  "model_used": "gemini-3.5-flash-lite",
-  "vision_transport": "gemini_files_api_100pct",
-  "frames_analyzed_count": 72,
-  "sheets_analyzed_count": 3,
-  "source_transcript": "My crush and I got stuck in a hot spring. On the last day of our school trip, our class went to a big hot spring spa. We were the last two in the outdoor spring, sitting as far apart as we could. Then the bus left without us with our phones on it, and the staff locked the doors for the night. She pointed at the far corner. That's your side. At midnight, the heaters shut off. The water got colder except one small spot where the hot spring bubbled in. It was only big enough for one. We crept toward it until our shoulders touched. Neither of us moved away. We talked until the lights went out. Then she grabbed my arm and she never let go. By morning, her head was on my shoulder. I got up to check the door, slipped on the wet stones, and landed right on top of her. Our faces were an inch apart. That's when the doors slid open. Our whole class was standing there. So was her dad. It's not what it looks like, I yelled. She didn't move. It's exactly what it looks like.",
-  "source_words_per_sec": 5.42
+  "model_used": "gemini-3.6-flash",
+  "frames_analyzed_count": 32,
+  "sheets_analyzed_count": 3
 }

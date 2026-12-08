@@ -1,113 +1,217 @@
 {
   "reel_id": "DgE5b8LPVAw",
-  "hook_formula": "Establishes a high-stakes social taboo instantly ('My best friend has one rule, never date his sister') combined with immediate subversion in the next breath ('Yesterday his sister asked me out'), triggering curiosity and preventing scroll-away.",
-  "story_arc": "Setup: Best friends break each other's rules by dating each other's sisters in secret. Escalation: Suspicious parallel behavior (dentist appointments, cologne, asking for dating advice) leads to a near-miss encounter and an accidental mutual alliance to find the 'mysterious' boyfriends. Climax/Payoff: They set a trap at a diner, only to discover they unknowingly hooked up with each other's sisters, culminating in a comedic mutual threat standoff.",
+  "hook_formula": "Visual hook in 0-3s",
+  "story_arc": "Two best friends discover they have strict rules about dating sisters, leading to a comedic series of misunderstandings, suspect investigations with football players, tactical trap planning, and a dramatic confrontation at a classic 50s diner.",
   "pacing": {
     "words_per_sec": 5.14,
     "avg_cut_sec": 1.19,
     "total_cuts": 30
   },
+  "locations_and_objects": [
+    {
+      "location_name": "School_Courtyard",
+      "season": "bright_day",
+      "weather": "sunny",
+      "floor_color": "#8c92a0",
+      "wall_color": "#a86448",
+      "objects": [
+        "CobblestoneFloor",
+        "BrickBuilding",
+        "GlassDoor",
+        "WindowFrame"
+      ]
+    },
+    {
+      "location_name": "Park_Grass",
+      "season": "bright_day",
+      "weather": "clear",
+      "floor_color": "#5b9c48",
+      "wall_color": "#87ceeb",
+      "objects": [
+        "GrassField",
+        "DeciduousTree",
+        "Leaves"
+      ]
+    },
+    {
+      "location_name": "Street_DinerExterior",
+      "season": "bright_day",
+      "weather": "sunny",
+      "floor_color": "#949aa5",
+      "wall_color": "#e05244",
+      "objects": [
+        "CobblestoneStreet",
+        "RedWhiteAwning",
+        "StorefrontWindow",
+        "DinerSign"
+      ]
+    },
+    {
+      "location_name": "Dentist_WaitingRoom",
+      "season": "bright_day",
+      "weather": "clear",
+      "floor_color": "#b88c56",
+      "wall_color": "#d0edd8",
+      "objects": [
+        "ReceptionDesk",
+        "PottedPlant",
+        "BlueWaitingChairs",
+        "DentistPoster",
+        "WallCalendar",
+        "ComputerMonitor"
+      ]
+    },
+    {
+      "location_name": "Store_CologneAisle",
+      "season": "bright_day",
+      "weather": "clear",
+      "floor_color": "#d9d9d9",
+      "wall_color": "#aed2be",
+      "objects": [
+        "DisplayShelf",
+        "CologneBottle",
+        "PerfumeBottle",
+        "StoreLighting"
+      ]
+    },
+    {
+      "location_name": "School_Bleachers",
+      "season": "bright_day",
+      "weather": "sunny",
+      "floor_color": "#4a8a38",
+      "wall_color": "#7da7d9",
+      "objects": [
+        "MetalBleachers",
+        "SteelFrame",
+        "GrassField"
+      ]
+    },
+    {
+      "location_name": "School_OutdoorCafeteria",
+      "season": "bright_day",
+      "weather": "sunny",
+      "floor_color": "#8c92a0",
+      "wall_color": "#b56b4f",
+      "objects": [
+        "RoundWoodenTable",
+        "RedWhiteUmbrella",
+        "FoodTray",
+        "Burger",
+        "JuiceBox",
+        "WoodenBench"
+      ]
+    },
+    {
+      "location_name": "School_LockerRoom",
+      "season": "bright_day",
+      "weather": "clear",
+      "floor_color": "#c4beba",
+      "wall_color": "#1e488f",
+      "objects": [
+        "BlueLockers",
+        "Clipboard",
+        "SuspectListPaper",
+        "TacticalMapDiagram"
+      ]
+    },
+    {
+      "location_name": "Diner_Interior",
+      "season": "bright_day",
+      "weather": "clear",
+      "floor_color": "#1a1a1a",
+      "wall_color": "#f2ebd9",
+      "objects": [
+        "TealDinerBooth",
+        "WhiteDinerTable",
+        "Milkshake",
+        "Straw",
+        "CheckeredFloorTiles",
+        "FramedPicture",
+        "RedHangingLamp"
+      ]
+    }
+  ],
   "visual_style": {
     "environments_seen": [
-      "school exterior with brick walls and paving",
-      "school hallway/courtyard with green grass and trees",
-      "dentist waiting room with reception desk and plants",
-      "school store aisle with shelves of bottles",
-      "bleachers structure outdoors",
-      "school outdoor cafeteria with tables and red umbrellas",
-      "indoor school cafeteria / hallway with football team",
-      "strategy whiteboard diagram",
-      "diner exterior with pink and white awning",
-      "diner interior with black-and-white checkered floor and turquoise booths"
+      "School_Courtyard",
+      "Park_Grass",
+      "Street_DinerExterior",
+      "Dentist_WaitingRoom",
+      "Store_CologneAisle",
+      "School_Bleachers",
+      "School_OutdoorCafeteria",
+      "School_LockerRoom",
+      "Diner_Interior"
     ],
-    "background_details": "Stylized Roblox low-poly environments featuring brick school facades, outdoor picnic tables, bleacher metal frameworks, minimalist clinic interiors, and a classic retro diner with checkered flooring and milkshakes.",
+    "seasons_and_weather": [
+      "bright_day",
+      "sunny",
+      "clear"
+    ],
+    "all_objects_seen": [
+      "CobblestoneFloor",
+      "BrickBuilding",
+      "GlassDoor",
+      "WindowFrame",
+      "GrassField",
+      "DeciduousTree",
+      "Leaves",
+      "CobblestoneStreet",
+      "RedWhiteAwning",
+      "StorefrontWindow",
+      "DinerSign",
+      "ReceptionDesk",
+      "PottedPlant",
+      "BlueWaitingChairs",
+      "DentistPoster",
+      "WallCalendar",
+      "ComputerMonitor",
+      "DisplayShelf",
+      "CologneBottle",
+      "PerfumeBottle",
+      "MetalBleachers",
+      "SteelFrame",
+      "RoundWoodenTable",
+      "RedWhiteUmbrella",
+      "FoodTray",
+      "Burger",
+      "JuiceBox",
+      "WoodenBench",
+      "BlueLockers",
+      "Clipboard",
+      "SuspectListPaper",
+      "TacticalMapDiagram",
+      "TealDinerBooth",
+      "WhiteDinerTable",
+      "Milkshake",
+      "Straw",
+      "CheckeredFloorTiles",
+      "FramedPicture",
+      "RedHangingLamp"
+    ],
     "camera_patterns": [
-      "medium shot",
-      "medium close-up",
-      "over-the-shoulder",
-      "wide shot",
-      "pan",
-      "push-in",
-      "two shot"
+      "mcu",
+      "two",
+      "ws",
+      "low",
+      "ins",
+      "mcu",
+      "two",
+      "mcu"
     ],
     "lighting_moods": [
       "bright_day",
-      "sunny"
-    ],
-    "character_archetypes": [
-      {
-        "role": "protagonist",
-        "gender": "male",
-        "skin_hex": "#f5d6b0",
-        "hair_style": "spiky",
-        "outfit_style": "red long-sleeve shirt and black pants",
-        "primary_colors": [
-          "#e63946",
-          "#1d3557"
-        ]
-      },
-      {
-        "role": "best friend",
-        "gender": "male",
-        "skin_hex": "#f5d6b0",
-        "hair_style": "spiky green",
-        "outfit_style": "green and black striped long-sleeve shirt",
-        "primary_colors": [
-          "#2a9d8f",
-          "#264653"
-        ]
-      },
-      {
-        "role": "sister 1",
-        "gender": "female",
-        "skin_hex": "#f5d6b0",
-        "hair_style": "long black hair with white bow",
-        "outfit_style": "black blazer, white shirt, and black skirt",
-        "primary_colors": [
-          "#212529",
-          "#f8f9fa"
-        ]
-      },
-      {
-        "role": "sister 2",
-        "gender": "female",
-        "skin_hex": "#f5d6b0",
-        "hair_style": "bright green pigtails",
-        "outfit_style": "light green top and dark skirt",
-        "primary_colors": [
-          "#52b788",
-          "#1b4332"
-        ]
-      }
-    ],
-    "character_interactions": [
-      "side-by-side walking",
-      "sitting across tables in diner booths",
-      "sliding into booths next to each other",
-      "holding hands in passing",
-      "pointing and interrogating suspects"
+      "sunny",
+      "clear"
     ],
     "visual_gags_and_fx": [
-      "animated green kinetic caption subtitles",
-      "clipboard suspect lists with X marks",
-      "strategy diagram with arrows and player tokens",
-      "milkshake props on diner tables",
-      "synchronized knuckle-cracking"
+      "animated_text_captions",
+      "tactical_map_overlay",
+      "tray_slam_animation",
+      "knuckle_crack_pose"
     ]
   },
-  "shot_rhythm_template": [
-    {
-      "beat": "hook",
-      "target_sec": 1.6,
-      "cam": "mcu",
-      "move": "crash_in",
-      "energy": "high"
-    }
-  ],
-  "model_used": "gemini-3.5-flash-lite",
-  "vision_transport": "gemini_files_api_100pct",
-  "frames_analyzed_count": 71,
-  "sheets_analyzed_count": 3,
-  "source_transcript": "My best friend has one rule, never date his sister. Yesterday his sister asked me out. The same day he asked out mine. Suddenly we both had dentist appointments every Friday. We both started wearing cologne. He asked me how to make a girl laugh for a friend. I asked him the same thing for a friend. Behind the bleachers his sister kissed my cheek while he walked right past us, holding my sister's hand. Neither of us saw the other. At lunch he slammed his tray down. Someone's dating my sister. Help me find him. Only if you help me find mine. So we teamed up. We questioned the whole football team. We each made a list of suspects and put each other last. Then we set a trap. We told our sisters to bring their boyfriends to the diner on Friday. Our sisters walked in alone. His sister slid in next to me. Mine slid in next to him. Very slowly we both cracked our knuckles. If you hurt her you're dead. Our sisters cracked theirs. If you hurt him you're dead.",
-  "source_words_per_sec": 5.14
+  "model_used": "gemini-3.6-flash",
+  "frames_analyzed_count": 31,
+  "sheets_analyzed_count": 3
 }

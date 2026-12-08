@@ -1,121 +1,216 @@
 {
   "reel_id": "DgBliT3NkKM",
-  "hook_formula": "High-stakes proposition: marry the crush by solving 3 riddles that 900 geniuses failed.",
-  "story_arc": "Setup: High-stakes riddle contest -> Escalation: Protagonist sabotages geniuses -> Twist: Riddle answers were hyper-specific signals to the protagonist.",
+  "hook_formula": "High-stakes challenge hook with crush, crown, and 900 geniuses",
+  "story_arc": "The protagonist sabotaged 900 geniuses by hiding chess pieces, sending the professor on the wrong bus, and blowing up a robot, allowing him to answer all 3 riddles correctly while eating a sandwich and win his crush's heart.",
   "pacing": {
     "words_per_sec": 4.36,
-    "avg_cut_sec": 1.2,
+    "avg_cut_sec": 1.1,
     "total_cuts": 32
   },
+  "locations_and_objects": [
+    {
+      "location_name": "TownSquare_Stage",
+      "season": "summer",
+      "weather": "sunny",
+      "floor_color": "#D2C2A0",
+      "wall_color": "#A04040",
+      "objects": [
+        "RedCarpet",
+        "FloralArch",
+        "Podium",
+        "GoldenCrown",
+        "Pillar",
+        "RiddleCard",
+        "GraduationCap",
+        "GraduationGown",
+        "FlowerPot",
+        "Banner",
+        "BrickBuilding"
+      ]
+    },
+    {
+      "location_name": "Room_Study",
+      "season": "bright_day",
+      "weather": "clear",
+      "floor_color": "#6E4725",
+      "wall_color": "#3A5A9B",
+      "objects": [
+        "WoodenDesk",
+        "Window",
+        "PurpleCurtains",
+        "TestPaper",
+        "GradeFSign"
+      ]
+    },
+    {
+      "location_name": "TownSquare_Street",
+      "season": "summer",
+      "weather": "sunny",
+      "floor_color": "#BEB6A8",
+      "wall_color": "#D8A880",
+      "objects": [
+        "CobblestonePavement",
+        "EuropeanBuilding",
+        "WindowShutters",
+        "StreetLight",
+        "CafeTable",
+        "Chair"
+      ]
+    },
+    {
+      "location_name": "TownSquare_Chess",
+      "season": "summer",
+      "weather": "sunny",
+      "floor_color": "#BEB6A8",
+      "wall_color": "#A8C8E8",
+      "objects": [
+        "WoodenTable",
+        "Chessboard",
+        "ChessPieces",
+        "SunUmbrella",
+        "Glasses"
+      ]
+    },
+    {
+      "location_name": "Street_BusStop",
+      "season": "summer",
+      "weather": "sunny",
+      "floor_color": "#BEB6A8",
+      "wall_color": "#90B0D0",
+      "objects": [
+        "CityBus",
+        "BusStopSign",
+        "Briefcase",
+        "Glasses"
+      ]
+    },
+    {
+      "location_name": "Street_RobotStand",
+      "season": "summer",
+      "weather": "sunny",
+      "floor_color": "#BEB6A8",
+      "wall_color": "#90B0D0",
+      "objects": [
+        "BlueCanopyStand",
+        "RobotProp",
+        "SodaCup",
+        "ExplosionEffect",
+        "GearIcon"
+      ]
+    },
+    {
+      "location_name": "Street_Cafe",
+      "season": "summer",
+      "weather": "sunny",
+      "floor_color": "#BEB6A8",
+      "wall_color": "#E5CCA0",
+      "objects": [
+        "StoneLedge",
+        "Sandwich",
+        "OutdoorTable",
+        "CafeChair",
+        "Awning"
+      ]
+    },
+    {
+      "location_name": "School_Exterior",
+      "season": "summer",
+      "weather": "raining",
+      "floor_color": "#C0B8A8",
+      "wall_color": "#E86040",
+      "objects": [
+        "ElementarySchoolSign",
+        "Umbrella",
+        "RainEffect",
+        "RedPillars"
+      ]
+    }
+  ],
   "visual_style": {
     "environments_seen": [
-      "outdoor stage courtyard",
-      "town plaza",
-      "bus stop street",
-      "elementary school exterior"
+      "TownSquare_Stage",
+      "Room_Study",
+      "TownSquare_Street",
+      "TownSquare_Chess",
+      "Street_BusStop",
+      "Street_RobotStand",
+      "Street_Cafe",
+      "School_Exterior"
     ],
-    "background_details": "Roblox European town buildings, crowded rows of seated avatars in graduation caps, red carpet stage with flower arches.",
+    "seasons_and_weather": [
+      "summer",
+      "sunny",
+      "bright_day",
+      "raining"
+    ],
+    "all_objects_seen": [
+      "RedCarpet",
+      "FloralArch",
+      "Podium",
+      "GoldenCrown",
+      "Pillar",
+      "RiddleCard",
+      "GraduationCap",
+      "GraduationGown",
+      "FlowerPot",
+      "Banner",
+      "BrickBuilding",
+      "WoodenDesk",
+      "Window",
+      "PurpleCurtains",
+      "TestPaper",
+      "GradeFSign",
+      "CobblestonePavement",
+      "EuropeanBuilding",
+      "WindowShutters",
+      "StreetLight",
+      "CafeTable",
+      "Chair",
+      "WoodenTable",
+      "Chessboard",
+      "ChessPieces",
+      "SunUmbrella",
+      "Glasses",
+      "CityBus",
+      "BusStopSign",
+      "Briefcase",
+      "BlueCanopyStand",
+      "RobotProp",
+      "SodaCup",
+      "ExplosionEffect",
+      "GearIcon",
+      "StoneLedge",
+      "Sandwich",
+      "OutdoorTable",
+      "CafeChair",
+      "Awning",
+      "ElementarySchoolSign",
+      "Umbrella",
+      "RainEffect",
+      "RedPillars"
+    ],
     "camera_patterns": [
-      "cu stage -> ws crowd -> mcu protagonist -> quick cuts of sabotage -> mcu stage -> medium interaction -> ws crowd -> cu blush reaction -> walking two-shot"
+      "mcu",
+      "ws",
+      "cu",
+      "low_angle",
+      "over_the_shoulder",
+      "two_shot"
     ],
     "lighting_moods": [
       "bright_day",
       "sunny",
-      "rainy"
+      "overcast_rain"
     ],
-    "character_archetypes": [
-      {
-        "role": "protagonist",
-        "gender": "male",
-        "skin_hex": "#F1C40F",
-        "hair_style": "spiky green",
-        "outfit_style": "green and black horizontal striped sweater, dark pants",
-        "primary_colors": [
-          "#2ECC71",
-          "#1B2631"
-        ]
-      },
-      {
-        "role": "crush",
-        "gender": "female",
-        "skin_hex": "#F1C40F",
-        "hair_style": "long black hair with bangs",
-        "outfit_style": "black blazer uniform with dark pleated skirt and white knee socks",
-        "primary_colors": [
-          "#17202A",
-          "#ECF0F1"
-        ]
-      },
-      {
-        "role": "rivals / geniuses crowd",
-        "gender": "male",
-        "skin_hex": "#F1C40F",
-        "hair_style": "short dark with graduation caps / glasses",
-        "outfit_style": "white lab coats, blue ties, dark pants",
-        "primary_colors": [
-          "#FFFFFF",
-          "#2980B9"
-        ]
-      }
-    ],
-    "character_interactions": "Crush holds riddle cards facing forward on stage; protagonist sits casually eating a sandwich in back; characters stand side-by-side holding hands in final payoff.",
     "visual_gags_and_fx": [
-      "riddle card props",
-      "exploding robot effect",
-      "blushing face overlay",
-      "question mark emojis over heads",
-      "holding sandwich prop",
-      "rain weather FX"
+      "crown_zoom",
+      "explosion_cloud",
+      "rain_particles",
+      "blushing_face_fx",
+      "floating_text_popups"
     ]
   },
-  "shot_rhythm_template": [
-    {
-      "beat": "hook",
-      "target_sec": 1.5,
-      "cam": "mcu",
-      "move": "static",
-      "energy": "high"
-    },
-    {
-      "beat": "crowd reaction",
-      "target_sec": 2.2,
-      "cam": "ws",
-      "move": "static",
-      "energy": "medium"
-    },
-    {
-      "beat": "backstory",
-      "target_sec": 3.0,
-      "cam": "cu",
-      "move": "static",
-      "energy": "medium"
-    },
-    {
-      "beat": "sabotage sequence",
-      "target_sec": 6.2,
-      "cam": "medium",
-      "move": "fast_cuts",
-      "energy": "high"
-    },
-    {
-      "beat": "riddle delivery",
-      "target_sec": 8.7,
-      "cam": "mcu",
-      "move": "static",
-      "energy": "medium"
-    },
-    {
-      "beat": "payoff / resolution",
-      "target_sec": 18.7,
-      "cam": "medium_two_shot",
-      "move": "pan_follow",
-      "energy": "high"
-    }
-  ],
   "model_used": "gemini-3.6-flash",
-  "vision_transport": "gemini_files_api_100pct",
-  "frames_analyzed_count": 76,
-  "sheets_analyzed_count": 4,
-  "source_transcript": "Whoever answers my crush's three riddles gets to marry her. 900 geniuses got them wrong. I failed every test this year, so I made sure they failed too. I hid the chess champion's glasses. I put the professor on the wrong bus. I spilled soda on the robot. It exploded. I never signed up. I watched from the back eating a sandwich. Every time a genius failed, she looked straight at me. First riddle. What's always hungry and never has a pencil? The last genius yelled, a pencil sharpener. Wrong. I whispered, can I borrow a pencil? 900 geniuses turned around. Me? Correct. Second riddle. Who gave me his umbrella in first grade and walked home soaked? A genius screamed, how would anyone know that? Me? Correct. Last riddle. Who am I in love with? 900 geniuses yelled, me? Wrong. The whole town turned to me. Me? She turned bright red. Correct. She walked through the crowd and took my hand. I sabotaged 900 geniuses for nothing.",
-  "source_words_per_sec": 4.36
+  "frames_analyzed_count": 33,
+  "sheets_analyzed_count": 4
 }
