@@ -1,230 +1,219 @@
 {
   "reel_id": "DgGaRUgNd5Z",
-  "frames_analyzed_count": 72,
-  "analysis_mode": "offline_deterministic_fallback",
-  "hook_formula": "Immediate 0-3s high-stakes action line with crash-in zoom and rapid visual cut",
-  "story_arc": "Fast hook -> rapid escalating micro-beats -> sudden twist -> comedic/dramatic payoff",
+  "hook_formula": "Rumor-sparked social drama hook with high-contrast character confrontation within 3 seconds",
+  "story_arc": "The protagonist discovers his crush told everyone they dated and broke up to fend off other suitors, turning the whole school against him until he makes a dramatic public cafeteria confession to win her over for real.",
   "pacing": {
     "words_per_sec": 5.22,
     "avg_cut_sec": 1.17,
     "total_cuts": 31
   },
-  "visual_style": {
-    "environments_seen": [
-      "MusicRow",
-      "TownPool",
-      "Gym",
-      "Street",
-      "School"
-    ],
-    "camera_patterns": [
-      "mcu -> ins -> ws -> low -> ecu -> two"
-    ],
-    "lighting_moods": [
-      "sunny",
-      "bright_day",
-      "sunset"
-    ],
-    "character_archetypes": [
-      {
-        "role": "protagonist",
-        "gender": "male",
-        "outfit_style": "vibrant streetwear",
-        "primary_colors": [
-          "#1e73f2",
-          "#f5c29b"
-        ]
-      },
-      {
-        "role": "sister_or_friend",
-        "gender": "female",
-        "outfit_style": "colorful casual",
-        "primary_colors": [
-          "#ff4f8b",
-          "#f7c7a3"
-        ]
-      }
-    ],
-    "background_crowd_density": "4-6 background NPCs in wide shots",
-    "visual_gags_and_fx": [
-      "crash_in",
-      "whoosh",
-      "boom",
-      "raincloud",
-      "bolt"
-    ]
-  },
-  "shot_rhythm_template": [
+  "locations_and_objects": [
     {
-      "beat": "hook",
-      "target_sec": 1.4,
-      "cam": "mcu",
-      "move": "crash_in",
-      "energy": "high"
+      "location_name": "School_Hallway",
+      "season": "bright_day",
+      "weather": "clear",
+      "floor_color": "#d9c5ba",
+      "wall_color": "#b8423f",
+      "objects": [
+        "BlueLockers",
+        "RedUpperWall",
+        "SchoolPennants",
+        "HeartBreakerGraffiti",
+        "HallwayWindows",
+        "CeilingFluorescentLights",
+        "TrophyCase"
+      ]
     },
     {
-      "beat": "hook",
-      "target_sec": 1.2,
-      "cam": "ins",
-      "move": "push",
-      "energy": "high"
+      "location_name": "School_Courtyard",
+      "season": "summer",
+      "weather": "sunny",
+      "floor_color": "#8c443b",
+      "wall_color": "#6ea8d6",
+      "objects": [
+        "BrickPavers",
+        "PinkMilkshakeCup",
+        "ServingCounter",
+        "OutdoorParkBench",
+        "LawnGrass",
+        "DeciduousTrees",
+        "SchoolGlassEntranceDoors"
+      ]
     },
     {
-      "beat": "escalation",
-      "target_sec": 1.433,
-      "cam": "ws",
-      "move": "reveal_push",
-      "energy": "high"
+      "location_name": "Beach_Promenade",
+      "season": "summer",
+      "weather": "sunny",
+      "floor_color": "#826b52",
+      "wall_color": "#76b7e8",
+      "objects": [
+        "WoodPlankDeck",
+        "PastelIceCreamCart",
+        "StringLights",
+        "IceCreamCone",
+        "PalmTrees",
+        "BeachCanopy"
+      ]
     },
     {
-      "beat": "escalation",
-      "target_sec": 1.2,
-      "cam": "low",
-      "move": "creep",
-      "energy": "high"
+      "location_name": "Classroom_Sunset",
+      "season": "summer",
+      "weather": "sunset",
+      "floor_color": "#5a4534",
+      "wall_color": "#d38b55",
+      "objects": [
+        "WoodenStudentDesks",
+        "SmartPhone",
+        "BrokenHeartEmojiScreen",
+        "ClassroomWindows",
+        "SunsetBackdrop"
+      ]
     },
     {
-      "beat": "escalation",
-      "target_sec": 1.234,
-      "cam": "ecu",
-      "move": "drift",
-      "energy": "high"
+      "location_name": "School_Cafeteria",
+      "season": "bright_day",
+      "weather": "clear",
+      "floor_color": "#9b6b4e",
+      "wall_color": "#d9e2ec",
+      "objects": [
+        "LongWoodenLunchTables",
+        "WoodenBenches",
+        "OrangeFoodTrays",
+        "Apple",
+        "MilkCarton",
+        "WallClock",
+        "BulletinBoard",
+        "LargeMultiPaneWindows",
+        "IndustrialPendantLights",
+        "TrashCan"
+      ]
     },
     {
-      "beat": "escalation",
-      "target_sec": 1.333,
-      "cam": "two",
-      "move": "lock",
-      "energy": "high"
+      "location_name": "Suburban_Street",
+      "season": "summer",
+      "weather": "sunset",
+      "floor_color": "#6e6e6e",
+      "wall_color": "#cc8e6b",
+      "objects": [
+        "ConcreteSidewalk",
+        "AsphaltRoad",
+        "WhitePicketFence",
+        "TwoStorySuburbanHouses",
+        "FrontYards",
+        "Hedges"
+      ]
     },
     {
-      "beat": "escalation",
-      "target_sec": 1.467,
-      "cam": "ms",
-      "move": "crash_in",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.333,
-      "cam": "ots",
-      "move": "push",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.7,
-      "cam": "mcu",
-      "move": "reveal_push",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.367,
-      "cam": "ins",
-      "move": "creep",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.466,
-      "cam": "ws",
-      "move": "drift",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.5,
-      "cam": "low",
-      "move": "lock",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.2,
-      "cam": "ecu",
-      "move": "crash_in",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.2,
-      "cam": "two",
-      "move": "push",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.634,
-      "cam": "ms",
-      "move": "reveal_push",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.2,
-      "cam": "ots",
-      "move": "creep",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.2,
-      "cam": "mcu",
-      "move": "drift",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.8,
-      "cam": "ins",
-      "move": "lock",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.2,
-      "cam": "ws",
-      "move": "crash_in",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.2,
-      "cam": "low",
-      "move": "push",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.2,
-      "cam": "ecu",
-      "move": "reveal_push",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.2,
-      "cam": "two",
-      "move": "creep",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.6,
-      "cam": "ms",
-      "move": "drift",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.2,
-      "cam": "ots",
-      "move": "lock",
-      "energy": "high"
+      "location_name": "School_BehindGym_Alley",
+      "season": "bright_day",
+      "weather": "clear",
+      "floor_color": "#7a7d84",
+      "wall_color": "#94453e",
+      "objects": [
+        "RedBrickExteriorWall",
+        "DoubleMetalEmergencyExitDoors",
+        "OverheadDoorCanopy",
+        "ExteriorWallSconceLamp",
+        "MetalBicycleRack",
+        "ParkedBicycle",
+        "ConcretePavement"
+      ]
     }
   ],
-  "sheets_analyzed_count": 3,
-  "source_transcript": "I'm my crush's ex-boyfriend. We've never even talked. I found out on Monday when her best friend threw a milkshake in my face. Apparently we dated all summer and then I broke her heart by text. By lunch the whole school hated me. Girls hissed when I walked by. Someone wrote heartbreaker on my locker. Her three big brothers followed me home. Even the lunch lady gave me half a portion. And every time I passed my crush in the hall she wiped away a tear. I didn't even know her middle name. So on Friday I cornered her behind the gym. She went bright red. Boys kept asking me out so I told everyone I was still getting over my ex. But why me? Because you're the only boy I'd say yes to. So I did what any ex would do. At lunch I stood on a table. I made a huge mistake. Take me back. The cafeteria went silent. Her brother stood up. She made me wait three whole seconds. Then she climbed up and kissed my cheek and the room went crazy. Took you long enough.",
-  "source_words_per_sec": 5.22
+  "visual_style": {
+    "environments_seen": [
+      "School_Hallway",
+      "School_Courtyard",
+      "Beach_Promenade",
+      "Classroom_Sunset",
+      "School_Cafeteria",
+      "Suburban_Street",
+      "School_BehindGym_Alley"
+    ],
+    "seasons_and_weather": [
+      "summer",
+      "bright_day",
+      "sunny",
+      "sunset",
+      "clear"
+    ],
+    "all_objects_seen": [
+      "BlueLockers",
+      "RedUpperWall",
+      "SchoolPennants",
+      "HeartBreakerGraffiti",
+      "BrickPavers",
+      "PinkMilkshakeCup",
+      "ServingCounter",
+      "OutdoorParkBench",
+      "LawnGrass",
+      "DeciduousTrees",
+      "WoodPlankDeck",
+      "PastelIceCreamCart",
+      "StringLights",
+      "IceCreamCone",
+      "PalmTrees",
+      "WoodenStudentDesks",
+      "SmartPhone",
+      "BrokenHeartEmojiScreen",
+      "LongWoodenLunchTables",
+      "WoodenBenches",
+      "OrangeFoodTrays",
+      "Apple",
+      "MilkCarton",
+      "WallClock",
+      "BulletinBoard",
+      "LargeMultiPaneWindows",
+      "IndustrialPendantLights",
+      "WhitePicketFence",
+      "TwoStorySuburbanHouses",
+      "RedBrickExteriorWall",
+      "DoubleMetalEmergencyExitDoors",
+      "OverheadDoorCanopy",
+      "ExteriorWallSconceLamp",
+      "MetalBicycleRack",
+      "ParkedBicycle"
+    ],
+    "camera_patterns": [
+      "mcu",
+      "two",
+      "cu",
+      "ms",
+      "two",
+      "mcu",
+      "two",
+      "cu",
+      "ws",
+      "two",
+      "cu",
+      "ms",
+      "two",
+      "low",
+      "cu",
+      "two",
+      "mcu",
+      "low",
+      "two",
+      "cu"
+    ],
+    "lighting_moods": [
+      "bright_day",
+      "sunny",
+      "sunset",
+      "warm_golden_hour",
+      "interior_fluorescent"
+    ],
+    "visual_gags_and_fx": [
+      "milkshake_splat_reaction",
+      "phone_broken_heart_display",
+      "red_graffiti_callout",
+      "blushing_cheeks_overlay",
+      "tabletop_public_confession",
+      "dramatic_brothers_standup",
+      "cheering_students_chaos"
+    ]
+  },
+  "model_used": "gemini-3.8-flash",
+  "frames_analyzed_count": 32,
+  "sheets_analyzed_count": 3
 }

@@ -1,82 +1,148 @@
 {
   "reel_id": "DgEXh3Ouqmp",
-  "hook_formula": "High-concept supernatural romance premise stated immediately ('My crush can feel everything I do') paired with immediate visual proof (stubbing toe and screaming across the room), creating instant curiosity and stopping the scroll within 1.3 seconds.",
-  "story_arc": "Setup: Protagonist reveals his crush feels his physical actions -> Escalation: Montage of everyday actions (sneezing, drinking a slushy) causing her matching reactions while he hides -> Investigation: She goes school-wide testing every boy's heartbeat -> Climax: She tests him, holds her breath, pins him against lockers, and kisses his cheek -> Payoff: His racing heart causes her knees to give out as she smiles up at him.",
+  "hook_formula": "Dynamic character introduction showcasing dramatic emotion in a school setting within the first 3 seconds.",
+  "story_arc": "A boy with green hair and a striped shirt experiences intense romantic tension with a girl in black and white outfit across various school environments (classroom, convenience store, courtyard, gymnasium, and hallway), culminating in a romantic encounter by the school lockers.",
   "pacing": {
     "words_per_sec": 5.53,
     "avg_cut_sec": 1.08,
     "total_cuts": 31
   },
+  "locations_and_objects": [
+    {
+      "location_name": "Classroom",
+      "season": "bright_day",
+      "weather": "sunny",
+      "floor_color": "#d4b895",
+      "wall_color": "#f5f5f5",
+      "objects": [
+        "Desks",
+        "Chairs",
+        "Chalkboard",
+        "Bookshelf",
+        "Books",
+        "Clock",
+        "Lamp",
+        "PaperStack",
+        "FluorescentLights"
+      ]
+    },
+    {
+      "location_name": "Shop",
+      "season": "bright_day",
+      "weather": "sunny",
+      "floor_color": "#d9d9d9",
+      "wall_color": "#ffffff",
+      "objects": [
+        "SlushieMachine",
+        "Shelves",
+        "BeverageCups",
+        "SnackDisplays",
+        "Refrigerators"
+      ]
+    },
+    {
+      "location_name": "Park_Courtyard",
+      "season": "bright_day",
+      "weather": "sunny",
+      "floor_color": "#4a7c3b",
+      "wall_color": "#d0e1fd",
+      "objects": [
+        "Bench",
+        "BrickBuildingFacade",
+        "Windows",
+        "Grass",
+        "HeartEffect"
+      ]
+    },
+    {
+      "location_name": "Gymnasium",
+      "season": "bright_day",
+      "weather": "sunny",
+      "floor_color": "#e0a96d",
+      "wall_color": "#ffffff",
+      "objects": [
+        "BasketballCourtFloor",
+        "Bleachers",
+        "BasketballHoop",
+        "FloorLines"
+      ]
+    },
+    {
+      "location_name": "School_Hallway",
+      "season": "bright_day",
+      "weather": "sunny",
+      "floor_color": "#e2e2e2",
+      "wall_color": "#e6f2ed",
+      "objects": [
+        "Lockers",
+        "Buntings",
+        "CeilingLights",
+        "SchoolBanners",
+        "Posters"
+      ]
+    }
+  ],
   "visual_style": {
     "environments_seen": [
-      "school classroom with desks and chalkboard",
-      "cafeteria / hallway vending machine area",
-      "outdoor school courtyard with benches and brick building facade",
-      "school gymnasium basketball court",
-      "school hallway lined with green lockers and decorative pennants"
+      "Classroom",
+      "Shop",
+      "Park_Courtyard",
+      "Gymnasium",
+      "School_Hallway"
     ],
-    "background_details": "Standard Roblox school simulator assets including desks, chalkboards with math equations, vending machines, brick exterior walls, wooden benches, basketball court markings, and rows of green lockers with triangular pennant banners.",
+    "seasons_and_weather": [
+      "bright_day",
+      "sunny"
+    ],
+    "all_objects_seen": [
+      "Desks",
+      "Chairs",
+      "Chalkboard",
+      "Bookshelf",
+      "Books",
+      "Clock",
+      "Lamp",
+      "PaperStack",
+      "FluorescentLights",
+      "SlushieMachine",
+      "Shelves",
+      "BeverageCups",
+      "SnackDisplays",
+      "Refrigerators",
+      "Bench",
+      "BrickBuildingFacade",
+      "Windows",
+      "Grass",
+      "HeartEffect",
+      "BasketballCourtFloor",
+      "Bleachers",
+      "BasketballHoop",
+      "FloorLines",
+      "Lockers",
+      "Buntings",
+      "CeilingLights",
+      "SchoolBanners",
+      "Posters"
+    ],
     "camera_patterns": [
       "mcu",
       "ws",
       "ecu",
-      "mcu",
       "two-shot",
-      "medium-shot",
-      "close-up"
+      "ins"
     ],
     "lighting_moods": [
       "bright_day",
-      "indoor_school_lighting"
-    ],
-    "character_archetypes": [
-      {
-        "role": "protagonist",
-        "gender": "male",
-        "skin_hex": "#f5d6b0",
-        "hair_style": "spiky",
-        "outfit_style": "green and black horizontal striped long-sleeve shirt with black pants",
-        "primary_colors": [
-          "#00ff00",
-          "#000000"
-        ]
-      },
-      {
-        "role": "crush",
-        "gender": "female",
-        "skin_hex": "#f5d6b0",
-        "hair_style": "long black hair",
-        "outfit_style": "black crop top jacket over white shirt, black pleated skirt, white knee-high socks",
-        "primary_colors": [
-          "#000000",
-          "#ffffff"
-        ]
-      }
-    ],
-    "character_interactions": [
-      "close proximity face-to-face testing in gym and hallway",
-      "pinned against lockers with intimate spacing",
-      "sitting on floor looking up"
+      "sunny"
     ],
     "visual_gags_and_fx": [
-      "glowing red hearts appearing on chests",
-      "floating gray heart symbols",
-      "knees giving out animation sliding to the floor"
+      "heart_effect",
+      "floating_text_subtitles",
+      "zoom_in",
+      "character_slide_down"
     ]
   },
-  "shot_rhythm_template": [
-    {
-      "beat": "hook",
-      "target_sec": 1.6,
-      "cam": "mcu",
-      "move": "crash_in",
-      "energy": "high"
-    }
-  ],
   "model_used": "gemini-3.5-flash-lite",
-  "vision_transport": "gemini_files_api_100pct",
-  "frames_analyzed_count": 67,
-  "sheets_analyzed_count": 3,
-  "source_transcript": "My crush can feel everything I do. I found out when I stubbed my toe and math, and she screamed from across the room. I sneezed. She sneezed. I drank a slushy too fast, and she grabbed her head. She had no idea it was me, and I planned to keep it that way. But you can't hide your heart. Every time I saw her, mine went crazy, and she'd press a hand to her chest. So she went hunting. She walked up to every boy in school and stood an inch from his face, waiting for her heart to lace. Nothing. Nothing. Nothing. Then she got to me. I held my breath, which was a mistake, because so did she. Found you, she whispered. I tried to run, but she pinned me against the lockers. Her face was so close, my heart was pounding, and so was hers. Then, just to be sure, she kissed my cheek. My heart went so crazy that her knees gave out. She slid down to the floor, grinning up at me. So that's how much you like me.",
-  "source_words_per_sec": 5.53
+  "frames_analyzed_count": 33,
+  "sheets_analyzed_count": 3
 }

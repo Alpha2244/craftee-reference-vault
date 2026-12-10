@@ -1,141 +1,190 @@
 {
   "reel_id": "DgFYyQjBsdd",
-  "hook_formula": "High-concept mystery paired with extreme world-building split ('half the planet froze 100 years ago'), immediately showing stylized Roblox characters frozen mid-action to stop the scroll through sheer curiosity.",
-  "story_arc": "Setup: Introduce the frozen world and the boy's 7-year tradition of waving to a frozen girl named Ivy. Escalation: The King orders demolition of the frozen half for land, ignoring warnings and mocking the boy. Climax: The boy runs across the forbidden line, waits for the freeze, but doesn't freeze. Resolution: Flipping through 2500 daily photos reveals they aren't frozen\u2014they move at 1 second per year, and Ivy has been waving back the whole time.",
+  "hook_formula": "Split-world high concept reveal in 0-3s showing a glowing border separating normal town life from a frozen time-locked city",
+  "story_arc": "A boy falls in love with a girl frozen in time across a magical border, discovering through years of photographs that the frozen townspeople are actually moving in extreme slow motion right before royal bulldozers attempt to destroy them.",
   "pacing": {
     "words_per_sec": 3.27,
     "avg_cut_sec": 1.49,
     "total_cuts": 103
   },
-  "visual_style": {
-    "environments_seen": [
-      "frozen town square divided by a white line",
-      "clock tower square",
-      "protagonist's bedroom covered in photo collages",
-      "royal news television studio",
-      "town meeting stage with banners",
-      "school hallway",
-      "demolition site with construction fences and yellow bulldozers"
-    ],
-    "background_details": "Stylized low-poly Roblox architecture, pastel blue and white houses, snow-capped mountains in the background, blue glowing energy lines on the ground, pink/purple banners, construction equipment.",
-    "camera_patterns": [
-      "ws",
-      "mcu",
-      "ecu",
-      "tracking_shot",
-      "low_angle",
-      "two_shot",
-      "pan"
-    ],
-    "lighting_moods": [
-      "bright_day",
-      "sunny",
-      "sunset",
-      "dusk"
-    ],
-    "character_archetypes": [
-      {
-        "role": "protagonist",
-        "gender": "male",
-        "skin_hex": "#f5d6b0",
-        "hair_style": "spiky",
-        "outfit_style": "yellow vest, blue shirt, blue pants, camera accessory",
-        "primary_colors": [
-          "#ffcc00",
-          "#0033cc"
-        ]
-      },
-      {
-        "role": "ivy (frozen girl)",
-        "gender": "female",
-        "skin_hex": "#e0e0e0",
-        "hair_style": "long with side bangs",
-        "outfit_style": "ice-blue crystal texture dress",
-        "primary_colors": [
-          "#cce6ff",
-          "#ffffff"
-        ]
-      },
-      {
-        "role": "king",
-        "gender": "male",
-        "skin_hex": "#c68c53",
-        "hair_style": "bald",
-        "outfit_style": "purple royal tunic and gold crown",
-        "primary_colors": [
-          "#6600cc",
-          "#ffcc00"
-        ]
-      },
-      {
-        "role": "mom",
-        "gender": "female",
-        "skin_hex": "#f5d6b0",
-        "hair_style": "bun with headband",
-        "outfit_style": "green leaf-pattern dress",
-        "primary_colors": [
-          "#00cc66",
-          "#ff6699"
-        ]
-      }
-    ],
-    "character_interactions": [
-      "protagonist standing across the glowing freeze line waving at the frozen girl",
-      "king mocking the protagonist from a podium",
-      "bulldozer driver yelling at protagonist",
-      "mom pulling protagonist away from danger"
-    ],
-    "visual_gags_and_fx": [
-      "glowing white freeze line",
-      "flying pigeons resting on a sneezing man",
-      "floating mid-jump dog",
-      "golden crown on king",
-      "giant yellow bulldozers",
-      "falling tears on protagonist's face",
-      "rapid photo flipbook effect revealing subtle movement"
-    ]
-  },
-  "shot_rhythm_template": [
+  "locations_and_objects": [
     {
-      "beat": "hook",
-      "target_sec": 1.6,
-      "cam": "mcu",
-      "move": "crash_in",
-      "energy": "high"
+      "location_name": "SplitBorder_Street",
+      "season": "summer_and_winter_split",
+      "weather": "clear",
+      "floor_color": "#8c7d6b",
+      "wall_color": "#78a7d7",
+      "objects": [
+        "GlowingBorderLine",
+        "TownHouses",
+        "ClockTower",
+        "LowPolyTrees",
+        "StreetLamps",
+        "WarningSignboard",
+        "WoodenBench",
+        "IceCreamCone",
+        "IcePigeons",
+        "FrozenSneezingManStatue",
+        "FrozenJumpingDog",
+        "FrozenCatStatue",
+        "FrozenGirlIvy",
+        "RedBalloon",
+        "ToyFlowersOnSticks",
+        "MetalChainlinkFence",
+        "Bulldozers",
+        "YellowConstructionHardhat",
+        "NeckstrapCamera",
+        "MeasurementTape",
+        "PaperNotes",
+        "RoyalMegaphone",
+        "WoodenStagePodium",
+        "ProtestSigns",
+        "CrownHat"
+      ]
     },
     {
-      "beat": "setup",
-      "target_sec": 2.0,
-      "cam": "ws",
-      "move": "static",
-      "energy": "medium"
+      "location_name": "Boy_Bedroom",
+      "season": "bright_day",
+      "weather": "clear",
+      "floor_color": "#ba8c59",
+      "wall_color": "#6389a8",
+      "objects": [
+        "SingleBed",
+        "RedRug",
+        "WallPhotoCollage",
+        "PhotoStack",
+        "WoodenDesk",
+        "Pillow",
+        "BedBlanket",
+        "OpenDoorway"
+      ]
     },
     {
-      "beat": "escalation",
-      "target_sec": 1.2,
-      "cam": "ecu",
-      "move": "push_in",
-      "energy": "high"
+      "location_name": "Boy_LivingRoom",
+      "season": "bright_day",
+      "weather": "clear",
+      "floor_color": "#c49a6c",
+      "wall_color": "#d2d0c8",
+      "objects": [
+        "FlatScreenTV",
+        "BlackMediaConsoleTable",
+        "CeilingLightFixture",
+        "RedCircularRug",
+        "RoyalNewsBroadcastGraphic"
+      ]
     },
     {
-      "beat": "climax",
-      "target_sec": 1.0,
-      "cam": "low_angle",
-      "move": "shake",
-      "energy": "max"
+      "location_name": "Town_SchoolClassroom",
+      "season": "bright_day",
+      "weather": "clear",
+      "floor_color": "#e0cbb2",
+      "wall_color": "#c45c3d",
+      "objects": [
+        "SchoolDesks",
+        "ClassroomChairs",
+        "LargeGlassWindows",
+        "WhiteboardSign"
+      ]
     },
     {
-      "beat": "resolution",
-      "target_sec": 2.5,
-      "cam": "mcu",
-      "move": "slow_pan",
-      "energy": "low"
+      "location_name": "SplitBorder_SunsetDusk",
+      "season": "autumn",
+      "weather": "sunset",
+      "floor_color": "#725f54",
+      "wall_color": "#8b4f4f",
+      "objects": [
+        "GlowingBorderLine",
+        "StreetLampsLit",
+        "GlowingFloatingMotes",
+        "MetalConstructionFence",
+        "DemolitionWarningSign",
+        "Backpack",
+        "BulldozersParked"
+      ]
     }
   ],
-  "model_used": "gemini-3.5-flash-lite",
-  "vision_transport": "gemini_files_api_100pct",
-  "frames_analyzed_count": 307,
-  "sheets_analyzed_count": 13,
-  "source_transcript": "In this world, half the planet froze 100 years ago. A man mid sneeze, a dog mid-jump, a girl mid-wave. Nobody knows why. Pigeons use the sneeze man as a bench. There's an ice cream cone that hasn't melted in 100 years. A cat has been mid-meow since 1924. Tourists come from everywhere to take pictures. Kids dare each other to touch the line. And there's one rule. Cross the line and you freeze too. The proof stands right at the border. A tourist, frozen mid-selfie. When I was five, I saw the girl for the first time. Right at the line, hand up. So I waved and I kept waving every day for seven years. I even gave her a name. Ivy, every year I leave a flower at the line. I take a picture of her every morning. Mom says it's weird. I have 2,500 photos. But something's off. Every year, her hand moves. One inch. It's the wind, Dad says. Every year, her mouth opens a tiny bit more. Old statues crack, Mom says. And the jumping dog? His tail is a little higher every year. Once, scientists came to measure her. The King's guards took their notes and sent them home. Then the King went on TV. The frozen half is wasting land. We'll bulldoze it and build new houses. They're just statues, he said. I went to the town meeting. I begged. The King laughed. Son, you've been waving at a rock. Everyone laughed with him. Week one, fences went up. Week two, the bulldozers came. Hundreds of them. Week three, they knocked over the sneeze man. His face didn't even change. Week four, they reached the line. People cheered. Free land. Bigger houses. Nobody cared. Except me. At school, they laughed. Leo's in love with a statue. The night before demolition day, I went to the line. I waved one last time. Bye. I whispered. I cried the whole way home. Dad sat on my bed. Some things you have to let go, buddy. The next morning, the engines roared. Vroom. Dust everywhere. The first bulldozer rolled straight toward her. Move, kid. The driver yelled. And I ran over the line. Everyone screamed. He's gonna freeze. Mom pushed through the crowd, screaming my name. I stood in front of her. Arms out. I waited to freeze. One second. Five. Ten. Nothing. The bulldozers stopped one foot from my face. The whole town went silent. The king grabbed a megaphone. Get that boy out of there. Then I pulled out my photos. All 2,500. And I flipped them. Fast. Like a flip book. Her hand moved. Her eyes turned. Toward me. Her mouth opened. She wasn't frozen. None of them were. They were moving. Just slow. One second every year. She'd been waving back for seven years. And the king knew. He just wanted their land. Ivy's been saying hi to me for seven years. Next year, I'll finally hear the itch.",
-  "source_words_per_sec": 3.27
+  "visual_style": {
+    "environments_seen": [
+      "SplitBorder_Street",
+      "Boy_Bedroom",
+      "Boy_LivingRoom",
+      "Town_SchoolClassroom",
+      "SplitBorder_SunsetDusk"
+    ],
+    "seasons_and_weather": [
+      "summer",
+      "winter_snow",
+      "bright_day",
+      "sunset",
+      "clear"
+    ],
+    "all_objects_seen": [
+      "GlowingBorderLine",
+      "ClockTower",
+      "TownHouses",
+      "LowPolyTrees",
+      "StreetLamps",
+      "WarningSignboard",
+      "WoodenBench",
+      "IceCreamCone",
+      "IcePigeons",
+      "FrozenSneezingManStatue",
+      "FrozenJumpingDog",
+      "FrozenCatStatue",
+      "FrozenGirlIvy",
+      "RedBalloon",
+      "ToyFlowersOnSticks",
+      "MetalChainlinkFence",
+      "Bulldozers",
+      "YellowConstructionHardhat",
+      "NeckstrapCamera",
+      "MeasurementTape",
+      "PaperNotes",
+      "RoyalMegaphone",
+      "WoodenStagePodium",
+      "ProtestSigns",
+      "CrownHat",
+      "SingleBed",
+      "RedRug",
+      "WallPhotoCollage",
+      "PhotoStack",
+      "WoodenDesk",
+      "Pillow",
+      "BedBlanket",
+      "FlatScreenTV",
+      "BlackMediaConsoleTable",
+      "CeilingLightFixture",
+      "SchoolDesks",
+      "ClassroomChairs",
+      "DemolitionWarningSign",
+      "Backpack"
+    ],
+    "camera_patterns": [
+      "aerial_pull_back",
+      "low_angle_monumental",
+      "medium_close_up",
+      "extreme_close_up_insert",
+      "tracking_run_shot",
+      "rapid_flipbook_montage",
+      "over_the_shoulder_two_shot"
+    ],
+    "lighting_moods": [
+      "split_warm_and_cool",
+      "bright_daylight",
+      "gloomy_sunset",
+      "dramatic_amber_dusk",
+      "high_key_interior"
+    ],
+    "visual_gags_and_fx": [
+      "dual_climate_split_screen",
+      "floating_ice_crystals",
+      "stop_motion_flipbook_animation",
+      "comic_crying_eyes_overlay",
+      "engine_exhaust_smoke_particles",
+      "shining_glow_aura"
+    ]
+  },
+  "model_used": "gemini-3.8-flash",
+  "frames_analyzed_count": 103,
+  "sheets_analyzed_count": 13
 }
