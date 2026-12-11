@@ -1,0 +1,96 @@
+name: Capture Upgrade (camera, characters, faces, motion)
+
+on:
+  workflow_dispatch:
+    inputs:
+      stages:
+        description: "Comma list of stages: audit,camera,cuts,libraries"
+        required: false
+        default: "audit,camera,cuts,libraries"
+      max_reels:
+        description: "Reels to vision-analyse in this run (Gemini quota friendly)"
+        required: false
+        default: "6"
+      with_video:
+        description: "true = re-download reels (Bright Data) for 12 fps camera measurement"
+        required: false
+        default: "false"
+
+permissions:
+  contents: write
+
+# never run at the same time as another job that commits to vault/
+concurrency:
+  group: vault-writes
+  cancel-in-progress: false
+
+jobs:
+  capture:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: |
+          pip install -q -r requirements-capture.txt
+          if [ "${{ inputs.with_video }}" = "true" ]; then
+            sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          fi
+
+      - name: Re-download reels for 12 fps measurement (optional)
+        if: ${{ inputs.with_video == 'true' }}
+        env:
+          BRIGHTDATA_API_TOKEN: ${{ secrets.BRIGHTDATA_API_TOKEN }}
+          IG_TARGET_USER: "craftee_films"
+          MAX_REELS_PER_RUN: "120"
+        run: python scripts/scrape_ig.py
+
+      - name: Audit (separate real data from fabricated fallback data)
+        if: ${{ contains(inputs.stages, 'audit') }}
+        run: python scripts/capture/audit_vault.py
+
+      - name: Measure camera motion (OpenCV, no API key needed)
+        if: ${{ contains(inputs.stages, 'camera') }}
+        run: |
+          if [ "${{ inputs.with_video }}" = "true" ]; then
+            python scripts/capture/measure_camera.py --video
+          else
+            python scripts/capture/measure_camera.py
+          fi
+
+      - name: Analyse cuts with vision (faces, outfits, poses, framing)
+        if: ${{ contains(inputs.stages, 'cuts') }}
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          MAX_REELS_PER_RUN: ${{ inputs.max_reels }}
+        run: python scripts/capture/analyze_cuts.py
+
+      - name: Build libraries
+        if: ${{ contains(inputs.stages, 'libraries') }}
+        run: python scripts/capture/build_libraries.py
+
+      - name: Commit results
+        if: ${{ always() }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          for d in vault/camera vault/cuts_analysis vault/characters vault/expressions vault/motion_refs vault/libraries; do
+            [ -d "$d" ] && git add "$d"
+          done
+          if git diff --cached --quiet; then
+            echo "Nothing new to commit."
+          else
+            git commit -m "Capture upgrade: camera, cut analysis, characters, expressions, motion libraries"
+            for i in 1 2 3; do
+              git pull --rebase --autostash origin "${GITHUB_REF_NAME}" && git push && break
+              sleep 5
+            done
+          fi
