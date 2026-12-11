@@ -2,8 +2,8 @@
   "reels_in_vault": 105,
   "reels_with_real_vision_blueprint": 35,
   "reels_with_fabricated_fallback_blueprint": 70,
-  "reels_cut_analysed_complete": 0,
-  "reels_cut_analysed_partial": 3,
+  "reels_cut_analysed_complete": 7,
+  "reels_cut_analysed_partial": 2,
   "reels_camera_measured": 68,
   "warning": "Blueprints marked fabricated were written by the offline fallback and must not be trusted for places/objects."
 }

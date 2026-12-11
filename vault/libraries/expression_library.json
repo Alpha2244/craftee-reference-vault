@@ -1,11 +1,122 @@
 {
-  "annoyed": {
-    "count": 4,
+  "neutral": {
+    "count": 149,
     "mouth": {
-      "frown": 1.0
+      "closed": 0.866,
+      "smile": 0.067,
+      "open_small": 0.027,
+      "other": 0.013
     },
     "eyes": {
-      "open": 1.0
+      "open": 0.913,
+      "closed": 0.04,
+      "other": 0.027,
+      "null": 0.013
+    },
+    "brows": {
+      "neutral": 0.913,
+      "furrowed": 0.034,
+      "none_visible": 0.02
+    },
+    "typical_combo": [
+      "closed",
+      "open",
+      "neutral"
+    ],
+    "reference_crops": [
+      "expressions/neutral/DgYgoR4PZif_66.jpg",
+      "expressions/neutral/DgjDSsjSTP5_135.jpg",
+      "expressions/neutral/DghVkR2yGkj_39.jpg",
+      "expressions/neutral/DgZxfXQB3ZZ_19.jpg",
+      "expressions/neutral/DgYc0sdv4kf_13.jpg",
+      "expressions/neutral/DgUhT6NtUcg_4.jpg",
+      "expressions/neutral/Dgh5dUMSUZN_59.jpg",
+      "expressions/neutral/DgbZWGZB3Yu_6.jpg"
+    ]
+  },
+  "happy": {
+    "count": 125,
+    "mouth": {
+      "smile": 0.816,
+      "open_wide": 0.152,
+      "closed": 0.016,
+      "other": 0.008
+    },
+    "eyes": {
+      "open": 0.752,
+      "closed": 0.184,
+      "squint": 0.04,
+      "other": 0.008
+    },
+    "brows": {
+      "neutral": 0.8,
+      "none_visible": 0.096,
+      "raised": 0.064
+    },
+    "typical_combo": [
+      "smile",
+      "open",
+      "neutral"
+    ],
+    "reference_crops": [
+      "expressions/happy/DgYgoR4PZif_55.jpg",
+      "expressions/happy/DgYc0sdv4kf_19.jpg",
+      "expressions/happy/DghVkR2yGkj_24.jpg",
+      "expressions/happy/DgZxfXQB3ZZ_28.jpg",
+      "expressions/happy/DgUhT6NtUcg_17.jpg",
+      "expressions/happy/DgjDSsjSTP5_117.jpg",
+      "expressions/happy/Dgh5dUMSUZN_53.jpg",
+      "expressions/happy/DgbZWGZB3Yu_1.jpg"
+    ]
+  },
+  "surprised": {
+    "count": 59,
+    "mouth": {
+      "o_shape": 0.525,
+      "open_small": 0.322,
+      "open_wide": 0.102,
+      "closed": 0.034
+    },
+    "eyes": {
+      "open": 0.508,
+      "wide": 0.458,
+      "other": 0.017,
+      "squint": 0.017
+    },
+    "brows": {
+      "raised": 0.678,
+      "furrowed": 0.237,
+      "other": 0.034
+    },
+    "typical_combo": [
+      "open_small",
+      "open",
+      "raised"
+    ],
+    "reference_crops": [
+      "expressions/surprised/DgYgoR4PZif_27.jpg",
+      "expressions/surprised/DgZxfXQB3ZZ_114.jpg",
+      "expressions/surprised/DghVkR2yGkj_33.jpg",
+      "expressions/surprised/Dgh5dUMSUZN_42.jpg",
+      "expressions/surprised/DgjDSsjSTP5_106.jpg",
+      "expressions/surprised/DgYc0sdv4kf_14.jpg",
+      "expressions/surprised/DgYc0sdv4kf_15.jpg",
+      "expressions/surprised/DgYgoR4PZif_46.jpg"
+    ]
+  },
+  "angry": {
+    "count": 46,
+    "mouth": {
+      "frown": 0.413,
+      "closed": 0.283,
+      "open_wide": 0.109,
+      "teeth": 0.109
+    },
+    "eyes": {
+      "open": 0.87,
+      "squint": 0.065,
+      "wide": 0.043,
+      "closed": 0.022
     },
     "brows": {
       "furrowed": 1.0
@@ -16,148 +127,213 @@
       "furrowed"
     ],
     "reference_crops": [
-      "expressions/annoyed/DghVkR2yGkj_11.jpg",
-      "expressions/annoyed/Dgh5dUMSUZN_8.jpg",
-      "expressions/annoyed/Dgh5dUMSUZN_11.jpg",
-      "expressions/annoyed/Dgh5dUMSUZN_13.jpg"
-    ]
-  },
-  "deadpan": {
-    "count": 3,
-    "mouth": {
-      "frown": 1.0
-    },
-    "eyes": {
-      "open": 1.0
-    },
-    "brows": {
-      "neutral": 1.0
-    },
-    "typical_combo": [
-      "frown",
-      "open",
-      "neutral"
-    ],
-    "reference_crops": [
-      "expressions/deadpan/Dgh5dUMSUZN_10.jpg",
-      "expressions/deadpan/Dgh5dUMSUZN_15.jpg",
-      "expressions/deadpan/Dgh5dUMSUZN_14.jpg"
-    ]
-  },
-  "happy": {
-    "count": 2,
-    "mouth": {
-      "open_wide": 1.0
-    },
-    "eyes": {
-      "open": 1.0
-    },
-    "brows": {
-      "raised": 1.0
-    },
-    "typical_combo": [
-      "open_wide",
-      "open",
-      "raised"
-    ],
-    "reference_crops": [
-      "expressions/happy/Dgh5dUMSUZN_12.jpg",
-      "expressions/happy/Dgh5dUMSUZN_11.jpg"
+      "expressions/angry/DgYgoR4PZif_69.jpg",
+      "expressions/angry/DghVkR2yGkj_102.jpg",
+      "expressions/angry/DgjDSsjSTP5_33.jpg",
+      "expressions/angry/DgZxfXQB3ZZ_63.jpg",
+      "expressions/angry/Dgh5dUMSUZN_9.jpg",
+      "expressions/angry/DgYc0sdv4kf_18.jpg",
+      "expressions/angry/DgjDSsjSTP5_39.jpg",
+      "expressions/angry/Dgh5dUMSUZN_25.jpg"
     ]
   },
   "sad": {
-    "count": 2,
+    "count": 43,
     "mouth": {
-      "frown": 1.0
+      "frown": 0.884,
+      "open_small": 0.047,
+      "closed": 0.047,
+      "teeth": 0.023
     },
     "eyes": {
-      "closed": 0.5,
-      "open": 0.5
+      "open": 0.581,
+      "closed": 0.256,
+      "other": 0.116,
+      "tears": 0.047
     },
     "brows": {
-      "worried": 1.0
+      "worried": 0.581,
+      "furrowed": 0.302,
+      "neutral": 0.07
     },
     "typical_combo": [
       "frown",
-      "closed",
+      "open",
       "worried"
     ],
     "reference_crops": [
-      "expressions/sad/Dgh5dUMSUZN_12.jpg",
-      "expressions/sad/Dgh5dUMSUZN_13.jpg"
+      "expressions/sad/DgYgoR4PZif_3.jpg",
+      "expressions/sad/DgZxfXQB3ZZ_24.jpg",
+      "expressions/sad/DghVkR2yGkj_66.jpg",
+      "expressions/sad/DgjDSsjSTP5_101.jpg",
+      "expressions/sad/DgYc0sdv4kf_3.jpg",
+      "expressions/sad/Dgh5dUMSUZN_46.jpg",
+      "expressions/sad/DgbZWGZB3Yu_3.jpg",
+      "expressions/sad/DgjDSsjSTP5_34.jpg"
     ]
   },
-  "neutral": {
-    "count": 2,
+  "annoyed": {
+    "count": 39,
     "mouth": {
-      "closed": 1.0
+      "frown": 0.615,
+      "closed": 0.179,
+      "open_small": 0.103,
+      "open_wide": 0.051
     },
     "eyes": {
-      "open": 1.0
+      "open": 0.59,
+      "squint": 0.154,
+      "closed": 0.103,
+      "other": 0.103
     },
     "brows": {
-      "neutral": 1.0
+      "furrowed": 0.872,
+      "other": 0.103,
+      "neutral": 0.026
     },
     "typical_combo": [
-      "closed",
+      "frown",
       "open",
-      "neutral"
+      "furrowed"
     ],
     "reference_crops": [
-      "expressions/neutral/DghVkR2yGkj_8.jpg",
-      "expressions/neutral/DghVkR2yGkj_14.jpg"
+      "expressions/annoyed/DgYgoR4PZif_64.jpg",
+      "expressions/annoyed/DgjDSsjSTP5_43.jpg",
+      "expressions/annoyed/DghVkR2yGkj_40.jpg",
+      "expressions/annoyed/DgYc0sdv4kf_5.jpg",
+      "expressions/annoyed/DgUhT6NtUcg_23.jpg",
+      "expressions/annoyed/DgZxfXQB3ZZ_67.jpg",
+      "expressions/annoyed/Dgh5dUMSUZN_8.jpg",
+      "expressions/annoyed/DgjDSsjSTP5_46.jpg"
     ]
   },
-  "surprised": {
-    "count": 2,
+  "worried": {
+    "count": 15,
     "mouth": {
-      "open_wide": 0.5,
-      "o_shape": 0.5
+      "open_small": 0.6,
+      "frown": 0.2,
+      "teeth": 0.2
     },
     "eyes": {
-      "wide": 0.5,
-      "open": 0.5
+      "open": 0.867,
+      "wide": 0.067,
+      "closed": 0.067
     },
     "brows": {
-      "raised": 1.0
+      "worried": 0.933,
+      "furrowed": 0.067
     },
     "typical_combo": [
-      "open_wide",
+      "open_small",
+      "open",
+      "worried"
+    ],
+    "reference_crops": [
+      "expressions/worried/DgYgoR4PZif_49.jpg",
+      "expressions/worried/DghVkR2yGkj_84.jpg",
+      "expressions/worried/DgYc0sdv4kf_7.jpg",
+      "expressions/worried/DghVkR2yGkj_98.jpg",
+      "expressions/worried/DghVkR2yGkj_121.jpg",
+      "expressions/worried/DgYgoR4PZif_71.jpg",
+      "expressions/worried/DgYgoR4PZif_71.jpg",
+      "expressions/worried/DghVkR2yGkj_75.jpg"
+    ]
+  },
+  "scared": {
+    "count": 11,
+    "mouth": {
+      "open_small": 0.273,
+      "open_wide": 0.273,
+      "frown": 0.182,
+      "o_shape": 0.182
+    },
+    "eyes": {
+      "wide": 0.909,
+      "open": 0.091
+    },
+    "brows": {
+      "worried": 0.545,
+      "raised": 0.273,
+      "furrowed": 0.182
+    },
+    "typical_combo": [
+      "o_shape",
       "wide",
       "raised"
     ],
     "reference_crops": [
-      "expressions/surprised/DghVkR2yGkj_12.jpg",
-      "expressions/surprised/DghVkR2yGkj_15.jpg"
+      "expressions/scared/DgjDSsjSTP5_62.jpg",
+      "expressions/scared/DgYgoR4PZif_16.jpg",
+      "expressions/scared/DghVkR2yGkj_65.jpg",
+      "expressions/scared/Dgh5dUMSUZN_26.jpg",
+      "expressions/scared/DgUhT6NtUcg_12.jpg",
+      "expressions/scared/DgZxfXQB3ZZ_84.jpg"
     ]
   },
-  "angry": {
-    "count": 1,
+  "deadpan": {
+    "count": 9,
     "mouth": {
-      "open_wide": 1.0
+      "frown": 0.556,
+      "closed": 0.444
     },
     "eyes": {
-      "closed": 1.0
+      "open": 0.667,
+      "closed": 0.333
     },
     "brows": {
-      "furrowed": 1.0
+      "neutral": 1.0
     },
     "typical_combo": [
-      "open_wide",
-      "closed",
-      "furrowed"
+      "frown",
+      "open",
+      "neutral"
     ],
     "reference_crops": [
-      "expressions/angry/Dgh5dUMSUZN_9.jpg"
+      "expressions/deadpan/DgYgoR4PZif_83.jpg",
+      "expressions/deadpan/Dgh5dUMSUZN_10.jpg",
+      "expressions/deadpan/DghVkR2yGkj_55.jpg",
+      "expressions/deadpan/DgZxfXQB3ZZ_119.jpg",
+      "expressions/deadpan/DghVkR2yGkj_50.jpg",
+      "expressions/deadpan/DgZxfXQB3ZZ_87.jpg"
+    ]
+  },
+  "smug": {
+    "count": 4,
+    "mouth": {
+      "smile": 0.5,
+      "open_small": 0.25,
+      "closed": 0.25
+    },
+    "eyes": {
+      "open": 0.5,
+      "closed": 0.25,
+      "side_glance": 0.25
+    },
+    "brows": {
+      "neutral": 0.75,
+      "furrowed": 0.25
+    },
+    "typical_combo": [
+      "smile",
+      "open",
+      "neutral"
+    ],
+    "reference_crops": [
+      "expressions/smug/DghVkR2yGkj_38.jpg",
+      "expressions/smug/DgUhT6NtUcg_6.jpg",
+      "expressions/smug/DgjDSsjSTP5_4.jpg"
     ]
   },
   "cry": {
-    "count": 1,
+    "count": 3,
     "mouth": {
-      "frown": 1.0
+      "frown": 0.333,
+      "o_shape": 0.333,
+      "open_wide": 0.333
     },
     "eyes": {
-      "tears": 1.0
+      "tears": 0.667,
+      "closed": 0.333
     },
     "brows": {
       "worried": 1.0
@@ -168,7 +344,136 @@
       "worried"
     ],
     "reference_crops": [
-      "expressions/cry/Dgh5dUMSUZN_14.jpg"
+      "expressions/cry/Dgh5dUMSUZN_14.jpg",
+      "expressions/cry/Dgh5dUMSUZN_27.jpg",
+      "expressions/cry/Dgh5dUMSUZN_43.jpg"
+    ]
+  },
+  "big_smile": {
+    "count": 2,
+    "mouth": {
+      "smile": 0.5,
+      "open_wide": 0.5
+    },
+    "eyes": {
+      "closed": 0.5,
+      "open": 0.5
+    },
+    "brows": {
+      "neutral": 0.5,
+      "raised": 0.5
+    },
+    "typical_combo": [
+      "smile",
+      "closed",
+      "neutral"
+    ],
+    "reference_crops": [
+      "expressions/big_smile/DgYgoR4PZif_15.jpg",
+      "expressions/big_smile/DgZxfXQB3ZZ_58.jpg"
+    ]
+  },
+  "laugh": {
+    "count": 2,
+    "mouth": {
+      "open_small": 1.0
+    },
+    "eyes": {
+      "sparkle": 1.0
+    },
+    "brows": {
+      "neutral": 1.0
+    },
+    "typical_combo": [
+      "open_small",
+      "sparkle",
+      "neutral"
+    ],
+    "reference_crops": [
+      "expressions/laugh/DgZxfXQB3ZZ_79.jpg",
+      "expressions/laugh/DgZxfXQB3ZZ_78.jpg"
+    ]
+  },
+  "love": {
+    "count": 2,
+    "mouth": {
+      "closed": 0.5,
+      "smile": 0.5
+    },
+    "eyes": {
+      "hearts": 1.0
+    },
+    "brows": {
+      "none_visible": 1.0
+    },
+    "typical_combo": [
+      "closed",
+      "hearts",
+      "none_visible"
+    ],
+    "reference_crops": [
+      "expressions/love/DghVkR2yGkj_22.jpg",
+      "expressions/love/DghVkR2yGkj_20.jpg"
+    ]
+  },
+  "sleepy": {
+    "count": 1,
+    "mouth": {
+      "closed": 1.0
+    },
+    "eyes": {
+      "closed": 1.0
+    },
+    "brows": {
+      "neutral": 1.0
+    },
+    "typical_combo": [
+      "closed",
+      "closed",
+      "neutral"
+    ],
+    "reference_crops": [
+      "expressions/sleepy/DghVkR2yGkj_37.jpg"
+    ]
+  },
+  "confused": {
+    "count": 1,
+    "mouth": {
+      "open_small": 1.0
+    },
+    "eyes": {
+      "open": 1.0
+    },
+    "brows": {
+      "worried": 1.0
+    },
+    "typical_combo": [
+      "open_small",
+      "open",
+      "worried"
+    ],
+    "reference_crops": [
+      "expressions/confused/DghVkR2yGkj_54.jpg"
+    ]
+  },
+  "wink": {
+    "count": 1,
+    "mouth": {
+      "teeth": 1.0
+    },
+    "eyes": {
+      "squint": 1.0
+    },
+    "brows": {
+      "furrowed": 1.0
+    },
+    "typical_combo": [
+      "teeth",
+      "squint",
+      "furrowed"
+    ],
+    "reference_crops": [
+      "expressions/wink/DghVkR2yGkj_68.jpg"
     ]
   }
 }

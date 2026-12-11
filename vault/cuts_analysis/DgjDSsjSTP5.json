@@ -1,0 +1,5075 @@
+{
+  "reel_id": "DgjDSsjSTP5",
+  "complete": true,
+  "roster": {
+    "BlondeBoyYellowJacket": {
+      "first_cut": 0,
+      "appearance": {
+        "hair_style": "short_messy",
+        "hair_color_name": "blonde",
+        "hair_hex": "#f5e6a3",
+        "skin_hex": "#fcd6b1",
+        "top_desc": "yellow and black striped jacket",
+        "top_color_name": "yellow",
+        "top_hex": "#d4af37",
+        "top_pattern": "striped",
+        "bottom_desc": "black pants",
+        "bottom_color_name": "black",
+        "bottom_hex": "#111111",
+        "shoes": "black shoes",
+        "accessories": [],
+        "face_style": "simple anime smile",
+        "body_type": "classic_blocky",
+        "notable": "motion blurred"
+      }
+    },
+    "BlondeBoyBlueJacket": {
+      "first_cut": 0,
+      "appearance": {
+        "hair_style": "short_parted",
+        "hair_color_name": "blonde",
+        "hair_hex": "#f5e6a3",
+        "skin_hex": "#fcd6b1",
+        "top_desc": "blue jacket over white tee",
+        "top_color_name": "blue",
+        "top_hex": "#1e3d59",
+        "top_pattern": "solid",
+        "bottom_desc": "dark blue pants",
+        "bottom_color_name": "blue",
+        "bottom_hex": "#17252a",
+        "shoes": "white shoes",
+        "accessories": [],
+        "face_style": "smirk face",
+        "body_type": "classic_blocky",
+        "notable": null
+      }
+    },
+    "BrownHairWhiteShirtBoy": {
+      "first_cut": 0,
+      "appearance": {
+        "hair_style": "medium_parted",
+        "hair_color_name": "brown",
+        "hair_hex": "#5c3a21",
+        "skin_hex": "#fcd6b1",
+        "top_desc": "white t-shirt with black triangle logo",
+        "top_color_name": "white",
+        "top_hex": "#ffffff",
+        "top_pattern": "graphic_text",
+        "bottom_desc": "black pants",
+        "bottom_color_name": "black",
+        "bottom_hex": "#111111",
+        "shoes": "black shoes",
+        "accessories": [],
+        "face_style": "happy closed eyes face",
+        "body_type": "classic_blocky",
+        "notable": null
+      }
+    },
+    "BrownHairRedShirtGirl": {
+      "first_cut": 0,
+      "appearance": {
+        "hair_style": "long_braided",
+        "hair_color_name": "brown",
+        "hair_hex": "#5c3a21",
+        "skin_hex": "#fcd6b1",
+        "top_desc": "red sweater",
+        "top_color_name": "red",
+        "top_hex": "#b22222",
+        "top_pattern": "solid",
+        "bottom_desc": "light blue jeans",
+        "bottom_color_name": "light_blue",
+        "bottom_hex": "#add8e6",
+        "shoes": "white shoes",
+        "accessories": [],
+        "face_style": "happy closed eyes face",
+        "body_type": "classic_blocky",
+        "notable": null
+      }
+    },
+    "GreyHairSweaterBoy": {
+      "first_cut": 8,
+      "appearance": {
+        "hair_style": "messy_spiky_medium",
+        "hair_color_name": "grey",
+        "hair_hex": "#c0c0c0",
+        "skin_hex": "#f5d6b8",
+        "top_desc": "beige V-neck sweater with red and black stripes",
+        "top_color_name": "beige",
+        "top_hex": "#d2b48c",
+        "top_pattern": "striped",
+        "bottom_desc": "black cargo pants",
+        "bottom_color_name": "black",
+        "bottom_hex": "#1a1a1a",
+        "shoes": "black shoes with red soles",
+        "accessories": [
+          "white face mask"
+        ],
+        "face_style": "anime style with thin lines",
+        "body_type": "classic_blocky",
+        "notable": "has a white face mask covering mouth/chin in later cuts"
+      }
+    },
+    "RedMonster": {
+      "first_cut": 16,
+      "appearance": {
+        "hair_style": "none",
+        "hair_color_name": "red",
+        "hair_hex": "#ff0000",
+        "skin_hex": "#ff3333",
+        "top_desc": "monster body",
+        "top_color_name": "red",
+        "top_hex": "#ff3333",
+        "top_pattern": "solid",
+        "bottom_desc": "monster body",
+        "bottom_color_name": "red",
+        "bottom_hex": "#ff3333",
+        "shoes": "none",
+        "accessories": [],
+        "face_style": "googly eyes",
+        "body_type": "other",
+        "notable": "red dinosaur monster"
+      }
+    },
+    "GreenMonster": {
+      "first_cut": 16,
+      "appearance": {
+        "hair_style": "none",
+        "hair_color_name": "green",
+        "hair_hex": "#00ff00",
+        "skin_hex": "#66cc33",
+        "top_desc": "monster body",
+        "top_color_name": "green",
+        "top_hex": "#66cc33",
+        "top_pattern": "solid",
+        "bottom_desc": "monster body",
+        "bottom_color_name": "green",
+        "bottom_hex": "#66cc33",
+        "shoes": "none",
+        "accessories": [],
+        "face_style": "googly eyes",
+        "body_type": "other",
+        "notable": "green dinosaur monster"
+      }
+    },
+    "PurpleMonster": {
+      "first_cut": 16,
+      "appearance": {
+        "hair_style": "none",
+        "hair_color_name": "purple",
+        "hair_hex": "#9933ff",
+        "skin_hex": "#9966cc",
+        "top_desc": "monster body",
+        "top_color_name": "purple",
+        "top_hex": "#9966cc",
+        "top_pattern": "solid",
+        "bottom_desc": "monster body",
+        "bottom_color_name": "purple",
+        "bottom_hex": "#9966cc",
+        "shoes": "none",
+        "accessories": [],
+        "face_style": "googly eyes",
+        "body_type": "other",
+        "notable": "purple dinosaur monster"
+      }
+    },
+    "BrownHairBraidsGirl": {
+      "first_cut": 32,
+      "appearance": {
+        "hair_style": "braided",
+        "hair_color_name": "brown",
+        "hair_hex": "#8B5A2B",
+        "skin_hex": "#F5D6B0",
+        "top_desc": "long sleeve black top with white collar",
+        "top_color_name": "black",
+        "top_hex": "#1A1A1A",
+        "top_pattern": "solid",
+        "bottom_desc": "long black pants",
+        "bottom_color_name": "black",
+        "bottom_hex": "#1A1A1A",
+        "shoes": "other",
+        "accessories": [],
+        "face_style": "default",
+        "body_type": "classic_blocky",
+        "notable": null
+      }
+    },
+    "BlueMonster": {
+      "first_cut": 39,
+      "appearance": {}
+    },
+    "BrownHairBeardMan": {
+      "first_cut": 48,
+      "appearance": {
+        "hair_style": "short_messy",
+        "hair_color_name": "brown",
+        "hair_hex": "#4b3621",
+        "skin_hex": "#f8d0a0",
+        "top_desc": "red and black flannel shirt over grey hoodie",
+        "top_color_name": "red",
+        "top_hex": "#a02020",
+        "top_pattern": "plaid",
+        "bottom_desc": "dark pants",
+        "bottom_color_name": "black",
+        "bottom_hex": "#202020",
+        "shoes": "white",
+        "accessories": [],
+        "face_style": "beard",
+        "body_type": "classic_blocky",
+        "notable": "beard"
+      }
+    },
+    "BrownHairCardiganMan": {
+      "first_cut": 48,
+      "appearance": {
+        "hair_style": "short_neat",
+        "hair_color_name": "brown",
+        "hair_hex": "#4b3621",
+        "skin_hex": "#f8d0a0",
+        "top_desc": "dark green cardigan over white shirt",
+        "top_color_name": "green",
+        "top_hex": "#304030",
+        "top_pattern": "solid",
+        "bottom_desc": "dark pants",
+        "bottom_color_name": "black",
+        "bottom_hex": "#202020",
+        "shoes": "none_visible",
+        "accessories": [],
+        "face_style": "simple",
+        "body_type": "classic_blocky",
+        "notable": "none"
+      }
+    },
+    "GreenMonsterDragon": {
+      "first_cut": 80,
+      "appearance": {
+        "hair_style": "none",
+        "hair_color_name": "none",
+        "hair_hex": null,
+        "skin_hex": "#6da34d",
+        "top_desc": "green dragon scales and wings",
+        "top_color_name": "green",
+        "top_hex": "#6da34d",
+        "top_pattern": "solid",
+        "bottom_desc": "green dragon tail and feet",
+        "bottom_color_name": "green",
+        "bottom_hex": "#6da34d",
+        "shoes": "none",
+        "accessories": [
+          "googly_eyes"
+        ],
+        "face_style": "googly_eyes",
+        "body_type": "classic_blocky",
+        "notable": "green dragon with googly eyes and wings"
+      }
+    },
+    "BrownBearPlush": {
+      "first_cut": 88,
+      "appearance": {
+        "hair_style": "none",
+        "hair_color_name": "none",
+        "hair_hex": "#000000",
+        "skin_hex": "#8B4513",
+        "top_desc": "brown plush body",
+        "top_color_name": "brown",
+        "top_hex": "#8B4513",
+        "top_pattern": "solid",
+        "bottom_desc": "none",
+        "bottom_color_name": "none",
+        "bottom_hex": "#000000",
+        "shoes": "none",
+        "accessories": [],
+        "face_style": "simple black nose and mouth with round eyes",
+        "body_type": "other",
+        "notable": "giant teddy bear plush"
+      }
+    },
+    "BlondeBoyYellowStriped": {
+      "first_cut": 112,
+      "appearance": {
+        "hair_style": "messy_short",
+        "hair_color_name": "blonde",
+        "hair_hex": "#fce566",
+        "skin_hex": "#f3d3a5",
+        "top_desc": "yellow and black horizontal striped shirt",
+        "top_color_name": "yellow",
+        "top_hex": "#fce566",
+        "top_pattern": "striped",
+        "bottom_desc": "black pants",
+        "bottom_color_name": "black",
+        "bottom_hex": "#000000",
+        "shoes": "none_visible",
+        "accessories": [],
+        "face_style": "simple_eyes_mouth",
+        "body_type": "classic_blocky",
+        "notable": "none"
+      }
+    },
+    "BrownHairGreenCardigan": {
+      "first_cut": 112,
+      "appearance": {
+        "hair_style": "short_parted",
+        "hair_color_name": "brown",
+        "hair_hex": "#4a2c1a",
+        "skin_hex": "#f3d3a5",
+        "top_desc": "dark green cardigan over white shirt",
+        "top_color_name": "green",
+        "top_hex": "#3a4a30",
+        "top_pattern": "solid",
+        "bottom_desc": "black pants with white belt",
+        "bottom_color_name": "black",
+        "bottom_hex": "#000000",
+        "shoes": "none_visible",
+        "accessories": [],
+        "face_style": "simple_eyes_mouth",
+        "body_type": "classic_blocky",
+        "notable": "none"
+      }
+    },
+    "ScribbleMonster": {
+      "first_cut": 120,
+      "appearance": {
+        "hair_style": "none",
+        "hair_color_name": "none",
+        "hair_hex": "#000000",
+        "skin_hex": "#000000",
+        "top_desc": "scribble texture",
+        "top_color_name": "black",
+        "top_hex": "#000000",
+        "top_pattern": "other",
+        "bottom_desc": "scribble texture",
+        "bottom_color_name": "black",
+        "bottom_hex": "#000000",
+        "shoes": "none",
+        "accessories": [],
+        "face_style": "none",
+        "body_type": "other",
+        "notable": "appears as a black scribbled silhouette"
+      }
+    },
+    "RedHairVarsityBoy": {
+      "first_cut": 128,
+      "appearance": {
+        "hair_style": "messy_shag",
+        "hair_color_name": "red",
+        "hair_hex": "#a03020",
+        "skin_hex": "#f5d0b0",
+        "top_desc": "varsity_jacket",
+        "top_color_name": "red_and_white",
+        "top_hex": "#a03020",
+        "top_pattern": "logo",
+        "bottom_desc": "dark_pants",
+        "bottom_color_name": "dark_grey",
+        "bottom_hex": "#303030",
+        "shoes": "other",
+        "accessories": [],
+        "face_style": "classic_blocky",
+        "body_type": "classic_blocky",
+        "notable": "number 7 on sleeve"
+      }
+    }
+  },
+  "cuts": [
+    {
+      "cut_index": 0,
+      "t0": 0.033,
+      "dur": 0.034,
+      "shot_size": "ms",
+      "camera_angle": "low",
+      "setting": "suburban neighborhood street at night",
+      "focus_object": "character",
+      "characters": [
+        {
+          "label": "BlondeBoyYellowJacket",
+          "box": [
+            150.0,
+            0.0,
+            600.0,
+            650.0
+          ],
+          "face_box": [
+            150.0,
+            250.0,
+            320.0,
+            500.0
+          ],
+          "pose": "Walking forward with motion blur, arms blurred out.",
+          "holding": "none",
+          "emotion_note": "neutral action shot",
+          "visible": "upper_body",
+          "facing": "three_quarter_left",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "walk"
+        }
+      ],
+      "main_subject": {
+        "label": "BlondeBoyYellowJacket",
+        "height_ratio": 0.45,
+        "center_x": 0.325,
+        "center_y": 0.375,
+        "bottom_y": 0.6
+      }
+    },
+    {
+      "cut_index": 1,
+      "t0": 0.067,
+      "dur": 0.033,
+      "shot_size": "ms",
+      "camera_angle": "low",
+      "setting": "suburban neighborhood street at night",
+      "focus_object": "character",
+      "characters": [
+        {
+          "label": "BlondeBoyYellowJacket",
+          "box": [
+            350.0,
+            0.0,
+            850.0,
+            500.0
+          ],
+          "face_box": [
+            350.0,
+            180.0,
+            500.0,
+            330.0
+          ],
+          "pose": "Walking down the sidewalk, fast motion.",
+          "holding": "none",
+          "emotion_note": "fast motion blur",
+          "visible": "full_body",
+          "facing": "three_quarter_left",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "walk"
+        }
+      ],
+      "main_subject": {
+        "label": "BlondeBoyYellowJacket",
+        "height_ratio": 0.5,
+        "center_x": 0.25,
+        "center_y": 0.6,
+        "bottom_y": 0.85
+      }
+    },
+    {
+      "cut_index": 2,
+      "t0": 0.1,
+      "dur": 1.567,
+      "shot_size": "ms",
+      "camera_angle": "low",
+      "setting": "suburban neighborhood street at night",
+      "focus_object": "character",
+      "characters": [
+        {
+          "label": "BlondeBoyYellowJacket",
+          "box": [
+            430.0,
+            0.0,
+            860.0,
+            450.0
+          ],
+          "face_box": [
+            430.0,
+            100.0,
+            570.0,
+            280.0
+          ],
+          "pose": "Walking along sidewalk past houses.",
+          "holding": "none",
+          "emotion_note": "motion blur",
+          "visible": "full_body",
+          "facing": "three_quarter_left",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "walk"
+        }
+      ],
+      "main_subject": {
+        "label": "BlondeBoyYellowJacket",
+        "height_ratio": 0.43,
+        "center_x": 0.225,
+        "center_y": 0.645,
+        "bottom_y": 0.86
+      }
+    },
+    {
+      "cut_index": 3,
+      "t0": 1.667,
+      "dur": 0.8,
+      "shot_size": "ws",
+      "camera_angle": "eye",
+      "setting": "indoor room interior with rug and chest",
+      "focus_object": "rug with drawing",
+      "characters": []
+    },
+    {
+      "cut_index": 4,
+      "t0": 2.467,
+      "dur": 0.933,
+      "shot_size": "ws",
+      "camera_angle": "eye",
+      "setting": "suburban neighborhood street with trees",
+      "focus_object": "character",
+      "characters": [
+        {
+          "label": "BlondeBoyBlueJacket",
+          "box": [
+            460.0,
+            310.0,
+            630.0,
+            500.0
+          ],
+          "face_box": [
+            460.0,
+            370.0,
+            500.0,
+            450.0
+          ],
+          "pose": "Walking on sidewalk with a blue shark floating nearby.",
+          "holding": "none",
+          "emotion_note": "casual",
+          "visible": "full_body",
+          "facing": "three_quarter_left",
+          "expression": "smug",
+          "mouth": "smile",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "walk"
+        }
+      ],
+      "main_subject": {
+        "label": "BlondeBoyBlueJacket",
+        "height_ratio": 0.17,
+        "center_x": 0.405,
+        "center_y": 0.545,
+        "bottom_y": 0.63
+      }
+    },
+    {
+      "cut_index": 5,
+      "t0": 3.4,
+      "dur": 1.767,
+      "shot_size": "ws",
+      "camera_angle": "low",
+      "setting": "forest pathway at night",
+      "focus_object": "pathway",
+      "characters": []
+    },
+    {
+      "cut_index": 6,
+      "t0": 5.167,
+      "dur": 1.466,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "house porch with front door",
+      "focus_object": "door",
+      "characters": []
+    },
+    {
+      "cut_index": 7,
+      "t0": 6.633,
+      "dur": 1.067,
+      "shot_size": "ms",
+      "camera_angle": "low",
+      "setting": "suburban sidewalk near trees",
+      "focus_object": "characters",
+      "characters": [
+        {
+          "label": "BrownHairWhiteShirtBoy",
+          "box": [
+            470.0,
+            410.0,
+            660.0,
+            670.0
+          ],
+          "face_box": [
+            470.0,
+            460.0,
+            520.0,
+            530.0
+          ],
+          "pose": "Walking forward alongside stylized dragon creatures.",
+          "holding": "none",
+          "emotion_note": "happy walk",
+          "visible": "full_body",
+          "facing": "front",
+          "expression": "happy",
+          "mouth": "smile",
+          "eyes": "closed",
+          "brows": "neutral",
+          "action": "walk"
+        },
+        {
+          "label": "BrownHairRedShirtGirl",
+          "box": [
+            490.0,
+            670.0,
+            630.0,
+            850.0
+          ],
+          "face_box": [
+            490.0,
+            720.0,
+            530.0,
+            770.0
+          ],
+          "pose": "Walking closely behind the white shirt boy.",
+          "holding": "none",
+          "emotion_note": "happy walk",
+          "visible": "full_body",
+          "facing": "front",
+          "expression": "happy",
+          "mouth": "smile",
+          "eyes": "closed",
+          "brows": "neutral",
+          "action": "walk"
+        }
+      ],
+      "main_subject": {
+        "label": "BrownHairWhiteShirtBoy",
+        "height_ratio": 0.19,
+        "center_x": 0.54,
+        "center_y": 0.565,
+        "bottom_y": 0.66
+      }
+    },
+    {
+      "cut_index": 8,
+      "t0": 7.7,
+      "dur": 1.367,
+      "shot_size": "ws",
+      "camera_angle": "low",
+      "setting": "suburban street with houses and lamp post",
+      "focus_object": "large floating shark",
+      "characters": [
+        {
+          "label": "BlondeBoyYellowJacket",
+          "box": [
+            568.0,
+            350.0,
+            976.0,
+            792.0
+          ],
+          "face_box": [
+            568.0,
+            508.0,
+            666.0,
+            662.0
+          ],
+          "pose": "Walking forward with arms outstretched holding nothing special",
+          "holding": "none",
+          "emotion_note": "cheerful",
+          "visible": "full_body",
+          "facing": "front",
+          "expression": "happy",
+          "mouth": "smile",
+          "eyes": "open",
+          "brows": "raised",
+          "action": "walk"
+        },
+        {
+          "label": "BrownHairWhiteShirtBoy",
+          "box": [
+            658.0,
+            0.0,
+            928.0,
+            310.0
+          ],
+          "face_box": [
+            658.0,
+            122.0,
+            750.0,
+            208.0
+          ],
+          "pose": "Walking on sidewalk in background",
+          "holding": "none",
+          "emotion_note": "casual",
+          "visible": "full_body",
+          "facing": "three_quarter_right",
+          "expression": "happy",
+          "mouth": "smile",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "walk"
+        }
+      ],
+      "main_subject": {
+        "label": "BlondeBoyYellowJacket",
+        "height_ratio": 0.408,
+        "center_x": 0.571,
+        "center_y": 0.772,
+        "bottom_y": 0.976
+      }
+    },
+    {
+      "cut_index": 9,
+      "t0": 9.067,
+      "dur": 1.1,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "suburban house exterior",
+      "focus_object": "character in yellow striped shirt",
+      "characters": [
+        {
+          "label": "BlondeBoyBlueJacket",
+          "box": [
+            311.0,
+            126.0,
+            619.0,
+            527.0
+          ],
+          "face_box": [
+            311.0,
+            202.0,
+            441.0,
+            393.0
+          ],
+          "pose": "Standing with arms out to sides",
+          "holding": "none",
+          "emotion_note": "unhappy",
+          "visible": "upper_body",
+          "facing": "three_quarter_left",
+          "expression": "sad",
+          "mouth": "frown",
+          "eyes": "closed",
+          "brows": "furrowed",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "BlondeBoyBlueJacket",
+        "height_ratio": 0.308,
+        "center_x": 0.327,
+        "center_y": 0.465,
+        "bottom_y": 0.619
+      }
+    },
+    {
+      "cut_index": 10,
+      "t0": 10.167,
+      "dur": 1.733,
+      "shot_size": "ms",
+      "camera_angle": "high",
+      "setting": "indoor room with wooden walls and table",
+      "focus_object": "drawing on table",
+      "characters": [
+        {
+          "label": "BrownHairRedShirtGirl",
+          "box": [
+            404.0,
+            208.0,
+            691.0,
+            761.0
+          ],
+          "face_box": [
+            404.0,
+            388.0,
+            516.0,
+            527.0
+          ],
+          "pose": "Sitting at table looking at drawing",
+          "holding": "none",
+          "emotion_note": "creative",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "happy",
+          "mouth": "smile",
+          "eyes": "open",
+          "brows": "raised",
+          "action": "sit"
+        }
+      ],
+      "main_subject": {
+        "label": "BrownHairRedShirtGirl",
+        "height_ratio": 0.287,
+        "center_x": 0.484,
+        "center_y": 0.547,
+        "bottom_y": 0.691
+      }
+    },
+    {
+      "cut_index": 11,
+      "t0": 11.9,
+      "dur": 1.733,
+      "shot_size": "ws",
+      "camera_angle": "eye",
+      "setting": "suburban street with trees and houses",
+      "focus_object": "green dragon creature",
+      "characters": [
+        {
+          "label": "BrownHairRedShirtGirl",
+          "box": [
+            494.0,
+            579.0,
+            769.0,
+            976.0
+          ],
+          "face_box": [
+            494.0,
+            708.0,
+            579.0,
+            798.0
+          ],
+          "pose": "Walking alongside a green dragon",
+          "holding": "none",
+          "emotion_note": "friendly",
+          "visible": "full_body",
+          "facing": "three_quarter_left",
+          "expression": "happy",
+          "mouth": "smile",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "walk"
+        }
+      ],
+      "main_subject": {
+        "label": "BrownHairRedShirtGirl",
+        "height_ratio": 0.275,
+        "center_x": 0.777,
+        "center_y": 0.631,
+        "bottom_y": 0.769
+      }
+    },
+    {
+      "cut_index": 12,
+      "t0": 13.633,
+      "dur": 1.067,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "suburban front yard",
+      "focus_object": "green dragon creature",
+      "characters": [
+        {
+          "label": "BrownHairRedShirtGirl",
+          "box": [
+            561.0,
+            68.0,
+            909.0,
+            426.0
+          ],
+          "face_box": [
+            561.0,
+            142.0,
+            647.0,
+            301.0
+          ],
+          "pose": "Standing next to green dragon",
+          "holding": "none",
+          "emotion_note": "calm",
+          "visible": "full_body",
+          "facing": "three_quarter_right",
+          "expression": "happy",
+          "mouth": "smile",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "BrownHairRedShirtGirl",
+        "height_ratio": 0.348,
+        "center_x": 0.247,
+        "center_y": 0.735,
+        "bottom_y": 0.909
+      }
+    },
+    {
+      "cut_index": 13,
+      "t0": 14.7,
+      "dur": 1.2,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "grocery store aisle",
+      "focus_object": "shelf and character",
+      "characters": [
+        {
+          "label": "GreyHairSweaterBoy",
+          "box": [
+            350.0,
+            576.0,
+            838.0,
+            918.0
+          ],
+          "face_box": [
+            350.0,
+            658.0,
+            483.0,
+            811.0
+          ],
+          "pose": "Standing near store shelves facing sideways",
+          "holding": "none",
+          "emotion_note": "observant",
+          "visible": "upper_body",
+          "facing": "three_quarter_left",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "GreyHairSweaterBoy",
+        "height_ratio": 0.488,
+        "center_x": 0.747,
+        "center_y": 0.594,
+        "bottom_y": 0.838
+      }
+    },
+    {
+      "cut_index": 14,
+      "t0": 15.9,
+      "dur": 1.367,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "grocery store aisle",
+      "focus_object": "character running past shelf",
+      "characters": [
+        {
+          "label": "GreyHairSweaterBoy",
+          "box": [
+            356.0,
+            564.0,
+            789.0,
+            976.0
+          ],
+          "face_box": [
+            356.0,
+            662.0,
+            484.0,
+            819.0
+          ],
+          "pose": "Running past store shelves",
+          "holding": "none",
+          "emotion_note": "shocked",
+          "visible": "full_body",
+          "facing": "three_quarter_left",
+          "expression": "surprised",
+          "mouth": "open_small",
+          "eyes": "wide",
+          "brows": "raised",
+          "action": "run"
+        }
+      ],
+      "main_subject": {
+        "label": "GreyHairSweaterBoy",
+        "height_ratio": 0.433,
+        "center_x": 0.77,
+        "center_y": 0.573,
+        "bottom_y": 0.789
+      }
+    },
+    {
+      "cut_index": 15,
+      "t0": 17.267,
+      "dur": 1.066,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "grocery store checkout",
+      "focus_object": "cylinders on counter",
+      "characters": [
+        {
+          "label": "GreyHairSweaterBoy",
+          "box": [
+            328.0,
+            448.0,
+            780.0,
+            902.0
+          ],
+          "face_box": [
+            328.0,
+            619.0,
+            472.0,
+            773.0
+          ],
+          "pose": "Standing behind store counter with cylinders",
+          "holding": "none",
+          "emotion_note": "attentive",
+          "visible": "upper_body",
+          "facing": "three_quarter_left",
+          "expression": "surprised",
+          "mouth": "open_small",
+          "eyes": "open",
+          "brows": "raised",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "GreyHairSweaterBoy",
+        "height_ratio": 0.452,
+        "center_x": 0.675,
+        "center_y": 0.554,
+        "bottom_y": 0.78
+      }
+    },
+    {
+      "cut_index": 16,
+      "t0": 18.333,
+      "dur": 1.7,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "bedroom interior looking out window",
+      "focus_object": "BlondeBoyYellowJacket",
+      "characters": []
+    },
+    {
+      "cut_index": 17,
+      "t0": 20.033,
+      "dur": 1.067,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "outdoor yard in front of house",
+      "focus_object": "BlondeBoyYellowJacket",
+      "characters": []
+    },
+    {
+      "cut_index": 18,
+      "t0": 21.1,
+      "dur": 0.933,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "suburban sidewalk in front of house",
+      "focus_object": "BlondeBoyYellowJacket",
+      "characters": []
+    },
+    {
+      "cut_index": 19,
+      "t0": 22.033,
+      "dur": 0.7,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "suburban street",
+      "focus_object": "BlondeBoyYellowJacket",
+      "characters": []
+    },
+    {
+      "cut_index": 20,
+      "t0": 22.733,
+      "dur": 1.2,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "porch entrance",
+      "focus_object": "BlondeBoyYellowJacket",
+      "characters": []
+    },
+    {
+      "cut_index": 21,
+      "t0": 23.933,
+      "dur": 1.534,
+      "shot_size": "ws",
+      "camera_angle": "eye",
+      "setting": "suburban sidewalk and yard",
+      "focus_object": "group",
+      "characters": []
+    },
+    {
+      "cut_index": 22,
+      "t0": 25.467,
+      "dur": 1.166,
+      "shot_size": "ws",
+      "camera_angle": "high",
+      "setting": "suburban neighborhood at night",
+      "focus_object": "RedMonster",
+      "characters": []
+    },
+    {
+      "cut_index": 23,
+      "t0": 26.633,
+      "dur": 1.767,
+      "shot_size": "ws",
+      "camera_angle": "high",
+      "setting": "suburban neighborhood at night with snow",
+      "focus_object": "GreenMonster",
+      "characters": []
+    },
+    {
+      "cut_index": 24,
+      "t0": 28.4,
+      "dur": 0.9,
+      "shot_size": "ws",
+      "camera_angle": "eye",
+      "setting": "woods at night",
+      "focus_object": "silhouette",
+      "characters": [
+        {
+          "label": "RedMonster",
+          "box": [
+            471.0,
+            601.0,
+            793.0,
+            999.0
+          ],
+          "face_box": null,
+          "pose": "crouched silhouette in dark woods",
+          "holding": "none",
+          "emotion_note": "mysterious",
+          "visible": "partial",
+          "facing": "side_right",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "RedMonster",
+        "height_ratio": 0.322,
+        "center_x": 0.8,
+        "center_y": 0.632,
+        "bottom_y": 0.793
+      }
+    },
+    {
+      "cut_index": 25,
+      "t0": 29.3,
+      "dur": 1.1,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "house exterior at night",
+      "focus_object": "RedMonster",
+      "characters": [
+        {
+          "label": "RedMonster",
+          "box": [
+            425.0,
+            233.0,
+            642.0,
+            577.0
+          ],
+          "face_box": [
+            432.0,
+            413.0,
+            495.0,
+            498.0
+          ],
+          "pose": "standing with wings spread",
+          "holding": "none",
+          "emotion_note": "startled",
+          "visible": "full_body",
+          "facing": "front",
+          "expression": "surprised",
+          "mouth": "open_small",
+          "eyes": "open",
+          "brows": "raised",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "RedMonster",
+        "height_ratio": 0.217,
+        "center_x": 0.405,
+        "center_y": 0.533,
+        "bottom_y": 0.642
+      }
+    },
+    {
+      "cut_index": 26,
+      "t0": 30.4,
+      "dur": 1.233,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "porch",
+      "focus_object": "BrownHairRedShirtGirl",
+      "characters": [
+        {
+          "label": "BrownHairRedShirtGirl",
+          "box": [
+            248.0,
+            100.0,
+            656.0,
+            688.0
+          ],
+          "face_box": [
+            248.0,
+            325.0,
+            340.0,
+            481.0
+          ],
+          "pose": "standing on porch",
+          "holding": "none",
+          "emotion_note": "calm",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "BrownHairRedShirtGirl",
+        "height_ratio": 0.408,
+        "center_x": 0.394,
+        "center_y": 0.452,
+        "bottom_y": 0.656
+      }
+    },
+    {
+      "cut_index": 27,
+      "t0": 31.633,
+      "dur": 0.767,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "porch",
+      "focus_object": "BrownHairRedShirtGirl",
+      "characters": [
+        {
+          "label": "BrownHairRedShirtGirl",
+          "box": [
+            346.0,
+            404.0,
+            643.0,
+            818.0
+          ],
+          "face_box": [
+            346.0,
+            547.0,
+            417.0,
+            694.0
+          ],
+          "pose": "standing on porch",
+          "holding": "none",
+          "emotion_note": "calm",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "BrownHairRedShirtGirl",
+        "height_ratio": 0.297,
+        "center_x": 0.611,
+        "center_y": 0.494,
+        "bottom_y": 0.643
+      }
+    },
+    {
+      "cut_index": 28,
+      "t0": 32.4,
+      "dur": 0.1,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "porch",
+      "focus_object": "BrownHairRedShirtGirl",
+      "characters": [
+        {
+          "label": "BrownHairRedShirtGirl",
+          "box": [
+            340.0,
+            411.0,
+            645.0,
+            825.0
+          ],
+          "face_box": [
+            340.0,
+            554.0,
+            413.0,
+            698.0
+          ],
+          "pose": "standing on porch",
+          "holding": "none",
+          "emotion_note": "calm",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "BrownHairRedShirtGirl",
+        "height_ratio": 0.305,
+        "center_x": 0.618,
+        "center_y": 0.492,
+        "bottom_y": 0.645
+      }
+    },
+    {
+      "cut_index": 29,
+      "t0": 32.5,
+      "dur": 0.567,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "porch",
+      "focus_object": "BrownHairRedShirtGirl",
+      "characters": [
+        {
+          "label": "BrownHairRedShirtGirl",
+          "box": [
+            339.0,
+            411.0,
+            645.0,
+            825.0
+          ],
+          "face_box": [
+            339.0,
+            554.0,
+            413.0,
+            698.0
+          ],
+          "pose": "standing on porch",
+          "holding": "none",
+          "emotion_note": "calm",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "BrownHairRedShirtGirl",
+        "height_ratio": 0.306,
+        "center_x": 0.618,
+        "center_y": 0.492,
+        "bottom_y": 0.645
+      }
+    },
+    {
+      "cut_index": 30,
+      "t0": 33.067,
+      "dur": 0.833,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "interior",
+      "focus_object": "bulletin board",
+      "characters": []
+    },
+    {
+      "cut_index": 31,
+      "t0": 33.9,
+      "dur": 1.667,
+      "shot_size": "ws",
+      "camera_angle": "eye",
+      "setting": "woods at night",
+      "focus_object": "woods",
+      "characters": []
+    },
+    {
+      "cut_index": 32,
+      "t0": 35.567,
+      "dur": 1.166,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "porch",
+      "focus_object": "BrownHairBraidsGirl",
+      "characters": [
+        {
+          "label": "BrownHairBraidsGirl",
+          "box": [
+            337.0,
+            335.0,
+            689.0,
+            796.0
+          ],
+          "face_box": [
+            337.0,
+            482.0,
+            423.0,
+            674.0
+          ],
+          "pose": "standing on porch with arms out",
+          "holding": "none",
+          "emotion_note": "angry and complaining",
+          "visible": "upper_body",
+          "facing": "three_quarter_right",
+          "expression": "angry",
+          "mouth": "frown",
+          "eyes": "open",
+          "brows": "furrowed",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "BrownHairBraidsGirl",
+        "height_ratio": 0.352,
+        "center_x": 0.566,
+        "center_y": 0.513,
+        "bottom_y": 0.689
+      }
+    },
+    {
+      "cut_index": 33,
+      "t0": 36.733,
+      "dur": 1.834,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "neighborhood_street",
+      "focus_object": "BrownHairBraidsGirl",
+      "characters": [
+        {
+          "label": "BrownHairBraidsGirl",
+          "box": [
+            376.0,
+            686.0,
+            1000.0,
+            1000.0
+          ],
+          "face_box": [
+            376.0,
+            696.0,
+            558.0,
+            1000.0
+          ],
+          "pose": "standing on sidewalk talking",
+          "holding": "none",
+          "emotion_note": "annoyed",
+          "visible": "upper_body",
+          "facing": "three_quarter_left",
+          "expression": "angry",
+          "mouth": "frown",
+          "eyes": "open",
+          "brows": "furrowed",
+          "action": "idle"
+        },
+        {
+          "label": "BrownHairWhiteShirtBoy",
+          "box": [
+            296.0,
+            196.0,
+            911.0,
+            513.0
+          ],
+          "face_box": [
+            296.0,
+            203.0,
+            471.0,
+            329.0
+          ],
+          "pose": "standing behind post",
+          "holding": "none",
+          "emotion_note": "neutral",
+          "visible": "full_body",
+          "facing": "side_right",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "BrownHairBraidsGirl",
+        "height_ratio": 0.624,
+        "center_x": 0.843,
+        "center_y": 0.688,
+        "bottom_y": 1.0
+      }
+    },
+    {
+      "cut_index": 34,
+      "t0": 38.567,
+      "dur": 1.266,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "porch",
+      "focus_object": "BrownHairRedShirtGirl",
+      "characters": [
+        {
+          "label": "BrownHairRedShirtGirl",
+          "box": [
+            354.0,
+            187.0,
+            638.0,
+            541.0
+          ],
+          "face_box": [
+            354.0,
+            278.0,
+            439.0,
+            429.0
+          ],
+          "pose": "standing on porch next to toy boat",
+          "holding": "none",
+          "emotion_note": "sad",
+          "visible": "full_body",
+          "facing": "front",
+          "expression": "sad",
+          "mouth": "frown",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "BrownHairRedShirtGirl",
+        "height_ratio": 0.284,
+        "center_x": 0.364,
+        "center_y": 0.496,
+        "bottom_y": 0.638
+      }
+    },
+    {
+      "cut_index": 35,
+      "t0": 39.833,
+      "dur": 1.1,
+      "shot_size": "cu",
+      "camera_angle": "low",
+      "setting": "porch",
+      "focus_object": "toy boat",
+      "characters": []
+    },
+    {
+      "cut_index": 36,
+      "t0": 40.933,
+      "dur": 1.534,
+      "shot_size": "ms",
+      "camera_angle": "low",
+      "setting": "porch",
+      "focus_object": "BrownHairRedShirtGirl",
+      "characters": [
+        {
+          "label": "BrownHairRedShirtGirl",
+          "box": [
+            347.0,
+            642.0,
+            692.0,
+            1000.0
+          ],
+          "face_box": [
+            347.0,
+            800.0,
+            442.0,
+            908.0
+          ],
+          "pose": "reaching towards toy boat",
+          "holding": "none",
+          "emotion_note": "excited",
+          "visible": "upper_body",
+          "facing": "three_quarter_left",
+          "expression": "happy",
+          "mouth": "smile",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "other",
+          "action_raw": "reach"
+        }
+      ],
+      "main_subject": {
+        "label": "BrownHairRedShirtGirl",
+        "height_ratio": 0.345,
+        "center_x": 0.821,
+        "center_y": 0.519,
+        "bottom_y": 0.692
+      }
+    },
+    {
+      "cut_index": 37,
+      "t0": 42.467,
+      "dur": 1.566,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "neighborhood_street",
+      "focus_object": "BlondeBoyYellowJacket",
+      "characters": [
+        {
+          "label": "BlondeBoyYellowJacket",
+          "box": [
+            334.0,
+            305.0,
+            647.0,
+            613.0
+          ],
+          "face_box": [
+            334.0,
+            432.0,
+            433.0,
+            599.0
+          ],
+          "pose": "walking down sidewalk",
+          "holding": "none",
+          "emotion_note": "angry",
+          "visible": "full_body",
+          "facing": "front",
+          "expression": "angry",
+          "mouth": "frown",
+          "eyes": "open",
+          "brows": "furrowed",
+          "action": "walk"
+        },
+        {
+          "label": "GreyHairSweaterBoy",
+          "box": [
+            346.0,
+            0.0,
+            589.0,
+            248.0
+          ],
+          "face_box": [
+            346.0,
+            36.0,
+            417.0,
+            142.0
+          ],
+          "pose": "standing near mailbox",
+          "holding": "none",
+          "emotion_note": "sad",
+          "visible": "full_body",
+          "facing": "three_quarter_right",
+          "expression": "sad",
+          "mouth": "frown",
+          "eyes": "open",
+          "brows": "worried",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "BlondeBoyYellowJacket",
+        "height_ratio": 0.313,
+        "center_x": 0.459,
+        "center_y": 0.49,
+        "bottom_y": 0.647
+      }
+    },
+    {
+      "cut_index": 38,
+      "t0": 44.033,
+      "dur": 2.1,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "bedroom",
+      "focus_object": "BlondeBoyYellowJacket",
+      "characters": [
+        {
+          "label": "BlondeBoyYellowJacket",
+          "box": [
+            454.0,
+            428.0,
+            986.0,
+            1000.0
+          ],
+          "face_box": null,
+          "pose": "looking into toy chest",
+          "holding": "none",
+          "emotion_note": "neutral",
+          "visible": "upper_body",
+          "facing": "three_quarter_back",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "BlondeBoyYellowJacket",
+        "height_ratio": 0.532,
+        "center_x": 0.714,
+        "center_y": 0.72,
+        "bottom_y": 0.986
+      }
+    },
+    {
+      "cut_index": 39,
+      "t0": 46.133,
+      "dur": 1.467,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "hallway",
+      "focus_object": "BlueMonster",
+      "characters": [
+        {
+          "label": "BlueMonster",
+          "box": [
+            376.0,
+            0.0,
+            796.0,
+            686.0
+          ],
+          "face_box": [
+            404.0,
+            203.0,
+            461.0,
+            381.0
+          ],
+          "pose": "standing in hallway with arms out",
+          "holding": "none",
+          "emotion_note": "surprised",
+          "visible": "full_body",
+          "facing": "front",
+          "expression": "surprised",
+          "mouth": "open_wide",
+          "eyes": "wide",
+          "brows": "raised",
+          "action": "idle"
+        },
+        {
+          "label": "BrownHairBraidsGirl",
+          "box": [
+            499.0,
+            786.0,
+            804.0,
+            1000.0
+          ],
+          "face_box": [
+            499.0,
+            846.0,
+            568.0,
+            959.0
+          ],
+          "pose": "standing in hallway",
+          "holding": "none",
+          "emotion_note": "annoyed",
+          "visible": "full_body",
+          "facing": "front",
+          "expression": "angry",
+          "mouth": "frown",
+          "eyes": "open",
+          "brows": "furrowed",
+          "action": "idle"
+        },
+        {
+          "label": "GreyHairSweaterBoy",
+          "box": [
+            458.0,
+            623.0,
+            598.0,
+            770.0
+          ],
+          "face_box": [
+            458.0,
+            642.0,
+            497.0,
+            710.0
+          ],
+          "pose": "standing in background",
+          "holding": "none",
+          "emotion_note": "neutral",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "happy",
+          "mouth": "smile",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "BlueMonster",
+        "height_ratio": 0.42,
+        "center_x": 0.343,
+        "center_y": 0.586,
+        "bottom_y": 0.796
+      }
+    },
+    {
+      "cut_index": 40,
+      "t0": 47.6,
+      "dur": 1.0,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "indoor hallway with framed art",
+      "focus_object": "hallway wall art",
+      "characters": [
+        {
+          "label": "GreyHairSweaterBoy",
+          "box": [
+            544.0,
+            755.0,
+            947.0,
+            1000.0
+          ],
+          "face_box": [
+            558.0,
+            933.0,
+            647.0,
+            1000.0
+          ],
+          "pose": "standing sideways looking towards framed art on wall",
+          "holding": "",
+          "emotion_note": "calm observation",
+          "visible": "partial",
+          "facing": "three_quarter_left",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "GreyHairSweaterBoy",
+        "height_ratio": 0.403,
+        "center_x": 0.877,
+        "center_y": 0.746,
+        "bottom_y": 0.947
+      }
+    },
+    {
+      "cut_index": 41,
+      "t0": 48.6,
+      "dur": 1.1,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "indoor hallway with abstract painting",
+      "focus_object": "abstract framed art",
+      "characters": [
+        {
+          "label": "BlondeBoyYellowJacket",
+          "box": [
+            501.0,
+            222.0,
+            904.0,
+            448.0
+          ],
+          "face_box": [
+            501.0,
+            222.0,
+            619.0,
+            395.0
+          ],
+          "pose": "standing looking at artwork on the wall",
+          "holding": "",
+          "emotion_note": "curious",
+          "visible": "upper_body",
+          "facing": "three_quarter_right",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "BlondeBoyYellowJacket",
+        "height_ratio": 0.403,
+        "center_x": 0.335,
+        "center_y": 0.703,
+        "bottom_y": 0.904
+      }
+    },
+    {
+      "cut_index": 42,
+      "t0": 49.7,
+      "dur": 1.5,
+      "shot_size": "cu",
+      "camera_angle": "eye",
+      "setting": "close up on framed drawing",
+      "focus_object": "framed abstract drawing",
+      "characters": []
+    },
+    {
+      "cut_index": 43,
+      "t0": 51.2,
+      "dur": 1.467,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "school hallway with trophies",
+      "focus_object": "trophy shelf",
+      "characters": [
+        {
+          "label": "BlondeBoyBlueJacket",
+          "box": [
+            304.0,
+            0.0,
+            728.0,
+            359.0
+          ],
+          "face_box": [
+            304.0,
+            50.0,
+            415.0,
+            237.0
+          ],
+          "pose": "standing in hallway next to peers",
+          "holding": "",
+          "emotion_note": "neutral group pose",
+          "visible": "upper_body",
+          "facing": "three_quarter_right",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        },
+        {
+          "label": "BrownHairWhiteShirtBoy",
+          "box": [
+            311.0,
+            378.0,
+            596.0,
+            728.0
+          ],
+          "face_box": [
+            311.0,
+            477.0,
+            451.0,
+            697.0
+          ],
+          "pose": "standing behind others in hallway",
+          "holding": "",
+          "emotion_note": "neutral",
+          "visible": "upper_body",
+          "facing": "three_quarter_right",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        },
+        {
+          "label": "BrownHairRedShirtGirl",
+          "box": [
+            306.0,
+            352.0,
+            1000.0,
+            1000.0
+          ],
+          "face_box": [
+            306.0,
+            640.0,
+            549.0,
+            996.0
+          ],
+          "pose": "foreground character standing with arms down",
+          "holding": "",
+          "emotion_note": "serious expression",
+          "visible": "full_body",
+          "facing": "three_quarter_left",
+          "expression": "annoyed",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "furrowed",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "BrownHairRedShirtGirl",
+        "height_ratio": 0.694,
+        "center_x": 0.676,
+        "center_y": 0.653,
+        "bottom_y": 1.0
+      }
+    },
+    {
+      "cut_index": 44,
+      "t0": 52.667,
+      "dur": 1.133,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "school hallway",
+      "focus_object": "school doors",
+      "characters": [
+        {
+          "label": "BlondeBoyYellowJacket",
+          "box": [
+            348.0,
+            0.0,
+            794.0,
+            448.0
+          ],
+          "face_box": [
+            348.0,
+            89.0,
+            480.0,
+            319.0
+          ],
+          "pose": "standing in hallway facing left",
+          "holding": "",
+          "emotion_note": "observing",
+          "visible": "upper_body",
+          "facing": "three_quarter_left",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        },
+        {
+          "label": "BrownHairWhiteShirtBoy",
+          "box": [
+            348.0,
+            488.0,
+            730.0,
+            993.0
+          ],
+          "face_box": [
+            348.0,
+            671.0,
+            458.0,
+            884.0
+          ],
+          "pose": "standing facing camera with arms outstretched",
+          "holding": "",
+          "emotion_note": "casually posing",
+          "visible": "full_body",
+          "facing": "front",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "BlondeBoyYellowJacket",
+        "height_ratio": 0.446,
+        "center_x": 0.224,
+        "center_y": 0.571,
+        "bottom_y": 0.794
+      }
+    },
+    {
+      "cut_index": 45,
+      "t0": 53.8,
+      "dur": 1.367,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "suburban street at sunset",
+      "focus_object": "green monster walking",
+      "characters": [
+        {
+          "label": "BlondeBoyYellowJacket",
+          "box": [
+            450.0,
+            30.0,
+            822.0,
+            494.0
+          ],
+          "face_box": [
+            450.0,
+            211.0,
+            579.0,
+            378.0
+          ],
+          "pose": "walking down street alongside green creature",
+          "holding": "",
+          "emotion_note": "annoyed by monster",
+          "visible": "full_body",
+          "facing": "three_quarter_right",
+          "expression": "annoyed",
+          "mouth": "frown",
+          "eyes": "closed",
+          "brows": "furrowed",
+          "action": "walk"
+        },
+        {
+          "label": "GreenMonster",
+          "box": [
+            460.0,
+            395.0,
+            785.0,
+            943.0
+          ],
+          "face_box": [
+            460.0,
+            579.0,
+            521.0,
+            703.0
+          ],
+          "pose": "walking beside human character with wings out",
+          "holding": "",
+          "emotion_note": "cheerful",
+          "visible": "full_body",
+          "facing": "three_quarter_left",
+          "expression": "neutral",
+          "mouth": "open_small",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "walk"
+        }
+      ],
+      "main_subject": {
+        "label": "GreenMonster",
+        "height_ratio": 0.325,
+        "center_x": 0.669,
+        "center_y": 0.623,
+        "bottom_y": 0.785
+      }
+    },
+    {
+      "cut_index": 46,
+      "t0": 55.167,
+      "dur": 0.966,
+      "shot_size": "ms",
+      "camera_angle": "low",
+      "setting": "suburban street in front of house",
+      "focus_object": "house and walking characters",
+      "characters": [
+        {
+          "label": "GreenMonster",
+          "box": [
+            329.0,
+            0.0,
+            787.0,
+            325.0
+          ],
+          "face_box": [
+            386.0,
+            218.0,
+            458.0,
+            303.0
+          ],
+          "pose": "walking past house",
+          "holding": "",
+          "emotion_note": "content",
+          "visible": "upper_body",
+          "facing": "three_quarter_right",
+          "expression": "neutral",
+          "mouth": "open_small",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "walk"
+        },
+        {
+          "label": "BlondeBoyYellowJacket",
+          "box": [
+            439.0,
+            455.0,
+            1000.0,
+            892.0
+          ],
+          "face_box": [
+            439.0,
+            728.0,
+            598.0,
+            830.0
+          ],
+          "pose": "walking forward past camera",
+          "holding": "",
+          "emotion_note": "grumpy walk",
+          "visible": "full_body",
+          "facing": "side_right",
+          "expression": "annoyed",
+          "mouth": "frown",
+          "eyes": "closed",
+          "brows": "furrowed",
+          "action": "walk"
+        }
+      ],
+      "main_subject": {
+        "label": "BlondeBoyYellowJacket",
+        "height_ratio": 0.561,
+        "center_x": 0.673,
+        "center_y": 0.72,
+        "bottom_y": 1.0
+      }
+    },
+    {
+      "cut_index": 47,
+      "t0": 56.133,
+      "dur": 1.034,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "suburban street at sunset",
+      "focus_object": "red-haired character and green monster",
+      "characters": [
+        {
+          "label": "BrownHairRedShirtGirl",
+          "box": [
+            331.0,
+            151.0,
+            690.0,
+            612.0
+          ],
+          "face_box": [
+            331.0,
+            319.0,
+            458.0,
+            501.0
+          ],
+          "pose": "walking down street with green monster",
+          "holding": "",
+          "emotion_note": "happy and relaxed",
+          "visible": "upper_body",
+          "facing": "three_quarter_left",
+          "expression": "happy",
+          "mouth": "smile",
+          "eyes": "squint",
+          "brows": "raised",
+          "action": "walk"
+        },
+        {
+          "label": "GreenMonster",
+          "box": [
+            192.0,
+            395.0,
+            607.0,
+            943.0
+          ],
+          "face_box": [
+            192.0,
+            671.0,
+            289.0,
+            830.0
+          ],
+          "pose": "walking behind red-haired character",
+          "holding": "",
+          "emotion_note": "happy",
+          "visible": "full_body",
+          "facing": "three_quarter_left",
+          "expression": "neutral",
+          "mouth": "open_small",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "walk"
+        }
+      ],
+      "main_subject": {
+        "label": "GreenMonster",
+        "height_ratio": 0.415,
+        "center_x": 0.669,
+        "center_y": 0.4,
+        "bottom_y": 0.607
+      }
+    },
+    {
+      "cut_index": 48,
+      "t0": 57.167,
+      "dur": 1.033,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "outdoor_street",
+      "focus_object": "BlondeBoyYellowJacket",
+      "characters": [
+        {
+          "label": "BlondeBoyYellowJacket",
+          "box": [
+            450.0,
+            250.0,
+            950.0,
+            850.0
+          ],
+          "face_box": [
+            450.0,
+            450.0,
+            600.0,
+            650.0
+          ],
+          "pose": "standing facing camera with green monster wings on back",
+          "holding": "none",
+          "emotion_note": "happy",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "happy",
+          "mouth": "smile",
+          "eyes": "closed",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "BlondeBoyYellowJacket",
+        "height_ratio": 0.5,
+        "center_x": 0.55,
+        "center_y": 0.7,
+        "bottom_y": 0.95
+      }
+    },
+    {
+      "cut_index": 49,
+      "t0": 58.2,
+      "dur": 1.367,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "outdoor_house",
+      "focus_object": "BlondeBoyYellowJacket",
+      "characters": [
+        {
+          "label": "BlondeBoyYellowJacket",
+          "box": [
+            400.0,
+            40.0,
+            900.0,
+            500.0
+          ],
+          "face_box": [
+            400.0,
+            150.0,
+            550.0,
+            350.0
+          ],
+          "pose": "walking past fence",
+          "holding": "none",
+          "emotion_note": "sad",
+          "visible": "upper_body",
+          "facing": "side_left",
+          "expression": "sad",
+          "mouth": "frown",
+          "eyes": "open",
+          "brows": "furrowed",
+          "action": "walk"
+        }
+      ],
+      "main_subject": {
+        "label": "BlondeBoyYellowJacket",
+        "height_ratio": 0.5,
+        "center_x": 0.27,
+        "center_y": 0.65,
+        "bottom_y": 0.9
+      }
+    },
+    {
+      "cut_index": 50,
+      "t0": 59.567,
+      "dur": 2.366,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "bedroom",
+      "focus_object": "BlondeBoyYellowJacket",
+      "characters": [
+        {
+          "label": "BlondeBoyYellowJacket",
+          "box": [
+            400.0,
+            350.0,
+            480.0,
+            750.0
+          ],
+          "face_box": [
+            400.0,
+            550.0,
+            460.0,
+            700.0
+          ],
+          "pose": "lying in bed under blue blanket",
+          "holding": "none",
+          "emotion_note": "sad",
+          "visible": "partial",
+          "facing": "side_right",
+          "expression": "sad",
+          "mouth": "frown",
+          "eyes": "open",
+          "brows": "furrowed",
+          "action": "lie_down"
+        }
+      ],
+      "main_subject": {
+        "label": "BlondeBoyYellowJacket",
+        "height_ratio": 0.08,
+        "center_x": 0.55,
+        "center_y": 0.44,
+        "bottom_y": 0.48
+      }
+    },
+    {
+      "cut_index": 51,
+      "t0": 61.933,
+      "dur": 1.567,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "bedroom",
+      "focus_object": "BlondeBoyYellowJacket",
+      "characters": [
+        {
+          "label": "BlondeBoyYellowJacket",
+          "box": [
+            350.0,
+            150.0,
+            550.0,
+            500.0
+          ],
+          "face_box": [
+            350.0,
+            250.0,
+            450.0,
+            450.0
+          ],
+          "pose": "lying in bed under blue blanket",
+          "holding": "none",
+          "emotion_note": "sleeping",
+          "visible": "partial",
+          "facing": "side_left",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "closed",
+          "brows": "neutral",
+          "action": "lie_down"
+        }
+      ],
+      "main_subject": {
+        "label": "BlondeBoyYellowJacket",
+        "height_ratio": 0.2,
+        "center_x": 0.325,
+        "center_y": 0.45,
+        "bottom_y": 0.55
+      }
+    },
+    {
+      "cut_index": 52,
+      "t0": 63.5,
+      "dur": 1.767,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "bedroom",
+      "focus_object": "BrownHairBeardMan",
+      "characters": [
+        {
+          "label": "BrownHairBeardMan",
+          "box": [
+            350.0,
+            150.0,
+            950.0,
+            850.0
+          ],
+          "face_box": [
+            350.0,
+            400.0,
+            550.0,
+            600.0
+          ],
+          "pose": "standing in doorway",
+          "holding": "none",
+          "emotion_note": "angry",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "angry",
+          "mouth": "frown",
+          "eyes": "open",
+          "brows": "furrowed",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "BrownHairBeardMan",
+        "height_ratio": 0.6,
+        "center_x": 0.5,
+        "center_y": 0.65,
+        "bottom_y": 0.95
+      }
+    },
+    {
+      "cut_index": 53,
+      "t0": 65.267,
+      "dur": 1.4,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "bedroom",
+      "focus_object": "other",
+      "characters": []
+    },
+    {
+      "cut_index": 54,
+      "t0": 66.667,
+      "dur": 1.566,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "bedroom",
+      "focus_object": "BrownHairBeardMan",
+      "characters": [
+        {
+          "label": "BrownHairBeardMan",
+          "box": [
+            390.0,
+            300.0,
+            620.0,
+            700.0
+          ],
+          "face_box": [
+            390.0,
+            400.0,
+            520.0,
+            580.0
+          ],
+          "pose": "standing in doorway",
+          "holding": "none",
+          "emotion_note": "neutral",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "BrownHairBeardMan",
+        "height_ratio": 0.23,
+        "center_x": 0.5,
+        "center_y": 0.505,
+        "bottom_y": 0.62
+      }
+    },
+    {
+      "cut_index": 55,
+      "t0": 68.233,
+      "dur": 1.767,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "bedroom",
+      "focus_object": "BrownHairCardiganMan",
+      "characters": [
+        {
+          "label": "BrownHairCardiganMan",
+          "box": [
+            330.0,
+            100.0,
+            700.0,
+            800.0
+          ],
+          "face_box": [
+            330.0,
+            330.0,
+            500.0,
+            530.0
+          ],
+          "pose": "standing over bed",
+          "holding": "none",
+          "emotion_note": "caring",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "happy",
+          "mouth": "smile",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        },
+        {
+          "label": "BlondeBoyYellowJacket",
+          "box": [
+            730.0,
+            0.0,
+            1000.0,
+            600.0
+          ],
+          "face_box": [
+            730.0,
+            150.0,
+            950.0,
+            350.0
+          ],
+          "pose": "lying in bed",
+          "holding": "none",
+          "emotion_note": "sad",
+          "visible": "partial",
+          "facing": "side_left",
+          "expression": "sad",
+          "mouth": "frown",
+          "eyes": "open",
+          "brows": "furrowed",
+          "action": "lie_down"
+        }
+      ],
+      "main_subject": {
+        "label": "BrownHairCardiganMan",
+        "height_ratio": 0.37,
+        "center_x": 0.45,
+        "center_y": 0.515,
+        "bottom_y": 0.7
+      }
+    },
+    {
+      "cut_index": 56,
+      "t0": 70.0,
+      "dur": 0.733,
+      "shot_size": "ws",
+      "camera_angle": "eye",
+      "setting": "exterior house at night",
+      "focus_object": "house",
+      "characters": []
+    },
+    {
+      "cut_index": 57,
+      "t0": 70.733,
+      "dur": 1.2,
+      "shot_size": "mcu",
+      "camera_angle": "high",
+      "setting": "bedroom at night",
+      "focus_object": "character in bed",
+      "characters": [
+        {
+          "label": "BlondeBoyYellowJacket",
+          "box": [
+            308.0,
+            305.0,
+            599.0,
+            874.0
+          ],
+          "face_box": [
+            310.0,
+            477.0,
+            497.0,
+            843.0
+          ],
+          "pose": "lying in bed sleeping under covers",
+          "holding": "none",
+          "emotion_note": "sleeping peacefully",
+          "visible": "partial",
+          "facing": "three_quarter_right",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "closed",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "BlondeBoyYellowJacket",
+        "height_ratio": 0.291,
+        "center_x": 0.59,
+        "center_y": 0.454,
+        "bottom_y": 0.599
+      }
+    },
+    {
+      "cut_index": 58,
+      "t0": 71.933,
+      "dur": 1.534,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "bedroom looking out window",
+      "focus_object": "window",
+      "characters": []
+    },
+    {
+      "cut_index": 59,
+      "t0": 73.467,
+      "dur": 2.5,
+      "shot_size": "cu",
+      "camera_angle": "high",
+      "setting": "tabletop drawing",
+      "focus_object": "paper drawing of bird",
+      "characters": []
+    },
+    {
+      "cut_index": 60,
+      "t0": 75.967,
+      "dur": 1.433,
+      "shot_size": "mcu",
+      "camera_angle": "high",
+      "setting": "bedroom at night",
+      "focus_object": "character in bed",
+      "characters": [
+        {
+          "label": "BlondeBoyYellowJacket",
+          "box": [
+            376.0,
+            59.0,
+            786.0,
+            595.0
+          ],
+          "face_box": [
+            409.0,
+            362.0,
+            539.0,
+            593.0
+          ],
+          "pose": "lying in bed frowning",
+          "holding": "none",
+          "emotion_note": "troubled sleep",
+          "visible": "partial",
+          "facing": "three_quarter_left",
+          "expression": "sad",
+          "mouth": "frown",
+          "eyes": "closed",
+          "brows": "furrowed",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "BlondeBoyYellowJacket",
+        "height_ratio": 0.41,
+        "center_x": 0.327,
+        "center_y": 0.581,
+        "bottom_y": 0.786
+      }
+    },
+    {
+      "cut_index": 61,
+      "t0": 77.4,
+      "dur": 1.1,
+      "shot_size": "ms",
+      "camera_angle": "high",
+      "setting": "bedroom at night",
+      "focus_object": "character in bed",
+      "characters": [
+        {
+          "label": "BlondeBoyYellowJacket",
+          "box": [
+            386.0,
+            292.0,
+            470.0,
+            680.0
+          ],
+          "face_box": [
+            386.0,
+            292.0,
+            470.0,
+            680.0
+          ],
+          "pose": "lying flat on back under covers",
+          "holding": "none",
+          "emotion_note": "sleeping deeply",
+          "visible": "head_only",
+          "facing": "front",
+          "expression": "sad",
+          "mouth": "frown",
+          "eyes": "closed",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "BlondeBoyYellowJacket",
+        "height_ratio": 0.084,
+        "center_x": 0.486,
+        "center_y": 0.428,
+        "bottom_y": 0.47
+      }
+    },
+    {
+      "cut_index": 62,
+      "t0": 78.5,
+      "dur": 1.267,
+      "shot_size": "cu",
+      "camera_angle": "high",
+      "setting": "bedroom at night",
+      "focus_object": "character face",
+      "characters": [
+        {
+          "label": "BlondeBoyYellowJacket",
+          "box": [
+            232.0,
+            241.0,
+            483.0,
+            788.0
+          ],
+          "face_box": [
+            232.0,
+            241.0,
+            483.0,
+            788.0
+          ],
+          "pose": "lying in bed awake with wide eyes",
+          "holding": "none",
+          "emotion_note": "panicked or short of breath",
+          "visible": "head_only",
+          "facing": "front",
+          "expression": "scared",
+          "mouth": "open_small",
+          "eyes": "wide",
+          "brows": "worried",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "BlondeBoyYellowJacket",
+        "height_ratio": 0.251,
+        "center_x": 0.514,
+        "center_y": 0.357,
+        "bottom_y": 0.483
+      }
+    },
+    {
+      "cut_index": 63,
+      "t0": 79.767,
+      "dur": 0.933,
+      "shot_size": "ws",
+      "camera_angle": "high",
+      "setting": "bedroom at night",
+      "focus_object": "character in bed",
+      "characters": [
+        {
+          "label": "BlondeBoyYellowJacket",
+          "box": [
+            263.0,
+            221.0,
+            357.0,
+            613.0
+          ],
+          "face_box": [
+            263.0,
+            221.0,
+            357.0,
+            613.0
+          ],
+          "pose": "lying in bed under heavy blankets",
+          "holding": "none",
+          "emotion_note": "distressed",
+          "visible": "head_only",
+          "facing": "front",
+          "expression": "scared",
+          "mouth": "open_small",
+          "eyes": "wide",
+          "brows": "worried",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "BlondeBoyYellowJacket",
+        "height_ratio": 0.094,
+        "center_x": 0.417,
+        "center_y": 0.31,
+        "bottom_y": 0.357
+      }
+    },
+    {
+      "cut_index": 64,
+      "t0": 80.7,
+      "dur": 1.267,
+      "shot_size": "mcu",
+      "camera_angle": "high",
+      "setting": "indoor bedroom",
+      "focus_object": "BlondeBoyYellowJacket",
+      "characters": [
+        {
+          "label": "BlondeBoyYellowJacket",
+          "box": [
+            308.0,
+            48.0,
+            597.0,
+            680.0
+          ],
+          "face_box": [
+            386.0,
+            126.0,
+            513.0,
+            447.0
+          ],
+          "pose": "lying in bed covered by blanket",
+          "holding": "other",
+          "emotion_note": "Annoyed expression while lying in bed",
+          "visible": "upper_body",
+          "facing": "three_quarter_left",
+          "expression": "annoyed",
+          "mouth": "frown",
+          "eyes": "open",
+          "brows": "furrowed",
+          "action": "lie_down"
+        }
+      ],
+      "main_subject": {
+        "label": "BlondeBoyYellowJacket",
+        "height_ratio": 0.289,
+        "center_x": 0.364,
+        "center_y": 0.453,
+        "bottom_y": 0.597
+      }
+    },
+    {
+      "cut_index": 65,
+      "t0": 81.967,
+      "dur": 1.133,
+      "shot_size": "ms",
+      "camera_angle": "high",
+      "setting": "indoor bedroom",
+      "focus_object": "bed",
+      "characters": [
+        {
+          "label": "BlondeBoyYellowJacket",
+          "box": [
+            337.0,
+            439.0,
+            497.0,
+            683.0
+          ],
+          "face_box": [
+            387.0,
+            463.0,
+            461.0,
+            621.0
+          ],
+          "pose": "lying in bed covered by blanket",
+          "holding": "other",
+          "emotion_note": "Resting in bed",
+          "visible": "upper_body",
+          "facing": "side_left",
+          "expression": "annoyed",
+          "mouth": "frown",
+          "eyes": "open",
+          "brows": "furrowed",
+          "action": "lie_down"
+        }
+      ],
+      "main_subject": {
+        "label": "BlondeBoyYellowJacket",
+        "height_ratio": 0.16,
+        "center_x": 0.561,
+        "center_y": 0.417,
+        "bottom_y": 0.497
+      }
+    },
+    {
+      "cut_index": 66,
+      "t0": 83.1,
+      "dur": 1.567,
+      "shot_size": "ws",
+      "camera_angle": "eye",
+      "setting": "outdoor suburban street",
+      "focus_object": "street",
+      "characters": []
+    },
+    {
+      "cut_index": 67,
+      "t0": 84.667,
+      "dur": 1.433,
+      "shot_size": "ws",
+      "camera_angle": "eye",
+      "setting": "outdoor suburban street",
+      "focus_object": "street",
+      "characters": []
+    },
+    {
+      "cut_index": 68,
+      "t0": 86.1,
+      "dur": 0.6,
+      "shot_size": "ws",
+      "camera_angle": "eye",
+      "setting": "outdoor house front",
+      "focus_object": "GreenMonster",
+      "characters": [
+        {
+          "label": "GreenMonster",
+          "box": [
+            419.0,
+            120.0,
+            843.0,
+            792.0
+          ],
+          "face_box": [
+            421.0,
+            301.0,
+            510.0,
+            552.0
+          ],
+          "pose": "standing monster with wide eyes and arms out",
+          "holding": "other",
+          "emotion_note": "Startled or surprised reaction",
+          "visible": "full_body",
+          "facing": "three_quarter_left",
+          "expression": "surprised",
+          "mouth": "o_shape",
+          "eyes": "wide",
+          "brows": "neutral",
+          "action": "idle"
+        },
+        {
+          "label": "BrownHairRedShirtGirl",
+          "box": [
+            471.0,
+            742.0,
+            682.0,
+            946.0
+          ],
+          "face_box": [
+            504.0,
+            799.0,
+            563.0,
+            868.0
+          ],
+          "pose": "standing on front porch steps",
+          "holding": "other",
+          "emotion_note": "Unhappy look on porch",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "sad",
+          "mouth": "frown",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "GreenMonster",
+        "height_ratio": 0.424,
+        "center_x": 0.456,
+        "center_y": 0.631,
+        "bottom_y": 0.843
+      }
+    },
+    {
+      "cut_index": 69,
+      "t0": 86.7,
+      "dur": 0.5,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "outdoor house front",
+      "focus_object": "BlueMonster",
+      "characters": [
+        {
+          "label": "BlueMonster",
+          "box": [
+            424.0,
+            502.0,
+            595.0,
+            874.0
+          ],
+          "face_box": null,
+          "pose": "shark floating in air near porch",
+          "holding": "other",
+          "emotion_note": "Floating shark creature",
+          "visible": "partial",
+          "facing": "three_quarter_right",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "fly_float"
+        },
+        {
+          "label": "BlondeBoyBlueJacket",
+          "box": [
+            530.0,
+            521.0,
+            694.0,
+            693.0
+          ],
+          "face_box": null,
+          "pose": "standing on porch",
+          "holding": "other",
+          "emotion_note": "Neutral standing pose",
+          "visible": "upper_body",
+          "facing": "three_quarter_right",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "BlueMonster",
+        "height_ratio": 0.171,
+        "center_x": 0.688,
+        "center_y": 0.509,
+        "bottom_y": 0.595
+      }
+    },
+    {
+      "cut_index": 70,
+      "t0": 87.2,
+      "dur": 0.067,
+      "shot_size": "cu",
+      "camera_angle": "eye",
+      "setting": "outdoor house wall",
+      "focus_object": "BlueMonster",
+      "characters": [
+        {
+          "label": "BlueMonster",
+          "box": [
+            448.0,
+            0.0,
+            625.0,
+            260.0
+          ],
+          "face_box": null,
+          "pose": "shark floating past window",
+          "holding": "other",
+          "emotion_note": "Floating past wall",
+          "visible": "partial",
+          "facing": "side_right",
+          "expression": "neutral",
+          "mouth": "open_small",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "fly_float"
+        }
+      ],
+      "main_subject": {
+        "label": "BlueMonster",
+        "height_ratio": 0.177,
+        "center_x": 0.13,
+        "center_y": 0.536,
+        "bottom_y": 0.625
+      }
+    },
+    {
+      "cut_index": 71,
+      "t0": 87.267,
+      "dur": 0.7,
+      "shot_size": "ms",
+      "camera_angle": "high",
+      "setting": "outdoor house roof",
+      "focus_object": "BrownHairWhiteShirtBoy",
+      "characters": [
+        {
+          "label": "BrownHairWhiteShirtBoy",
+          "box": [
+            278.0,
+            194.0,
+            558.0,
+            1000.0
+          ],
+          "face_box": [
+            287.0,
+            197.0,
+            396.0,
+            430.0
+          ],
+          "pose": "flying horizontally over rooftop",
+          "holding": "other",
+          "emotion_note": "Flying through the air",
+          "visible": "upper_body",
+          "facing": "side_right",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "fly_float"
+        }
+      ],
+      "main_subject": {
+        "label": "BrownHairWhiteShirtBoy",
+        "height_ratio": 0.28,
+        "center_x": 0.597,
+        "center_y": 0.418,
+        "bottom_y": 0.558
+      }
+    },
+    {
+      "cut_index": 72,
+      "t0": 87.967,
+      "dur": 1.4,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "porch",
+      "focus_object": "characters",
+      "characters": [
+        {
+          "label": "GreyHairSweaterBoy",
+          "box": [
+            347.0,
+            0.0,
+            703.0,
+            275.0
+          ],
+          "face_box": [
+            376.0,
+            0.0,
+            452.0,
+            137.0
+          ],
+          "pose": "Standing facing forward with arms straight down.",
+          "holding": "none",
+          "emotion_note": "Unamused or annoyed expression.",
+          "visible": "full_body",
+          "facing": "front",
+          "expression": "annoyed",
+          "mouth": "frown",
+          "eyes": "open",
+          "brows": "furrowed",
+          "action": "idle"
+        },
+        {
+          "label": "BlondeBoyYellowJacket",
+          "box": [
+            375.0,
+            275.0,
+            708.0,
+            696.0
+          ],
+          "face_box": [
+            399.0,
+            412.0,
+            502.0,
+            574.0
+          ],
+          "pose": "Standing facing forward, arms slightly out.",
+          "holding": "none",
+          "emotion_note": "Sad or worried look.",
+          "visible": "full_body",
+          "facing": "front",
+          "expression": "sad",
+          "mouth": "frown",
+          "eyes": "open",
+          "brows": "worried",
+          "action": "idle"
+        },
+        {
+          "label": "BrownHairBeardMan",
+          "box": [
+            326.0,
+            563.0,
+            702.0,
+            999.0
+          ],
+          "face_box": [
+            347.0,
+            693.0,
+            461.0,
+            874.0
+          ],
+          "pose": "Standing with arms out to the sides in T-pose style.",
+          "holding": "none",
+          "emotion_note": "Neutral expression.",
+          "visible": "full_body",
+          "facing": "front",
+          "expression": "neutral",
+          "mouth": "open_small",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "BrownHairBeardMan",
+        "height_ratio": 0.376,
+        "center_x": 0.781,
+        "center_y": 0.514,
+        "bottom_y": 0.702
+      }
+    },
+    {
+      "cut_index": 73,
+      "t0": 89.367,
+      "dur": 1.5,
+      "shot_size": "mcu",
+      "camera_angle": "eye",
+      "setting": "porch",
+      "focus_object": "BlondeBoyYellowJacket",
+      "characters": [
+        {
+          "label": "BlondeBoyYellowJacket",
+          "box": [
+            345.0,
+            126.0,
+            1000.0,
+            894.0
+          ],
+          "face_box": [
+            366.0,
+            418.0,
+            529.0,
+            742.0
+          ],
+          "pose": "Upper body shot facing forward.",
+          "holding": "none",
+          "emotion_note": "Sad and troubled expression.",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "sad",
+          "mouth": "frown",
+          "eyes": "open",
+          "brows": "worried",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "BlondeBoyYellowJacket",
+        "height_ratio": 0.655,
+        "center_x": 0.51,
+        "center_y": 0.672,
+        "bottom_y": 1.0
+      }
+    },
+    {
+      "cut_index": 74,
+      "t0": 90.867,
+      "dur": 1.2,
+      "shot_size": "mcu",
+      "camera_angle": "low",
+      "setting": "house_exterior",
+      "focus_object": "bear",
+      "characters": []
+    },
+    {
+      "cut_index": 75,
+      "t0": 92.067,
+      "dur": 0.8,
+      "shot_size": "ws",
+      "camera_angle": "eye",
+      "setting": "forest_path",
+      "focus_object": "path",
+      "characters": []
+    },
+    {
+      "cut_index": 76,
+      "t0": 92.867,
+      "dur": 1.166,
+      "shot_size": "ws",
+      "camera_angle": "eye",
+      "setting": "forest_path",
+      "focus_object": "path",
+      "characters": []
+    },
+    {
+      "cut_index": 77,
+      "t0": 94.033,
+      "dur": 0.834,
+      "shot_size": "ws",
+      "camera_angle": "eye",
+      "setting": "street",
+      "focus_object": "road",
+      "characters": []
+    },
+    {
+      "cut_index": 78,
+      "t0": 94.867,
+      "dur": 1.233,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "porch",
+      "focus_object": "characters",
+      "characters": [
+        {
+          "label": "BrownHairCardiganMan",
+          "box": [
+            409.0,
+            0.0,
+            933.0,
+            597.0
+          ],
+          "face_box": [
+            409.0,
+            172.0,
+            563.0,
+            428.0
+          ],
+          "pose": "Standing facing three-quarters right, arms lowered.",
+          "holding": "none",
+          "emotion_note": "Sad or concerned look.",
+          "visible": "full_body",
+          "facing": "three_quarter_right",
+          "expression": "sad",
+          "mouth": "frown",
+          "eyes": "open",
+          "brows": "furrowed",
+          "action": "idle"
+        },
+        {
+          "label": "BlondeBoyBlueJacket",
+          "box": [
+            521.0,
+            532.0,
+            794.0,
+            856.0
+          ],
+          "face_box": [
+            521.0,
+            584.0,
+            593.0,
+            737.0
+          ],
+          "pose": "Standing in the background near the doorway.",
+          "holding": "none",
+          "emotion_note": "Neutral expression.",
+          "visible": "full_body",
+          "facing": "front",
+          "expression": "neutral",
+          "mouth": "other",
+          "mouth_raw": "neutral",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "BrownHairCardiganMan",
+        "height_ratio": 0.524,
+        "center_x": 0.298,
+        "center_y": 0.671,
+        "bottom_y": 0.933
+      }
+    },
+    {
+      "cut_index": 79,
+      "t0": 96.1,
+      "dur": 1.667,
+      "shot_size": "ws",
+      "camera_angle": "eye",
+      "setting": "house_exterior",
+      "focus_object": "shark",
+      "characters": [
+        {
+          "label": "BlondeBoyBlueJacket",
+          "box": [
+            471.0,
+            574.0,
+            637.0,
+            796.0
+          ],
+          "face_box": [
+            473.0,
+            642.0,
+            517.0,
+            727.0
+          ],
+          "pose": "Standing on porch stepping back in shock with arms out.",
+          "holding": "none",
+          "emotion_note": "Shocked and scared as a shark flies past.",
+          "visible": "full_body",
+          "facing": "front",
+          "expression": "surprised",
+          "mouth": "open_wide",
+          "eyes": "wide",
+          "brows": "raised",
+          "action": "recoil"
+        }
+      ],
+      "main_subject": {
+        "label": "BlondeBoyBlueJacket",
+        "height_ratio": 0.166,
+        "center_x": 0.685,
+        "center_y": 0.554,
+        "bottom_y": 0.637
+      }
+    },
+    {
+      "cut_index": 80,
+      "t0": 97.767,
+      "dur": 0.666,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "outside house at night",
+      "focus_object": "green dragon",
+      "characters": []
+    },
+    {
+      "cut_index": 81,
+      "t0": 98.433,
+      "dur": 0.734,
+      "shot_size": "mcu",
+      "camera_angle": "low",
+      "setting": "outside house at night",
+      "focus_object": "green dragon close up",
+      "characters": []
+    },
+    {
+      "cut_index": 82,
+      "t0": 99.167,
+      "dur": 1.433,
+      "shot_size": "ws",
+      "camera_angle": "eye",
+      "setting": "suburban street at night",
+      "focus_object": "dragon breathing fire",
+      "characters": []
+    },
+    {
+      "cut_index": 83,
+      "t0": 100.6,
+      "dur": 1.033,
+      "shot_size": "cu",
+      "camera_angle": "eye",
+      "setting": "suburban street at night",
+      "focus_object": "fire and dragon tail",
+      "characters": []
+    },
+    {
+      "cut_index": 84,
+      "t0": 101.633,
+      "dur": 0.034,
+      "shot_size": "other",
+      "camera_angle": "other",
+      "setting": "black screen with scribble",
+      "focus_object": "scribble effect",
+      "characters": []
+    },
+    {
+      "cut_index": 85,
+      "t0": 101.667,
+      "dur": 0.766,
+      "shot_size": "other",
+      "camera_angle": "other",
+      "setting": "black screen with scribble",
+      "focus_object": "scribble effect",
+      "characters": []
+    },
+    {
+      "cut_index": 86,
+      "t0": 102.433,
+      "dur": 1.067,
+      "shot_size": "ms",
+      "camera_angle": "low",
+      "setting": "outside house at night",
+      "focus_object": "BrownHairRedShirtGirl",
+      "characters": []
+    },
+    {
+      "cut_index": 87,
+      "t0": 103.5,
+      "dur": 0.1,
+      "shot_size": "ecu",
+      "camera_angle": "other",
+      "setting": "black screen",
+      "focus_object": "none",
+      "characters": []
+    },
+    {
+      "cut_index": 88,
+      "t0": 103.6,
+      "dur": 0.567,
+      "shot_size": "ws",
+      "camera_angle": "low",
+      "setting": "outdoor night street view framed by tree branches",
+      "focus_object": "sky",
+      "characters": []
+    },
+    {
+      "cut_index": 89,
+      "t0": 104.167,
+      "dur": 0.8,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "indoor doorway with brick wall",
+      "focus_object": "BrownHairWhiteShirtBoy",
+      "characters": []
+    },
+    {
+      "cut_index": 90,
+      "t0": 104.967,
+      "dur": 1.033,
+      "shot_size": "ws",
+      "camera_angle": "high",
+      "setting": "outdoor suburban street at night",
+      "focus_object": "street",
+      "characters": []
+    },
+    {
+      "cut_index": 91,
+      "t0": 106.0,
+      "dur": 0.967,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "indoor porch view",
+      "focus_object": "BrownHairWhiteShirtBoy",
+      "characters": []
+    },
+    {
+      "cut_index": 92,
+      "t0": 106.967,
+      "dur": 0.866,
+      "shot_size": "ws",
+      "camera_angle": "eye",
+      "setting": "outdoor house facade with wooden boards on fence",
+      "focus_object": "fence",
+      "characters": []
+    },
+    {
+      "cut_index": 93,
+      "t0": 107.833,
+      "dur": 1.067,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "outdoor yard in front of house",
+      "focus_object": "BrownBearPlush",
+      "characters": []
+    },
+    {
+      "cut_index": 94,
+      "t0": 108.9,
+      "dur": 1.033,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "indoor hallway with wooden door",
+      "focus_object": "GreyHairSweaterBoy",
+      "characters": []
+    },
+    {
+      "cut_index": 95,
+      "t0": 109.933,
+      "dur": 1.834,
+      "shot_size": "mcu",
+      "camera_angle": "eye",
+      "setting": "indoor hallway",
+      "focus_object": "BlondeBoyYellowJacket",
+      "characters": []
+    },
+    {
+      "cut_index": 96,
+      "t0": 111.767,
+      "dur": 1.0,
+      "shot_size": "ms",
+      "camera_angle": "low",
+      "setting": "indoor",
+      "focus_object": "characters",
+      "characters": [
+        {
+          "label": "BlondeBoyYellowJacket",
+          "box": [
+            190.0,
+            0.0,
+            778.0,
+            417.0
+          ],
+          "face_box": [
+            190.0,
+            117.0,
+            385.0,
+            345.0
+          ],
+          "pose": "Standing side by side looking slightly up",
+          "holding": "none",
+          "emotion_note": "angry and annoyed expression",
+          "visible": "full_body",
+          "facing": "three_quarter_right",
+          "expression": "angry",
+          "mouth": "frown",
+          "eyes": "open",
+          "brows": "furrowed",
+          "action": "idle"
+        },
+        {
+          "label": "BrownHairCardiganMan",
+          "box": [
+            228.0,
+            276.0,
+            804.0,
+            988.0
+          ],
+          "face_box": [
+            228.0,
+            431.0,
+            344.0,
+            749.0
+          ],
+          "pose": "Standing upright with arms slightly bent forward",
+          "holding": "none",
+          "emotion_note": "surprised and shocked look",
+          "visible": "full_body",
+          "facing": "three_quarter_left",
+          "expression": "angry",
+          "mouth": "open_small",
+          "eyes": "wide",
+          "brows": "furrowed",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "BrownHairCardiganMan",
+        "height_ratio": 0.576,
+        "center_x": 0.632,
+        "center_y": 0.516,
+        "bottom_y": 0.804
+      }
+    },
+    {
+      "cut_index": 97,
+      "t0": 112.767,
+      "dur": 1.1,
+      "shot_size": "ws",
+      "camera_angle": "eye",
+      "setting": "outdoor",
+      "focus_object": "house",
+      "characters": []
+    },
+    {
+      "cut_index": 98,
+      "t0": 113.867,
+      "dur": 1.033,
+      "shot_size": "ms",
+      "camera_angle": "low",
+      "setting": "indoor",
+      "focus_object": "characters",
+      "characters": [
+        {
+          "label": "BlondeBoyYellowJacket",
+          "box": [
+            399.0,
+            0.0,
+            930.0,
+            401.0
+          ],
+          "face_box": [
+            399.0,
+            169.0,
+            529.0,
+            396.0
+          ],
+          "pose": "Standing side by side with mouth open in shock",
+          "holding": "none",
+          "emotion_note": "fearful reaction",
+          "visible": "full_body",
+          "facing": "three_quarter_right",
+          "expression": "scared",
+          "mouth": "o_shape",
+          "eyes": "wide",
+          "brows": "raised",
+          "action": "idle"
+        },
+        {
+          "label": "BrownHairCardiganMan",
+          "box": [
+            330.0,
+            347.0,
+            974.0,
+            997.0
+          ],
+          "face_box": [
+            330.0,
+            614.0,
+            461.0,
+            893.0
+          ],
+          "pose": "Standing with arms out in panic",
+          "holding": "none",
+          "emotion_note": "screaming in terror",
+          "visible": "full_body",
+          "facing": "three_quarter_left",
+          "expression": "scared",
+          "mouth": "open_wide",
+          "eyes": "wide",
+          "brows": "raised",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "BrownHairCardiganMan",
+        "height_ratio": 0.644,
+        "center_x": 0.672,
+        "center_y": 0.652,
+        "bottom_y": 0.974
+      }
+    },
+    {
+      "cut_index": 99,
+      "t0": 114.9,
+      "dur": 1.033,
+      "shot_size": "ws",
+      "camera_angle": "low",
+      "setting": "outdoor",
+      "focus_object": "house",
+      "characters": []
+    },
+    {
+      "cut_index": 100,
+      "t0": 115.933,
+      "dur": 1.667,
+      "shot_size": "ws",
+      "camera_angle": "low",
+      "setting": "outdoor",
+      "focus_object": "house",
+      "characters": []
+    },
+    {
+      "cut_index": 101,
+      "t0": 117.6,
+      "dur": 0.867,
+      "shot_size": "ms",
+      "camera_angle": "low",
+      "setting": "indoor",
+      "focus_object": "characters",
+      "characters": [
+        {
+          "label": "BlondeBoyYellowJacket",
+          "box": [
+            347.0,
+            100.0,
+            1000.0,
+            715.0
+          ],
+          "face_box": [
+            347.0,
+            319.0,
+            532.0,
+            631.0
+          ],
+          "pose": "Standing looking towards the right",
+          "holding": "none",
+          "emotion_note": "worried and upset expression",
+          "visible": "full_body",
+          "facing": "three_quarter_right",
+          "expression": "sad",
+          "mouth": "frown",
+          "eyes": "open",
+          "brows": "furrowed",
+          "action": "idle"
+        },
+        {
+          "label": "BrownHairCardiganMan",
+          "box": [
+            320.0,
+            614.0,
+            1000.0,
+            1000.0
+          ],
+          "face_box": [
+            320.0,
+            718.0,
+            513.0,
+            1000.0
+          ],
+          "pose": "Upper body visible on the right side",
+          "holding": "none",
+          "emotion_note": "profile view",
+          "visible": "upper_body",
+          "facing": "three_quarter_left",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "BlondeBoyYellowJacket",
+        "height_ratio": 0.653,
+        "center_x": 0.407,
+        "center_y": 0.673,
+        "bottom_y": 1.0
+      }
+    },
+    {
+      "cut_index": 102,
+      "t0": 118.467,
+      "dur": 1.733,
+      "shot_size": "ots",
+      "camera_angle": "high",
+      "setting": "outdoor",
+      "focus_object": "monster",
+      "characters": [
+        {
+          "label": "BrownHairCardiganMan",
+          "box": [
+            614.0,
+            563.0,
+            1000.0,
+            997.0
+          ],
+          "face_box": null,
+          "pose": "Back of head and shoulders visible",
+          "holding": "none",
+          "emotion_note": "observing the scene",
+          "visible": "partial",
+          "facing": "back",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        },
+        {
+          "label": "BlondeBoyYellowJacket",
+          "box": [
+            879.0,
+            563.0,
+            1000.0,
+            997.0
+          ],
+          "face_box": null,
+          "pose": "Back of head visible at the bottom",
+          "holding": "none",
+          "emotion_note": "observing",
+          "visible": "partial",
+          "facing": "back",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "BrownHairCardiganMan",
+        "height_ratio": 0.386,
+        "center_x": 0.78,
+        "center_y": 0.807,
+        "bottom_y": 1.0
+      }
+    },
+    {
+      "cut_index": 103,
+      "t0": 120.2,
+      "dur": 1.7,
+      "shot_size": "ws",
+      "camera_angle": "low",
+      "setting": "outdoor",
+      "focus_object": "house",
+      "characters": []
+    },
+    {
+      "cut_index": 104,
+      "t0": 121.9,
+      "dur": 0.833,
+      "shot_size": "ws",
+      "camera_angle": "eye",
+      "setting": "outdoor_night",
+      "focus_object": "house",
+      "characters": []
+    },
+    {
+      "cut_index": 105,
+      "t0": 122.733,
+      "dur": 0.934,
+      "shot_size": "ws",
+      "camera_angle": "eye",
+      "setting": "outdoor_night",
+      "focus_object": "house",
+      "characters": []
+    },
+    {
+      "cut_index": 106,
+      "t0": 123.667,
+      "dur": 1.133,
+      "shot_size": "mcu",
+      "camera_angle": "eye",
+      "setting": "indoor_house",
+      "focus_object": "characters",
+      "characters": [
+        {
+          "label": "BlondeBoyYellowJacket",
+          "box": [
+            372.0,
+            349.0,
+            529.0,
+            680.0
+          ],
+          "face_box": [
+            419.0,
+            417.0,
+            513.0,
+            563.0
+          ],
+          "pose": "standing beside another character looking startled",
+          "holding": "none",
+          "emotion_note": "shocked or startled expression",
+          "visible": "upper_body",
+          "facing": "three_quarter_left",
+          "expression": "surprised",
+          "mouth": "closed",
+          "eyes": "wide",
+          "brows": "raised",
+          "action": "idle"
+        },
+        {
+          "label": "BrownHairCardiganMan",
+          "box": [
+            346.0,
+            568.0,
+            866.0,
+            997.0
+          ],
+          "face_box": [
+            360.0,
+            685.0,
+            523.0,
+            936.0
+          ],
+          "pose": "standing in foreground with shocked expression",
+          "holding": "none",
+          "emotion_note": "angry and shocked",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "surprised",
+          "mouth": "open_small",
+          "eyes": "wide",
+          "brows": "furrowed",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "BrownHairCardiganMan",
+        "height_ratio": 0.52,
+        "center_x": 0.782,
+        "center_y": 0.606,
+        "bottom_y": 0.866
+      }
+    },
+    {
+      "cut_index": 107,
+      "t0": 124.8,
+      "dur": 1.5,
+      "shot_size": "ws",
+      "camera_angle": "high",
+      "setting": "outdoor_night",
+      "focus_object": "pathway",
+      "characters": []
+    },
+    {
+      "cut_index": 108,
+      "t0": 126.3,
+      "dur": 1.567,
+      "shot_size": "ws",
+      "camera_angle": "eye",
+      "setting": "outdoor_night",
+      "focus_object": "house",
+      "characters": []
+    },
+    {
+      "cut_index": 109,
+      "t0": 127.867,
+      "dur": 0.966,
+      "shot_size": "cu",
+      "camera_angle": "eye",
+      "setting": "indoor_house",
+      "focus_object": "door",
+      "characters": []
+    },
+    {
+      "cut_index": 110,
+      "t0": 128.833,
+      "dur": 1.434,
+      "shot_size": "ws",
+      "camera_angle": "eye",
+      "setting": "outdoor_night",
+      "focus_object": "house",
+      "characters": []
+    },
+    {
+      "cut_index": 111,
+      "t0": 130.267,
+      "dur": 1.5,
+      "shot_size": "ws",
+      "camera_angle": "eye",
+      "setting": "outdoor_night",
+      "focus_object": "trees",
+      "characters": []
+    },
+    {
+      "cut_index": 112,
+      "t0": 131.767,
+      "dur": 1.333,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "indoor_room",
+      "focus_object": "characters",
+      "characters": [
+        {
+          "label": "BlondeBoyYellowStriped",
+          "box": [
+            355.0,
+            0.0,
+            850.0,
+            490.0
+          ],
+          "face_box": [
+            355.0,
+            80.0,
+            500.0,
+            280.0
+          ],
+          "pose": "standing still facing forward",
+          "holding": "none",
+          "emotion_note": "neutral",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        },
+        {
+          "label": "BrownHairGreenCardigan",
+          "box": [
+            335.0,
+            550.0,
+            850.0,
+            1000.0
+          ],
+          "face_box": [
+            335.0,
+            740.0,
+            440.0,
+            950.0
+          ],
+          "pose": "standing still facing forward",
+          "holding": "none",
+          "emotion_note": "sad",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "sad",
+          "mouth": "frown",
+          "eyes": "open",
+          "brows": "worried",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "BlondeBoyYellowStriped",
+        "height_ratio": 0.495,
+        "center_x": 0.245,
+        "center_y": 0.603,
+        "bottom_y": 0.85
+      }
+    },
+    {
+      "cut_index": 113,
+      "t0": 133.1,
+      "dur": 0.667,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "indoor_room",
+      "focus_object": "BrownHairGreenCardigan",
+      "characters": [
+        {
+          "label": "BlondeBoyYellowStriped",
+          "box": [
+            355.0,
+            0.0,
+            690.0,
+            270.0
+          ],
+          "face_box": null,
+          "pose": "partially visible on left",
+          "holding": "none",
+          "emotion_note": "neutral",
+          "visible": "partial",
+          "facing": "three_quarter_right",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        },
+        {
+          "label": "BrownHairGreenCardigan",
+          "box": [
+            325.0,
+            360.0,
+            950.0,
+            1000.0
+          ],
+          "face_box": [
+            325.0,
+            620.0,
+            430.0,
+            850.0
+          ],
+          "pose": "standing still",
+          "holding": "none",
+          "emotion_note": "sad",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "sad",
+          "mouth": "frown",
+          "eyes": "open",
+          "brows": "worried",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "BrownHairGreenCardigan",
+        "height_ratio": 0.625,
+        "center_x": 0.68,
+        "center_y": 0.637,
+        "bottom_y": 0.95
+      }
+    },
+    {
+      "cut_index": 114,
+      "t0": 133.767,
+      "dur": 1.266,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "indoor_room",
+      "focus_object": "BlondeBoyYellowStriped",
+      "characters": [
+        {
+          "label": "BlondeBoyYellowStriped",
+          "box": [
+            305.0,
+            60.0,
+            840.0,
+            620.0
+          ],
+          "face_box": [
+            305.0,
+            280.0,
+            440.0,
+            410.0
+          ],
+          "pose": "sitting at table",
+          "holding": "none",
+          "emotion_note": "neutral",
+          "visible": "upper_body",
+          "facing": "side_right",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "BlondeBoyYellowStriped",
+        "height_ratio": 0.535,
+        "center_x": 0.34,
+        "center_y": 0.573,
+        "bottom_y": 0.84
+      }
+    },
+    {
+      "cut_index": 115,
+      "t0": 135.033,
+      "dur": 1.1,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "indoor_room",
+      "focus_object": "BlondeBoyYellowStriped",
+      "characters": [
+        {
+          "label": "BlondeBoyYellowStriped",
+          "box": [
+            480.0,
+            410.0,
+            640.0,
+            760.0
+          ],
+          "face_box": [
+            480.0,
+            450.0,
+            580.0,
+            580.0
+          ],
+          "pose": "looking through window",
+          "holding": "none",
+          "emotion_note": "happy",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "happy",
+          "mouth": "smile",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "BlondeBoyYellowStriped",
+        "height_ratio": 0.16,
+        "center_x": 0.585,
+        "center_y": 0.56,
+        "bottom_y": 0.64
+      }
+    },
+    {
+      "cut_index": 116,
+      "t0": 136.133,
+      "dur": 0.767,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "indoor_room",
+      "focus_object": "BlondeBoyYellowStriped",
+      "characters": [
+        {
+          "label": "BlondeBoyYellowStriped",
+          "box": [
+            360.0,
+            350.0,
+            650.0,
+            630.0
+          ],
+          "face_box": [
+            360.0,
+            420.0,
+            460.0,
+            550.0
+          ],
+          "pose": "sitting at table",
+          "holding": "none",
+          "emotion_note": "neutral",
+          "visible": "upper_body",
+          "facing": "side_right",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "BlondeBoyYellowStriped",
+        "height_ratio": 0.29,
+        "center_x": 0.49,
+        "center_y": 0.505,
+        "bottom_y": 0.65
+      }
+    },
+    {
+      "cut_index": 117,
+      "t0": 136.9,
+      "dur": 1.3,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "indoor_room",
+      "focus_object": "BlondeBoyYellowStriped",
+      "characters": [
+        {
+          "label": "BlondeBoyYellowStriped",
+          "box": [
+            280.0,
+            350.0,
+            650.0,
+            660.0
+          ],
+          "face_box": [
+            280.0,
+            400.0,
+            460.0,
+            600.0
+          ],
+          "pose": "sitting at table",
+          "holding": "none",
+          "emotion_note": "happy",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "happy",
+          "mouth": "smile",
+          "eyes": "squint",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "BlondeBoyYellowStriped",
+        "height_ratio": 0.37,
+        "center_x": 0.505,
+        "center_y": 0.465,
+        "bottom_y": 0.65
+      }
+    },
+    {
+      "cut_index": 118,
+      "t0": 138.2,
+      "dur": 1.2,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "indoor_room",
+      "focus_object": "BlondeBoyYellowStriped",
+      "characters": [
+        {
+          "label": "BlondeBoyYellowStriped",
+          "box": [
+            540.0,
+            410.0,
+            670.0,
+            690.0
+          ],
+          "face_box": [
+            540.0,
+            450.0,
+            640.0,
+            570.0
+          ],
+          "pose": "looking through window",
+          "holding": "none",
+          "emotion_note": "angry",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "angry",
+          "mouth": "frown",
+          "eyes": "open",
+          "brows": "furrowed",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "BlondeBoyYellowStriped",
+        "height_ratio": 0.13,
+        "center_x": 0.55,
+        "center_y": 0.605,
+        "bottom_y": 0.67
+      }
+    },
+    {
+      "cut_index": 119,
+      "t0": 139.4,
+      "dur": 0.967,
+      "shot_size": "ws",
+      "camera_angle": "eye",
+      "setting": "outdoor_night",
+      "focus_object": "BlondeBoyYellowStriped",
+      "characters": [
+        {
+          "label": "BlondeBoyYellowStriped",
+          "box": [
+            510.0,
+            500.0,
+            535.0,
+            530.0
+          ],
+          "face_box": null,
+          "pose": "seen through window from outside",
+          "holding": "none",
+          "emotion_note": "neutral",
+          "visible": "partial",
+          "facing": "front",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "BlondeBoyYellowStriped",
+        "height_ratio": 0.025,
+        "center_x": 0.515,
+        "center_y": 0.522,
+        "bottom_y": 0.535
+      }
+    },
+    {
+      "cut_index": 120,
+      "t0": 140.367,
+      "dur": 1.366,
+      "shot_size": "cu",
+      "camera_angle": "eye",
+      "setting": "bedroom",
+      "focus_object": "BlondeBoyYellowJacket",
+      "characters": [
+        {
+          "label": "BlondeBoyYellowJacket",
+          "box": [
+            270.0,
+            0.0,
+            510.0,
+            330.0
+          ],
+          "face_box": [
+            320.0,
+            160.0,
+            420.0,
+            280.0
+          ],
+          "pose": "lying in bed under blue blanket",
+          "holding": "none",
+          "emotion_note": "sleeping",
+          "visible": "partial",
+          "facing": "side_right",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "closed",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "BlondeBoyYellowJacket",
+        "height_ratio": 0.24,
+        "center_x": 0.165,
+        "center_y": 0.39,
+        "bottom_y": 0.51
+      }
+    },
+    {
+      "cut_index": 121,
+      "t0": 141.733,
+      "dur": 0.967,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "bedroom",
+      "focus_object": "BlondeBoyYellowJacket",
+      "characters": [
+        {
+          "label": "BlondeBoyYellowJacket",
+          "box": [
+            390.0,
+            120.0,
+            530.0,
+            350.0
+          ],
+          "face_box": [
+            390.0,
+            130.0,
+            490.0,
+            230.0
+          ],
+          "pose": "lying in bed looking out window",
+          "holding": "none",
+          "emotion_note": "sleeping",
+          "visible": "partial",
+          "facing": "side_right",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "closed",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "BlondeBoyYellowJacket",
+        "height_ratio": 0.14,
+        "center_x": 0.235,
+        "center_y": 0.46,
+        "bottom_y": 0.53
+      }
+    },
+    {
+      "cut_index": 122,
+      "t0": 142.7,
+      "dur": 1.4,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "porch",
+      "focus_object": "BrownHairCardiganMan",
+      "characters": [
+        {
+          "label": "BrownHairCardiganMan",
+          "box": [
+            340.0,
+            0.0,
+            640.0,
+            320.0
+          ],
+          "face_box": [
+            340.0,
+            80.0,
+            440.0,
+            190.0
+          ],
+          "pose": "standing on porch looking up",
+          "holding": "none",
+          "emotion_note": "shocked",
+          "visible": "upper_body",
+          "facing": "three_quarter_right",
+          "expression": "surprised",
+          "mouth": "open_small",
+          "eyes": "wide",
+          "brows": "raised",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "BrownHairCardiganMan",
+        "height_ratio": 0.3,
+        "center_x": 0.16,
+        "center_y": 0.49,
+        "bottom_y": 0.64
+      }
+    },
+    {
+      "cut_index": 123,
+      "t0": 144.1,
+      "dur": 1.633,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "porch",
+      "focus_object": "BrownHairCardiganMan",
+      "characters": [
+        {
+          "label": "BlondeBoyYellowStriped",
+          "box": [
+            440.0,
+            0.0,
+            760.0,
+            220.0
+          ],
+          "face_box": [
+            440.0,
+            30.0,
+            530.0,
+            180.0
+          ],
+          "pose": "standing next to man looking up",
+          "holding": "none",
+          "emotion_note": "confused",
+          "visible": "upper_body",
+          "facing": "three_quarter_right",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        },
+        {
+          "label": "BrownHairCardiganMan",
+          "box": [
+            420.0,
+            250.0,
+            770.0,
+            570.0
+          ],
+          "face_box": [
+            420.0,
+            320.0,
+            520.0,
+            430.0
+          ],
+          "pose": "standing on porch looking up",
+          "holding": "none",
+          "emotion_note": "shocked",
+          "visible": "upper_body",
+          "facing": "three_quarter_left",
+          "expression": "surprised",
+          "mouth": "open_small",
+          "eyes": "wide",
+          "brows": "raised",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "BrownHairCardiganMan",
+        "height_ratio": 0.35,
+        "center_x": 0.41,
+        "center_y": 0.595,
+        "bottom_y": 0.77
+      }
+    },
+    {
+      "cut_index": 124,
+      "t0": 145.733,
+      "dur": 1.167,
+      "shot_size": "ws",
+      "camera_angle": "eye",
+      "setting": "lawn",
+      "focus_object": "ScribbleMonster",
+      "characters": [
+        {
+          "label": "ScribbleMonster",
+          "box": [
+            420.0,
+            0.0,
+            780.0,
+            1000.0
+          ],
+          "face_box": null,
+          "pose": "standing on lawn",
+          "holding": "none",
+          "emotion_note": "menacing",
+          "visible": "full_body",
+          "facing": "front",
+          "expression": "other",
+          "mouth": "other",
+          "eyes": "other",
+          "brows": "none_visible",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "ScribbleMonster",
+        "height_ratio": 0.36,
+        "center_x": 0.5,
+        "center_y": 0.6,
+        "bottom_y": 0.78
+      }
+    },
+    {
+      "cut_index": 125,
+      "t0": 146.9,
+      "dur": 1.167,
+      "shot_size": "ws",
+      "camera_angle": "eye",
+      "setting": "lawn",
+      "focus_object": "ScribbleMonster",
+      "characters": [
+        {
+          "label": "ScribbleMonster",
+          "box": [
+            150.0,
+            50.0,
+            690.0,
+            950.0
+          ],
+          "face_box": null,
+          "pose": "standing on lawn",
+          "holding": "none",
+          "emotion_note": "menacing",
+          "visible": "full_body",
+          "facing": "front",
+          "expression": "other",
+          "mouth": "other",
+          "eyes": "other",
+          "brows": "none_visible",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "ScribbleMonster",
+        "height_ratio": 0.54,
+        "center_x": 0.5,
+        "center_y": 0.42,
+        "bottom_y": 0.69
+      }
+    },
+    {
+      "cut_index": 126,
+      "t0": 148.067,
+      "dur": 1.433,
+      "shot_size": "ws",
+      "camera_angle": "eye",
+      "setting": "lawn",
+      "focus_object": "ScribbleMonster",
+      "characters": [
+        {
+          "label": "ScribbleMonster",
+          "box": [
+            220.0,
+            0.0,
+            860.0,
+            1000.0
+          ],
+          "face_box": null,
+          "pose": "standing on lawn",
+          "holding": "none",
+          "emotion_note": "menacing",
+          "visible": "full_body",
+          "facing": "front",
+          "expression": "other",
+          "mouth": "other",
+          "eyes": "other",
+          "brows": "none_visible",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "ScribbleMonster",
+        "height_ratio": 0.64,
+        "center_x": 0.5,
+        "center_y": 0.54,
+        "bottom_y": 0.86
+      }
+    },
+    {
+      "cut_index": 127,
+      "t0": 149.5,
+      "dur": 0.9,
+      "shot_size": "ws",
+      "camera_angle": "eye",
+      "setting": "lawn",
+      "focus_object": "ScribbleMonster",
+      "characters": [
+        {
+          "label": "ScribbleMonster",
+          "box": [
+            150.0,
+            0.0,
+            950.0,
+            1000.0
+          ],
+          "face_box": null,
+          "pose": "standing on lawn",
+          "holding": "none",
+          "emotion_note": "menacing",
+          "visible": "full_body",
+          "facing": "front",
+          "expression": "other",
+          "mouth": "other",
+          "eyes": "other",
+          "brows": "none_visible",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "ScribbleMonster",
+        "height_ratio": 0.8,
+        "center_x": 0.5,
+        "center_y": 0.55,
+        "bottom_y": 0.95
+      }
+    },
+    {
+      "cut_index": 128,
+      "t0": 150.4,
+      "dur": 1.4,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "outdoor_night",
+      "focus_object": "ScribbleMonster",
+      "characters": [
+        {
+          "label": "ScribbleMonster",
+          "box": [
+            100.0,
+            100.0,
+            900.0,
+            900.0
+          ],
+          "face_box": null,
+          "pose": "standing still, covered in black scribble lines",
+          "holding": "none",
+          "emotion_note": "abstract",
+          "visible": "full_body",
+          "facing": "front",
+          "expression": "other",
+          "mouth": "other",
+          "eyes": "other",
+          "brows": "none_visible",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "ScribbleMonster",
+        "height_ratio": 0.8,
+        "center_x": 0.5,
+        "center_y": 0.5,
+        "bottom_y": 0.9
+      }
+    },
+    {
+      "cut_index": 129,
+      "t0": 151.8,
+      "dur": 0.867,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "indoor_house",
+      "focus_object": "BlondeBoyYellowStriped",
+      "characters": [
+        {
+          "label": "BlondeBoyYellowStriped",
+          "box": [
+            350.0,
+            0.0,
+            900.0,
+            550.0
+          ],
+          "face_box": [
+            350.0,
+            200.0,
+            500.0,
+            400.0
+          ],
+          "pose": "standing with arms at sides",
+          "holding": "none",
+          "emotion_note": "annoyed",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "annoyed",
+          "mouth": "frown",
+          "eyes": "squint",
+          "brows": "furrowed",
+          "action": "idle"
+        },
+        {
+          "label": "BrownHairGreenCardigan",
+          "box": [
+            330.0,
+            450.0,
+            950.0,
+            1000.0
+          ],
+          "face_box": [
+            330.0,
+            750.0,
+            480.0,
+            950.0
+          ],
+          "pose": "standing, looking at blonde boy",
+          "holding": "none",
+          "emotion_note": "angry",
+          "visible": "upper_body",
+          "facing": "three_quarter_right",
+          "expression": "angry",
+          "mouth": "open_small",
+          "eyes": "wide",
+          "brows": "furrowed",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "BrownHairGreenCardigan",
+        "height_ratio": 0.62,
+        "center_x": 0.725,
+        "center_y": 0.64,
+        "bottom_y": 0.95
+      }
+    },
+    {
+      "cut_index": 130,
+      "t0": 152.667,
+      "dur": 1.466,
+      "shot_size": "ws",
+      "camera_angle": "eye",
+      "setting": "outdoor_house",
+      "focus_object": "house",
+      "characters": []
+    },
+    {
+      "cut_index": 131,
+      "t0": 154.133,
+      "dur": 0.934,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "outdoor_night",
+      "focus_object": "ScribbleMonster",
+      "characters": [
+        {
+          "label": "ScribbleMonster",
+          "box": [
+            100.0,
+            100.0,
+            900.0,
+            900.0
+          ],
+          "face_box": null,
+          "pose": "standing still, covered in black scribble lines",
+          "holding": "none",
+          "emotion_note": "abstract",
+          "visible": "full_body",
+          "facing": "front",
+          "expression": "other",
+          "mouth": "other",
+          "eyes": "other",
+          "brows": "none_visible",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "ScribbleMonster",
+        "height_ratio": 0.8,
+        "center_x": 0.5,
+        "center_y": 0.5,
+        "bottom_y": 0.9
+      }
+    },
+    {
+      "cut_index": 132,
+      "t0": 155.067,
+      "dur": 1.4,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "outdoor_night",
+      "focus_object": "ScribbleMonster",
+      "characters": [
+        {
+          "label": "ScribbleMonster",
+          "box": [
+            100.0,
+            100.0,
+            900.0,
+            900.0
+          ],
+          "face_box": null,
+          "pose": "standing still, covered in black scribble lines",
+          "holding": "none",
+          "emotion_note": "abstract",
+          "visible": "full_body",
+          "facing": "front",
+          "expression": "other",
+          "mouth": "other",
+          "eyes": "other",
+          "brows": "none_visible",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "ScribbleMonster",
+        "height_ratio": 0.8,
+        "center_x": 0.5,
+        "center_y": 0.5,
+        "bottom_y": 0.9
+      }
+    },
+    {
+      "cut_index": 133,
+      "t0": 156.467,
+      "dur": 1.0,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "outdoor_night",
+      "focus_object": "ScribbleMonster",
+      "characters": [
+        {
+          "label": "ScribbleMonster",
+          "box": [
+            100.0,
+            100.0,
+            900.0,
+            900.0
+          ],
+          "face_box": null,
+          "pose": "standing still, covered in black scribble lines",
+          "holding": "none",
+          "emotion_note": "abstract",
+          "visible": "full_body",
+          "facing": "front",
+          "expression": "other",
+          "mouth": "other",
+          "eyes": "other",
+          "brows": "none_visible",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "ScribbleMonster",
+        "height_ratio": 0.8,
+        "center_x": 0.5,
+        "center_y": 0.5,
+        "bottom_y": 0.9
+      }
+    },
+    {
+      "cut_index": 134,
+      "t0": 157.467,
+      "dur": 1.766,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "indoor_house",
+      "focus_object": "RedHairVarsityBoy",
+      "characters": [
+        {
+          "label": "RedHairVarsityBoy",
+          "box": [
+            350.0,
+            250.0,
+            750.0,
+            750.0
+          ],
+          "face_box": [
+            350.0,
+            350.0,
+            480.0,
+            600.0
+          ],
+          "pose": "standing with arms at sides",
+          "holding": "none",
+          "emotion_note": "neutral",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "RedHairVarsityBoy",
+        "height_ratio": 0.4,
+        "center_x": 0.5,
+        "center_y": 0.55,
+        "bottom_y": 0.75
+      }
+    },
+    {
+      "cut_index": 135,
+      "t0": 159.233,
+      "dur": 0.867,
+      "shot_size": "mcu",
+      "camera_angle": "eye",
+      "setting": "indoor_house",
+      "focus_object": "RedHairVarsityBoy",
+      "characters": [
+        {
+          "label": "RedHairVarsityBoy",
+          "box": [
+            250.0,
+            150.0,
+            950.0,
+            850.0
+          ],
+          "face_box": [
+            250.0,
+            250.0,
+            480.0,
+            750.0
+          ],
+          "pose": "close up on upper body",
+          "holding": "none",
+          "emotion_note": "neutral",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "furrowed",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "RedHairVarsityBoy",
+        "height_ratio": 0.7,
+        "center_x": 0.5,
+        "center_y": 0.6,
+        "bottom_y": 0.95
+      }
+    },
+    {
+      "cut_index": 136,
+      "t0": 160.1,
+      "dur": 1.904,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "outdoor suburban neighborhood at night",
+      "focus_object": "BlondeBoyYellowStriped",
+      "characters": []
+    }
+  ],
+  "model_calls": 18
+}

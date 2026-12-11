@@ -133,6 +133,396 @@
         "body_type": "classic_blocky",
         "notable": "blonde pigtails"
       }
+    },
+    "RedBraidGirl": {
+      "first_cut": 16,
+      "appearance": {
+        "hair_style": "braided",
+        "hair_color_name": "red",
+        "hair_hex": "#cc3300",
+        "skin_hex": "#f5d0b1",
+        "top_desc": "white long sleeve shirt with brown apron",
+        "top_color_name": "white",
+        "top_hex": "#ffffff",
+        "top_pattern": "solid",
+        "bottom_desc": "brown trousers",
+        "bottom_color_name": "brown",
+        "bottom_hex": "#8c6b4f",
+        "shoes": "brown shoes",
+        "accessories": [],
+        "face_style": "default",
+        "body_type": "classic_blocky",
+        "notable": "has an apron"
+      }
+    },
+    "BrownUpdoGirl": {
+      "first_cut": 16,
+      "appearance": {
+        "hair_style": "updo",
+        "hair_color_name": "brown",
+        "hair_hex": "#5c3a21",
+        "skin_hex": "#f5d0b1",
+        "top_desc": "grey shirt",
+        "top_color_name": "grey",
+        "top_hex": "#aaaaaa",
+        "top_pattern": "solid",
+        "bottom_desc": "black pants",
+        "bottom_color_name": "black",
+        "bottom_hex": "#111111",
+        "shoes": "black shoes",
+        "accessories": [],
+        "face_style": "default",
+        "body_type": "classic_blocky",
+        "notable": "braided bun hair"
+      }
+    },
+    "GreenStripedGuy": {
+      "first_cut": 24,
+      "appearance": {
+        "hair_style": "messy_spiky",
+        "hair_color_name": "blonde",
+        "hair_hex": "#f5d061",
+        "skin_hex": "#f5d061",
+        "top_desc": "long sleeve shirt",
+        "top_color_name": "green_and_black",
+        "top_hex": "#2e8b57",
+        "top_pattern": "striped",
+        "bottom_desc": "shorts",
+        "bottom_color_name": "black",
+        "bottom_hex": "#000000",
+        "shoes": "black",
+        "accessories": [],
+        "face_style": "simple",
+        "body_type": "classic_blocky",
+        "notable": null
+      }
+    },
+    "YellowJacketGuy": {
+      "first_cut": 24,
+      "appearance": {
+        "hair_style": "spiky",
+        "hair_color_name": "blonde",
+        "hair_hex": "#f5d061",
+        "skin_hex": "#f5d061",
+        "top_desc": "varsity jacket",
+        "top_color_name": "yellow_and_white",
+        "top_hex": "#f0e68c",
+        "top_pattern": "solid",
+        "bottom_desc": "pants",
+        "bottom_color_name": "white",
+        "bottom_hex": "#ffffff",
+        "shoes": "white",
+        "accessories": [],
+        "face_style": "simple",
+        "body_type": "classic_blocky",
+        "notable": null
+      }
+    },
+    "SuitGuy_RedArmband": {
+      "first_cut": 24,
+      "appearance": {
+        "hair_style": "short_neat",
+        "hair_color_name": "black",
+        "hair_hex": "#000000",
+        "skin_hex": "#f5d061",
+        "top_desc": "suit jacket",
+        "top_color_name": "black",
+        "top_hex": "#000000",
+        "top_pattern": "solid",
+        "bottom_desc": "suit pants",
+        "bottom_color_name": "black",
+        "bottom_hex": "#000000",
+        "shoes": "black",
+        "accessories": [
+          "red armband"
+        ],
+        "face_style": "simple",
+        "body_type": "classic_blocky",
+        "notable": null
+      }
+    },
+    "Dog": {
+      "first_cut": 24,
+      "appearance": {
+        "hair_style": null,
+        "hair_color_name": "brown",
+        "hair_hex": "#cd853f",
+        "skin_hex": "#cd853f",
+        "top_desc": null,
+        "top_color_name": null,
+        "top_hex": null,
+        "top_pattern": "other",
+        "bottom_desc": null,
+        "bottom_color_name": null,
+        "bottom_hex": null,
+        "shoes": null,
+        "accessories": [],
+        "face_style": null,
+        "body_type": "other",
+        "notable": "animal"
+      }
+    },
+    "BlueShirtGuy": {
+      "first_cut": 24,
+      "appearance": {
+        "hair_style": "messy_spiky",
+        "hair_color_name": "blonde",
+        "hair_hex": "#f5d061",
+        "skin_hex": "#f5d061",
+        "top_desc": "t-shirt",
+        "top_color_name": "light_blue",
+        "top_hex": "#87ceeb",
+        "top_pattern": "solid",
+        "bottom_desc": "shorts",
+        "bottom_color_name": "dark_blue",
+        "bottom_hex": "#191970",
+        "shoes": "black",
+        "accessories": [],
+        "face_style": "simple",
+        "body_type": "classic_blocky",
+        "notable": null
+      }
+    },
+    "CreepyCreature": {
+      "first_cut": 32,
+      "appearance": {
+        "hair_style": "none",
+        "hair_color_name": "other",
+        "hair_hex": "#000000",
+        "skin_hex": "#8c8275",
+        "top_desc": "none",
+        "top_color_name": "other",
+        "top_hex": "#000000",
+        "top_pattern": "other",
+        "bottom_desc": "none",
+        "bottom_color_name": "other",
+        "bottom_hex": "#000000",
+        "shoes": "none",
+        "accessories": [
+          "black tie"
+        ],
+        "face_style": "creepy realistic face",
+        "body_type": "other",
+        "notable": "extremely long limbs and skeletal appearance"
+      }
+    },
+    "BlueHoodieGirl": {
+      "first_cut": 40,
+      "appearance": {
+        "hair_style": "long",
+        "hair_color_name": "blue",
+        "hair_hex": "#0000ff",
+        "skin_hex": "#f5c5a0",
+        "top_desc": "blue hoodie with cape",
+        "top_color_name": "blue",
+        "top_hex": "#0000ff",
+        "top_pattern": "solid",
+        "bottom_desc": "black pants",
+        "bottom_color_name": "black",
+        "bottom_hex": "#000000",
+        "shoes": "black",
+        "accessories": [
+          "cape"
+        ],
+        "face_style": "default",
+        "body_type": "classic_blocky",
+        "notable": "blue hair and cape"
+      }
+    },
+    "OrangeHairGuy": {
+      "first_cut": 40,
+      "appearance": {
+        "hair_style": "messy",
+        "hair_color_name": "orange",
+        "hair_hex": "#ff4500",
+        "skin_hex": "#f5c5a0",
+        "top_desc": "light blue t-shirt",
+        "top_color_name": "light_blue",
+        "top_hex": "#87ceeb",
+        "top_pattern": "solid",
+        "bottom_desc": "black shorts",
+        "bottom_color_name": "black",
+        "bottom_hex": "#000000",
+        "shoes": "black",
+        "accessories": [],
+        "face_style": "default",
+        "body_type": "classic_blocky",
+        "notable": "orange hair"
+      }
+    },
+    "Mom": {
+      "first_cut": 40,
+      "appearance": {
+        "hair_style": "long",
+        "hair_color_name": "blonde",
+        "hair_hex": "#ffd700",
+        "skin_hex": "#f5c5a0",
+        "top_desc": "white blouse",
+        "top_color_name": "white",
+        "top_hex": "#ffffff",
+        "top_pattern": "solid",
+        "bottom_desc": "beige pants",
+        "bottom_color_name": "beige",
+        "bottom_hex": "#f5f5dc",
+        "shoes": "black",
+        "accessories": [],
+        "face_style": "default",
+        "body_type": "classic_blocky",
+        "notable": "crying expression"
+      }
+    },
+    "PinkPajamaGirl": {
+      "first_cut": 40,
+      "appearance": {
+        "hair_style": "long",
+        "hair_color_name": "blonde",
+        "hair_hex": "#ffd700",
+        "skin_hex": "#f5c5a0",
+        "top_desc": "pink star pattern pajamas",
+        "top_color_name": "pink",
+        "top_hex": "#ffc0cb",
+        "top_pattern": "other",
+        "bottom_desc": "pink pajama pants",
+        "bottom_color_name": "pink",
+        "bottom_hex": "#ffc0cb",
+        "shoes": "white",
+        "accessories": [],
+        "face_style": "default",
+        "body_type": "classic_blocky",
+        "notable": "star pattern pajamas"
+      }
+    },
+    "RedBraidGirl_Formal": {
+      "first_cut": 48,
+      "appearance": {
+        "hair_style": "long_straight",
+        "hair_color_name": "red",
+        "hair_hex": "#d33d1a",
+        "skin_hex": "#ffffff",
+        "top_desc": "black formal jacket with white cravat",
+        "top_color_name": "black",
+        "top_hex": "#1a1a1a",
+        "top_pattern": "solid",
+        "bottom_desc": "dark green trousers",
+        "bottom_color_name": "dark_green",
+        "bottom_hex": "#1a331a",
+        "shoes": "black",
+        "accessories": [],
+        "face_style": "default",
+        "body_type": "classic_blocky",
+        "notable": "null"
+      }
+    },
+    "RedBraidGirl_Academic": {
+      "first_cut": 48,
+      "appearance": {
+        "hair_style": "long_straight",
+        "hair_color_name": "red",
+        "hair_hex": "#d33d1a",
+        "skin_hex": "#ffffff",
+        "top_desc": "black top with red patterned sleeves",
+        "top_color_name": "black",
+        "top_hex": "#1a1a1a",
+        "top_pattern": "other",
+        "bottom_desc": "black trousers",
+        "bottom_color_name": "black",
+        "bottom_hex": "#1a1a1a",
+        "shoes": "black",
+        "accessories": [],
+        "face_style": "default",
+        "body_type": "classic_blocky",
+        "notable": "null"
+      }
+    },
+    "OrangeHairGuy_BlueShirt": {
+      "first_cut": 56,
+      "appearance": {
+        "hair_style": "messy",
+        "hair_color_name": "orange",
+        "hair_hex": "#ff4500",
+        "skin_hex": "#f5d0a9",
+        "top_desc": "light blue t-shirt",
+        "top_color_name": "light_blue",
+        "top_hex": "#87ceeb",
+        "top_pattern": "solid",
+        "bottom_desc": "black shorts",
+        "bottom_color_name": "black",
+        "bottom_hex": "#000000",
+        "shoes": "none",
+        "accessories": [],
+        "face_style": "standard",
+        "body_type": "classic_blocky",
+        "notable": "main character in library"
+      }
+    },
+    "BeigeTunicGuy": {
+      "first_cut": 64,
+      "appearance": {
+        "hair_style": "short_spiky",
+        "hair_color_name": "brown",
+        "hair_hex": "#4a2d18",
+        "skin_hex": "#ffe0bd",
+        "top_desc": "medieval beige tunic",
+        "top_color_name": "beige",
+        "top_hex": "#c6a376",
+        "top_pattern": "solid",
+        "bottom_desc": "dark pants",
+        "bottom_color_name": "black",
+        "bottom_hex": "#222222",
+        "shoes": "dark shoes",
+        "accessories": [
+          "spider on back"
+        ],
+        "face_style": "classic blocky",
+        "body_type": "classic_blocky",
+        "notable": "giant spider attached to back"
+      }
+    },
+    "ChainmailGuy": {
+      "first_cut": 64,
+      "appearance": {
+        "hair_style": "short_brownish_hair_under_cap",
+        "hair_color_name": "brown",
+        "hair_hex": "#4a2d18",
+        "skin_hex": "#ffe0bd",
+        "top_desc": "chainmail shirt",
+        "top_color_name": "grey",
+        "top_hex": "#888888",
+        "top_pattern": "solid",
+        "bottom_desc": "dark trousers",
+        "bottom_color_name": "black",
+        "bottom_hex": "#1a1a1a",
+        "shoes": "dark boots",
+        "accessories": [
+          "spider on back"
+        ],
+        "face_style": "classic blocky",
+        "body_type": "classic_blocky",
+        "notable": "spider on back and helmet/cap"
+      }
+    },
+    "Blonde_WhiteTracksuit": {
+      "first_cut": 64,
+      "appearance": {
+        "hair_style": "blonde_ponytail",
+        "hair_color_name": "blonde",
+        "hair_hex": "#e6ca65",
+        "skin_hex": "#ffe0bd",
+        "top_desc": "white jacket with yellow stripes",
+        "top_color_name": "white",
+        "top_hex": "#ffffff",
+        "top_pattern": "striped",
+        "bottom_desc": "white pants",
+        "bottom_color_name": "white",
+        "bottom_hex": "#ffffff",
+        "shoes": "white sneakers",
+        "accessories": [
+          "spider on back"
+        ],
+        "face_style": "classic blocky",
+        "body_type": "classic_blocky",
+        "notable": "sports tracksuit with yellow accents"
+      }
     }
   },
   "cuts": [
@@ -659,7 +1049,2090 @@
         "center_y": 0.55,
         "bottom_y": 0.772
       }
+    },
+    {
+      "cut_index": 16,
+      "t0": 25.5,
+      "dur": 1.2,
+      "shot_size": "ws",
+      "camera_angle": "low",
+      "setting": "outdoor rural road with horse carriage",
+      "focus_object": "horse carriage",
+      "characters": []
+    },
+    {
+      "cut_index": 17,
+      "t0": 26.7,
+      "dur": 1.2,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "outside rustic wooden building",
+      "focus_object": "",
+      "characters": []
+    },
+    {
+      "cut_index": 18,
+      "t0": 27.9,
+      "dur": 1.733,
+      "shot_size": "ms",
+      "camera_angle": "low",
+      "setting": "outside rustic building",
+      "focus_object": "",
+      "characters": []
+    },
+    {
+      "cut_index": 19,
+      "t0": 29.633,
+      "dur": 1.334,
+      "shot_size": "ws",
+      "camera_angle": "low",
+      "setting": "rural road with horse carriage",
+      "focus_object": "horse carriage",
+      "characters": []
+    },
+    {
+      "cut_index": 20,
+      "t0": 30.967,
+      "dur": 1.233,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "outdoor yard with hay bales",
+      "focus_object": "",
+      "characters": []
+    },
+    {
+      "cut_index": 21,
+      "t0": 32.2,
+      "dur": 1.8,
+      "shot_size": "ms",
+      "camera_angle": "low",
+      "setting": "front of large luxury mansion",
+      "focus_object": "",
+      "characters": []
+    },
+    {
+      "cut_index": 22,
+      "t0": 34.0,
+      "dur": 1.267,
+      "shot_size": "ms",
+      "camera_angle": "low",
+      "setting": "front lawn of large mansion",
+      "focus_object": "",
+      "characters": []
+    },
+    {
+      "cut_index": 23,
+      "t0": 35.267,
+      "dur": 1.933,
+      "shot_size": "ms",
+      "camera_angle": "low",
+      "setting": "front yard with white lawn chair",
+      "focus_object": "",
+      "characters": []
+    },
+    {
+      "cut_index": 24,
+      "t0": 37.2,
+      "dur": 1.7,
+      "shot_size": "ws",
+      "camera_angle": "eye",
+      "setting": "school hallway",
+      "focus_object": "GreenStripedGuy",
+      "characters": [
+        {
+          "label": "GreenStripedGuy",
+          "box": [
+            378.0,
+            11.0,
+            695.0,
+            436.0
+          ],
+          "face_box": null,
+          "pose": "standing facing away from camera",
+          "holding": "",
+          "emotion_note": "",
+          "visible": "full_body",
+          "facing": "back",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "GreenStripedGuy",
+        "height_ratio": 0.317,
+        "center_x": 0.224,
+        "center_y": 0.536,
+        "bottom_y": 0.695
+      }
+    },
+    {
+      "cut_index": 25,
+      "t0": 38.9,
+      "dur": 1.0,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "school hallway",
+      "focus_object": "YellowJacketGuy",
+      "characters": [
+        {
+          "label": "YellowJacketGuy",
+          "box": [
+            335.0,
+            140.0,
+            819.0,
+            492.0
+          ],
+          "face_box": [
+            375.0,
+            230.0,
+            445.0,
+            310.0
+          ],
+          "pose": "arms raised pushing forward",
+          "holding": "",
+          "emotion_note": "aggressive",
+          "visible": "full_body",
+          "facing": "front",
+          "expression": "angry",
+          "mouth": "closed",
+          "eyes": "squint",
+          "brows": "furrowed",
+          "action": "push_pull"
+        }
+      ],
+      "main_subject": {
+        "label": "YellowJacketGuy",
+        "height_ratio": 0.484,
+        "center_x": 0.316,
+        "center_y": 0.577,
+        "bottom_y": 0.819
+      }
+    },
+    {
+      "cut_index": 26,
+      "t0": 39.9,
+      "dur": 0.9,
+      "shot_size": "cu",
+      "camera_angle": "eye",
+      "setting": "school hallway",
+      "focus_object": "GreenStripedGuy",
+      "characters": [
+        {
+          "label": "GreenStripedGuy",
+          "box": [
+            378.0,
+            96.0,
+            999.0,
+            928.0
+          ],
+          "face_box": [
+            415.0,
+            385.0,
+            565.0,
+            615.0
+          ],
+          "pose": "standing looking shocked",
+          "holding": "",
+          "emotion_note": "shocked",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "scared",
+          "mouth": "o_shape",
+          "eyes": "wide",
+          "brows": "raised",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "GreenStripedGuy",
+        "height_ratio": 0.621,
+        "center_x": 0.512,
+        "center_y": 0.689,
+        "bottom_y": 0.999
+      }
+    },
+    {
+      "cut_index": 27,
+      "t0": 40.8,
+      "dur": 2.2,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "school hallway",
+      "focus_object": "YellowJacketGuy",
+      "characters": [
+        {
+          "label": "YellowJacketGuy",
+          "box": [
+            340.0,
+            280.0,
+            755.0,
+            780.0
+          ],
+          "face_box": [
+            355.0,
+            480.0,
+            445.0,
+            620.0
+          ],
+          "pose": "standing with arms down",
+          "holding": "",
+          "emotion_note": "crying",
+          "visible": "full_body",
+          "facing": "front",
+          "expression": "cry",
+          "mouth": "o_shape",
+          "eyes": "closed",
+          "brows": "worried",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "YellowJacketGuy",
+        "height_ratio": 0.415,
+        "center_x": 0.53,
+        "center_y": 0.547,
+        "bottom_y": 0.755
+      }
+    },
+    {
+      "cut_index": 28,
+      "t0": 43.0,
+      "dur": 1.8,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "school hallway",
+      "focus_object": "SuitGuy_RedArmband",
+      "characters": [
+        {
+          "label": "SuitGuy_RedArmband",
+          "box": [
+            370.0,
+            345.0,
+            825.0,
+            735.0
+          ],
+          "face_box": [
+            370.0,
+            550.0,
+            485.0,
+            735.0
+          ],
+          "pose": "standing straight",
+          "holding": "",
+          "emotion_note": "",
+          "visible": "full_body",
+          "facing": "front",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "SuitGuy_RedArmband",
+        "height_ratio": 0.455,
+        "center_x": 0.54,
+        "center_y": 0.598,
+        "bottom_y": 0.825
+      }
+    },
+    {
+      "cut_index": 29,
+      "t0": 44.8,
+      "dur": 0.033,
+      "shot_size": "ws",
+      "camera_angle": "eye",
+      "setting": "room",
+      "focus_object": "Dog",
+      "characters": [
+        {
+          "label": "Dog",
+          "box": [
+            500.0,
+            320.0,
+            685.0,
+            520.0
+          ],
+          "face_box": null,
+          "pose": "walking away",
+          "holding": "",
+          "emotion_note": "",
+          "visible": "full_body",
+          "facing": "back",
+          "expression": "neutral",
+          "mouth": null,
+          "eyes": null,
+          "brows": null,
+          "action": "walk"
+        }
+      ],
+      "main_subject": {
+        "label": "Dog",
+        "height_ratio": 0.185,
+        "center_x": 0.42,
+        "center_y": 0.593,
+        "bottom_y": 0.685
+      }
+    },
+    {
+      "cut_index": 30,
+      "t0": 44.833,
+      "dur": 1.8,
+      "shot_size": "ws",
+      "camera_angle": "eye",
+      "setting": "room",
+      "focus_object": "Dog",
+      "characters": [
+        {
+          "label": "Dog",
+          "box": [
+            500.0,
+            320.0,
+            685.0,
+            520.0
+          ],
+          "face_box": null,
+          "pose": "walking away",
+          "holding": "",
+          "emotion_note": "",
+          "visible": "full_body",
+          "facing": "back",
+          "expression": "neutral",
+          "mouth": null,
+          "eyes": null,
+          "brows": null,
+          "action": "walk"
+        }
+      ],
+      "main_subject": {
+        "label": "Dog",
+        "height_ratio": 0.185,
+        "center_x": 0.42,
+        "center_y": 0.593,
+        "bottom_y": 0.685
+      }
+    },
+    {
+      "cut_index": 31,
+      "t0": 46.633,
+      "dur": 1.467,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "room",
+      "focus_object": "BlueShirtGuy",
+      "characters": [
+        {
+          "label": "BlueShirtGuy",
+          "box": [
+            355.0,
+            215.0,
+            795.0,
+            735.0
+          ],
+          "face_box": [
+            355.0,
+            350.0,
+            485.0,
+            540.0
+          ],
+          "pose": "standing",
+          "holding": "",
+          "emotion_note": "",
+          "visible": "full_body",
+          "facing": "front",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        },
+        {
+          "label": "Dog",
+          "box": [
+            695.0,
+            570.0,
+            999.0,
+            999.0
+          ],
+          "face_box": null,
+          "pose": "walking towards right",
+          "holding": "",
+          "emotion_note": "",
+          "visible": "full_body",
+          "facing": "three_quarter_right",
+          "expression": "neutral",
+          "mouth": "other",
+          "eyes": "open",
+          "brows": null,
+          "action": "walk"
+        }
+      ],
+      "main_subject": {
+        "label": "BlueShirtGuy",
+        "height_ratio": 0.44,
+        "center_x": 0.475,
+        "center_y": 0.575,
+        "bottom_y": 0.795
+      }
+    },
+    {
+      "cut_index": 32,
+      "t0": 48.1,
+      "dur": 1.4,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "room corner with wallpaper",
+      "focus_object": "BlueShirtGuy",
+      "characters": []
+    },
+    {
+      "cut_index": 33,
+      "t0": 49.5,
+      "dur": 2.233,
+      "shot_size": "ws",
+      "camera_angle": "eye",
+      "setting": "room with stacked storage boxes",
+      "focus_object": "storage units",
+      "characters": []
+    },
+    {
+      "cut_index": 34,
+      "t0": 51.733,
+      "dur": 2.0,
+      "shot_size": "ms",
+      "camera_angle": "high",
+      "setting": "bedroom with pink striped wallpaper and bed",
+      "focus_object": "bed",
+      "characters": []
+    },
+    {
+      "cut_index": 35,
+      "t0": 53.733,
+      "dur": 2.367,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "closet with hanging clothes",
+      "focus_object": "CreepyCreature",
+      "characters": []
+    },
+    {
+      "cut_index": 36,
+      "t0": 56.1,
+      "dur": 2.1,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "bedroom door threshold",
+      "focus_object": "BlueShirtGuy",
+      "characters": []
+    },
+    {
+      "cut_index": 37,
+      "t0": 58.2,
+      "dur": 1.633,
+      "shot_size": "ms",
+      "camera_angle": "low",
+      "setting": "bedroom with pink striped wallpaper",
+      "focus_object": "BlueShirtGuy",
+      "characters": []
+    },
+    {
+      "cut_index": 38,
+      "t0": 59.833,
+      "dur": 1.7,
+      "shot_size": "mcu",
+      "camera_angle": "eye",
+      "setting": "bedroom bed",
+      "focus_object": "BlueShirtGuy",
+      "characters": []
+    },
+    {
+      "cut_index": 39,
+      "t0": 61.533,
+      "dur": 1.767,
+      "shot_size": "ws",
+      "camera_angle": "top_down",
+      "setting": "bedroom",
+      "focus_object": "bed",
+      "characters": []
+    },
+    {
+      "cut_index": 40,
+      "t0": 63.3,
+      "dur": 0.033,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "bedroom",
+      "focus_object": "BlueHoodieGirl",
+      "characters": [
+        {
+          "label": "BlueHoodieGirl",
+          "box": [
+            300.0,
+            400.0,
+            750.0,
+            750.0
+          ],
+          "face_box": null,
+          "pose": "standing facing away from camera",
+          "holding": "none",
+          "emotion_note": "none",
+          "visible": "full_body",
+          "facing": "back",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "BlueHoodieGirl",
+        "height_ratio": 0.45,
+        "center_x": 0.575,
+        "center_y": 0.525,
+        "bottom_y": 0.75
+      }
+    },
+    {
+      "cut_index": 41,
+      "t0": 63.333,
+      "dur": 2.367,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "bedroom",
+      "focus_object": "BlueHoodieGirl",
+      "characters": [
+        {
+          "label": "BlueHoodieGirl",
+          "box": [
+            300.0,
+            400.0,
+            750.0,
+            750.0
+          ],
+          "face_box": null,
+          "pose": "standing facing away from camera",
+          "holding": "none",
+          "emotion_note": "none",
+          "visible": "full_body",
+          "facing": "back",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "BlueHoodieGirl",
+        "height_ratio": 0.45,
+        "center_x": 0.575,
+        "center_y": 0.525,
+        "bottom_y": 0.75
+      }
+    },
+    {
+      "cut_index": 42,
+      "t0": 65.7,
+      "dur": 1.8,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "bedroom",
+      "focus_object": "OrangeHairGuy",
+      "characters": [
+        {
+          "label": "OrangeHairGuy",
+          "box": [
+            350.0,
+            100.0,
+            950.0,
+            850.0
+          ],
+          "face_box": [
+            400.0,
+            350.0,
+            580.0,
+            600.0
+          ],
+          "pose": "facing forward",
+          "holding": "none",
+          "emotion_note": "surprised",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "surprised",
+          "mouth": "o_shape",
+          "eyes": "wide",
+          "brows": "raised",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "OrangeHairGuy",
+        "height_ratio": 0.6,
+        "center_x": 0.475,
+        "center_y": 0.65,
+        "bottom_y": 0.95
+      }
+    },
+    {
+      "cut_index": 43,
+      "t0": 67.5,
+      "dur": 2.0,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "bedroom",
+      "focus_object": "Mom",
+      "characters": [
+        {
+          "label": "Mom",
+          "box": [
+            320.0,
+            320.0,
+            720.0,
+            860.0
+          ],
+          "face_box": [
+            320.0,
+            450.0,
+            400.0,
+            580.0
+          ],
+          "pose": "standing in doorway",
+          "holding": "none",
+          "emotion_note": "sad",
+          "visible": "full_body",
+          "facing": "front",
+          "expression": "cry",
+          "mouth": "open_wide",
+          "eyes": "tears",
+          "brows": "worried",
+          "action": "idle"
+        },
+        {
+          "label": "SuitGuy",
+          "box": [
+            420.0,
+            120.0,
+            720.0,
+            430.0
+          ],
+          "face_box": [
+            420.0,
+            150.0,
+            480.0,
+            280.0
+          ],
+          "pose": "standing behind mom",
+          "holding": "none",
+          "emotion_note": "sad",
+          "visible": "full_body",
+          "facing": "front",
+          "expression": "sad",
+          "mouth": "frown",
+          "eyes": "tears",
+          "brows": "worried",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "Mom",
+        "height_ratio": 0.4,
+        "center_x": 0.59,
+        "center_y": 0.52,
+        "bottom_y": 0.72
+      }
+    },
+    {
+      "cut_index": 44,
+      "t0": 69.5,
+      "dur": 1.8,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "bedroom",
+      "focus_object": "OrangeHairGuy",
+      "characters": [
+        {
+          "label": "OrangeHairGuy",
+          "box": [
+            350.0,
+            200.0,
+            750.0,
+            450.0
+          ],
+          "face_box": null,
+          "pose": "standing facing left",
+          "holding": "none",
+          "emotion_note": "none",
+          "visible": "full_body",
+          "facing": "side_left",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "OrangeHairGuy",
+        "height_ratio": 0.4,
+        "center_x": 0.325,
+        "center_y": 0.55,
+        "bottom_y": 0.75
+      }
+    },
+    {
+      "cut_index": 45,
+      "t0": 71.3,
+      "dur": 1.033,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "bedroom",
+      "focus_object": "PinkPajamaGirl",
+      "characters": [
+        {
+          "label": "PinkPajamaGirl",
+          "box": [
+            330.0,
+            300.0,
+            830.0,
+            700.0
+          ],
+          "face_box": [
+            380.0,
+            420.0,
+            480.0,
+            580.0
+          ],
+          "pose": "standing on carpet",
+          "holding": "none",
+          "emotion_note": "sad",
+          "visible": "full_body",
+          "facing": "front",
+          "expression": "sad",
+          "mouth": "frown",
+          "eyes": "closed",
+          "brows": "worried",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "PinkPajamaGirl",
+        "height_ratio": 0.5,
+        "center_x": 0.5,
+        "center_y": 0.58,
+        "bottom_y": 0.83
+      }
+    },
+    {
+      "cut_index": 46,
+      "t0": 72.333,
+      "dur": 2.467,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "bedroom",
+      "focus_object": "OrangeHairGuy",
+      "characters": [
+        {
+          "label": "OrangeHairGuy",
+          "box": [
+            280.0,
+            450.0,
+            720.0,
+            880.0
+          ],
+          "face_box": [
+            280.0,
+            520.0,
+            420.0,
+            680.0
+          ],
+          "pose": "crouching towards girl",
+          "holding": "none",
+          "emotion_note": "sad",
+          "visible": "upper_body",
+          "facing": "three_quarter_right",
+          "expression": "sad",
+          "mouth": "frown",
+          "eyes": "tears",
+          "brows": "worried",
+          "action": "idle"
+        },
+        {
+          "label": "PinkPajamaGirl",
+          "box": [
+            420.0,
+            120.0,
+            880.0,
+            480.0
+          ],
+          "face_box": null,
+          "pose": "standing facing guy",
+          "holding": "none",
+          "emotion_note": "none",
+          "visible": "full_body",
+          "facing": "three_quarter_left",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "OrangeHairGuy",
+        "height_ratio": 0.44,
+        "center_x": 0.665,
+        "center_y": 0.5,
+        "bottom_y": 0.72
+      }
+    },
+    {
+      "cut_index": 47,
+      "t0": 74.8,
+      "dur": 1.333,
+      "shot_size": "ws",
+      "camera_angle": "eye",
+      "setting": "street",
+      "focus_object": "OrangeHairGuy",
+      "characters": [
+        {
+          "label": "OrangeHairGuy",
+          "box": [
+            430.0,
+            420.0,
+            700.0,
+            750.0
+          ],
+          "face_box": null,
+          "pose": "standing on street",
+          "holding": "none",
+          "emotion_note": "none",
+          "visible": "full_body",
+          "facing": "back",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "OrangeHairGuy",
+        "height_ratio": 0.27,
+        "center_x": 0.585,
+        "center_y": 0.565,
+        "bottom_y": 0.7
+      }
+    },
+    {
+      "cut_index": 48,
+      "t0": 76.133,
+      "dur": 1.4,
+      "shot_size": "ws",
+      "camera_angle": "eye",
+      "setting": "castle exterior",
+      "focus_object": "carriage",
+      "characters": []
+    },
+    {
+      "cut_index": 49,
+      "t0": 77.533,
+      "dur": 1.767,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "castle exterior",
+      "focus_object": "three characters",
+      "characters": [
+        {
+          "label": "RedBraidGirl_Formal",
+          "box": [
+            356.0,
+            0.0,
+            648.0,
+            233.0
+          ],
+          "face_box": [
+            356.0,
+            43.0,
+            433.0,
+            189.0
+          ],
+          "pose": "standing straight with arms at sides",
+          "holding": "null",
+          "emotion_note": "null",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        },
+        {
+          "label": "SuitGuy",
+          "box": [
+            366.0,
+            233.0,
+            676.0,
+            533.0
+          ],
+          "face_box": [
+            366.0,
+            316.0,
+            443.0,
+            493.0
+          ],
+          "pose": "standing straight",
+          "holding": "null",
+          "emotion_note": "null",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "happy",
+          "mouth": "smile",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        },
+        {
+          "label": "RedBraidGirl_Academic",
+          "box": [
+            333.0,
+            533.0,
+            696.0,
+            999.0
+          ],
+          "face_box": [
+            333.0,
+            696.0,
+            420.0,
+            866.0
+          ],
+          "pose": "standing straight",
+          "holding": "null",
+          "emotion_note": "null",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "RedBraidGirl_Academic",
+        "height_ratio": 0.363,
+        "center_x": 0.766,
+        "center_y": 0.514,
+        "bottom_y": 0.696
+      }
+    },
+    {
+      "cut_index": 50,
+      "t0": 79.3,
+      "dur": 2.1,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "castle exterior",
+      "focus_object": "three characters",
+      "characters": [
+        {
+          "label": "YellowJacketGuy",
+          "box": [
+            433.0,
+            26.0,
+            683.0,
+            350.0
+          ],
+          "face_box": [
+            433.0,
+            116.0,
+            506.0,
+            260.0
+          ],
+          "pose": "standing arms out",
+          "holding": "null",
+          "emotion_note": "null",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "happy",
+          "mouth": "open_wide",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        },
+        {
+          "label": "OrangeHairGuy",
+          "box": [
+            400.0,
+            333.0,
+            693.0,
+            666.0
+          ],
+          "face_box": [
+            400.0,
+            426.0,
+            483.0,
+            573.0
+          ],
+          "pose": "standing straight",
+          "holding": "null",
+          "emotion_note": "null",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        },
+        {
+          "label": "RedBraidGirl",
+          "box": [
+            426.0,
+            650.0,
+            660.0,
+            873.0
+          ],
+          "face_box": [
+            426.0,
+            656.0,
+            533.0,
+            793.0
+          ],
+          "pose": "standing straight",
+          "holding": "null",
+          "emotion_note": "null",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "happy",
+          "mouth": "open_wide",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "OrangeHairGuy",
+        "height_ratio": 0.293,
+        "center_x": 0.499,
+        "center_y": 0.546,
+        "bottom_y": 0.693
+      }
+    },
+    {
+      "cut_index": 51,
+      "t0": 81.4,
+      "dur": 2.0,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "castle exterior",
+      "focus_object": "three characters",
+      "characters": [
+        {
+          "label": "SuitGuy",
+          "box": [
+            423.0,
+            273.0,
+            803.0,
+            690.0
+          ],
+          "face_box": [
+            423.0,
+            373.0,
+            513.0,
+            583.0
+          ],
+          "pose": "standing arms out",
+          "holding": "null",
+          "emotion_note": "null",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "happy",
+          "mouth": "open_wide",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "SuitGuy",
+        "height_ratio": 0.38,
+        "center_x": 0.481,
+        "center_y": 0.613,
+        "bottom_y": 0.803
+      }
+    },
+    {
+      "cut_index": 52,
+      "t0": 83.4,
+      "dur": 2.4,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "castle exterior",
+      "focus_object": "three characters",
+      "characters": [
+        {
+          "label": "OrangeHairGuy",
+          "box": [
+            400.0,
+            0.0,
+            780.0,
+            433.0
+          ],
+          "face_box": [
+            400.0,
+            116.0,
+            493.0,
+            320.0
+          ],
+          "pose": "standing arms out",
+          "holding": "null",
+          "emotion_note": "null",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "happy",
+          "mouth": "open_wide",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        },
+        {
+          "label": "RedBraidGirl",
+          "box": [
+            426.0,
+            433.0,
+            756.0,
+            650.0
+          ],
+          "face_box": [
+            426.0,
+            456.0,
+            526.0,
+            626.0
+          ],
+          "pose": "standing arms out",
+          "holding": "null",
+          "emotion_note": "null",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "happy",
+          "mouth": "open_wide",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        },
+        {
+          "label": "YellowJacketGuy",
+          "box": [
+            400.0,
+            650.0,
+            730.0,
+            999.0
+          ],
+          "face_box": [
+            400.0,
+            750.0,
+            490.0,
+            920.0
+          ],
+          "pose": "standing arms out",
+          "holding": "null",
+          "emotion_note": "null",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "happy",
+          "mouth": "open_wide",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "OrangeHairGuy",
+        "height_ratio": 0.38,
+        "center_x": 0.216,
+        "center_y": 0.59,
+        "bottom_y": 0.78
+      }
+    },
+    {
+      "cut_index": 53,
+      "t0": 85.8,
+      "dur": 1.1,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "castle exterior",
+      "focus_object": "three characters",
+      "characters": [
+        {
+          "label": "OrangeHairGuy",
+          "box": [
+            396.0,
+            0.0,
+            753.0,
+            300.0
+          ],
+          "face_box": [
+            396.0,
+            90.0,
+            486.0,
+            210.0
+          ],
+          "pose": "standing straight",
+          "holding": "null",
+          "emotion_note": "null",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        },
+        {
+          "label": "RedBraidGirl",
+          "box": [
+            386.0,
+            253.0,
+            876.0,
+            753.0
+          ],
+          "face_box": [
+            386.0,
+            383.0,
+            503.0,
+            623.0
+          ],
+          "pose": "standing straight",
+          "holding": "null",
+          "emotion_note": "null",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "happy",
+          "mouth": "open_wide",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        },
+        {
+          "label": "YellowJacketGuy",
+          "box": [
+            433.0,
+            733.0,
+            770.0,
+            999.0
+          ],
+          "face_box": [
+            433.0,
+            816.0,
+            513.0,
+            976.0
+          ],
+          "pose": "standing straight",
+          "holding": "null",
+          "emotion_note": "null",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "RedBraidGirl",
+        "height_ratio": 0.49,
+        "center_x": 0.503,
+        "center_y": 0.631,
+        "bottom_y": 0.876
+      }
+    },
+    {
+      "cut_index": 54,
+      "t0": 86.9,
+      "dur": 2.5,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "classroom",
+      "focus_object": "two characters",
+      "characters": [
+        {
+          "label": "RedBraidGirl_Academic",
+          "box": [
+            333.0,
+            0.0,
+            653.0,
+            360.0
+          ],
+          "face_box": [
+            333.0,
+            93.0,
+            426.0,
+            266.0
+          ],
+          "pose": "standing straight",
+          "holding": "null",
+          "emotion_note": "null",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "RedBraidGirl_Academic",
+        "height_ratio": 0.32,
+        "center_x": 0.18,
+        "center_y": 0.493,
+        "bottom_y": 0.653
+      }
+    },
+    {
+      "cut_index": 55,
+      "t0": 89.4,
+      "dur": 2.433,
+      "shot_size": "cu",
+      "camera_angle": "eye",
+      "setting": "classroom",
+      "focus_object": "door",
+      "characters": [
+        {
+          "label": "RedBraidGirl_Academic",
+          "box": [
+            196.0,
+            0.0,
+            920.0,
+            650.0
+          ],
+          "face_box": null,
+          "pose": "reaching for door handle",
+          "holding": "null",
+          "emotion_note": "null",
+          "visible": "upper_body",
+          "facing": "side_right",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "other"
+        }
+      ],
+      "main_subject": {
+        "label": "RedBraidGirl_Academic",
+        "height_ratio": 0.724,
+        "center_x": 0.325,
+        "center_y": 0.558,
+        "bottom_y": 0.92
+      }
+    },
+    {
+      "cut_index": 56,
+      "t0": 91.833,
+      "dur": 0.134,
+      "shot_size": "ws",
+      "camera_angle": "low",
+      "setting": "outdoor town square",
+      "focus_object": "group of characters",
+      "characters": [
+        {
+          "label": "RedBraidGuy",
+          "box": [
+            425.0,
+            215.0,
+            645.0,
+            420.0
+          ],
+          "face_box": [
+            435.0,
+            270.0,
+            505.0,
+            355.0
+          ],
+          "pose": "standing facing forward",
+          "holding": "none",
+          "emotion_note": "neutral",
+          "visible": "full_body",
+          "facing": "front",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        },
+        {
+          "label": "RedBraidGirl",
+          "box": [
+            425.0,
+            375.0,
+            625.0,
+            550.0
+          ],
+          "face_box": [
+            425.0,
+            425.0,
+            475.0,
+            525.0
+          ],
+          "pose": "standing facing forward",
+          "holding": "none",
+          "emotion_note": "neutral",
+          "visible": "full_body",
+          "facing": "front",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "RedBraidGuy",
+        "height_ratio": 0.22,
+        "center_x": 0.318,
+        "center_y": 0.535,
+        "bottom_y": 0.645
+      }
+    },
+    {
+      "cut_index": 57,
+      "t0": 91.967,
+      "dur": 0.033,
+      "shot_size": "ws",
+      "camera_angle": "eye",
+      "setting": "outdoor town square",
+      "focus_object": "pillar",
+      "characters": []
+    },
+    {
+      "cut_index": 58,
+      "t0": 92.0,
+      "dur": 2.7,
+      "shot_size": "ws",
+      "camera_angle": "eye",
+      "setting": "outdoor town square",
+      "focus_object": "pillar",
+      "characters": []
+    },
+    {
+      "cut_index": 59,
+      "t0": 94.7,
+      "dur": 1.333,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "library",
+      "focus_object": "OrangeHairGuy_BlueShirt",
+      "characters": [
+        {
+          "label": "OrangeHairGuy_BlueShirt",
+          "box": [
+            370.0,
+            145.0,
+            725.0,
+            895.0
+          ],
+          "face_box": [
+            370.0,
+            395.0,
+            535.0,
+            615.0
+          ],
+          "pose": "sitting at desk",
+          "holding": "none",
+          "emotion_note": "neutral",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "OrangeHairGuy_BlueShirt",
+        "height_ratio": 0.355,
+        "center_x": 0.52,
+        "center_y": 0.547,
+        "bottom_y": 0.725
+      }
+    },
+    {
+      "cut_index": 60,
+      "t0": 96.033,
+      "dur": 2.9,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "library",
+      "focus_object": "OrangeHairGuy_BlueShirt",
+      "characters": [
+        {
+          "label": "OrangeHairGuy_BlueShirt",
+          "box": [
+            370.0,
+            285.0,
+            725.0,
+            805.0
+          ],
+          "face_box": [
+            390.0,
+            425.0,
+            525.0,
+            615.0
+          ],
+          "pose": "sitting at desk",
+          "holding": "none",
+          "emotion_note": "neutral",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        },
+        {
+          "label": "RedBraidGirl",
+          "box": [
+            420.0,
+            245.0,
+            635.0,
+            435.0
+          ],
+          "face_box": [
+            420.0,
+            275.0,
+            525.0,
+            405.0
+          ],
+          "pose": "standing behind desk",
+          "holding": "none",
+          "emotion_note": "happy",
+          "visible": "upper_body",
+          "facing": "three_quarter_right",
+          "expression": "happy",
+          "mouth": "open_wide",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "talk"
+        }
+      ],
+      "main_subject": {
+        "label": "OrangeHairGuy_BlueShirt",
+        "height_ratio": 0.355,
+        "center_x": 0.545,
+        "center_y": 0.547,
+        "bottom_y": 0.725
+      }
+    },
+    {
+      "cut_index": 61,
+      "t0": 98.933,
+      "dur": 1.5,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "library",
+      "focus_object": "OrangeHairGuy_BlueShirt",
+      "characters": [
+        {
+          "label": "OrangeHairGuy_BlueShirt",
+          "box": [
+            405.0,
+            365.0,
+            755.0,
+            825.0
+          ],
+          "face_box": [
+            405.0,
+            435.0,
+            575.0,
+            625.0
+          ],
+          "pose": "sitting at desk",
+          "holding": "none",
+          "emotion_note": "neutral",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        },
+        {
+          "label": "RedBraidGirl",
+          "box": [
+            370.0,
+            205.0,
+            905.0,
+            475.0
+          ],
+          "face_box": [
+            370.0,
+            245.0,
+            525.0,
+            435.0
+          ],
+          "pose": "standing behind desk",
+          "holding": "none",
+          "emotion_note": "neutral",
+          "visible": "upper_body",
+          "facing": "three_quarter_right",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "OrangeHairGuy_BlueShirt",
+        "height_ratio": 0.35,
+        "center_x": 0.595,
+        "center_y": 0.58,
+        "bottom_y": 0.755
+      }
+    },
+    {
+      "cut_index": 62,
+      "t0": 100.433,
+      "dur": 2.067,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "library",
+      "focus_object": "OrangeHairGuy_BlueShirt",
+      "characters": [
+        {
+          "label": "OrangeHairGuy_BlueShirt",
+          "box": [
+            370.0,
+            265.0,
+            775.0,
+            745.0
+          ],
+          "face_box": [
+            370.0,
+            325.0,
+            555.0,
+            525.0
+          ],
+          "pose": "sitting at desk",
+          "holding": "none",
+          "emotion_note": "surprised",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "surprised",
+          "mouth": "o_shape",
+          "eyes": "wide",
+          "brows": "raised",
+          "action": "recoil"
+        }
+      ],
+      "main_subject": {
+        "label": "OrangeHairGuy_BlueShirt",
+        "height_ratio": 0.405,
+        "center_x": 0.505,
+        "center_y": 0.573,
+        "bottom_y": 0.775
+      }
+    },
+    {
+      "cut_index": 63,
+      "t0": 102.5,
+      "dur": 2.0,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "library",
+      "focus_object": "OrangeHairGuy_BlueShirt",
+      "characters": [
+        {
+          "label": "OrangeHairGuy_BlueShirt",
+          "box": [
+            425.0,
+            45.0,
+            745.0,
+            415.0
+          ],
+          "face_box": [
+            425.0,
+            195.0,
+            565.0,
+            365.0
+          ],
+          "pose": "standing looking out window",
+          "holding": "none",
+          "emotion_note": "neutral",
+          "visible": "full_body",
+          "facing": "back",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "look_around"
+        }
+      ],
+      "main_subject": {
+        "label": "OrangeHairGuy_BlueShirt",
+        "height_ratio": 0.32,
+        "center_x": 0.23,
+        "center_y": 0.585,
+        "bottom_y": 0.745
+      }
+    },
+    {
+      "cut_index": 64,
+      "t0": 104.5,
+      "dur": 1.4,
+      "shot_size": "ws",
+      "camera_angle": "low",
+      "setting": "under stone arch bridge",
+      "focus_object": "spiders under bridge",
+      "characters": []
+    },
+    {
+      "cut_index": 65,
+      "t0": 105.9,
+      "dur": 2.1,
+      "shot_size": "ws",
+      "camera_angle": "high",
+      "setting": "stone walkway outdoor path",
+      "focus_object": "characters walking with spiders",
+      "characters": [
+        {
+          "label": "BeigeTunicGuy",
+          "box": [
+            293.0,
+            161.0,
+            678.0,
+            631.0
+          ],
+          "face_box": null,
+          "pose": "walking away with spider on back",
+          "holding": "none",
+          "emotion_note": "unaware",
+          "visible": "full_body",
+          "facing": "back",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "walk"
+        },
+        {
+          "label": "ChainmailGuy",
+          "box": [
+            272.0,
+            558.0,
+            574.0,
+            915.0
+          ],
+          "face_box": null,
+          "pose": "walking forward on stone path",
+          "holding": "none",
+          "emotion_note": "unaware",
+          "visible": "full_body",
+          "facing": "back",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "walk"
+        }
+      ],
+      "main_subject": {
+        "label": "BeigeTunicGuy",
+        "height_ratio": 0.385,
+        "center_x": 0.396,
+        "center_y": 0.485,
+        "bottom_y": 0.678
+      }
+    },
+    {
+      "cut_index": 66,
+      "t0": 108.0,
+      "dur": 2.133,
+      "shot_size": "mcu",
+      "camera_angle": "low",
+      "setting": "library interior",
+      "focus_object": "OrangeHairGuy_BlueShirt",
+      "characters": [
+        {
+          "label": "OrangeHairGuy_BlueShirt",
+          "box": [
+            472.0,
+            0.0,
+            770.0,
+            762.0
+          ],
+          "face_box": [
+            522.0,
+            335.0,
+            635.0,
+            546.0
+          ],
+          "pose": "seated behind desk leaning back startled",
+          "holding": "none",
+          "emotion_note": "terrified",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "scared",
+          "mouth": "open_wide",
+          "eyes": "wide",
+          "brows": "worried",
+          "action": "sit"
+        }
+      ],
+      "main_subject": {
+        "label": "OrangeHairGuy_BlueShirt",
+        "height_ratio": 0.298,
+        "center_x": 0.381,
+        "center_y": 0.621,
+        "bottom_y": 0.77
+      }
+    },
+    {
+      "cut_index": 67,
+      "t0": 110.133,
+      "dur": 2.367,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "school building courtyard",
+      "focus_object": "Blonde_WhiteTracksuit",
+      "characters": [
+        {
+          "label": "Blonde_WhiteTracksuit",
+          "box": [
+            391.0,
+            310.0,
+            755.0,
+            715.0
+          ],
+          "face_box": null,
+          "pose": "standing on track field with spider on back",
+          "holding": "none",
+          "emotion_note": "calm",
+          "visible": "full_body",
+          "facing": "three_quarter_back",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "walk"
+        }
+      ],
+      "main_subject": {
+        "label": "Blonde_WhiteTracksuit",
+        "height_ratio": 0.364,
+        "center_x": 0.512,
+        "center_y": 0.573,
+        "bottom_y": 0.755
+      }
+    },
+    {
+      "cut_index": 68,
+      "t0": 112.5,
+      "dur": 2.3,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "library interior",
+      "focus_object": "RedBraidGirl_Formal and OrangeHairGuy_BlueShirt",
+      "characters": [
+        {
+          "label": "RedBraidGirl_Formal",
+          "box": [
+            399.0,
+            100.0,
+            890.0,
+            563.0
+          ],
+          "face_box": [
+            434.0,
+            334.0,
+            508.0,
+            452.0
+          ],
+          "pose": "standing by wooden desk smiling",
+          "holding": "none",
+          "emotion_note": "cheerful",
+          "visible": "full_body",
+          "facing": "three_quarter_right",
+          "expression": "happy",
+          "mouth": "smile",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "talk"
+        },
+        {
+          "label": "OrangeHairGuy_BlueShirt",
+          "box": [
+            459.0,
+            483.0,
+            856.0,
+            1000.0
+          ],
+          "face_box": [
+            474.0,
+            650.0,
+            578.0,
+            810.0
+          ],
+          "pose": "seated at wooden table gaping",
+          "holding": "none",
+          "emotion_note": "shocked",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "surprised",
+          "mouth": "open_wide",
+          "eyes": "wide",
+          "brows": "raised",
+          "action": "sit"
+        }
+      ],
+      "main_subject": {
+        "label": "RedBraidGirl_Formal",
+        "height_ratio": 0.491,
+        "center_x": 0.332,
+        "center_y": 0.644,
+        "bottom_y": 0.89
+      }
+    },
+    {
+      "cut_index": 69,
+      "t0": 114.8,
+      "dur": 0.467,
+      "shot_size": "ms",
+      "camera_angle": "low",
+      "setting": "library interior",
+      "focus_object": "RedBraidGirl_Formal throwing papers",
+      "characters": [
+        {
+          "label": "RedBraidGirl_Formal",
+          "box": [
+            522.0,
+            0.0,
+            1000.0,
+            717.0
+          ],
+          "face_box": [
+            531.0,
+            344.0,
+            608.0,
+            485.0
+          ],
+          "pose": "standing low angle with flying paper",
+          "holding": "papers",
+          "emotion_note": "serious",
+          "visible": "full_body",
+          "facing": "front",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "throw"
+        }
+      ],
+      "main_subject": {
+        "label": "RedBraidGirl_Formal",
+        "height_ratio": 0.478,
+        "center_x": 0.358,
+        "center_y": 0.761,
+        "bottom_y": 1.0
+      }
+    },
+    {
+      "cut_index": 70,
+      "t0": 115.267,
+      "dur": 1.533,
+      "shot_size": "ms",
+      "camera_angle": "low",
+      "setting": "library interior",
+      "focus_object": "RedBraidGirl_Formal tossing papers",
+      "characters": [
+        {
+          "label": "RedBraidGirl_Formal",
+          "box": [
+            484.0,
+            0.0,
+            999.0,
+            712.0
+          ],
+          "face_box": [
+            544.0,
+            353.0,
+            617.0,
+            477.0
+          ],
+          "pose": "raising arms up throwing papers in air",
+          "holding": "papers",
+          "emotion_note": "frustrated",
+          "visible": "full_body",
+          "facing": "front",
+          "expression": "annoyed",
+          "mouth": "open_wide",
+          "eyes": "closed",
+          "brows": "furrowed",
+          "action": "throw"
+        }
+      ],
+      "main_subject": {
+        "label": "RedBraidGirl_Formal",
+        "height_ratio": 0.515,
+        "center_x": 0.356,
+        "center_y": 0.742,
+        "bottom_y": 0.999
+      }
+    },
+    {
+      "cut_index": 71,
+      "t0": 116.8,
+      "dur": 1.4,
+      "shot_size": "mcu",
+      "camera_angle": "high",
+      "setting": "library interior desk",
+      "focus_object": "OrangeHairGuy_BlueShirt",
+      "characters": [
+        {
+          "label": "OrangeHairGuy_BlueShirt",
+          "box": [
+            358.0,
+            187.0,
+            659.0,
+            874.0
+          ],
+          "face_box": [
+            429.0,
+            417.0,
+            532.0,
+            626.0
+          ],
+          "pose": "sitting calm behind wooden table",
+          "holding": "none",
+          "emotion_note": "blank",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "deadpan",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "sit"
+        }
+      ],
+      "main_subject": {
+        "label": "OrangeHairGuy_BlueShirt",
+        "height_ratio": 0.301,
+        "center_x": 0.53,
+        "center_y": 0.508,
+        "bottom_y": 0.659
+      }
     }
   ],
-  "model_calls": 2
+  "model_calls": 9
 }

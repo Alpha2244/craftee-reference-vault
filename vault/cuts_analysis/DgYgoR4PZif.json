@@ -1,0 +1,4503 @@
+{
+  "reel_id": "DgYgoR4PZif",
+  "complete": true,
+  "roster": {
+    "Blonde_Suit": {
+      "first_cut": 0,
+      "appearance": {
+        "hair_style": "short_parted",
+        "hair_color_name": "blonde",
+        "hair_hex": "#d2b48c",
+        "skin_hex": "#f5d0a9",
+        "top_desc": "black suit jacket with white shirt and black tie",
+        "top_color_name": "black",
+        "top_hex": "#000000",
+        "top_pattern": "solid",
+        "bottom_desc": "black trousers",
+        "bottom_color_name": "black",
+        "bottom_hex": "#000000",
+        "shoes": "black",
+        "accessories": [],
+        "face_style": "default",
+        "body_type": "classic_blocky",
+        "notable": "none"
+      }
+    },
+    "Teacher_Yellow": {
+      "first_cut": 0,
+      "appearance": {
+        "hair_style": "bob",
+        "hair_color_name": "grey",
+        "hair_hex": "#c0c0c0",
+        "skin_hex": "#f5d0a9",
+        "top_desc": "yellow cardigan over white shirt",
+        "top_color_name": "yellow",
+        "top_hex": "#e6f24d",
+        "top_pattern": "solid",
+        "bottom_desc": "black skirt",
+        "bottom_color_name": "black",
+        "bottom_hex": "#000000",
+        "shoes": "black",
+        "accessories": [
+          "glasses"
+        ],
+        "face_style": "default",
+        "body_type": "classic_blocky",
+        "notable": "none"
+      }
+    },
+    "Principal_Bald": {
+      "first_cut": 0,
+      "appearance": {
+        "hair_style": "bald",
+        "hair_color_name": "none",
+        "hair_hex": "#000000",
+        "skin_hex": "#f5d0a9",
+        "top_desc": "navy blue suit jacket with white shirt and tie",
+        "top_color_name": "navy",
+        "top_hex": "#000080",
+        "top_pattern": "solid",
+        "bottom_desc": "dark trousers",
+        "bottom_color_name": "dark",
+        "bottom_hex": "#2f4f4f",
+        "shoes": "black",
+        "accessories": [
+          "glasses",
+          "principal_badge"
+        ],
+        "face_style": "default",
+        "body_type": "classic_blocky",
+        "notable": "mustache"
+      }
+    },
+    "Green_Jacket_Boy": {
+      "first_cut": 8,
+      "appearance": {
+        "hair_style": "black_cap",
+        "hair_color_name": "black",
+        "hair_hex": "#1a1a1a",
+        "skin_hex": "#c68a62",
+        "top_desc": "green and white jacket",
+        "top_color_name": "green",
+        "top_hex": "#1b6b33",
+        "top_pattern": "solid",
+        "bottom_desc": "pants",
+        "bottom_color_name": "black",
+        "bottom_hex": "#1a1a1a",
+        "shoes": "other",
+        "accessories": [
+          "cap"
+        ],
+        "face_style": "simple dots",
+        "body_type": "classic_blocky",
+        "notable": null
+      }
+    },
+    "Pink_Hair_Girl": {
+      "first_cut": 8,
+      "appearance": {
+        "hair_style": "updo_bun",
+        "hair_color_name": "pink",
+        "hair_hex": "#d66ca5",
+        "skin_hex": "#d9b093",
+        "top_desc": "top",
+        "top_color_name": "white",
+        "top_hex": "#ffffff",
+        "top_pattern": "solid",
+        "bottom_desc": "bottom",
+        "bottom_color_name": "other",
+        "bottom_hex": "#808080",
+        "shoes": "other",
+        "accessories": [],
+        "face_style": "simple",
+        "body_type": "classic_blocky",
+        "notable": null
+      }
+    },
+    "Colorful_Sweater_Girl": {
+      "first_cut": 8,
+      "appearance": {
+        "hair_style": "blonde_bun",
+        "hair_color_name": "blonde",
+        "hair_hex": "#dfcb96",
+        "skin_hex": "#e0b593",
+        "top_desc": "patterned sweater",
+        "top_color_name": "multicolor",
+        "top_hex": "#cc8844",
+        "top_pattern": "graphic_text",
+        "bottom_desc": "dark skirt",
+        "bottom_color_name": "black",
+        "bottom_hex": "#1a1a1a",
+        "shoes": "other",
+        "accessories": [],
+        "face_style": "drawn angry",
+        "body_type": "classic_blocky",
+        "notable": null
+      }
+    },
+    "Purple_Shirt_Boy": {
+      "first_cut": 8,
+      "appearance": {
+        "hair_style": "dark_messy_hair",
+        "hair_color_name": "dark_brown",
+        "hair_hex": "#38251c",
+        "skin_hex": "#e5bc99",
+        "top_desc": "purple t-shirt",
+        "top_color_name": "purple",
+        "top_hex": "#7324c4",
+        "top_pattern": "solid",
+        "bottom_desc": "pants",
+        "bottom_color_name": "other",
+        "bottom_hex": "#808080",
+        "shoes": "other",
+        "accessories": [],
+        "face_style": "drawn big smile",
+        "body_type": "classic_blocky",
+        "notable": null
+      }
+    },
+    "Brown_Hair_Girl": {
+      "first_cut": 16,
+      "appearance": {
+        "hair_style": "long_wavy",
+        "hair_color_name": "brown",
+        "hair_hex": "#4b3621",
+        "skin_hex": "#f5d0a9",
+        "top_desc": "tan_top",
+        "top_color_name": "tan",
+        "top_hex": "#d2b48c",
+        "top_pattern": "solid",
+        "bottom_desc": "null",
+        "bottom_color_name": "null",
+        "bottom_hex": "null",
+        "shoes": "null",
+        "accessories": [
+          "red_hair_bow"
+        ],
+        "face_style": "default",
+        "body_type": "classic_blocky",
+        "notable": "null"
+      }
+    },
+    "Orange_Hoodie_Boy": {
+      "first_cut": 24,
+      "appearance": {
+        "hair_style": "short_messy_dark",
+        "hair_color_name": "black",
+        "hair_hex": "#1a1a1a",
+        "skin_hex": "#5c3a21",
+        "top_desc": "orange hoodie",
+        "top_color_name": "orange",
+        "top_hex": "#d97724",
+        "top_pattern": "solid",
+        "bottom_desc": "pants",
+        "bottom_color_name": "black",
+        "bottom_hex": "#1a1a1a",
+        "shoes": "other",
+        "accessories": [],
+        "face_style": "simple smile blocky",
+        "body_type": "classic_blocky",
+        "notable": "none"
+      }
+    },
+    "Leo_Purple": {
+      "first_cut": 24,
+      "appearance": {
+        "hair_style": "short_messy_dark",
+        "hair_color_name": "dark_brown",
+        "hair_hex": "#2e1c11",
+        "skin_hex": "#d8b194",
+        "top_desc": "purple t-shirt",
+        "top_color_name": "purple",
+        "top_hex": "#6b1bb5",
+        "top_pattern": "solid",
+        "bottom_desc": "pants",
+        "bottom_color_name": "purple",
+        "bottom_hex": "#6b1bb5",
+        "shoes": "other",
+        "accessories": [],
+        "face_style": "simple smile blocky",
+        "body_type": "classic_blocky",
+        "notable": "none"
+      }
+    },
+    "Red_Sweater_Boy": {
+      "first_cut": 48,
+      "appearance": {
+        "hair_style": "short_messy",
+        "hair_color_name": "brown",
+        "hair_hex": "#3b240b",
+        "skin_hex": "#f5d0a9",
+        "top_desc": "cardigan",
+        "top_color_name": "maroon",
+        "top_hex": "#800000",
+        "top_pattern": "solid",
+        "bottom_desc": "none_visible",
+        "bottom_color_name": "none",
+        "bottom_hex": "#000000",
+        "shoes": "none_visible",
+        "accessories": [],
+        "face_style": "blocky",
+        "body_type": "classic_blocky",
+        "notable": "none"
+      }
+    },
+    "Teacher_Yellow_Glasses": {
+      "first_cut": 72,
+      "appearance": {
+        "hair_style": "short_blonde_bob",
+        "hair_color_name": "blonde",
+        "hair_hex": "#d6d2c4",
+        "skin_hex": "#ebd0b2",
+        "top_desc": "white top with yellow cardigan",
+        "top_color_name": "yellow",
+        "top_hex": "#e3f05d",
+        "top_pattern": "solid",
+        "bottom_desc": "black skirt",
+        "bottom_color_name": "black",
+        "bottom_hex": "#1a1a1a",
+        "shoes": "black shoes",
+        "accessories": [
+          "glasses"
+        ],
+        "face_style": "drawn smile",
+        "body_type": "classic_blocky",
+        "notable": "blonde hair with round black glasses"
+      }
+    },
+    "Brown_Hair_Red_Top": {
+      "first_cut": 72,
+      "appearance": {
+        "hair_style": "long_wavy_brown_hair",
+        "hair_color_name": "brown",
+        "hair_hex": "#5c3a21",
+        "skin_hex": "#ebd0b2",
+        "top_desc": "red strapless top",
+        "top_color_name": "red",
+        "top_hex": "#b81414",
+        "top_pattern": "solid",
+        "bottom_desc": "black skirt with hearts",
+        "bottom_color_name": "black",
+        "bottom_hex": "#1a1a1a",
+        "shoes": "red and green strawberry shoes",
+        "accessories": [],
+        "face_style": "drawn black eyes and mouth",
+        "body_type": "classic_blocky",
+        "notable": "long brown wavy hair with red strapless top"
+      }
+    },
+    "Blue_Striped_Boy": {
+      "first_cut": 88,
+      "appearance": {
+        "hair_style": "short_spiky",
+        "hair_color_name": "brown",
+        "hair_hex": "#3d2b1f",
+        "skin_hex": "#f5c6a5",
+        "top_desc": "light blue sweater with white stripes",
+        "top_color_name": "light_blue",
+        "top_hex": "#a2c4e9",
+        "top_pattern": "striped",
+        "bottom_desc": "grey skirt",
+        "bottom_color_name": "grey",
+        "bottom_hex": "#808080",
+        "shoes": "white socks with black shoes",
+        "accessories": [],
+        "face_style": "standard",
+        "body_type": "classic_blocky",
+        "notable": "wearing a skirt"
+      }
+    },
+    "Blonde_Bun_Girl": {
+      "first_cut": 88,
+      "appearance": {
+        "hair_style": "bun",
+        "hair_color_name": "blonde",
+        "hair_hex": "#f1c27d",
+        "skin_hex": "#f5c6a5",
+        "top_desc": "colorful patterned sweater",
+        "top_color_name": "multicolor",
+        "top_hex": "#ffffff",
+        "top_pattern": "other",
+        "bottom_desc": "black skirt",
+        "bottom_color_name": "black",
+        "bottom_hex": "#000000",
+        "shoes": "black boots",
+        "accessories": [],
+        "face_style": "standard",
+        "body_type": "classic_blocky",
+        "notable": null
+      }
+    }
+  },
+  "cuts": [
+    {
+      "cut_index": 0,
+      "t0": 0.067,
+      "dur": 0.933,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "school_hallway_entrance",
+      "focus_object": "Blonde_Suit",
+      "characters": [
+        {
+          "label": "Blonde_Suit",
+          "box": [
+            325.0,
+            0.0,
+            730.0,
+            505.0
+          ],
+          "face_box": [
+            325.0,
+            180.0,
+            440.0,
+            370.0
+          ],
+          "pose": "standing with arms slightly out",
+          "holding": "none",
+          "emotion_note": "friendly",
+          "visible": "upper_body",
+          "facing": "three_quarter_right",
+          "expression": "happy",
+          "mouth": "smile",
+          "eyes": "closed",
+          "brows": "neutral",
+          "action": "idle"
+        },
+        {
+          "label": "Teacher_Yellow",
+          "box": [
+            305.0,
+            630.0,
+            725.0,
+            1000.0
+          ],
+          "face_box": [
+            305.0,
+            760.0,
+            415.0,
+            925.0
+          ],
+          "pose": "standing facing the other character",
+          "holding": "none",
+          "emotion_note": "neutral",
+          "visible": "upper_body",
+          "facing": "three_quarter_left",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "Blonde_Suit",
+        "height_ratio": 0.405,
+        "center_x": 0.253,
+        "center_y": 0.527,
+        "bottom_y": 0.73
+      }
+    },
+    {
+      "cut_index": 1,
+      "t0": 1.0,
+      "dur": 1.7,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "school_hallway_entrance",
+      "focus_object": "Blonde_Suit",
+      "characters": [
+        {
+          "label": "Blonde_Suit",
+          "box": [
+            385.0,
+            165.0,
+            960.0,
+            590.0
+          ],
+          "face_box": [
+            385.0,
+            165.0,
+            500.0,
+            415.0
+          ],
+          "pose": "standing",
+          "holding": "none",
+          "emotion_note": "friendly",
+          "visible": "upper_body",
+          "facing": "three_quarter_right",
+          "expression": "happy",
+          "mouth": "smile",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        },
+        {
+          "label": "Teacher_Yellow",
+          "box": [
+            365.0,
+            525.0,
+            960.0,
+            1000.0
+          ],
+          "face_box": [
+            365.0,
+            815.0,
+            485.0,
+            1000.0
+          ],
+          "pose": "waving hand",
+          "holding": "none",
+          "emotion_note": "neutral",
+          "visible": "upper_body",
+          "facing": "three_quarter_left",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "wave"
+        }
+      ],
+      "main_subject": {
+        "label": "Teacher_Yellow",
+        "height_ratio": 0.595,
+        "center_x": 0.762,
+        "center_y": 0.662,
+        "bottom_y": 0.96
+      }
+    },
+    {
+      "cut_index": 2,
+      "t0": 2.7,
+      "dur": 0.9,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "school_hallway_entrance",
+      "focus_object": "Principal_Bald",
+      "characters": [
+        {
+          "label": "Principal_Bald",
+          "box": [
+            395.0,
+            0.0,
+            870.0,
+            205.0
+          ],
+          "face_box": [
+            395.0,
+            0.0,
+            500.0,
+            205.0
+          ],
+          "pose": "standing in doorway",
+          "holding": "none",
+          "emotion_note": "stern",
+          "visible": "upper_body",
+          "facing": "three_quarter_right",
+          "expression": "angry",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "furrowed",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "Principal_Bald",
+        "height_ratio": 0.475,
+        "center_x": 0.102,
+        "center_y": 0.632,
+        "bottom_y": 0.87
+      }
+    },
+    {
+      "cut_index": 3,
+      "t0": 3.6,
+      "dur": 0.533,
+      "shot_size": "mcu",
+      "camera_angle": "eye",
+      "setting": "school_hallway_entrance",
+      "focus_object": "Blonde_Suit",
+      "characters": [
+        {
+          "label": "Blonde_Suit",
+          "box": [
+            110.0,
+            0.0,
+            1000.0,
+            1000.0
+          ],
+          "face_box": [
+            110.0,
+            175.0,
+            400.0,
+            660.0
+          ],
+          "pose": "standing",
+          "holding": "none",
+          "emotion_note": "upset",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "sad",
+          "mouth": "open_small",
+          "eyes": "closed",
+          "brows": "worried",
+          "action": "talk"
+        }
+      ],
+      "main_subject": {
+        "label": "Blonde_Suit",
+        "height_ratio": 0.89,
+        "center_x": 0.5,
+        "center_y": 0.555,
+        "bottom_y": 1.0
+      }
+    },
+    {
+      "cut_index": 4,
+      "t0": 4.133,
+      "dur": 0.567,
+      "shot_size": "mcu",
+      "camera_angle": "eye",
+      "setting": "school_hallway_entrance",
+      "focus_object": "Principal_Bald",
+      "characters": [
+        {
+          "label": "Principal_Bald",
+          "box": [
+            360.0,
+            170.0,
+            1000.0,
+            830.0
+          ],
+          "face_box": [
+            360.0,
+            395.0,
+            500.0,
+            700.0
+          ],
+          "pose": "holding paper",
+          "holding": "paper",
+          "emotion_note": "stern",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "angry",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "furrowed",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "Principal_Bald",
+        "height_ratio": 0.64,
+        "center_x": 0.5,
+        "center_y": 0.68,
+        "bottom_y": 1.0
+      }
+    },
+    {
+      "cut_index": 5,
+      "t0": 4.7,
+      "dur": 1.8,
+      "shot_size": "mcu",
+      "camera_angle": "eye",
+      "setting": "school_hallway_entrance",
+      "focus_object": "Teacher_Yellow",
+      "characters": [
+        {
+          "label": "Teacher_Yellow",
+          "box": [
+            95.0,
+            240.0,
+            1000.0,
+            760.0
+          ],
+          "face_box": [
+            95.0,
+            265.0,
+            345.0,
+            735.0
+          ],
+          "pose": "standing",
+          "holding": "none",
+          "emotion_note": "cheerful",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "happy",
+          "mouth": "smile",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "talk"
+        }
+      ],
+      "main_subject": {
+        "label": "Teacher_Yellow",
+        "height_ratio": 0.905,
+        "center_x": 0.5,
+        "center_y": 0.547,
+        "bottom_y": 1.0
+      }
+    },
+    {
+      "cut_index": 6,
+      "t0": 6.5,
+      "dur": 1.6,
+      "shot_size": "mcu",
+      "camera_angle": "eye",
+      "setting": "school_hallway_entrance",
+      "focus_object": "Teacher_Yellow",
+      "characters": [
+        {
+          "label": "Teacher_Yellow",
+          "box": [
+            230.0,
+            200.0,
+            1000.0,
+            800.0
+          ],
+          "face_box": [
+            230.0,
+            250.0,
+            410.0,
+            750.0
+          ],
+          "pose": "standing",
+          "holding": "none",
+          "emotion_note": "laughing",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "happy",
+          "mouth": "open_wide",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "talk"
+        }
+      ],
+      "main_subject": {
+        "label": "Teacher_Yellow",
+        "height_ratio": 0.77,
+        "center_x": 0.5,
+        "center_y": 0.615,
+        "bottom_y": 1.0
+      }
+    },
+    {
+      "cut_index": 7,
+      "t0": 8.1,
+      "dur": 0.9,
+      "shot_size": "mcu",
+      "camera_angle": "eye",
+      "setting": "school_hallway_entrance",
+      "focus_object": "Teacher_Yellow",
+      "characters": [
+        {
+          "label": "Teacher_Yellow",
+          "box": [
+            45.0,
+            325.0,
+            450.0,
+            675.0
+          ],
+          "face_box": null,
+          "pose": "facing away",
+          "holding": "none",
+          "emotion_note": "neutral",
+          "visible": "head_only",
+          "facing": "back",
+          "expression": "neutral",
+          "mouth": null,
+          "eyes": null,
+          "brows": null,
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "Teacher_Yellow",
+        "height_ratio": 0.405,
+        "center_x": 0.5,
+        "center_y": 0.247,
+        "bottom_y": 0.45
+      }
+    },
+    {
+      "cut_index": 8,
+      "t0": 9.0,
+      "dur": 1.933,
+      "shot_size": "mcu",
+      "camera_angle": "eye",
+      "setting": "school cafeteria",
+      "focus_object": "student",
+      "characters": [
+        {
+          "label": "Green_Jacket_Boy",
+          "box": [
+            170.0,
+            429.0,
+            532.0,
+            1000.0
+          ],
+          "face_box": [
+            270.0,
+            503.0,
+            531.0,
+            1000.0
+          ],
+          "pose": "Sitting at table with arms forward.",
+          "holding": "none",
+          "emotion_note": "neutral",
+          "visible": "upper_body",
+          "facing": "three_quarter_right",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "Green_Jacket_Boy",
+        "height_ratio": 0.362,
+        "center_x": 0.715,
+        "center_y": 0.351,
+        "bottom_y": 0.532
+      }
+    },
+    {
+      "cut_index": 9,
+      "t0": 10.933,
+      "dur": 1.0,
+      "shot_size": "cu",
+      "camera_angle": "low",
+      "setting": "school cafeteria",
+      "focus_object": "Teacher_Yellow",
+      "characters": [
+        {
+          "label": "Teacher_Yellow",
+          "box": [
+            604.0,
+            31.0,
+            843.0,
+            447.0
+          ],
+          "face_box": [
+            605.0,
+            31.0,
+            655.0,
+            411.0
+          ],
+          "pose": "Leaning forward screaming with glasses on.",
+          "holding": "none",
+          "emotion_note": "angry outburst",
+          "visible": "upper_body",
+          "facing": "three_quarter_left",
+          "expression": "angry",
+          "mouth": "open_wide",
+          "eyes": "open",
+          "brows": "furrowed",
+          "action": "talk"
+        }
+      ],
+      "main_subject": {
+        "label": "Teacher_Yellow",
+        "height_ratio": 0.239,
+        "center_x": 0.239,
+        "center_y": 0.724,
+        "bottom_y": 0.843
+      }
+    },
+    {
+      "cut_index": 10,
+      "t0": 11.933,
+      "dur": 1.567,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "school cafeteria",
+      "focus_object": "Colorful_Sweater_Girl",
+      "characters": [
+        {
+          "label": "Colorful_Sweater_Girl",
+          "box": [
+            243.0,
+            0.0,
+            1000.0,
+            529.0
+          ],
+          "face_box": [
+            347.0,
+            5.0,
+            502.0,
+            273.0
+          ],
+          "pose": "Standing beside desk looking angry.",
+          "holding": "none",
+          "emotion_note": "mad",
+          "visible": "full_body",
+          "facing": "three_quarter_right",
+          "expression": "angry",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "furrowed",
+          "action": "idle"
+        },
+        {
+          "label": "Green_Jacket_Boy",
+          "box": [
+            266.0,
+            428.0,
+            507.0,
+            786.0
+          ],
+          "face_box": [
+            308.0,
+            517.0,
+            428.0,
+            755.0
+          ],
+          "pose": "Sitting at desk watching.",
+          "holding": "none",
+          "emotion_note": "neutral",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        },
+        {
+          "label": "Pink_Hair_Girl",
+          "box": [
+            330.0,
+            315.0,
+            427.0,
+            528.0
+          ],
+          "face_box": [
+            373.0,
+            355.0,
+            412.0,
+            517.0
+          ],
+          "pose": "Peeking in background.",
+          "holding": "none",
+          "emotion_note": "observing",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "Colorful_Sweater_Girl",
+        "height_ratio": 0.757,
+        "center_x": 0.265,
+        "center_y": 0.622,
+        "bottom_y": 1.0
+      }
+    },
+    {
+      "cut_index": 11,
+      "t0": 13.5,
+      "dur": 0.733,
+      "shot_size": "mcu",
+      "camera_angle": "eye",
+      "setting": "school cafeteria",
+      "focus_object": "Teacher_Yellow",
+      "characters": [
+        {
+          "label": "Teacher_Yellow",
+          "box": [
+            323.0,
+            117.0,
+            659.0,
+            646.0
+          ],
+          "face_box": [
+            323.0,
+            117.0,
+            657.0,
+            646.0
+          ],
+          "pose": "Looking directly forward wearing glasses.",
+          "holding": "none",
+          "emotion_note": "serious",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "angry",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "furrowed",
+          "action": "talk"
+        }
+      ],
+      "main_subject": {
+        "label": "Teacher_Yellow",
+        "height_ratio": 0.336,
+        "center_x": 0.382,
+        "center_y": 0.491,
+        "bottom_y": 0.659
+      }
+    },
+    {
+      "cut_index": 12,
+      "t0": 14.233,
+      "dur": 1.034,
+      "shot_size": "mcu",
+      "camera_angle": "eye",
+      "setting": "school cafeteria",
+      "focus_object": "Blonde_Suit",
+      "characters": [
+        {
+          "label": "Blonde_Suit",
+          "box": [
+            357.0,
+            169.0,
+            526.0,
+            471.0
+          ],
+          "face_box": [
+            357.0,
+            169.0,
+            525.0,
+            470.0
+          ],
+          "pose": "Sitting at table with mouth wide open in shock.",
+          "holding": "none",
+          "emotion_note": "shocked",
+          "visible": "upper_body",
+          "facing": "three_quarter_left",
+          "expression": "surprised",
+          "mouth": "o_shape",
+          "eyes": "wide",
+          "brows": "raised",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "Blonde_Suit",
+        "height_ratio": 0.169,
+        "center_x": 0.32,
+        "center_y": 0.442,
+        "bottom_y": 0.526
+      }
+    },
+    {
+      "cut_index": 13,
+      "t0": 15.267,
+      "dur": 1.266,
+      "shot_size": "mcu",
+      "camera_angle": "low",
+      "setting": "school cafeteria",
+      "focus_object": "Teacher_Yellow",
+      "characters": [
+        {
+          "label": "Teacher_Yellow",
+          "box": [
+            259.0,
+            303.0,
+            604.0,
+            810.0
+          ],
+          "face_box": [
+            260.0,
+            303.0,
+            604.0,
+            810.0
+          ],
+          "pose": "Screaming towards camera with big red mouth.",
+          "holding": "none",
+          "emotion_note": "furious",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "angry",
+          "mouth": "open_wide",
+          "eyes": "open",
+          "brows": "furrowed",
+          "action": "talk"
+        }
+      ],
+      "main_subject": {
+        "label": "Teacher_Yellow",
+        "height_ratio": 0.345,
+        "center_x": 0.556,
+        "center_y": 0.431,
+        "bottom_y": 0.604
+      }
+    },
+    {
+      "cut_index": 14,
+      "t0": 16.533,
+      "dur": 1.6,
+      "shot_size": "ms",
+      "camera_angle": "dutch",
+      "setting": "school cafeteria",
+      "focus_object": "Blonde_Suit",
+      "characters": [
+        {
+          "label": "Teacher_Yellow",
+          "box": [
+            154.0,
+            42.0,
+            571.0,
+            573.0
+          ],
+          "face_box": [
+            155.0,
+            42.0,
+            427.0,
+            328.0
+          ],
+          "pose": "Standing over student desk looking mad.",
+          "holding": "none",
+          "emotion_note": "scolding",
+          "visible": "upper_body",
+          "facing": "three_quarter_right",
+          "expression": "angry",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "furrowed",
+          "action": "other",
+          "action_raw": "stand"
+        },
+        {
+          "label": "Blonde_Suit",
+          "box": [
+            268.0,
+            742.0,
+            680.0,
+            1000.0
+          ],
+          "face_box": [
+            269.0,
+            742.0,
+            679.0,
+            1000.0
+          ],
+          "pose": "Sitting looking sad and worried.",
+          "holding": "none",
+          "emotion_note": "upset",
+          "visible": "upper_body",
+          "facing": "three_quarter_left",
+          "expression": "sad",
+          "mouth": "frown",
+          "eyes": "closed",
+          "brows": "worried",
+          "action": "sit"
+        }
+      ],
+      "main_subject": {
+        "label": "Teacher_Yellow",
+        "height_ratio": 0.417,
+        "center_x": 0.307,
+        "center_y": 0.362,
+        "bottom_y": 0.571
+      }
+    },
+    {
+      "cut_index": 15,
+      "t0": 18.133,
+      "dur": 1.3,
+      "shot_size": "mcu",
+      "camera_angle": "eye",
+      "setting": "school cafeteria",
+      "focus_object": "Purple_Shirt_Boy",
+      "characters": [
+        {
+          "label": "Purple_Shirt_Boy",
+          "box": [
+            181.0,
+            248.0,
+            483.0,
+            794.0
+          ],
+          "face_box": [
+            182.0,
+            249.0,
+            483.0,
+            794.0
+          ],
+          "pose": "Sitting at table with huge grinning face.",
+          "holding": "none",
+          "emotion_note": "happy and amused",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "big_smile",
+          "mouth": "smile",
+          "eyes": "closed",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "Purple_Shirt_Boy",
+        "height_ratio": 0.302,
+        "center_x": 0.521,
+        "center_y": 0.332,
+        "bottom_y": 0.483
+      }
+    },
+    {
+      "cut_index": 16,
+      "t0": 19.433,
+      "dur": 0.534,
+      "shot_size": "mcu",
+      "camera_angle": "eye",
+      "setting": "cafeteria",
+      "focus_object": "Purple_Shirt_Boy",
+      "characters": [
+        {
+          "label": "Purple_Shirt_Boy",
+          "box": [
+            208.0,
+            0.0,
+            712.0,
+            468.0
+          ],
+          "face_box": [
+            358.0,
+            228.0,
+            612.0,
+            468.0
+          ],
+          "pose": "sitting at table looking at teacher",
+          "holding": "null",
+          "emotion_note": "looks nervous",
+          "visible": "upper_body",
+          "facing": "three_quarter_right",
+          "expression": "scared",
+          "mouth": "frown",
+          "eyes": "open",
+          "brows": "furrowed",
+          "action": "idle"
+        },
+        {
+          "label": "Teacher_Yellow",
+          "box": [
+            390.0,
+            415.0,
+            665.0,
+            725.0
+          ],
+          "face_box": [
+            458.0,
+            435.0,
+            532.0,
+            725.0
+          ],
+          "pose": "standing behind table",
+          "holding": "null",
+          "emotion_note": "stern",
+          "visible": "upper_body",
+          "facing": "three_quarter_left",
+          "expression": "angry",
+          "mouth": "frown",
+          "eyes": "open",
+          "brows": "furrowed",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "Purple_Shirt_Boy",
+        "height_ratio": 0.504,
+        "center_x": 0.234,
+        "center_y": 0.46,
+        "bottom_y": 0.712
+      }
+    },
+    {
+      "cut_index": 17,
+      "t0": 19.967,
+      "dur": 1.633,
+      "shot_size": "ws",
+      "camera_angle": "eye",
+      "setting": "cafeteria",
+      "focus_object": "cafeteria_table",
+      "characters": [
+        {
+          "label": "Purple_Shirt_Boy",
+          "box": [
+            372.0,
+            0.0,
+            575.0,
+            355.0
+          ],
+          "face_box": [
+            435.0,
+            0.0,
+            520.0,
+            140.0
+          ],
+          "pose": "sitting at table",
+          "holding": "null",
+          "emotion_note": "null",
+          "visible": "upper_body",
+          "facing": "three_quarter_right",
+          "expression": "neutral",
+          "mouth": "smile",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        },
+        {
+          "label": "Brown_Hair_Girl",
+          "box": [
+            410.0,
+            355.0,
+            560.0,
+            550.0
+          ],
+          "face_box": [
+            440.0,
+            450.0,
+            515.0,
+            545.0
+          ],
+          "pose": "sitting at table",
+          "holding": "null",
+          "emotion_note": "null",
+          "visible": "upper_body",
+          "facing": "three_quarter_right",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        },
+        {
+          "label": "Teacher_Yellow",
+          "box": [
+            375.0,
+            770.0,
+            645.0,
+            1000.0
+          ],
+          "face_box": [
+            375.0,
+            895.0,
+            435.0,
+            1000.0
+          ],
+          "pose": "standing at table",
+          "holding": "null",
+          "emotion_note": "null",
+          "visible": "upper_body",
+          "facing": "three_quarter_left",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "Purple_Shirt_Boy",
+        "height_ratio": 0.203,
+        "center_x": 0.177,
+        "center_y": 0.473,
+        "bottom_y": 0.575
+      }
+    },
+    {
+      "cut_index": 18,
+      "t0": 21.6,
+      "dur": 2.333,
+      "shot_size": "cu",
+      "camera_angle": "eye",
+      "setting": "cafeteria",
+      "focus_object": "Teacher_Yellow",
+      "characters": [
+        {
+          "label": "Teacher_Yellow",
+          "box": [
+            275.0,
+            315.0,
+            690.0,
+            860.0
+          ],
+          "face_box": [
+            355.0,
+            320.0,
+            425.0,
+            595.0
+          ],
+          "pose": "standing",
+          "holding": "null",
+          "emotion_note": "null",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "Teacher_Yellow",
+        "height_ratio": 0.415,
+        "center_x": 0.588,
+        "center_y": 0.482,
+        "bottom_y": 0.69
+      }
+    },
+    {
+      "cut_index": 19,
+      "t0": 23.933,
+      "dur": 0.634,
+      "shot_size": "mcu",
+      "camera_angle": "eye",
+      "setting": "cafeteria",
+      "focus_object": "Purple_Shirt_Boy",
+      "characters": [
+        {
+          "label": "Purple_Shirt_Boy",
+          "box": [
+            135.0,
+            120.0,
+            850.0,
+            880.0
+          ],
+          "face_box": [
+            365.0,
+            230.0,
+            605.0,
+            865.0
+          ],
+          "pose": "sitting",
+          "holding": "null",
+          "emotion_note": "null",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "Purple_Shirt_Boy",
+        "height_ratio": 0.715,
+        "center_x": 0.5,
+        "center_y": 0.492,
+        "bottom_y": 0.85
+      }
+    },
+    {
+      "cut_index": 20,
+      "t0": 24.567,
+      "dur": 0.966,
+      "shot_size": "mcu",
+      "camera_angle": "eye",
+      "setting": "cafeteria",
+      "focus_object": "Purple_Shirt_Boy",
+      "characters": [
+        {
+          "label": "Purple_Shirt_Boy",
+          "box": [
+            325.0,
+            245.0,
+            790.0,
+            755.0
+          ],
+          "face_box": [
+            455.0,
+            275.0,
+            565.0,
+            585.0
+          ],
+          "pose": "sitting",
+          "holding": "null",
+          "emotion_note": "happy",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "happy",
+          "mouth": "smile",
+          "eyes": "closed",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "Purple_Shirt_Boy",
+        "height_ratio": 0.465,
+        "center_x": 0.5,
+        "center_y": 0.557,
+        "bottom_y": 0.79
+      }
+    },
+    {
+      "cut_index": 21,
+      "t0": 25.533,
+      "dur": 1.6,
+      "shot_size": "ws",
+      "camera_angle": "eye",
+      "setting": "cafeteria",
+      "focus_object": "Purple_Shirt_Boy",
+      "characters": [
+        {
+          "label": "Blonde_Suit",
+          "box": [
+            385.0,
+            0.0,
+            575.0,
+            265.0
+          ],
+          "face_box": [
+            405.0,
+            50.0,
+            485.0,
+            265.0
+          ],
+          "pose": "sitting",
+          "holding": "null",
+          "emotion_note": "null",
+          "visible": "upper_body",
+          "facing": "three_quarter_right",
+          "expression": "happy",
+          "mouth": "smile",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        },
+        {
+          "label": "Purple_Shirt_Boy",
+          "box": [
+            350.0,
+            510.0,
+            795.0,
+            995.0
+          ],
+          "face_box": [
+            395.0,
+            715.0,
+            495.0,
+            950.0
+          ],
+          "pose": "sitting",
+          "holding": "null",
+          "emotion_note": "null",
+          "visible": "upper_body",
+          "facing": "three_quarter_left",
+          "expression": "happy",
+          "mouth": "smile",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "Purple_Shirt_Boy",
+        "height_ratio": 0.445,
+        "center_x": 0.752,
+        "center_y": 0.573,
+        "bottom_y": 0.795
+      }
+    },
+    {
+      "cut_index": 22,
+      "t0": 27.133,
+      "dur": 0.967,
+      "shot_size": "mcu",
+      "camera_angle": "eye",
+      "setting": "cafeteria",
+      "focus_object": "Teacher_Yellow",
+      "characters": [
+        {
+          "label": "Teacher_Yellow",
+          "box": [
+            335.0,
+            195.0,
+            870.0,
+            530.0
+          ],
+          "face_box": [
+            400.0,
+            270.0,
+            450.0,
+            525.0
+          ],
+          "pose": "standing",
+          "holding": "null",
+          "emotion_note": "annoyed",
+          "visible": "upper_body",
+          "facing": "three_quarter_right",
+          "expression": "angry",
+          "mouth": "frown",
+          "eyes": "open",
+          "brows": "furrowed",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "Teacher_Yellow",
+        "height_ratio": 0.535,
+        "center_x": 0.362,
+        "center_y": 0.603,
+        "bottom_y": 0.87
+      }
+    },
+    {
+      "cut_index": 23,
+      "t0": 28.1,
+      "dur": 1.8,
+      "shot_size": "ws",
+      "camera_angle": "eye",
+      "setting": "cafeteria",
+      "focus_object": "Purple_Shirt_Boy",
+      "characters": [
+        {
+          "label": "Purple_Shirt_Boy",
+          "box": [
+            435.0,
+            160.0,
+            690.0,
+            505.0
+          ],
+          "face_box": [
+            435.0,
+            265.0,
+            510.0,
+            390.0
+          ],
+          "pose": "sitting",
+          "holding": "null",
+          "emotion_note": "laughing",
+          "visible": "upper_body",
+          "facing": "three_quarter_right",
+          "expression": "happy",
+          "mouth": "open_wide",
+          "eyes": "squint",
+          "brows": "neutral",
+          "action": "idle"
+        },
+        {
+          "label": "Brown_Hair_Girl",
+          "box": [
+            485.0,
+            555.0,
+            585.0,
+            710.0
+          ],
+          "face_box": [
+            485.0,
+            570.0,
+            560.0,
+            660.0
+          ],
+          "pose": "sitting",
+          "holding": "null",
+          "emotion_note": "laughing",
+          "visible": "upper_body",
+          "facing": "three_quarter_left",
+          "expression": "happy",
+          "mouth": "open_wide",
+          "eyes": "squint",
+          "brows": "neutral",
+          "action": "idle"
+        },
+        {
+          "label": "Teacher_Yellow",
+          "box": [
+            465.0,
+            770.0,
+            720.0,
+            980.0
+          ],
+          "face_box": [
+            465.0,
+            855.0,
+            515.0,
+            980.0
+          ],
+          "pose": "standing",
+          "holding": "null",
+          "emotion_note": "null",
+          "visible": "upper_body",
+          "facing": "three_quarter_left",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "Purple_Shirt_Boy",
+        "height_ratio": 0.255,
+        "center_x": 0.333,
+        "center_y": 0.562,
+        "bottom_y": 0.69
+      }
+    },
+    {
+      "cut_index": 24,
+      "t0": 29.9,
+      "dur": 1.867,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "school cafeteria",
+      "focus_object": "juice box",
+      "characters": [
+        {
+          "label": "Teacher_Yellow",
+          "box": [
+            406.0,
+            277.0,
+            915.0,
+            994.0
+          ],
+          "face_box": [
+            406.0,
+            597.0,
+            574.0,
+            989.0
+          ],
+          "pose": "sitting at cafeteria table with juice box",
+          "holding": "juice box",
+          "emotion_note": "calm or blank",
+          "visible": "upper_body",
+          "facing": "three_quarter_right",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "sit"
+        }
+      ],
+      "main_subject": {
+        "label": "Teacher_Yellow",
+        "height_ratio": 0.509,
+        "center_x": 0.635,
+        "center_y": 0.66,
+        "bottom_y": 0.915
+      }
+    },
+    {
+      "cut_index": 25,
+      "t0": 31.767,
+      "dur": 1.7,
+      "shot_size": "mcu",
+      "camera_angle": "eye",
+      "setting": "school cafeteria",
+      "focus_object": "juice box",
+      "characters": [
+        {
+          "label": "Teacher_Yellow",
+          "box": [
+            337.0,
+            36.0,
+            726.0,
+            994.0
+          ],
+          "face_box": [
+            337.0,
+            360.0,
+            603.0,
+            843.0
+          ],
+          "pose": "sitting at table looking right",
+          "holding": "juice box",
+          "emotion_note": "neutral",
+          "visible": "upper_body",
+          "facing": "three_quarter_right",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "sit"
+        }
+      ],
+      "main_subject": {
+        "label": "Teacher_Yellow",
+        "height_ratio": 0.389,
+        "center_x": 0.515,
+        "center_y": 0.531,
+        "bottom_y": 0.726
+      }
+    },
+    {
+      "cut_index": 26,
+      "t0": 33.467,
+      "dur": 0.766,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "school cafeteria",
+      "focus_object": "table",
+      "characters": [
+        {
+          "label": "Orange_Hoodie_Boy",
+          "box": [
+            390.0,
+            0.0,
+            676.0,
+            560.0
+          ],
+          "face_box": [
+            390.0,
+            0.0,
+            562.0,
+            303.0
+          ],
+          "pose": "sitting at cafeteria table",
+          "holding": "",
+          "emotion_note": "friendly",
+          "visible": "upper_body",
+          "facing": "three_quarter_right",
+          "expression": "happy",
+          "mouth": "smile",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "sit"
+        },
+        {
+          "label": "Green_Jacket_Boy",
+          "box": [
+            376.0,
+            506.0,
+            617.0,
+            997.0
+          ],
+          "face_box": [
+            376.0,
+            606.0,
+            521.0,
+            966.0
+          ],
+          "pose": "sitting next to orange hoodie boy",
+          "holding": "",
+          "emotion_note": "friendly",
+          "visible": "upper_body",
+          "facing": "three_quarter_left",
+          "expression": "happy",
+          "mouth": "smile",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "sit"
+        }
+      ],
+      "main_subject": {
+        "label": "Orange_Hoodie_Boy",
+        "height_ratio": 0.286,
+        "center_x": 0.28,
+        "center_y": 0.533,
+        "bottom_y": 0.676
+      }
+    },
+    {
+      "cut_index": 27,
+      "t0": 34.233,
+      "dur": 0.5,
+      "shot_size": "mcu",
+      "camera_angle": "eye",
+      "setting": "school cafeteria",
+      "focus_object": "juice box",
+      "characters": [
+        {
+          "label": "Teacher_Yellow",
+          "box": [
+            303.0,
+            246.0,
+            835.0,
+            994.0
+          ],
+          "face_box": [
+            303.0,
+            246.0,
+            617.0,
+            729.0
+          ],
+          "pose": "sitting, reacting with open mouth",
+          "holding": "juice box",
+          "emotion_note": "shocked or shouting",
+          "visible": "upper_body",
+          "facing": "three_quarter_right",
+          "expression": "surprised",
+          "mouth": "teeth",
+          "eyes": "open",
+          "brows": "furrowed",
+          "action": "sit"
+        }
+      ],
+      "main_subject": {
+        "label": "Teacher_Yellow",
+        "height_ratio": 0.532,
+        "center_x": 0.62,
+        "center_y": 0.569,
+        "bottom_y": 0.835
+      }
+    },
+    {
+      "cut_index": 28,
+      "t0": 34.733,
+      "dur": 1.534,
+      "shot_size": "mcu",
+      "camera_angle": "eye",
+      "setting": "school cafeteria",
+      "focus_object": "juice box",
+      "characters": [
+        {
+          "label": "Teacher_Yellow",
+          "box": [
+            277.0,
+            217.0,
+            713.0,
+            994.0
+          ],
+          "face_box": [
+            277.0,
+            217.0,
+            562.0,
+            720.0
+          ],
+          "pose": "sitting with angry expression",
+          "holding": "juice box",
+          "emotion_note": "annoyed",
+          "visible": "upper_body",
+          "facing": "three_quarter_right",
+          "expression": "angry",
+          "mouth": "frown",
+          "eyes": "open",
+          "brows": "furrowed",
+          "action": "sit"
+        }
+      ],
+      "main_subject": {
+        "label": "Teacher_Yellow",
+        "height_ratio": 0.436,
+        "center_x": 0.606,
+        "center_y": 0.495,
+        "bottom_y": 0.713
+      }
+    },
+    {
+      "cut_index": 29,
+      "t0": 36.267,
+      "dur": 1.066,
+      "shot_size": "mcu",
+      "camera_angle": "eye",
+      "setting": "school cafeteria",
+      "focus_object": "table",
+      "characters": [
+        {
+          "label": "Leo_Purple",
+          "box": [
+            42.0,
+            331.0,
+            568.0,
+            1000.0
+          ],
+          "face_box": [
+            42.0,
+            403.0,
+            404.0,
+            966.0
+          ],
+          "pose": "sitting at table smiling",
+          "holding": "",
+          "emotion_note": "cheerful",
+          "visible": "upper_body",
+          "facing": "three_quarter_right",
+          "expression": "happy",
+          "mouth": "smile",
+          "eyes": "open",
+          "brows": "raised",
+          "action": "sit"
+        }
+      ],
+      "main_subject": {
+        "label": "Leo_Purple",
+        "height_ratio": 0.526,
+        "center_x": 0.665,
+        "center_y": 0.305,
+        "bottom_y": 0.568
+      }
+    },
+    {
+      "cut_index": 30,
+      "t0": 37.333,
+      "dur": 2.167,
+      "shot_size": "mcu",
+      "camera_angle": "eye",
+      "setting": "school cafeteria",
+      "focus_object": "juice box",
+      "characters": [
+        {
+          "label": "Teacher_Yellow",
+          "box": [
+            308.0,
+            323.0,
+            987.0,
+            989.0
+          ],
+          "face_box": [
+            308.0,
+            323.0,
+            654.0,
+            883.0
+          ],
+          "pose": "sitting looking disgruntled",
+          "holding": "juice box",
+          "emotion_note": "mad",
+          "visible": "upper_body",
+          "facing": "three_quarter_right",
+          "expression": "angry",
+          "mouth": "frown",
+          "eyes": "open",
+          "brows": "furrowed",
+          "action": "sit"
+        }
+      ],
+      "main_subject": {
+        "label": "Teacher_Yellow",
+        "height_ratio": 0.679,
+        "center_x": 0.656,
+        "center_y": 0.647,
+        "bottom_y": 0.987
+      }
+    },
+    {
+      "cut_index": 31,
+      "t0": 39.5,
+      "dur": 2.767,
+      "shot_size": "ws",
+      "camera_angle": "low",
+      "setting": "school exterior",
+      "focus_object": "Leo_Purple",
+      "characters": [
+        {
+          "label": "Leo_Purple",
+          "box": [
+            234.0,
+            0.0,
+            706.0,
+            540.0
+          ],
+          "face_box": [
+            234.0,
+            0.0,
+            413.0,
+            269.0
+          ],
+          "pose": "sitting on outdoor bench smiling",
+          "holding": "",
+          "emotion_note": "relaxed",
+          "visible": "upper_body",
+          "facing": "three_quarter_right",
+          "expression": "happy",
+          "mouth": "smile",
+          "eyes": "open",
+          "brows": "raised",
+          "action": "sit"
+        },
+        {
+          "label": "Teacher_Yellow",
+          "box": [
+            428.0,
+            626.0,
+            751.0,
+            966.0
+          ],
+          "face_box": [
+            428.0,
+            651.0,
+            502.0,
+            809.0
+          ],
+          "pose": "sitting on bench in background",
+          "holding": "",
+          "emotion_note": "neutral",
+          "visible": "full_body",
+          "facing": "three_quarter_left",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "sit"
+        }
+      ],
+      "main_subject": {
+        "label": "Leo_Purple",
+        "height_ratio": 0.472,
+        "center_x": 0.27,
+        "center_y": 0.47,
+        "bottom_y": 0.706
+      }
+    },
+    {
+      "cut_index": 32,
+      "t0": 42.267,
+      "dur": 1.933,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "outdoor schoolyard bench",
+      "focus_object": "backpack",
+      "characters": [
+        {
+          "label": "Leo_Purple",
+          "box": [
+            254.0,
+            0.0,
+            577.0,
+            442.0
+          ],
+          "face_box": [
+            278.0,
+            68.0,
+            400.0,
+            272.0
+          ],
+          "pose": "Sitting on bench, looking to the right with surprised expression.",
+          "holding": "none",
+          "emotion_note": "surprised",
+          "visible": "upper_body",
+          "facing": "three_quarter_right",
+          "expression": "surprised",
+          "mouth": "o_shape",
+          "eyes": "open",
+          "brows": "raised",
+          "action": "sit"
+        },
+        {
+          "label": "Teacher_Yellow",
+          "box": [
+            328.0,
+            534.0,
+            762.0,
+            987.0
+          ],
+          "face_box": [
+            328.0,
+            639.0,
+            441.0,
+            892.0
+          ],
+          "pose": "Standing next to bench, facing left.",
+          "holding": "none",
+          "emotion_note": "annoyed",
+          "visible": "upper_body",
+          "facing": "three_quarter_left",
+          "expression": "annoyed",
+          "mouth": "closed",
+          "eyes": "closed",
+          "brows": "furrowed",
+          "action": "other",
+          "action_raw": "stand"
+        }
+      ],
+      "main_subject": {
+        "label": "Teacher_Yellow",
+        "height_ratio": 0.434,
+        "center_x": 0.76,
+        "center_y": 0.545,
+        "bottom_y": 0.762
+      }
+    },
+    {
+      "cut_index": 33,
+      "t0": 44.2,
+      "dur": 1.367,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "outdoor schoolyard bench",
+      "focus_object": "bench",
+      "characters": [
+        {
+          "label": "Blonde_Suit",
+          "box": [
+            324.0,
+            0.0,
+            847.0,
+            427.0
+          ],
+          "face_box": [
+            324.0,
+            0.0,
+            440.0,
+            216.0
+          ],
+          "pose": "Standing beside bench facing right.",
+          "holding": "none",
+          "emotion_note": "neutral",
+          "visible": "full_body",
+          "facing": "three_quarter_right",
+          "expression": "happy",
+          "mouth": "smile",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "other",
+          "action_raw": "stand"
+        },
+        {
+          "label": "Leo_Purple",
+          "box": [
+            286.0,
+            462.0,
+            603.0,
+            897.0
+          ],
+          "face_box": [
+            286.0,
+            686.0,
+            417.0,
+            897.0
+          ],
+          "pose": "Sitting on bench leaning forward with arm out.",
+          "holding": "none",
+          "emotion_note": "casual",
+          "visible": "upper_body",
+          "facing": "three_quarter_left",
+          "expression": "happy",
+          "mouth": "smile",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "sit"
+        }
+      ],
+      "main_subject": {
+        "label": "Blonde_Suit",
+        "height_ratio": 0.523,
+        "center_x": 0.213,
+        "center_y": 0.586,
+        "bottom_y": 0.847
+      }
+    },
+    {
+      "cut_index": 34,
+      "t0": 45.567,
+      "dur": 1.133,
+      "shot_size": "cu",
+      "camera_angle": "eye",
+      "setting": "outdoor schoolyard",
+      "focus_object": "none",
+      "characters": [
+        {
+          "label": "Teacher_Yellow",
+          "box": [
+            75.0,
+            723.0,
+            603.0,
+            1000.0
+          ],
+          "face_box": [
+            308.0,
+            723.0,
+            603.0,
+            1000.0
+          ],
+          "pose": "Head visible from profile.",
+          "holding": "none",
+          "emotion_note": "neutral",
+          "visible": "head_only",
+          "facing": "side_left",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "closed",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "Teacher_Yellow",
+        "height_ratio": 0.528,
+        "center_x": 0.862,
+        "center_y": 0.339,
+        "bottom_y": 0.603
+      }
+    },
+    {
+      "cut_index": 35,
+      "t0": 46.7,
+      "dur": 1.4,
+      "shot_size": "ws",
+      "camera_angle": "eye",
+      "setting": "school cafeteria",
+      "focus_object": "cafeteria table",
+      "characters": [
+        {
+          "label": "Leo_Purple",
+          "box": [
+            343.0,
+            0.0,
+            577.0,
+            295.0
+          ],
+          "face_box": [
+            343.0,
+            0.0,
+            468.0,
+            181.0
+          ],
+          "pose": "Sitting at cafeteria table facing right.",
+          "holding": "none",
+          "emotion_note": "neutral",
+          "visible": "upper_body",
+          "facing": "three_quarter_right",
+          "expression": "happy",
+          "mouth": "smile",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "sit"
+        },
+        {
+          "label": "Blonde_Suit",
+          "box": [
+            355.0,
+            159.0,
+            480.0,
+            283.0
+          ],
+          "face_box": [
+            355.0,
+            159.0,
+            443.0,
+            283.0
+          ],
+          "pose": "Sitting at table behind Leo.",
+          "holding": "none",
+          "emotion_note": "neutral",
+          "visible": "upper_body",
+          "facing": "three_quarter_right",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "sit"
+        },
+        {
+          "label": "Green_Jacket_Boy",
+          "box": [
+            355.0,
+            260.0,
+            470.0,
+            355.0
+          ],
+          "face_box": [
+            355.0,
+            260.0,
+            431.0,
+            355.0
+          ],
+          "pose": "Sitting at table behind Blonde_Suit.",
+          "holding": "none",
+          "emotion_note": "neutral",
+          "visible": "upper_body",
+          "facing": "three_quarter_right",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "sit"
+        },
+        {
+          "label": "Pink_Hair_Girl",
+          "box": [
+            326.0,
+            560.0,
+            556.0,
+            797.0
+          ],
+          "face_box": [
+            355.0,
+            645.0,
+            438.0,
+            709.0
+          ],
+          "pose": "Sitting at opposite side of cafeteria table.",
+          "holding": "none",
+          "emotion_note": "neutral",
+          "visible": "upper_body",
+          "facing": "side_left",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "sit"
+        }
+      ],
+      "main_subject": {
+        "label": "Leo_Purple",
+        "height_ratio": 0.234,
+        "center_x": 0.147,
+        "center_y": 0.46,
+        "bottom_y": 0.577
+      }
+    },
+    {
+      "cut_index": 36,
+      "t0": 48.1,
+      "dur": 1.433,
+      "shot_size": "ecu",
+      "camera_angle": "eye",
+      "setting": "school cafeteria",
+      "focus_object": "Teacher_Yellow face",
+      "characters": [
+        {
+          "label": "Teacher_Yellow",
+          "box": [
+            284.0,
+            197.0,
+            1000.0,
+            903.0
+          ],
+          "face_box": [
+            284.0,
+            197.0,
+            629.0,
+            903.0
+          ],
+          "pose": "Close up on face, looking annoyed with glasses.",
+          "holding": "none",
+          "emotion_note": "angry",
+          "visible": "head_only",
+          "facing": "three_quarter_left",
+          "expression": "annoyed",
+          "mouth": "frown",
+          "eyes": "open",
+          "brows": "furrowed",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "Teacher_Yellow",
+        "height_ratio": 0.716,
+        "center_x": 0.55,
+        "center_y": 0.642,
+        "bottom_y": 1.0
+      }
+    },
+    {
+      "cut_index": 37,
+      "t0": 49.533,
+      "dur": 2.167,
+      "shot_size": "mcu",
+      "camera_angle": "eye",
+      "setting": "school cafeteria",
+      "focus_object": "Leo_Purple",
+      "characters": [
+        {
+          "label": "Leo_Purple",
+          "box": [
+            153.0,
+            161.0,
+            667.0,
+            655.0
+          ],
+          "face_box": [
+            153.0,
+            219.0,
+            440.0,
+            655.0
+          ],
+          "pose": "Sitting at table with lunch tray, looking ahead blankly.",
+          "holding": "none",
+          "emotion_note": "neutral",
+          "visible": "upper_body",
+          "facing": "three_quarter_right",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "sit"
+        },
+        {
+          "label": "Blonde_Suit",
+          "box": [
+            210.0,
+            839.0,
+            500.0,
+            1000.0
+          ],
+          "face_box": [
+            254.0,
+            847.0,
+            397.0,
+            1000.0
+          ],
+          "pose": "Sitting at table in background.",
+          "holding": "none",
+          "emotion_note": "neutral",
+          "visible": "upper_body",
+          "facing": "side_left",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "sit"
+        }
+      ],
+      "main_subject": {
+        "label": "Leo_Purple",
+        "height_ratio": 0.514,
+        "center_x": 0.408,
+        "center_y": 0.41,
+        "bottom_y": 0.667
+      }
+    },
+    {
+      "cut_index": 38,
+      "t0": 51.7,
+      "dur": 1.3,
+      "shot_size": "ecu",
+      "camera_angle": "eye",
+      "setting": "school cafeteria",
+      "focus_object": "Teacher_Yellow face",
+      "characters": [
+        {
+          "label": "Teacher_Yellow",
+          "box": [
+            246.0,
+            63.0,
+            750.0,
+            863.0
+          ],
+          "face_box": [
+            246.0,
+            63.0,
+            681.0,
+            863.0
+          ],
+          "pose": "Extreme close up of Teacher_Yellow looking stern and angry.",
+          "holding": "none",
+          "emotion_note": "angry",
+          "visible": "head_only",
+          "facing": "three_quarter_right",
+          "expression": "angry",
+          "mouth": "frown",
+          "eyes": "open",
+          "brows": "furrowed",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "Teacher_Yellow",
+        "height_ratio": 0.504,
+        "center_x": 0.463,
+        "center_y": 0.498,
+        "bottom_y": 0.75
+      }
+    },
+    {
+      "cut_index": 39,
+      "t0": 53.0,
+      "dur": 1.3,
+      "shot_size": "ws",
+      "camera_angle": "eye",
+      "setting": "school cafeteria",
+      "focus_object": "Teacher_Yellow",
+      "characters": [
+        {
+          "label": "Leo_Purple",
+          "box": [
+            365.0,
+            0.0,
+            577.0,
+            242.0
+          ],
+          "face_box": [
+            365.0,
+            6.0,
+            472.0,
+            218.0
+          ],
+          "pose": "Sitting at table looking surprised.",
+          "holding": "none",
+          "emotion_note": "shocked",
+          "visible": "upper_body",
+          "facing": "three_quarter_right",
+          "expression": "surprised",
+          "mouth": "open_small",
+          "eyes": "open",
+          "brows": "raised",
+          "action": "sit"
+        },
+        {
+          "label": "Blonde_Suit",
+          "box": [
+            377.0,
+            179.0,
+            484.0,
+            308.0
+          ],
+          "face_box": [
+            377.0,
+            194.0,
+            460.0,
+            302.0
+          ],
+          "pose": "Sitting at table looking surprised.",
+          "holding": "none",
+          "emotion_note": "shocked",
+          "visible": "upper_body",
+          "facing": "three_quarter_right",
+          "expression": "surprised",
+          "mouth": "open_small",
+          "eyes": "open",
+          "brows": "raised",
+          "action": "sit"
+        },
+        {
+          "label": "Green_Jacket_Boy",
+          "box": [
+            377.0,
+            281.0,
+            468.0,
+            363.0
+          ],
+          "face_box": [
+            377.0,
+            281.0,
+            442.0,
+            363.0
+          ],
+          "pose": "Sitting at table looking surprised.",
+          "holding": "none",
+          "emotion_note": "shocked",
+          "visible": "upper_body",
+          "facing": "three_quarter_right",
+          "expression": "surprised",
+          "mouth": "open_small",
+          "eyes": "open",
+          "brows": "raised",
+          "action": "sit"
+        },
+        {
+          "label": "Pink_Hair_Girl",
+          "box": [
+            351.0,
+            540.0,
+            546.0,
+            714.0
+          ],
+          "face_box": [
+            373.0,
+            639.0,
+            442.0,
+            700.0
+          ],
+          "pose": "Sitting at table turning head back.",
+          "holding": "none",
+          "emotion_note": "shocked",
+          "visible": "upper_body",
+          "facing": "side_left",
+          "expression": "surprised",
+          "mouth": "open_small",
+          "eyes": "open",
+          "brows": "raised",
+          "action": "sit"
+        },
+        {
+          "label": "Teacher_Yellow",
+          "box": [
+            409.0,
+            633.0,
+            786.0,
+            1000.0
+          ],
+          "face_box": [
+            409.0,
+            786.0,
+            512.0,
+            1000.0
+          ],
+          "pose": "Standing up by cafeteria table gesturing.",
+          "holding": "none",
+          "emotion_note": "angry",
+          "visible": "upper_body",
+          "facing": "three_quarter_left",
+          "expression": "annoyed",
+          "mouth": "frown",
+          "eyes": "open",
+          "brows": "furrowed",
+          "action": "other",
+          "action_raw": "stand"
+        }
+      ],
+      "main_subject": {
+        "label": "Teacher_Yellow",
+        "height_ratio": 0.377,
+        "center_x": 0.817,
+        "center_y": 0.598,
+        "bottom_y": 0.786
+      }
+    },
+    {
+      "cut_index": 40,
+      "t0": 54.3,
+      "dur": 1.167,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "classroom",
+      "focus_object": "desk",
+      "characters": [
+        {
+          "label": "Purple_Shirt_Boy",
+          "box": [
+            336.0,
+            375.0,
+            775.0,
+            1000.0
+          ],
+          "face_box": [
+            336.0,
+            689.0,
+            532.0,
+            1000.0
+          ],
+          "pose": "Sitting at desk with shoulders slumped forward.",
+          "holding": "none",
+          "emotion_note": "Sad and worried expression",
+          "visible": "upper_body",
+          "facing": "three_quarter_left",
+          "expression": "sad",
+          "mouth": "frown",
+          "eyes": "other",
+          "eyes_raw": "['closed']",
+          "brows": "other",
+          "brows_raw": "['worried']",
+          "action": "idle"
+        },
+        {
+          "label": "Principal_Bald",
+          "box": [
+            394.0,
+            76.0,
+            777.0,
+            506.0
+          ],
+          "face_box": [
+            394.0,
+            82.0,
+            508.0,
+            331.0
+          ],
+          "pose": "Standing behind desk wearing suit and badge.",
+          "holding": "none",
+          "emotion_note": "Serious and Stern",
+          "visible": "upper_body",
+          "facing": "three_quarter_right",
+          "expression": "annoyed",
+          "mouth": "closed",
+          "eyes": "other",
+          "eyes_raw": "['open']",
+          "brows": "other",
+          "brows_raw": "['furrowed']",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "Purple_Shirt_Boy",
+        "height_ratio": 0.439,
+        "center_x": 0.688,
+        "center_y": 0.555,
+        "bottom_y": 0.775
+      }
+    },
+    {
+      "cut_index": 41,
+      "t0": 55.467,
+      "dur": 0.533,
+      "shot_size": "mcu",
+      "camera_angle": "low",
+      "setting": "school cafeteria",
+      "focus_object": "cafeteria counter",
+      "characters": [
+        {
+          "label": "Teacher_Yellow",
+          "box": [
+            223.0,
+            31.0,
+            656.0,
+            946.0
+          ],
+          "face_box": [
+            223.0,
+            248.0,
+            487.0,
+            693.0
+          ],
+          "pose": "Standing behind cafeteria counter with arms crossed.",
+          "holding": "none",
+          "emotion_note": "Displeased and stern",
+          "visible": "upper_body",
+          "facing": "three_quarter_left",
+          "expression": "annoyed",
+          "mouth": "frown",
+          "eyes": "other",
+          "eyes_raw": "['open']",
+          "brows": "other",
+          "brows_raw": "['furrowed']",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "Teacher_Yellow",
+        "height_ratio": 0.433,
+        "center_x": 0.488,
+        "center_y": 0.44,
+        "bottom_y": 0.656
+      }
+    },
+    {
+      "cut_index": 42,
+      "t0": 56.0,
+      "dur": 2.4,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "school hallway",
+      "focus_object": "lockers",
+      "characters": [
+        {
+          "label": "Purple_Shirt_Boy",
+          "box": [
+            140.0,
+            0.0,
+            982.0,
+            807.0
+          ],
+          "face_box": [
+            140.0,
+            292.0,
+            369.0,
+            690.0
+          ],
+          "pose": "Standing in hallway facing camera with arms out.",
+          "holding": "none",
+          "emotion_note": "Sad and distressed",
+          "visible": "full_body",
+          "facing": "front",
+          "expression": "sad",
+          "mouth": "frown",
+          "eyes": "other",
+          "eyes_raw": "['closed']",
+          "brows": "other",
+          "brows_raw": "['worried']",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "Purple_Shirt_Boy",
+        "height_ratio": 0.842,
+        "center_x": 0.404,
+        "center_y": 0.561,
+        "bottom_y": 0.982
+      }
+    },
+    {
+      "cut_index": 43,
+      "t0": 58.4,
+      "dur": 1.433,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "library",
+      "focus_object": "bookshelf",
+      "characters": [
+        {
+          "label": "Purple_Shirt_Boy",
+          "box": [
+            310.0,
+            0.0,
+            755.0,
+            810.0
+          ],
+          "face_box": [
+            310.0,
+            68.0,
+            529.0,
+            463.0
+          ],
+          "pose": "Sitting at library desk reading a book.",
+          "holding": "book",
+          "emotion_note": "Content and calm",
+          "visible": "upper_body",
+          "facing": "three_quarter_left",
+          "expression": "happy",
+          "mouth": "smile",
+          "eyes": "other",
+          "eyes_raw": "['closed']",
+          "brows": "other",
+          "brows_raw": "['neutral']",
+          "action": "sit"
+        }
+      ],
+      "main_subject": {
+        "label": "Purple_Shirt_Boy",
+        "height_ratio": 0.445,
+        "center_x": 0.405,
+        "center_y": 0.532,
+        "bottom_y": 0.755
+      }
+    },
+    {
+      "cut_index": 44,
+      "t0": 59.833,
+      "dur": 1.8,
+      "shot_size": "ms",
+      "camera_angle": "low",
+      "setting": "gymnasium",
+      "focus_object": "basketball",
+      "characters": [
+        {
+          "label": "Purple_Shirt_Boy",
+          "box": [
+            356.0,
+            0.0,
+            994.0,
+            786.0
+          ],
+          "face_box": [
+            356.0,
+            260.0,
+            514.0,
+            545.0
+          ],
+          "pose": "Holding basketball near face ready to shoot.",
+          "holding": "basketball",
+          "emotion_note": "Focused and determined",
+          "visible": "upper_body",
+          "facing": "three_quarter_right",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "other",
+          "eyes_raw": "['open']",
+          "brows": "other",
+          "brows_raw": "['neutral']",
+          "action": "hold_item"
+        }
+      ],
+      "main_subject": {
+        "label": "Purple_Shirt_Boy",
+        "height_ratio": 0.638,
+        "center_x": 0.393,
+        "center_y": 0.675,
+        "bottom_y": 0.994
+      }
+    },
+    {
+      "cut_index": 45,
+      "t0": 61.633,
+      "dur": 1.1,
+      "shot_size": "cu",
+      "camera_angle": "low",
+      "setting": "school hallway",
+      "focus_object": "Purple_Shirt_Boy",
+      "characters": [
+        {
+          "label": "Purple_Shirt_Boy",
+          "box": [
+            38.0,
+            0.0,
+            998.0,
+            878.0
+          ],
+          "face_box": [
+            38.0,
+            222.0,
+            335.0,
+            731.0
+          ],
+          "pose": "Close up standing in hallway facing camera.",
+          "holding": "none",
+          "emotion_note": "Blank expression",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "neutral",
+          "mouth": "other",
+          "mouth_raw": "neutral",
+          "eyes": "other",
+          "eyes_raw": "['open']",
+          "brows": "other",
+          "brows_raw": "['neutral']",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "Purple_Shirt_Boy",
+        "height_ratio": 0.96,
+        "center_x": 0.439,
+        "center_y": 0.518,
+        "bottom_y": 0.998
+      }
+    },
+    {
+      "cut_index": 46,
+      "t0": 62.733,
+      "dur": 1.3,
+      "shot_size": "ws",
+      "camera_angle": "eye",
+      "setting": "school hallway",
+      "focus_object": "Purple_Shirt_Boy",
+      "characters": [
+        {
+          "label": "Teacher_Yellow",
+          "box": [
+            292.0,
+            0.0,
+            998.0,
+            303.0
+          ],
+          "face_box": null,
+          "pose": "Foreground blurry view of teacher standing.",
+          "holding": "none",
+          "emotion_note": "Neutral",
+          "visible": "partial",
+          "facing": "three_quarter_right",
+          "expression": "other",
+          "mouth": "other",
+          "eyes": "other",
+          "eyes_raw": "['other']",
+          "brows": "other",
+          "brows_raw": "['other']",
+          "action": "idle"
+        },
+        {
+          "label": "Purple_Shirt_Boy",
+          "box": [
+            366.0,
+            269.0,
+            706.0,
+            722.0
+          ],
+          "face_box": [
+            366.0,
+            421.0,
+            461.0,
+            571.0
+          ],
+          "pose": "Standing down the hallway looking surprised.",
+          "holding": "none",
+          "emotion_note": "Shocked",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "surprised",
+          "mouth": "o_shape",
+          "eyes": "other",
+          "eyes_raw": "['wide']",
+          "brows": "other",
+          "brows_raw": "['raised']",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "Teacher_Yellow",
+        "height_ratio": 0.706,
+        "center_x": 0.151,
+        "center_y": 0.645,
+        "bottom_y": 0.998
+      }
+    },
+    {
+      "cut_index": 47,
+      "t0": 64.033,
+      "dur": 1.9,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "office",
+      "focus_object": "desk",
+      "characters": [
+        {
+          "label": "Principal_Bald",
+          "box": [
+            379.0,
+            0.0,
+            574.0,
+            388.0
+          ],
+          "face_box": [
+            379.0,
+            61.0,
+            467.0,
+            242.0
+          ],
+          "pose": "Sitting at desk looking at papers.",
+          "holding": "none",
+          "emotion_note": "Busy and annoyed",
+          "visible": "upper_body",
+          "facing": "three_quarter_right",
+          "expression": "annoyed",
+          "mouth": "closed",
+          "eyes": "other",
+          "eyes_raw": "['open']",
+          "brows": "other",
+          "brows_raw": "['furrowed']",
+          "action": "idle"
+        },
+        {
+          "label": "Teacher_Yellow",
+          "box": [
+            415.0,
+            761.0,
+            825.0,
+            1000.0
+          ],
+          "face_box": [
+            415.0,
+            818.0,
+            532.0,
+            1000.0
+          ],
+          "pose": "Sitting at office desk talking to principal.",
+          "holding": "none",
+          "emotion_note": "Complaining",
+          "visible": "upper_body",
+          "facing": "three_quarter_left",
+          "expression": "annoyed",
+          "mouth": "frown",
+          "eyes": "other",
+          "eyes_raw": "['open']",
+          "brows": "other",
+          "brows_raw": "['furrowed']",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "Teacher_Yellow",
+        "height_ratio": 0.41,
+        "center_x": 0.88,
+        "center_y": 0.62,
+        "bottom_y": 0.825
+      }
+    },
+    {
+      "cut_index": 48,
+      "t0": 65.933,
+      "dur": 1.2,
+      "shot_size": "mcu",
+      "camera_angle": "eye",
+      "setting": "office",
+      "focus_object": "Principal_Bald",
+      "characters": [
+        {
+          "label": "Principal_Bald",
+          "box": [
+            321.0,
+            348.0,
+            515.0,
+            735.0
+          ],
+          "face_box": [
+            321.0,
+            348.0,
+            515.0,
+            735.0
+          ],
+          "pose": "sitting at desk with hands on table",
+          "holding": "none",
+          "emotion_note": "angry",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "angry",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "furrowed",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "Principal_Bald",
+        "height_ratio": 0.194,
+        "center_x": 0.541,
+        "center_y": 0.418,
+        "bottom_y": 0.515
+      }
+    },
+    {
+      "cut_index": 49,
+      "t0": 67.133,
+      "dur": 0.5,
+      "shot_size": "mcu",
+      "camera_angle": "eye",
+      "setting": "classroom",
+      "focus_object": "Purple_Shirt_Boy",
+      "characters": [
+        {
+          "label": "Purple_Shirt_Boy",
+          "box": [
+            215.0,
+            0.0,
+            1000.0,
+            1000.0
+          ],
+          "face_box": [
+            0.0,
+            10.0,
+            430.0,
+            810.0
+          ],
+          "pose": "looking forward",
+          "holding": "none",
+          "emotion_note": "worried",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "worried",
+          "mouth": "open_small",
+          "eyes": "open",
+          "brows": "worried",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "Purple_Shirt_Boy",
+        "height_ratio": 0.785,
+        "center_x": 0.5,
+        "center_y": 0.608,
+        "bottom_y": 1.0
+      }
+    },
+    {
+      "cut_index": 50,
+      "t0": 67.633,
+      "dur": 1.167,
+      "shot_size": "mcu",
+      "camera_angle": "eye",
+      "setting": "office",
+      "focus_object": "Principal_Bald",
+      "characters": [
+        {
+          "label": "Principal_Bald",
+          "box": [
+            321.0,
+            348.0,
+            515.0,
+            735.0
+          ],
+          "face_box": [
+            321.0,
+            348.0,
+            515.0,
+            735.0
+          ],
+          "pose": "hand raised to head",
+          "holding": "none",
+          "emotion_note": "frustrated",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "angry",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "furrowed",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "Principal_Bald",
+        "height_ratio": 0.194,
+        "center_x": 0.541,
+        "center_y": 0.418,
+        "bottom_y": 0.515
+      }
+    },
+    {
+      "cut_index": 51,
+      "t0": 68.8,
+      "dur": 0.767,
+      "shot_size": "mcu",
+      "camera_angle": "eye",
+      "setting": "classroom",
+      "focus_object": "Red_Sweater_Boy",
+      "characters": [
+        {
+          "label": "Red_Sweater_Boy",
+          "box": [
+            378.0,
+            0.0,
+            1000.0,
+            1000.0
+          ],
+          "face_box": [
+            378.0,
+            275.0,
+            705.0,
+            745.0
+          ],
+          "pose": "hand raised to head",
+          "holding": "none",
+          "emotion_note": "worried",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "worried",
+          "mouth": "open_small",
+          "eyes": "open",
+          "brows": "worried",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "Red_Sweater_Boy",
+        "height_ratio": 0.622,
+        "center_x": 0.5,
+        "center_y": 0.689,
+        "bottom_y": 1.0
+      }
+    },
+    {
+      "cut_index": 52,
+      "t0": 69.567,
+      "dur": 1.433,
+      "shot_size": "mcu",
+      "camera_angle": "eye",
+      "setting": "hallway",
+      "focus_object": "locker",
+      "characters": []
+    },
+    {
+      "cut_index": 53,
+      "t0": 71.0,
+      "dur": 1.1,
+      "shot_size": "mcu",
+      "camera_angle": "eye",
+      "setting": "hallway",
+      "focus_object": "Purple_Shirt_Boy",
+      "characters": [
+        {
+          "label": "Purple_Shirt_Boy",
+          "box": [
+            240.0,
+            75.0,
+            1000.0,
+            925.0
+          ],
+          "face_box": [
+            240.0,
+            315.0,
+            485.0,
+            715.0
+          ],
+          "pose": "standing in hallway",
+          "holding": "none",
+          "emotion_note": "neutral",
+          "visible": "upper_body",
+          "facing": "three_quarter_right",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "Purple_Shirt_Boy",
+        "height_ratio": 0.76,
+        "center_x": 0.5,
+        "center_y": 0.62,
+        "bottom_y": 1.0
+      }
+    },
+    {
+      "cut_index": 54,
+      "t0": 72.1,
+      "dur": 1.333,
+      "shot_size": "ws",
+      "camera_angle": "eye",
+      "setting": "cafeteria",
+      "focus_object": "group",
+      "characters": [
+        {
+          "label": "Purple_Shirt_Boy",
+          "box": [
+            425.0,
+            0.0,
+            715.0,
+            285.0
+          ],
+          "face_box": null,
+          "pose": "sitting at table",
+          "holding": "none",
+          "emotion_note": "neutral",
+          "visible": "upper_body",
+          "facing": "three_quarter_right",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "Purple_Shirt_Boy",
+        "height_ratio": 0.29,
+        "center_x": 0.142,
+        "center_y": 0.57,
+        "bottom_y": 0.715
+      }
+    },
+    {
+      "cut_index": 55,
+      "t0": 73.433,
+      "dur": 1.8,
+      "shot_size": "mcu",
+      "camera_angle": "eye",
+      "setting": "cafeteria",
+      "focus_object": "Purple_Shirt_Boy",
+      "characters": [
+        {
+          "label": "Purple_Shirt_Boy",
+          "box": [
+            145.0,
+            145.0,
+            625.0,
+            855.0
+          ],
+          "face_box": [
+            145.0,
+            145.0,
+            625.0,
+            855.0
+          ],
+          "pose": "sitting at table",
+          "holding": "none",
+          "emotion_note": "happy",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "happy",
+          "mouth": "open_wide",
+          "eyes": "closed",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "Purple_Shirt_Boy",
+        "height_ratio": 0.48,
+        "center_x": 0.5,
+        "center_y": 0.385,
+        "bottom_y": 0.625
+      }
+    },
+    {
+      "cut_index": 56,
+      "t0": 75.233,
+      "dur": 1.334,
+      "shot_size": "cu",
+      "camera_angle": "eye",
+      "setting": "outdoor school courtyard",
+      "focus_object": "character face",
+      "characters": []
+    },
+    {
+      "cut_index": 57,
+      "t0": 76.567,
+      "dur": 1.233,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "outdoor school courtyard bench",
+      "focus_object": "bench and characters",
+      "characters": []
+    },
+    {
+      "cut_index": 58,
+      "t0": 77.8,
+      "dur": 1.3,
+      "shot_size": "ecu",
+      "camera_angle": "eye",
+      "setting": "outdoor school courtyard",
+      "focus_object": "character upper body",
+      "characters": []
+    },
+    {
+      "cut_index": 59,
+      "t0": 79.1,
+      "dur": 1.233,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "outdoor school courtyard bench",
+      "focus_object": "bench and backpack",
+      "characters": []
+    },
+    {
+      "cut_index": 60,
+      "t0": 80.333,
+      "dur": 1.0,
+      "shot_size": "mcu",
+      "camera_angle": "eye",
+      "setting": "outdoor school entrance",
+      "focus_object": "character face",
+      "characters": []
+    },
+    {
+      "cut_index": 61,
+      "t0": 81.333,
+      "dur": 0.834,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "outdoor school courtyard bench",
+      "focus_object": "bench and characters",
+      "characters": []
+    },
+    {
+      "cut_index": 62,
+      "t0": 82.167,
+      "dur": 0.833,
+      "shot_size": "cu",
+      "camera_angle": "eye",
+      "setting": "outdoor school courtyard",
+      "focus_object": "character face",
+      "characters": []
+    },
+    {
+      "cut_index": 63,
+      "t0": 83.0,
+      "dur": 1.0,
+      "shot_size": "cu",
+      "camera_angle": "eye",
+      "setting": "school interior",
+      "focus_object": "character face",
+      "characters": []
+    },
+    {
+      "cut_index": 64,
+      "t0": 84.0,
+      "dur": 0.667,
+      "shot_size": "cu",
+      "camera_angle": "eye",
+      "setting": "school hallway",
+      "focus_object": "Teacher_Yellow",
+      "characters": [
+        {
+          "label": "Teacher_Yellow",
+          "box": [
+            0.0,
+            48.0,
+            1000.0,
+            907.0
+          ],
+          "face_box": [
+            19.0,
+            58.0,
+            526.0,
+            907.0
+          ],
+          "pose": "Head-on view holding a pink notebook close to camera.",
+          "holding": "pink notebook",
+          "emotion_note": "Stern teacher expression",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "annoyed",
+          "mouth": "frown",
+          "eyes": "open",
+          "brows": "furrowed",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "Teacher_Yellow",
+        "height_ratio": 1.0,
+        "center_x": 0.477,
+        "center_y": 0.5,
+        "bottom_y": 1.0
+      }
+    },
+    {
+      "cut_index": 65,
+      "t0": 84.667,
+      "dur": 0.466,
+      "shot_size": "cu",
+      "camera_angle": "top_down",
+      "setting": "school hallway",
+      "focus_object": "phone screen / tracker map",
+      "characters": []
+    },
+    {
+      "cut_index": 66,
+      "t0": 85.133,
+      "dur": 1.4,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "school exterior bench",
+      "focus_object": "Brown_Hair_Girl",
+      "characters": [
+        {
+          "label": "Brown_Hair_Girl",
+          "box": [
+            278.0,
+            383.0,
+            999.0,
+            936.0
+          ],
+          "face_box": [
+            278.0,
+            400.0,
+            622.0,
+            977.0
+          ],
+          "pose": "Standing in front of a bench, holding an orange and blue backpack.",
+          "holding": "orange and blue backpack",
+          "emotion_note": "Neutral focus on backpack",
+          "visible": "upper_body",
+          "facing": "three_quarter_right",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "hold_item"
+        }
+      ],
+      "main_subject": {
+        "label": "Brown_Hair_Girl",
+        "height_ratio": 0.721,
+        "center_x": 0.659,
+        "center_y": 0.638,
+        "bottom_y": 0.999
+      }
+    },
+    {
+      "cut_index": 67,
+      "t0": 86.533,
+      "dur": 1.3,
+      "shot_size": "cu",
+      "camera_angle": "eye",
+      "setting": "school exterior",
+      "focus_object": "orange and blue backpack",
+      "characters": []
+    },
+    {
+      "cut_index": 68,
+      "t0": 87.833,
+      "dur": 0.9,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "school exterior bench",
+      "focus_object": "Purple_Shirt_Boy",
+      "characters": [
+        {
+          "label": "Purple_Shirt_Boy",
+          "box": [
+            336.0,
+            0.0,
+            650.0,
+            362.0
+          ],
+          "face_box": [
+            336.0,
+            0.0,
+            442.0,
+            126.0
+          ],
+          "pose": "Sitting on a wooden bench outdoors next to a brick pillar and tree.",
+          "holding": "",
+          "emotion_note": "Worried look",
+          "visible": "upper_body",
+          "facing": "three_quarter_right",
+          "expression": "worried",
+          "mouth": "open_small",
+          "eyes": "open",
+          "brows": "worried",
+          "action": "idle"
+        },
+        {
+          "label": "Brown_Hair_Girl",
+          "box": [
+            404.0,
+            462.0,
+            785.0,
+            915.0
+          ],
+          "face_box": [
+            404.0,
+            502.0,
+            532.0,
+            762.0
+          ],
+          "pose": "Standing by the bench holding the backpack.",
+          "holding": "orange and blue backpack",
+          "emotion_note": "Calm",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "hold_item"
+        }
+      ],
+      "main_subject": {
+        "label": "Brown_Hair_Girl",
+        "height_ratio": 0.381,
+        "center_x": 0.689,
+        "center_y": 0.595,
+        "bottom_y": 0.785
+      }
+    },
+    {
+      "cut_index": 69,
+      "t0": 88.733,
+      "dur": 0.7,
+      "shot_size": "ecu",
+      "camera_angle": "low",
+      "setting": "school exterior",
+      "focus_object": "Blonde_Suit face",
+      "characters": [
+        {
+          "label": "Blonde_Suit",
+          "box": [
+            193.0,
+            0.0,
+            922.0,
+            996.0
+          ],
+          "face_box": [
+            193.0,
+            0.0,
+            922.0,
+            996.0
+          ],
+          "pose": "Extreme close-up of face looking determined/angry.",
+          "holding": "",
+          "emotion_note": "Intense focused expression",
+          "visible": "head_only",
+          "facing": "three_quarter_right",
+          "expression": "angry",
+          "mouth": "frown",
+          "eyes": "open",
+          "brows": "furrowed",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "Blonde_Suit",
+        "height_ratio": 0.729,
+        "center_x": 0.498,
+        "center_y": 0.557,
+        "bottom_y": 0.922
+      }
+    },
+    {
+      "cut_index": 70,
+      "t0": 89.433,
+      "dur": 1.234,
+      "shot_size": "cu",
+      "camera_angle": "low",
+      "setting": "school exterior bench",
+      "focus_object": "orange and blue backpack",
+      "characters": [
+        {
+          "label": "Purple_Shirt_Boy",
+          "box": [
+            0.0,
+            194.0,
+            303.0,
+            881.0
+          ],
+          "face_box": null,
+          "pose": "Torso of Purple_Shirt_Boy sitting on bench behind backpack.",
+          "holding": "",
+          "emotion_note": "Neutral",
+          "visible": "partial",
+          "facing": "three_quarter_right",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        },
+        {
+          "label": "Teacher_Yellow",
+          "box": [
+            152.0,
+            781.0,
+            440.0,
+            996.0
+          ],
+          "face_box": null,
+          "pose": "Arm and side visible holding notebook near backpack.",
+          "holding": "",
+          "emotion_note": "Neutral",
+          "visible": "partial",
+          "facing": "three_quarter_left",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "Purple_Shirt_Boy",
+        "height_ratio": 0.303,
+        "center_x": 0.537,
+        "center_y": 0.151,
+        "bottom_y": 0.303
+      }
+    },
+    {
+      "cut_index": 71,
+      "t0": 90.667,
+      "dur": 0.866,
+      "shot_size": "ws",
+      "camera_angle": "eye",
+      "setting": "school exterior bench",
+      "focus_object": "Blonde_Suit and Purple_Shirt_Boy",
+      "characters": [
+        {
+          "label": "Blonde_Suit",
+          "box": [
+            323.0,
+            0.0,
+            650.0,
+            423.0
+          ],
+          "face_box": [
+            323.0,
+            0.0,
+            461.0,
+            230.0
+          ],
+          "pose": "Standing beside the wooden bench with a worried expression.",
+          "holding": "",
+          "emotion_note": "Concerned",
+          "visible": "upper_body",
+          "facing": "three_quarter_right",
+          "expression": "worried",
+          "mouth": "open_small",
+          "eyes": "open",
+          "brows": "worried",
+          "action": "idle"
+        },
+        {
+          "label": "Purple_Shirt_Boy",
+          "box": [
+            267.0,
+            462.0,
+            631.0,
+            1000.0
+          ],
+          "face_box": [
+            267.0,
+            666.0,
+            421.0,
+            915.0
+          ],
+          "pose": "Sitting on the bench looking distressed.",
+          "holding": "",
+          "emotion_note": "Distressed",
+          "visible": "upper_body",
+          "facing": "three_quarter_left",
+          "expression": "worried",
+          "mouth": "open_small",
+          "eyes": "open",
+          "brows": "worried",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "Purple_Shirt_Boy",
+        "height_ratio": 0.364,
+        "center_x": 0.731,
+        "center_y": 0.449,
+        "bottom_y": 0.631
+      }
+    },
+    {
+      "cut_index": 72,
+      "t0": 91.533,
+      "dur": 1.167,
+      "shot_size": "cu",
+      "camera_angle": "eye",
+      "setting": "school hallway",
+      "focus_object": "Teacher_Yellow_Glasses",
+      "characters": []
+    },
+    {
+      "cut_index": 73,
+      "t0": 92.7,
+      "dur": 1.533,
+      "shot_size": "mcu",
+      "camera_angle": "eye",
+      "setting": "outdoor park bench",
+      "focus_object": "Brown_Hair_Red_Top",
+      "characters": []
+    },
+    {
+      "cut_index": 74,
+      "t0": 94.233,
+      "dur": 1.4,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "outdoor park bench",
+      "focus_object": "Brown_Hair_Red_Top",
+      "characters": []
+    },
+    {
+      "cut_index": 75,
+      "t0": 95.633,
+      "dur": 2.0,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "classroom",
+      "focus_object": "Brown_Hair_Red_Top",
+      "characters": []
+    },
+    {
+      "cut_index": 76,
+      "t0": 97.633,
+      "dur": 0.667,
+      "shot_size": "ecu",
+      "camera_angle": "eye",
+      "setting": "classroom",
+      "focus_object": "clock",
+      "characters": []
+    },
+    {
+      "cut_index": 77,
+      "t0": 98.3,
+      "dur": 1.7,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "school hallway",
+      "focus_object": "Brown_Hair_Red_Top",
+      "characters": []
+    },
+    {
+      "cut_index": 78,
+      "t0": 100.0,
+      "dur": 0.967,
+      "shot_size": "mcu",
+      "camera_angle": "eye",
+      "setting": "school bathroom",
+      "focus_object": "Brown_Hair_Red_Top",
+      "characters": []
+    },
+    {
+      "cut_index": 79,
+      "t0": 100.967,
+      "dur": 0.966,
+      "shot_size": "ecu",
+      "camera_angle": "eye",
+      "setting": "school bathroom",
+      "focus_object": "clock",
+      "characters": []
+    },
+    {
+      "cut_index": 80,
+      "t0": 101.933,
+      "dur": 1.5,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "school office interior",
+      "focus_object": "stack of papers",
+      "characters": []
+    },
+    {
+      "cut_index": 81,
+      "t0": 103.433,
+      "dur": 1.8,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "school office interior",
+      "focus_object": "Teacher_Yellow",
+      "characters": [
+        {
+          "label": "Teacher_Yellow",
+          "box": [
+            336.0,
+            313.0,
+            856.0,
+            1000.0
+          ],
+          "face_box": [
+            336.0,
+            765.0,
+            595.0,
+            1000.0
+          ],
+          "pose": "sitting at desk, holding a folder out",
+          "holding": "folder",
+          "emotion_note": "annoyed expression while talking",
+          "visible": "upper_body",
+          "facing": "three_quarter_left",
+          "expression": "annoyed",
+          "mouth": "frown",
+          "eyes": "open",
+          "brows": "furrowed",
+          "action": "talk"
+        },
+        {
+          "label": "Purple_Shirt_Boy",
+          "box": [
+            284.0,
+            492.0,
+            513.0,
+            897.0
+          ],
+          "face_box": [
+            284.0,
+            672.0,
+            404.0,
+            897.0
+          ],
+          "pose": "standing behind desk, looking forward",
+          "holding": "none",
+          "emotion_note": "neutral expression",
+          "visible": "upper_body",
+          "facing": "three_quarter_left",
+          "expression": "happy",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "Teacher_Yellow",
+        "height_ratio": 0.52,
+        "center_x": 0.656,
+        "center_y": 0.596,
+        "bottom_y": 0.856
+      }
+    },
+    {
+      "cut_index": 82,
+      "t0": 105.233,
+      "dur": 1.767,
+      "shot_size": "ms",
+      "camera_angle": "low",
+      "setting": "school office interior",
+      "focus_object": "Principal_Bald",
+      "characters": [
+        {
+          "label": "Principal_Bald",
+          "box": [
+            379.0,
+            0.0,
+            739.0,
+            1000.0
+          ],
+          "face_box": [
+            379.0,
+            345.0,
+            554.0,
+            730.0
+          ],
+          "pose": "sitting behind desk, leaning slightly forward",
+          "holding": "none",
+          "emotion_note": "stern, angry expression",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "angry",
+          "mouth": "frown",
+          "eyes": "open",
+          "brows": "furrowed",
+          "action": "talk"
+        }
+      ],
+      "main_subject": {
+        "label": "Principal_Bald",
+        "height_ratio": 0.36,
+        "center_x": 0.5,
+        "center_y": 0.559,
+        "bottom_y": 0.739
+      }
+    },
+    {
+      "cut_index": 83,
+      "t0": 107.0,
+      "dur": 1.433,
+      "shot_size": "mcu",
+      "camera_angle": "eye",
+      "setting": "school office interior",
+      "focus_object": "Teacher_Yellow",
+      "characters": [
+        {
+          "label": "Teacher_Yellow",
+          "box": [
+            326.0,
+            0.0,
+            1000.0,
+            860.0
+          ],
+          "face_box": [
+            326.0,
+            172.0,
+            684.0,
+            860.0
+          ],
+          "pose": "head and shoulders visible, looking slightly left",
+          "holding": "none",
+          "emotion_note": "unimpressed expression",
+          "visible": "head_only",
+          "facing": "three_quarter_left",
+          "expression": "deadpan",
+          "mouth": "frown",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "talk"
+        },
+        {
+          "label": "Purple_Shirt_Boy",
+          "box": [
+            250.0,
+            698.0,
+            529.0,
+            997.0
+          ],
+          "face_box": [
+            250.0,
+            698.0,
+            404.0,
+            957.0
+          ],
+          "pose": "standing in background",
+          "holding": "none",
+          "emotion_note": "annoyed expression",
+          "visible": "upper_body",
+          "facing": "three_quarter_left",
+          "expression": "angry",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "furrowed",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "Teacher_Yellow",
+        "height_ratio": 0.674,
+        "center_x": 0.43,
+        "center_y": 0.663,
+        "bottom_y": 1.0
+      }
+    },
+    {
+      "cut_index": 84,
+      "t0": 108.433,
+      "dur": 1.5,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "school office interior",
+      "focus_object": "Teacher_Yellow",
+      "characters": [
+        {
+          "label": "Teacher_Yellow",
+          "box": [
+            439.0,
+            0.0,
+            891.0,
+            755.0
+          ],
+          "face_box": [
+            439.0,
+            175.0,
+            626.0,
+            508.0
+          ],
+          "pose": "sitting at desk facing computer",
+          "holding": "none",
+          "emotion_note": "talking with annoyed expression",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "annoyed",
+          "mouth": "open_small",
+          "eyes": "open",
+          "brows": "furrowed",
+          "action": "talk"
+        },
+        {
+          "label": "Purple_Shirt_Boy",
+          "box": [
+            272.0,
+            101.0,
+            519.0,
+            526.0
+          ],
+          "face_box": [
+            272.0,
+            232.0,
+            368.0,
+            393.0
+          ],
+          "pose": "sitting on sofa in background",
+          "holding": "none",
+          "emotion_note": "neutral expression",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "happy",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "Teacher_Yellow",
+        "height_ratio": 0.452,
+        "center_x": 0.378,
+        "center_y": 0.665,
+        "bottom_y": 0.891
+      }
+    },
+    {
+      "cut_index": 85,
+      "t0": 109.933,
+      "dur": 0.534,
+      "shot_size": "cu",
+      "camera_angle": "eye",
+      "setting": "school office interior",
+      "focus_object": "Purple_Shirt_Boy",
+      "characters": [
+        {
+          "label": "Purple_Shirt_Boy",
+          "box": [
+            194.0,
+            150.0,
+            1000.0,
+            1000.0
+          ],
+          "face_box": [
+            194.0,
+            150.0,
+            609.0,
+            859.0
+          ],
+          "pose": "close up, looking towards camera and smiling",
+          "holding": "none",
+          "emotion_note": "happy and relaxed",
+          "visible": "upper_body",
+          "facing": "three_quarter_right",
+          "expression": "happy",
+          "mouth": "smile",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "talk"
+        }
+      ],
+      "main_subject": {
+        "label": "Purple_Shirt_Boy",
+        "height_ratio": 0.806,
+        "center_x": 0.575,
+        "center_y": 0.597,
+        "bottom_y": 1.0
+      }
+    },
+    {
+      "cut_index": 86,
+      "t0": 110.467,
+      "dur": 1.0,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "school office interior",
+      "focus_object": "Teacher_Yellow",
+      "characters": [
+        {
+          "label": "Teacher_Yellow",
+          "box": [
+            356.0,
+            225.0,
+            610.0,
+            772.0
+          ],
+          "face_box": [
+            356.0,
+            225.0,
+            610.0,
+            772.0
+          ],
+          "pose": "back of head facing camera",
+          "holding": "none",
+          "emotion_note": "none",
+          "visible": "head_only",
+          "facing": "back",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "Teacher_Yellow",
+        "height_ratio": 0.254,
+        "center_x": 0.498,
+        "center_y": 0.483,
+        "bottom_y": 0.61
+      }
+    },
+    {
+      "cut_index": 87,
+      "t0": 111.467,
+      "dur": 1.966,
+      "shot_size": "ms",
+      "camera_angle": "low",
+      "setting": "school office interior",
+      "focus_object": "Principal_Bald",
+      "characters": [
+        {
+          "label": "Principal_Bald",
+          "box": [
+            379.0,
+            0.0,
+            739.0,
+            1000.0
+          ],
+          "face_box": [
+            379.0,
+            345.0,
+            554.0,
+            730.0
+          ],
+          "pose": "sitting behind desk, leaning slightly forward",
+          "holding": "none",
+          "emotion_note": "stern expression",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "angry",
+          "mouth": "frown",
+          "eyes": "open",
+          "brows": "furrowed",
+          "action": "talk"
+        }
+      ],
+      "main_subject": {
+        "label": "Principal_Bald",
+        "height_ratio": 0.36,
+        "center_x": 0.5,
+        "center_y": 0.559,
+        "bottom_y": 0.739
+      }
+    },
+    {
+      "cut_index": 88,
+      "t0": 113.433,
+      "dur": 1.5,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "school_hallway",
+      "focus_object": "characters",
+      "characters": [
+        {
+          "label": "Purple_Shirt_Boy",
+          "box": [
+            218.0,
+            0.0,
+            706.0,
+            485.0
+          ],
+          "face_box": [
+            218.0,
+            43.0,
+            358.0,
+            269.0
+          ],
+          "pose": "standing with arms out to sides",
+          "holding": "",
+          "emotion_note": "",
+          "visible": "upper_body",
+          "facing": "three_quarter_right",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        },
+        {
+          "label": "Blue_Striped_Boy",
+          "box": [
+            180.0,
+            292.0,
+            888.0,
+            1000.0
+          ],
+          "face_box": [
+            180.0,
+            595.0,
+            381.0,
+            864.0
+          ],
+          "pose": "standing facing left",
+          "holding": "",
+          "emotion_note": "",
+          "visible": "full_body",
+          "facing": "three_quarter_left",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "Blue_Striped_Boy",
+        "height_ratio": 0.708,
+        "center_x": 0.646,
+        "center_y": 0.534,
+        "bottom_y": 0.888
+      }
+    },
+    {
+      "cut_index": 89,
+      "t0": 114.933,
+      "dur": 1.034,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "school_hallway",
+      "focus_object": "characters",
+      "characters": [
+        {
+          "label": "Blue_Striped_Boy",
+          "box": [
+            208.0,
+            0.0,
+            998.0,
+            634.0
+          ],
+          "face_box": [
+            208.0,
+            0.0,
+            442.0,
+            255.0
+          ],
+          "pose": "standing facing right",
+          "holding": "",
+          "emotion_note": "looks bullied",
+          "visible": "full_body",
+          "facing": "three_quarter_right",
+          "expression": "sad",
+          "mouth": "frown",
+          "eyes": "open",
+          "brows": "worried",
+          "action": "idle"
+        },
+        {
+          "label": "Blonde_Bun_Girl",
+          "box": [
+            200.0,
+            634.0,
+            998.0,
+            1000.0
+          ],
+          "face_box": [
+            200.0,
+            634.0,
+            438.0,
+            998.0
+          ],
+          "pose": "standing facing left",
+          "holding": "",
+          "emotion_note": "",
+          "visible": "full_body",
+          "facing": "three_quarter_left",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "Blue_Striped_Boy",
+        "height_ratio": 0.79,
+        "center_x": 0.317,
+        "center_y": 0.603,
+        "bottom_y": 0.998
+      }
+    },
+    {
+      "cut_index": 90,
+      "t0": 115.967,
+      "dur": 1.7,
+      "shot_size": "mcu",
+      "camera_angle": "eye",
+      "setting": "office",
+      "focus_object": "Principal_Bald",
+      "characters": [
+        {
+          "label": "Principal_Bald",
+          "box": [
+            379.0,
+            348.0,
+            738.0,
+            652.0
+          ],
+          "face_box": [
+            379.0,
+            348.0,
+            565.0,
+            652.0
+          ],
+          "pose": "sitting at desk",
+          "holding": "",
+          "emotion_note": "looks concerned",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "sad",
+          "mouth": "frown",
+          "eyes": "open",
+          "brows": "worried",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "Principal_Bald",
+        "height_ratio": 0.359,
+        "center_x": 0.5,
+        "center_y": 0.558,
+        "bottom_y": 0.738
+      }
+    },
+    {
+      "cut_index": 91,
+      "t0": 117.667,
+      "dur": 1.357,
+      "shot_size": "mcu",
+      "camera_angle": "eye",
+      "setting": "office",
+      "focus_object": "characters",
+      "characters": [
+        {
+          "label": "Brown_Hair_Girl",
+          "box": [
+            274.0,
+            0.0,
+            998.0,
+            214.0
+          ],
+          "face_box": null,
+          "pose": "standing side profile",
+          "holding": "",
+          "emotion_note": "",
+          "visible": "partial",
+          "facing": "side_right",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        },
+        {
+          "label": "Orange_Hoodie_Boy",
+          "box": [
+            188.0,
+            442.0,
+            508.0,
+            998.0
+          ],
+          "face_box": [
+            188.0,
+            442.0,
+            508.0,
+            998.0
+          ],
+          "pose": "standing with back to camera",
+          "holding": "",
+          "emotion_note": "",
+          "visible": "upper_body",
+          "facing": "back",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "Orange_Hoodie_Boy",
+        "height_ratio": 0.32,
+        "center_x": 0.72,
+        "center_y": 0.348,
+        "bottom_y": 0.508
+      }
+    }
+  ],
+  "model_calls": 12
+}
