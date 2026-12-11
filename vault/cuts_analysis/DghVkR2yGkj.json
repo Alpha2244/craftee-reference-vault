@@ -1,0 +1,467 @@
+{
+  "reel_id": "DghVkR2yGkj",
+  "complete": false,
+  "roster": {
+    "RedShirtHolder": {
+      "first_cut": 0,
+      "appearance": {
+        "hair_style": "medium_straight_blonde",
+        "hair_color_name": "blonde",
+        "hair_hex": "#ffee44",
+        "skin_hex": "#ffd799",
+        "top_desc": "long sleeve red shirt",
+        "top_color_name": "red",
+        "top_hex": "#cc2222",
+        "top_pattern": "solid",
+        "bottom_desc": "dark trousers",
+        "bottom_color_name": "black",
+        "bottom_hex": "#333333",
+        "shoes": "other",
+        "accessories": [],
+        "face_style": "simple smiley face",
+        "body_type": "classic_blocky",
+        "notable": "holding a small figure"
+      }
+    },
+    "GlowCharacter": {
+      "first_cut": 0,
+      "appearance": {
+        "hair_style": "glowing_wavy_hair",
+        "hair_color_name": "white",
+        "hair_hex": "#ffffff",
+        "skin_hex": "#ffffff",
+        "top_desc": "grey jacket with crescent logo",
+        "top_color_name": "grey",
+        "top_hex": "#666666",
+        "top_pattern": "logo",
+        "bottom_desc": "dark pants",
+        "bottom_color_name": "black",
+        "bottom_hex": "#333333",
+        "shoes": "other",
+        "accessories": [],
+        "face_style": "simple smiley face",
+        "body_type": "classic_blocky",
+        "notable": "glowing aura in snowy environment"
+      }
+    },
+    "SplitSunMoon": {
+      "first_cut": 0,
+      "appearance": {
+        "hair_style": "short_spiky_split_hair",
+        "hair_color_name": "blonde",
+        "hair_hex": "#ffffaa",
+        "skin_hex": "#ffffff",
+        "top_desc": "split sun and moon themed jacket",
+        "top_color_name": "multi",
+        "top_hex": "#556688",
+        "top_pattern": "logo",
+        "bottom_desc": "split dark pants",
+        "bottom_color_name": "multi",
+        "bottom_hex": "#223355",
+        "shoes": "other",
+        "accessories": [],
+        "face_style": "split design face",
+        "body_type": "classic_blocky",
+        "notable": "half sun half moon themed outfit"
+      }
+    },
+    "BlackJacketGuy": {
+      "first_cut": 0,
+      "appearance": {
+        "hair_style": "short_blonde_hair_with_stubble",
+        "hair_color_name": "blonde",
+        "hair_hex": "#ffee33",
+        "skin_hex": "#e0bc85",
+        "top_desc": "dark jacket with open collar",
+        "top_color_name": "black",
+        "top_hex": "#222222",
+        "top_pattern": "solid",
+        "bottom_desc": "dark trousers",
+        "bottom_color_name": "black",
+        "bottom_hex": "#222222",
+        "shoes": "other",
+        "accessories": [],
+        "face_style": "detailed expression face",
+        "body_type": "classic_blocky",
+        "notable": "facial stubble and dropped jaw"
+      }
+    },
+    "FrozenCharacter": {
+      "first_cut": 8,
+      "appearance": {
+        "hair_style": "short_messy",
+        "hair_color_name": "white",
+        "hair_hex": "#eeeeee",
+        "skin_hex": "#f5d0b0",
+        "top_desc": "brown_shirt",
+        "top_color_name": "brown",
+        "top_hex": "#664422",
+        "top_pattern": "solid",
+        "bottom_desc": "ice_covered_pants",
+        "bottom_color_name": "light_blue",
+        "bottom_hex": "#aaddff",
+        "shoes": "none_visible",
+        "accessories": [],
+        "face_style": "simple_eyes_mouth",
+        "body_type": "classic_blocky",
+        "notable": "frozen_ice_effect"
+      }
+    }
+  },
+  "cuts": [
+    {
+      "cut_index": 0,
+      "t0": 0.033,
+      "dur": 0.067,
+      "shot_size": "ws",
+      "camera_angle": "low",
+      "setting": "space fantasy environment with giant sun and moon",
+      "focus_object": "sun bridge",
+      "characters": []
+    },
+    {
+      "cut_index": 1,
+      "t0": 0.1,
+      "dur": 0.733,
+      "shot_size": "ws",
+      "camera_angle": "low",
+      "setting": "space fantasy environment with giant sun and moon",
+      "focus_object": "sun bridge",
+      "characters": []
+    },
+    {
+      "cut_index": 2,
+      "t0": 0.833,
+      "dur": 1.7,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "warm alleyway lit by golden lights",
+      "focus_object": "RedShirtHolder",
+      "characters": []
+    },
+    {
+      "cut_index": 3,
+      "t0": 2.533,
+      "dur": 0.667,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "snowy winter landscape with giant pine tree",
+      "focus_object": "GlowCharacter",
+      "characters": []
+    },
+    {
+      "cut_index": 4,
+      "t0": 3.2,
+      "dur": 0.867,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "celestial platform with floating planets and pillars",
+      "focus_object": "SplitSunMoon",
+      "characters": []
+    },
+    {
+      "cut_index": 5,
+      "t0": 4.067,
+      "dur": 1.3,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "warm alleyway lit by golden lights",
+      "focus_object": "crowd in alley",
+      "characters": []
+    },
+    {
+      "cut_index": 6,
+      "t0": 5.367,
+      "dur": 0.733,
+      "shot_size": "mcu",
+      "camera_angle": "low",
+      "setting": "warm alleyway lit by golden lights",
+      "focus_object": "BlackJacketGuy",
+      "characters": []
+    },
+    {
+      "cut_index": 7,
+      "t0": 6.1,
+      "dur": 1.133,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "snowy winter landscape with giant pine tree",
+      "focus_object": "GlowCharacter group",
+      "characters": []
+    },
+    {
+      "cut_index": 8,
+      "t0": 7.233,
+      "dur": 0.734,
+      "shot_size": "mcu",
+      "camera_angle": "eye",
+      "setting": "snowy_environment",
+      "focus_object": "GlowCharacter",
+      "characters": [
+        {
+          "label": "GlowCharacter",
+          "box": [
+            375.0,
+            250.0,
+            1000.0,
+            750.0
+          ],
+          "face_box": [
+            375.0,
+            350.0,
+            550.0,
+            650.0
+          ],
+          "pose": "arms crossed in front of chest",
+          "holding": "none",
+          "emotion_note": "calm",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "GlowCharacter",
+        "height_ratio": 0.625,
+        "center_x": 0.5,
+        "center_y": 0.688,
+        "bottom_y": 1.0
+      }
+    },
+    {
+      "cut_index": 9,
+      "t0": 7.967,
+      "dur": 1.8,
+      "shot_size": "ws",
+      "camera_angle": "eye",
+      "setting": "space_station",
+      "focus_object": "sun_structure",
+      "characters": []
+    },
+    {
+      "cut_index": 10,
+      "t0": 9.767,
+      "dur": 1.066,
+      "shot_size": "ws",
+      "camera_angle": "eye",
+      "setting": "bridge",
+      "focus_object": "bridge",
+      "characters": [
+        {
+          "label": "SplitSunMoon",
+          "box": [
+            550.0,
+            0.0,
+            1000.0,
+            350.0
+          ],
+          "face_box": null,
+          "pose": "standing on bridge facing away",
+          "holding": "none",
+          "emotion_note": "none",
+          "visible": "upper_body",
+          "facing": "back",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "SplitSunMoon",
+        "height_ratio": 0.45,
+        "center_x": 0.175,
+        "center_y": 0.775,
+        "bottom_y": 1.0
+      }
+    },
+    {
+      "cut_index": 11,
+      "t0": 10.833,
+      "dur": 1.467,
+      "shot_size": "mcu",
+      "camera_angle": "eye",
+      "setting": "city_street",
+      "focus_object": "BlackJacketGuy",
+      "characters": [
+        {
+          "label": "BlackJacketGuy",
+          "box": [
+            400.0,
+            200.0,
+            1000.0,
+            800.0
+          ],
+          "face_box": [
+            400.0,
+            350.0,
+            550.0,
+            650.0
+          ],
+          "pose": "standing with arms slightly out",
+          "holding": "none",
+          "emotion_note": "annoyed",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "annoyed",
+          "mouth": "frown",
+          "eyes": "open",
+          "brows": "furrowed",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "BlackJacketGuy",
+        "height_ratio": 0.6,
+        "center_x": 0.5,
+        "center_y": 0.7,
+        "bottom_y": 1.0
+      }
+    },
+    {
+      "cut_index": 12,
+      "t0": 12.3,
+      "dur": 0.667,
+      "shot_size": "mcu",
+      "camera_angle": "eye",
+      "setting": "city_street",
+      "focus_object": "BlackJacketGuy",
+      "characters": [
+        {
+          "label": "BlackJacketGuy",
+          "box": [
+            350.0,
+            200.0,
+            1000.0,
+            800.0
+          ],
+          "face_box": [
+            350.0,
+            350.0,
+            500.0,
+            650.0
+          ],
+          "pose": "arms raised in shock",
+          "holding": "none",
+          "emotion_note": "shocked",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "surprised",
+          "mouth": "open_wide",
+          "eyes": "wide",
+          "brows": "raised",
+          "action": "recoil"
+        }
+      ],
+      "main_subject": {
+        "label": "BlackJacketGuy",
+        "height_ratio": 0.65,
+        "center_x": 0.5,
+        "center_y": 0.675,
+        "bottom_y": 1.0
+      }
+    },
+    {
+      "cut_index": 13,
+      "t0": 12.967,
+      "dur": 0.133,
+      "shot_size": "ws",
+      "camera_angle": "eye",
+      "setting": "city_street",
+      "focus_object": "steam_cloud",
+      "characters": []
+    },
+    {
+      "cut_index": 14,
+      "t0": 13.1,
+      "dur": 1.233,
+      "shot_size": "mcu",
+      "camera_angle": "eye",
+      "setting": "snowy_environment",
+      "focus_object": "SplitSunMoon",
+      "characters": [
+        {
+          "label": "SplitSunMoon",
+          "box": [
+            400.0,
+            200.0,
+            1000.0,
+            800.0
+          ],
+          "face_box": [
+            400.0,
+            350.0,
+            550.0,
+            650.0
+          ],
+          "pose": "arms crossed",
+          "holding": "none",
+          "emotion_note": "none",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "SplitSunMoon",
+        "height_ratio": 0.6,
+        "center_x": 0.5,
+        "center_y": 0.7,
+        "bottom_y": 1.0
+      }
+    },
+    {
+      "cut_index": 15,
+      "t0": 14.333,
+      "dur": 0.767,
+      "shot_size": "mcu",
+      "camera_angle": "eye",
+      "setting": "snowy_environment",
+      "focus_object": "FrozenCharacter",
+      "characters": [
+        {
+          "label": "FrozenCharacter",
+          "box": [
+            300.0,
+            200.0,
+            1000.0,
+            800.0
+          ],
+          "face_box": [
+            300.0,
+            350.0,
+            450.0,
+            650.0
+          ],
+          "pose": "arms slightly out, frozen",
+          "holding": "none",
+          "emotion_note": "frozen_in_shock",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "surprised",
+          "mouth": "o_shape",
+          "eyes": "open",
+          "brows": "raised",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "FrozenCharacter",
+        "height_ratio": 0.7,
+        "center_x": 0.5,
+        "center_y": 0.65,
+        "bottom_y": 1.0
+      }
+    }
+  ],
+  "model_calls": 2
+}

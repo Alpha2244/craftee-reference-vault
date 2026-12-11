@@ -1,0 +1,3366 @@
+{
+  "source": "blueprints written by a real vision pass only",
+  "reels_used": 35,
+  "reels_ignored_fabricated": 70,
+  "ignored_reel_ids": [
+    "DgK5vI3PFUW",
+    "DgKUWogBMiZ",
+    "DgL4qwTtBKM",
+    "DgLqR8fORzF",
+    "DgMNEFvB7bS",
+    "DgMZIC-BtwR",
+    "DgNrBXmBq7n",
+    "DgOI1H5hUxZ",
+    "DgOzO9gtxnk",
+    "DgQfy6RBury",
+    "DgS7OA4PQ8W",
+    "DgU-V8_vmkG",
+    "DgUMtevNwBx",
+    "DgUhT6NtUcg",
+    "DgUzTKMNwaz",
+    "DgV29rdTWfF",
+    "DgVDdtLujvy",
+    "DgVmJ5jTKrh",
+    "DgWgNjNsxtv",
+    "DgXcfjAhzIh",
+    "DgYc0sdv4kf",
+    "DgYgoR4PZif",
+    "DgZGOiRPAwY",
+    "DgZfjWut0MV",
+    "DgZucdet7WP",
+    "DgZxfXQB3ZZ",
+    "DgaC3AQB5mL",
+    "DgaNAW0P_jt",
+    "DgbZWGZB3Yu",
+    "Dgbb8MkPdS4",
+    "DgbfcrvBJPJ",
+    "DgbsmEKBIJW",
+    "DgcCPiyJ8Zt",
+    "DgcWJicAQVl",
+    "DgcX8liukZy",
+    "DggexXWSJaI",
+    "DgglwS_S4Rk",
+    "Dggw83iSs3M",
+    "Dgh5dUMSUZN",
+    "Dgh7OHwSWQZ",
+    "DghHKF9Swyl",
+    "DghPTh9yWjH",
+    "DghQ9UfypAb",
+    "DghRqRfS5sn",
+    "DghVkR2yGkj",
+    "DghfviOyT5-",
+    "DghneifylYo",
+    "DghwuokS7sB",
+    "DghxCgFSCQV",
+    "DgiFnp5yHSS",
+    "DgivZ95SB6y",
+    "Dgiy2eLS8u_",
+    "Dgj4F1Ky6K1",
+    "DgjDSsjSTP5",
+    "DgjFoivSzQ8",
+    "DgjJ1U1Sf6S",
+    "DgjNujsyBCA",
+    "DgjfGvbSAXP",
+    "DgjpDxuSYRo",
+    "DgjxjgAyznY",
+    "Dgk5yI7Sbk_",
+    "DgkEhBTSK_2",
+    "DgkIH-NSKgz",
+    "DgkRD8KSWaZ",
+    "DgkV2pcykcY",
+    "DgkgC3Lybxr",
+    "Dgkn2rCMqaQ",
+    "DgkqVKlyNAH",
+    "DglD0x6CghS",
+    "DglF6s1Num8"
+  ],
+  "places": {
+    "School_Hallway": {
+      "appearances": 9,
+      "reels": [
+        "Df-7cf2N-U8",
+        "Df3nfdDBXCX",
+        "Df4ji36pcCH",
+        "Df53MLxuXqa",
+        "Df5iTKUh8ZY",
+        "Df6LaCxum6q",
+        "DgBQzirBNGX",
+        "DgEXh3Ouqmp",
+        "DgGaRUgNd5Z"
+      ],
+      "season_weather": [
+        "bright_day",
+        "clear",
+        "sunny",
+        "spring"
+      ],
+      "floor_color": "#D2B48C",
+      "wall_color": "#90caf9",
+      "objects": [
+        "Lockers",
+        "CeilingLights",
+        "BlueLockers",
+        "Backpack",
+        "FireKid",
+        "WoodenBench",
+        "SchoolUniform",
+        "WallClock",
+        "WindowFrame",
+        "CeilingLight",
+        "Banner",
+        "Crown",
+        "TrashCan",
+        "Door",
+        "DoorwayFrame",
+        "RedLockers",
+        "Walker",
+        "WitchHat",
+        "WitchRobe",
+        "FlowerBouquet",
+        "DancePoster",
+        "RestroomSign",
+        "MetalLockers",
+        "Buntings",
+        "SchoolBanners"
+      ]
+    },
+    "School_Courtyard": {
+      "appearances": 5,
+      "reels": [
+        "Df-7cf2N-U8",
+        "Df8xaJkh3ae",
+        "Df_U-EihgxF",
+        "DgE5b8LPVAw",
+        "DgGaRUgNd5Z"
+      ],
+      "season_weather": [
+        "sunny",
+        "bright_day",
+        "summer",
+        "spring"
+      ],
+      "floor_color": "#42a047",
+      "wall_color": "#81d4fa",
+      "objects": [
+        "TargetBoards",
+        "Banners",
+        "Flashlights",
+        "LeafBlower",
+        "CardboardCar",
+        "SchoolBus",
+        "GiantStatue",
+        "PinkUmbrella",
+        "DarkThundercloud",
+        "LightningBoltFX",
+        "FlowerBouquet",
+        "CharredBouquet",
+        "ParkBench",
+        "HedgeBush",
+        "DeciduousTree",
+        "SchoolBuildingFacade",
+        "SchoolEntranceBanner",
+        "YellowRubberHazmatSuit",
+        "MetalBucketHelmet",
+        "ClosedUmbrella",
+        "BrickSchoolBuilding",
+        "LargeWallClock",
+        "ArchedGlassWindow",
+        "GrandPiano",
+        "FlagPole"
+      ]
+    },
+    "House_Bedroom": {
+      "appearances": 5,
+      "reels": [
+        "Df2H1U3Tcrh",
+        "Df3ST5WhQwt",
+        "Df6LaCxum6q",
+        "Df_U-EihgxF",
+        "DgH2t9ohi73"
+      ],
+      "season_weather": [
+        "winter",
+        "summer",
+        "night",
+        "sunny"
+      ],
+      "floor_color": "#8b5a2b",
+      "wall_color": "#b0c4de",
+      "objects": [
+        "Pillow",
+        "Bed",
+        "Chair",
+        "BedFrame",
+        "Blanket",
+        "RobloxAvatar",
+        "Robot",
+        "WordCounter",
+        "Door",
+        "WallNotes",
+        "Bookshelf",
+        "Lamp",
+        "Nightstand",
+        "GreenCheckeredBlanket",
+        "WindowBlinds",
+        "AlarmClock",
+        "Desk",
+        "Laptop",
+        "Backpack",
+        "PaperStack",
+        "OrigamiBird",
+        "Roof",
+        "WoodenDesk",
+        "DeskLamp",
+        "Calculator"
+      ]
+    },
+    "Classroom": {
+      "appearances": 4,
+      "reels": [
+        "Df-7cf2N-U8",
+        "Df3ST5WhQwt",
+        "Df6y_7SMIyk",
+        "DgEXh3Ouqmp"
+      ],
+      "season_weather": [
+        "sunny",
+        "bright_day",
+        "summer"
+      ],
+      "floor_color": "#d7ccc8",
+      "wall_color": "#a5d6a7",
+      "objects": [
+        "Chalkboard",
+        "Chair",
+        "Books",
+        "Desk",
+        "Clock",
+        "Bookshelf",
+        "StudentDesk",
+        "Rope",
+        "Poster",
+        "Backpack",
+        "Chalk",
+        "Notebook",
+        "Pencil",
+        "Teacher",
+        "SkeletonMonster",
+        "Student",
+        "Desks",
+        "Chairs",
+        "Lamp",
+        "PaperStack",
+        "FluorescentLights"
+      ]
+    },
+    "School_Cafeteria": {
+      "appearances": 4,
+      "reels": [
+        "Df4yPulP54M",
+        "Df6LaCxum6q",
+        "Df8xaJkh3ae",
+        "DgGaRUgNd5Z"
+      ],
+      "season_weather": [
+        "clear",
+        "bright_day",
+        "spring"
+      ],
+      "floor_color": "#708090",
+      "wall_color": "#FFF8DC",
+      "objects": [
+        "ServingCounter",
+        "MilkCarton",
+        "MetalTrays",
+        "SoupPots",
+        "LunchClock",
+        "LunchSign",
+        "PicnicBench",
+        "PlasticTable",
+        "Hamburger",
+        "Plate",
+        "FriedEgg",
+        "FoodTray",
+        "SoupBowl",
+        "MeatloafPlate",
+        "BurgerBuns",
+        "Spoons",
+        "ChefHats",
+        "DiningTable",
+        "CafeteriaDiningTable",
+        "CheckeredFloorTiles",
+        "OverheadFluorescentLights",
+        "PinkUmbrella",
+        "StudentBackpack",
+        "LongWoodenLunchTables",
+        "WoodenBenches"
+      ]
+    },
+    "Street_Day": {
+      "appearances": 3,
+      "reels": [
+        "Df3ST5WhQwt",
+        "Df3nfdDBXCX",
+        "DgANel8NfcN"
+      ],
+      "season_weather": [
+        "sunny",
+        "summer",
+        "bright_day"
+      ],
+      "floor_color": "#333333",
+      "wall_color": "#ffffff",
+      "objects": [
+        "StreetLight",
+        "Crosswalk",
+        "HouseFacade",
+        "Hedge",
+        "Skateboard",
+        "YellowCurb",
+        "BrickBuilding",
+        "Tree",
+        "GreenCar",
+        "Road",
+        "TelephonePole",
+        "PineTree",
+        "MissingPoster",
+        "YellowBus",
+        "Whistle",
+        "House",
+        "Porch"
+      ]
+    },
+    "School_Classroom": {
+      "appearances": 3,
+      "reels": [
+        "Df4ji36pcCH",
+        "Df5iTKUh8ZY",
+        "Df6LaCxum6q"
+      ],
+      "season_weather": [
+        "clear",
+        "bright_day",
+        "spring"
+      ],
+      "floor_color": "#D2B48C",
+      "wall_color": "#4A607A",
+      "objects": [
+        "Pencil",
+        "Desk",
+        "Chair",
+        "Notebook",
+        "Crown",
+        "ClassroomDesk",
+        "StudentChair",
+        "Whiteboard",
+        "PaperSheet",
+        "DrinkCup",
+        "StudentDesks",
+        "Chairs",
+        "OpenBook",
+        "MathExamPaper",
+        "GlassWindows"
+      ]
+    },
+    "Suburban_Street": {
+      "appearances": 3,
+      "reels": [
+        "Df5iTKUh8ZY",
+        "Df_U-EihgxF",
+        "DgGaRUgNd5Z"
+      ],
+      "season_weather": [
+        "summer",
+        "sunny",
+        "sunset"
+      ],
+      "floor_color": "#9ca3af",
+      "wall_color": "#5a92c4",
+      "objects": [
+        "GarageDoor",
+        "SuburbanHouse",
+        "Bicycle",
+        "Driveway",
+        "Lawn",
+        "FlowerPot",
+        "StackedHelmets",
+        "SidewalkPavement",
+        "BrickFlowerBed",
+        "DrivewayCurbs",
+        "FloatingBellIcon",
+        "ConcreteSidewalk",
+        "AsphaltRoad",
+        "WhitePicketFence",
+        "TwoStorySuburbanHouses",
+        "FrontYards",
+        "Hedges"
+      ]
+    },
+    "Street_Town": {
+      "appearances": 2,
+      "reels": [
+        "Df11NShzt44",
+        "Df53MLxuXqa"
+      ],
+      "season_weather": [
+        "summer",
+        "bright_day",
+        "sunny",
+        "clear"
+      ],
+      "floor_color": "#708090",
+      "wall_color": "#4da6ff",
+      "objects": [
+        "BlueHouse",
+        "GreenHouse",
+        "WoodenFence",
+        "RedStairs",
+        "PicnicTable",
+        "BirthdayCake",
+        "Candle",
+        "WateringCan",
+        "LostCatPoster",
+        "StreetLight",
+        "StoreFront",
+        "Car"
+      ]
+    },
+    "School_Exterior": {
+      "appearances": 2,
+      "reels": [
+        "Df3nfdDBXCX",
+        "DgBliT3NkKM"
+      ],
+      "season_weather": [
+        "bright_day",
+        "summer",
+        "clear",
+        "raining"
+      ],
+      "floor_color": "#D6D6D6",
+      "wall_color": "#9A5B42",
+      "objects": [
+        "SchoolBuilding",
+        "BrickColumns",
+        "Archway",
+        "Windows",
+        "BlueAwning",
+        "ElementarySchoolSign",
+        "Umbrella",
+        "RainEffect",
+        "RedPillars"
+      ]
+    },
+    "School_Rooftop": {
+      "appearances": 2,
+      "reels": [
+        "Df53MLxuXqa",
+        "Df8xaJkh3ae"
+      ],
+      "season_weather": [
+        "bright_day",
+        "spring",
+        "sunny",
+        "clear"
+      ],
+      "floor_color": "#5E9B8D",
+      "wall_color": "#7BBBEF",
+      "objects": [
+        "SodaBottles",
+        "Cage",
+        "Ladder",
+        "BrickParapetWall",
+        "IndustrialFogMachine",
+        "PinkSmokeFX",
+        "PinkFogCloudActor",
+        "DarkThundercloudActor",
+        "SuitTieOutfit",
+        "PowerCord"
+      ]
+    },
+    "City_Street": {
+      "appearances": 1,
+      "reels": [
+        "Df-7cf2N-U8"
+      ],
+      "season_weather": [
+        "bright_day",
+        "sunny"
+      ],
+      "floor_color": "#b0bec5",
+      "wall_color": "#cfd8dc",
+      "objects": [
+        "Skyscrapers",
+        "GiantVillain",
+        "SchoolBus",
+        "Fountain"
+      ]
+    },
+    "Park_Sunset": {
+      "appearances": 1,
+      "reels": [
+        "Df-7cf2N-U8"
+      ],
+      "season_weather": [
+        "autumn",
+        "sunset"
+      ],
+      "floor_color": "#8d6e63",
+      "wall_color": "#ffcc80",
+      "objects": [
+        "ParkBench",
+        "Fence",
+        "Trees",
+        "Lanterns"
+      ]
+    },
+    "Hill_Barren": {
+      "appearances": 1,
+      "reels": [
+        "Df11NShzt44"
+      ],
+      "season_weather": [
+        "summer",
+        "sunny"
+      ],
+      "floor_color": "#8b5a2b",
+      "wall_color": "#4da6ff",
+      "objects": [
+        "PineTree",
+        "Sapling",
+        "Shovel",
+        "WoodenBridge",
+        "WhiteFence"
+      ]
+    },
+    "School_Prom": {
+      "appearances": 1,
+      "reels": [
+        "Df11NShzt44"
+      ],
+      "season_weather": [
+        "spring",
+        "clear"
+      ],
+      "floor_color": "#d2b48c",
+      "wall_color": "#800000",
+      "objects": [
+        "StringLights",
+        "SchoolBanner",
+        "Backpack",
+        "Radio"
+      ]
+    },
+    "Hill_Storm": {
+      "appearances": 1,
+      "reels": [
+        "Df11NShzt44"
+      ],
+      "season_weather": [
+        "autumn",
+        "raining"
+      ],
+      "floor_color": "#654321",
+      "wall_color": "#2f4f4f",
+      "objects": [
+        "PineTree",
+        "WoodenSticks",
+        "MudslideFX",
+        "WateringCan"
+      ]
+    },
+    "Street_SplitWorld": {
+      "appearances": 1,
+      "reels": [
+        "Df1TsA-To-A"
+      ],
+      "season_weather": [
+        "summer",
+        "bright_day"
+      ],
+      "floor_color": "#4A90E2",
+      "wall_color": "#FF69B4",
+      "objects": [
+        "BeachBall",
+        "House",
+        "Tree",
+        "BlueCar",
+        "PinkCar",
+        "StreetLight",
+        "BlueTank",
+        "PinkTank",
+        "GiantScale",
+        "SandbagBarricade",
+        "ColorBalloon",
+        "PurpleHouse"
+      ]
+    },
+    "Street_PurpleSide": {
+      "appearances": 1,
+      "reels": [
+        "Df1TsA-To-A"
+      ],
+      "season_weather": [
+        "summer",
+        "bright_day"
+      ],
+      "floor_color": "#800080",
+      "wall_color": "#8A2BE2",
+      "objects": [
+        "PurpleHouse",
+        "PurpleTank",
+        "GiantScale",
+        "ColorBalloon",
+        "SandbagBarricade"
+      ]
+    },
+    "TowerExterior": {
+      "appearances": 1,
+      "reels": [
+        "Df29ivcBfK_"
+      ],
+      "season_weather": [
+        "summer",
+        "sunny"
+      ],
+      "floor_color": "#7bc662",
+      "wall_color": "#87ceeb",
+      "objects": [
+        "StoneTower",
+        "LongHairBraid",
+        "Banners",
+        "MedievalHouse",
+        "River",
+        "Bridge",
+        "Doormat",
+        "WoodenDoor",
+        "StreetLight",
+        "HayBale",
+        "WantedPoster"
+      ]
+    },
+    "TowerInterior": {
+      "appearances": 1,
+      "reels": [
+        "Df29ivcBfK_"
+      ],
+      "season_weather": [
+        "summer",
+        "sunny"
+      ],
+      "floor_color": "#d2b48c",
+      "wall_color": "#ffc0cb",
+      "objects": [
+        "Window",
+        "PictureFrame",
+        "HairBraidPile",
+        "ConditionerBottle"
+      ]
+    },
+    "Fairground": {
+      "appearances": 1,
+      "reels": [
+        "Df29ivcBfK_"
+      ],
+      "season_weather": [
+        "summer",
+        "sunny"
+      ],
+      "floor_color": "#7bc662",
+      "wall_color": "#87ceeb",
+      "objects": [
+        "Tent",
+        "Catapult",
+        "HayCart",
+        "Broomstick",
+        "Kite",
+        "VaultingPole",
+        "Horse",
+        "Fence"
+      ]
+    },
+    "House_Staircase": {
+      "appearances": 1,
+      "reels": [
+        "Df2H1U3Tcrh"
+      ],
+      "season_weather": [
+        "winter",
+        "night"
+      ],
+      "floor_color": "#8b5a2b",
+      "wall_color": "#dcdcdc",
+      "objects": [
+        "Staircase",
+        "Railing",
+        "CeilingLight",
+        "Robot",
+        "RobloxAvatar"
+      ]
+    },
+    "Street_City": {
+      "appearances": 1,
+      "reels": [
+        "Df2H1U3Tcrh"
+      ],
+      "season_weather": [
+        "winter",
+        "raining"
+      ],
+      "floor_color": "#2f4f4f",
+      "wall_color": "#1c1c1c",
+      "objects": [
+        "Skyscraper",
+        "StreetLight",
+        "Billboards",
+        "Crosswalk",
+        "Bus",
+        "BusStop",
+        "RainDrops",
+        "Robot",
+        "RobloxAvatar",
+        "Crowd"
+      ]
+    },
+    "Auditorium": {
+      "appearances": 1,
+      "reels": [
+        "Df2H1U3Tcrh"
+      ],
+      "season_weather": [
+        "winter",
+        "night"
+      ],
+      "floor_color": "#1a1a1a",
+      "wall_color": "#2e2e2e",
+      "objects": [
+        "Runway",
+        "SeatingRows",
+        "Signs",
+        "Blanket",
+        "Audience",
+        "Robot",
+        "RobloxAvatar",
+        "Microphone"
+      ]
+    },
+    "Rooftop_Megaphone": {
+      "appearances": 1,
+      "reels": [
+        "Df2H1U3Tcrh"
+      ],
+      "season_weather": [
+        "winter",
+        "raining"
+      ],
+      "floor_color": "#111111",
+      "wall_color": "#222222",
+      "objects": [
+        "GiantMegaphone",
+        "Chains",
+        "SkyscraperBackdrop",
+        "Elevator",
+        "RainDrops",
+        "Robot",
+        "RobloxAvatar"
+      ]
+    },
+    "Heaven": {
+      "appearances": 1,
+      "reels": [
+        "Df3ST5WhQwt"
+      ],
+      "season_weather": [
+        "bright_day",
+        "sunny"
+      ],
+      "floor_color": "#ffffff",
+      "wall_color": "#ffffff",
+      "objects": [
+        "GoldenGates",
+        "CloudPlatform",
+        "Halo",
+        "PinkSuitcase",
+        "ClassicalPillars"
+      ]
+    },
+    "Library": {
+      "appearances": 1,
+      "reels": [
+        "Df3ST5WhQwt"
+      ],
+      "season_weather": [
+        "summer",
+        "sunny"
+      ],
+      "floor_color": "#d2b48c",
+      "wall_color": "#8b0000",
+      "objects": [
+        "Bookshelf",
+        "Chandelier",
+        "LibrarianDesk",
+        "OpenBook",
+        "Stamp",
+        "OverdueNotice"
+      ]
+    },
+    "SchoolCafeteria": {
+      "appearances": 1,
+      "reels": [
+        "Df3ST5WhQwt"
+      ],
+      "season_weather": [
+        "summer",
+        "sunny"
+      ],
+      "floor_color": "#e0f8f8",
+      "wall_color": "#ffffff",
+      "objects": [
+        "CafeteriaTable",
+        "LunchBox",
+        "Sandwich",
+        "JuiceBox",
+        "RocketProp"
+      ]
+    },
+    "Shop_PizzaPalace": {
+      "appearances": 1,
+      "reels": [
+        "Df3ST5WhQwt"
+      ],
+      "season_weather": [
+        "summer",
+        "sunny"
+      ],
+      "floor_color": "#d2b48c",
+      "wall_color": "#8b0000",
+      "objects": [
+        "PizzaBoxes",
+        "CondimentBottles",
+        "Counter",
+        "Sign"
+      ]
+    },
+    "Shop_DogShelter": {
+      "appearances": 1,
+      "reels": [
+        "Df3ST5WhQwt"
+      ],
+      "season_weather": [
+        "summer",
+        "sunny"
+      ],
+      "floor_color": "#d2b48c",
+      "wall_color": "#4682b4",
+      "objects": [
+        "PiggyBank",
+        "DogCage",
+        "Puppy",
+        "Counter"
+      ]
+    },
+    "House_Exterior": {
+      "appearances": 1,
+      "reels": [
+        "Df3nfdDBXCX"
+      ],
+      "season_weather": [
+        "summer",
+        "sunny"
+      ],
+      "floor_color": "#5B8C3E",
+      "wall_color": "#8A8D8F",
+      "objects": [
+        "StoneWall",
+        "Window",
+        "RedFlowers",
+        "BlueCap",
+        "SchoolUniform",
+        "RedHairBow"
+      ]
+    },
+    "Treehouse": {
+      "appearances": 1,
+      "reels": [
+        "Df3nfdDBXCX"
+      ],
+      "season_weather": [
+        "summer",
+        "sunny"
+      ],
+      "floor_color": "#5C8C38",
+      "wall_color": "#7B5738",
+      "objects": [
+        "WoodenPlanks",
+        "Table",
+        "WoodenSeats",
+        "Fence",
+        "PineTree"
+      ]
+    },
+    "Arcade_Room": {
+      "appearances": 1,
+      "reels": [
+        "Df3nfdDBXCX"
+      ],
+      "season_weather": [
+        "bright_day",
+        "clear"
+      ],
+      "floor_color": "#3B2A68",
+      "wall_color": "#1E1238",
+      "objects": [
+        "ArcadeCabinet",
+        "PinkBeanbag",
+        "BlueBeanbag",
+        "PhotoPolaroids",
+        "SodaCan",
+        "HeartDecals"
+      ]
+    },
+    "Park_Walkway": {
+      "appearances": 1,
+      "reels": [
+        "Df3nfdDBXCX"
+      ],
+      "season_weather": [
+        "summer",
+        "sunny"
+      ],
+      "floor_color": "#A8A8A8",
+      "wall_color": "#618A3E",
+      "objects": [
+        "ParkBench",
+        "IceCreamCone",
+        "Goose",
+        "StoneWall",
+        "PineTree"
+      ]
+    },
+    "House_Backyard": {
+      "appearances": 1,
+      "reels": [
+        "Df3nfdDBXCX"
+      ],
+      "season_weather": [
+        "summer",
+        "sunny"
+      ],
+      "floor_color": "#568C38",
+      "wall_color": "#8C8C8C",
+      "objects": [
+        "BirthdayCake",
+        "PicnicTable",
+        "PartyHats",
+        "Balloons",
+        "GiftBox",
+        "WoodenFence",
+        "StoneWall",
+        "BlueCap"
+      ]
+    },
+    "School_Gymnasium": {
+      "appearances": 1,
+      "reels": [
+        "Df4ji36pcCH"
+      ],
+      "season_weather": [
+        "bright_day",
+        "clear"
+      ],
+      "floor_color": "#DEB887",
+      "wall_color": "#6B2D5C",
+      "objects": [
+        "Podium",
+        "Microphone",
+        "WallClock",
+        "CeilingSpotlight",
+        "Stage",
+        "Crown",
+        "GymBenches"
+      ]
+    },
+    "Restaurant_E_DiningRoom": {
+      "appearances": 1,
+      "reels": [
+        "Df4yPulP54M"
+      ],
+      "season_weather": [
+        "bright_day",
+        "clear"
+      ],
+      "floor_color": "#D27D2D",
+      "wall_color": "#FFF8DC",
+      "objects": [
+        "WoodenTable",
+        "Plate",
+        "FriedEgg",
+        "BoiledEgg",
+        "Eggplant",
+        "BirthdayCandle",
+        "PartyHat",
+        "Shelves",
+        "LetterSignE",
+        "WoodenChair",
+        "MenuBoard"
+      ]
+    },
+    "Town_Hall_Exterior": {
+      "appearances": 1,
+      "reels": [
+        "Df4yPulP54M"
+      ],
+      "season_weather": [
+        "bright_day",
+        "clear"
+      ],
+      "floor_color": "#D3D3D3",
+      "wall_color": "#B22222",
+      "objects": [
+        "Stairs",
+        "GlassWindow",
+        "RedBrickWall",
+        "ClockTower",
+        "Balcony",
+        "BalloonCatcherNet",
+        "MetalPoles",
+        "SpiderWebs",
+        "Podium",
+        "LetterSignP"
+      ]
+    },
+    "Alphabet_Restaurant_Street": {
+      "appearances": 1,
+      "reels": [
+        "Df4yPulP54M"
+      ],
+      "season_weather": [
+        "bright_day",
+        "clear"
+      ],
+      "floor_color": "#708090",
+      "wall_color": "#4682B4",
+      "objects": [
+        "StreetSidewalk",
+        "ColoredDoors",
+        "LetterSigns",
+        "SmallTable",
+        "Plate",
+        "Pizza",
+        "Pancakes",
+        "Popcorn",
+        "Cake",
+        "Cookies",
+        "Chocolate",
+        "Hamburger",
+        "HotDog",
+        "Lasagna",
+        "Lemonade",
+        "BalloonWarningSign",
+        "BoardedDoor",
+        "WoodenPlanks",
+        "SpiderWebs"
+      ]
+    },
+    "Ice_Cream_Stand_Park": {
+      "appearances": 1,
+      "reels": [
+        "Df4yPulP54M"
+      ],
+      "season_weather": [
+        "summer",
+        "sunny"
+      ],
+      "floor_color": "#4D7C0F",
+      "wall_color": "#87CEEB",
+      "objects": [
+        "IceCreamCart",
+        "Umbrella",
+        "IceCreamCone",
+        "LetterSignI",
+        "LetterSignP",
+        "WroughtIronFence",
+        "Trees",
+        "WhiteBoard",
+        "Easel",
+        "LawDocument"
+      ]
+    },
+    "Town_Museum": {
+      "appearances": 1,
+      "reels": [
+        "Df4yPulP54M"
+      ],
+      "season_weather": [
+        "bright_day",
+        "clear"
+      ],
+      "floor_color": "#5C4033",
+      "wall_color": "#B22222",
+      "objects": [
+        "MarbleColumns",
+        "RedCarpet",
+        "GlassDisplayCase",
+        "LawBook",
+        "GoldenStanchions",
+        "Plinth",
+        "PictureFrame",
+        "BabyPicture",
+        "Plaque",
+        "BronzeStatue"
+      ]
+    },
+    "Town_Square_Feast": {
+      "appearances": 1,
+      "reels": [
+        "Df4yPulP54M"
+      ],
+      "season_weather": [
+        "summer",
+        "sunny"
+      ],
+      "floor_color": "#4D7C0F",
+      "wall_color": "#87CEEB",
+      "objects": [
+        "LongFeastTable",
+        "WhiteTablecloth",
+        "BuntingFlags",
+        "Trees",
+        "WroughtIronFence",
+        "Pizza",
+        "PancakeStack",
+        "CherryPie",
+        "SliceOfPie",
+        "Zucchini",
+        "RedThrone",
+        "EggLawPaper",
+        "QuillPen"
+      ]
+    },
+    "Tower_Battlefield": {
+      "appearances": 1,
+      "reels": [
+        "Df50B7nBQ6k"
+      ],
+      "season_weather": [
+        "bright_day",
+        "clear"
+      ],
+      "floor_color": "#5c6b3c",
+      "wall_color": "#87ceeb",
+      "objects": [
+        "WhiteRocketTower",
+        "TensionCables",
+        "Catapult",
+        "Boulder",
+        "StopSignShield",
+        "BlueArrowShield",
+        "RedShield",
+        "WoodenStage",
+        "RedBanner",
+        "BlueBanner",
+        "WoodenFence"
+      ]
+    },
+    "Village_Schoolyard": {
+      "appearances": 1,
+      "reels": [
+        "Df50B7nBQ6k"
+      ],
+      "season_weather": [
+        "bright_day",
+        "clear"
+      ],
+      "floor_color": "#4a3c2c",
+      "wall_color": "#7ec0ee",
+      "objects": [
+        "WoodenHouse",
+        "Chalkboard",
+        "WoodenBench",
+        "ShieldRack",
+        "StopSignShield",
+        "WoodenFence",
+        "Grindstone"
+      ]
+    },
+    "Village_Blacksmith": {
+      "appearances": 1,
+      "reels": [
+        "Df50B7nBQ6k"
+      ],
+      "season_weather": [
+        "bright_day",
+        "clear"
+      ],
+      "floor_color": "#3e3228",
+      "wall_color": "#4a3b32",
+      "objects": [
+        "Anvil",
+        "Forge",
+        "WoodenBarrel",
+        "Sword",
+        "WoodenPost",
+        "IronGrille"
+      ]
+    },
+    "Village_Street": {
+      "appearances": 1,
+      "reels": [
+        "Df50B7nBQ6k"
+      ],
+      "season_weather": [
+        "bright_day",
+        "clear"
+      ],
+      "floor_color": "#554b42",
+      "wall_color": "#87ceeb",
+      "objects": [
+        "WoodenBuilding",
+        "StreetLamp",
+        "Banner",
+        "StopSignShield"
+      ]
+    },
+    "Tower_Balcony_Platform": {
+      "appearances": 1,
+      "reels": [
+        "Df50B7nBQ6k"
+      ],
+      "season_weather": [
+        "bright_day",
+        "clear"
+      ],
+      "floor_color": "#7a7a7a",
+      "wall_color": "#87ceeb",
+      "objects": [
+        "SteelRailing",
+        "HeavyVaultDoor",
+        "ValveWheel",
+        "SteelTruss",
+        "TensionCable",
+        "DrawingBoard"
+      ]
+    },
+    "Tower_Interior_Amphitheater": {
+      "appearances": 1,
+      "reels": [
+        "Df50B7nBQ6k"
+      ],
+      "season_weather": [
+        "bright_day",
+        "clear"
+      ],
+      "floor_color": "#e0e0e0",
+      "wall_color": "#ffffff",
+      "objects": [
+        "CircularBalcony",
+        "TieredSeating",
+        "WhiteColumn",
+        "CeilingSkylight",
+        "WhiteBench"
+      ]
+    },
+    "Street_Night": {
+      "appearances": 1,
+      "reels": [
+        "Df53MLxuXqa"
+      ],
+      "season_weather": [
+        "summer",
+        "night"
+      ],
+      "floor_color": "#3B5336",
+      "wall_color": "#1C243B",
+      "objects": [
+        "Fence",
+        "House",
+        "Moon",
+        "Grass",
+        "Window"
+      ]
+    },
+    "Garage": {
+      "appearances": 1,
+      "reels": [
+        "Df53MLxuXqa"
+      ],
+      "season_weather": [
+        "bright_day",
+        "clear"
+      ],
+      "floor_color": "#E5D4C0",
+      "wall_color": "#F3EAD8",
+      "objects": [
+        "Rocket",
+        "Desk",
+        "Chair",
+        "Paper",
+        "Barrel"
+      ]
+    },
+    "Outdoor_Lawn": {
+      "appearances": 1,
+      "reels": [
+        "Df53MLxuXqa"
+      ],
+      "season_weather": [
+        "bright_day",
+        "sunny"
+      ],
+      "floor_color": "#438234",
+      "wall_color": "#76B3E8",
+      "objects": [
+        "LawnChair",
+        "Fireworks",
+        "Fence",
+        "WoodenTower"
+      ]
+    },
+    "Pool_Area": {
+      "appearances": 1,
+      "reels": [
+        "Df53MLxuXqa"
+      ],
+      "season_weather": [
+        "summer",
+        "sunny"
+      ],
+      "floor_color": "#C8D0D6",
+      "wall_color": "#75B4EA",
+      "objects": [
+        "SwimmingPool",
+        "Fence",
+        "Water"
+      ]
+    },
+    "Kitchen": {
+      "appearances": 1,
+      "reels": [
+        "Df53MLxuXqa"
+      ],
+      "season_weather": [
+        "bright_day",
+        "clear"
+      ],
+      "floor_color": "#E5D9C4",
+      "wall_color": "#FAF6EE",
+      "objects": [
+        "Lunchbox",
+        "TunaSandwich",
+        "Cabinet",
+        "Countertop",
+        "Window",
+        "Toaster"
+      ]
+    },
+    "Driveway": {
+      "appearances": 1,
+      "reels": [
+        "Df53MLxuXqa"
+      ],
+      "season_weather": [
+        "bright_day",
+        "sunny"
+      ],
+      "floor_color": "#7C8897",
+      "wall_color": "#7BB7EB",
+      "objects": [
+        "Car",
+        "Rockets",
+        "House",
+        "Tree"
+      ]
+    },
+    "Moon_Space": {
+      "appearances": 1,
+      "reels": [
+        "Df53MLxuXqa"
+      ],
+      "season_weather": [
+        "bright_day",
+        "clear"
+      ],
+      "floor_color": "#5B646B",
+      "wall_color": "#0B0C10",
+      "objects": [
+        "MoonRock",
+        "AstronautHelmet",
+        "Car",
+        "Earth"
+      ]
+    },
+    "Backyard_BBQ": {
+      "appearances": 1,
+      "reels": [
+        "Df53MLxuXqa"
+      ],
+      "season_weather": [
+        "summer",
+        "sunny"
+      ],
+      "floor_color": "#5B9646",
+      "wall_color": "#7BBBEF",
+      "objects": [
+        "BBQGrill",
+        "Fence",
+        "StringLights",
+        "Car",
+        "Cat",
+        "Helmet",
+        "LostDogPoster",
+        "DogHouse"
+      ]
+    },
+    "MedievalTown_Street": {
+      "appearances": 1,
+      "reels": [
+        "Df5HW3BhJAn"
+      ],
+      "season_weather": [
+        "bright_day",
+        "sunny"
+      ],
+      "floor_color": "#5A5E63",
+      "wall_color": "#8B7D6B",
+      "objects": [
+        "GiantFloatingEye",
+        "CobblestoneRoad",
+        "MedievalHouse",
+        "TerracottaRoof",
+        "WoodenBeam",
+        "StreetLight",
+        "SignBoard",
+        "WeddingArch",
+        "FlowerDecoration",
+        "WoodenChair",
+        "BakeryTray",
+        "HotBreadRolls",
+        "SteamFX",
+        "WoodenLadder",
+        "StoneStatue",
+        "CityWall",
+        "TurretTower",
+        "RainFX"
+      ]
+    },
+    "MedievalCity_Overview": {
+      "appearances": 1,
+      "reels": [
+        "Df5HW3BhJAn"
+      ],
+      "season_weather": [
+        "bright_day",
+        "clear"
+      ],
+      "floor_color": "#6B8E23",
+      "wall_color": "#87CEEB",
+      "objects": [
+        "GiantFloatingEye",
+        "MedievalCity",
+        "CityWall",
+        "TurretTower",
+        "RedTiledRoofs",
+        "GreenHills",
+        "Clouds"
+      ]
+    },
+    "GiantMonster_Hills": {
+      "appearances": 1,
+      "reels": [
+        "Df5HW3BhJAn"
+      ],
+      "season_weather": [
+        "summer",
+        "raining"
+      ],
+      "floor_color": "#556B2F",
+      "wall_color": "#708090",
+      "objects": [
+        "ColossalStoneMonster",
+        "MonsterFoot",
+        "GiantElbows",
+        "StoneWall",
+        "TurretTower",
+        "GreenHills",
+        "Clouds",
+        "Trees"
+      ]
+    },
+    "Church_Interior": {
+      "appearances": 1,
+      "reels": [
+        "Df5iTKUh8ZY"
+      ],
+      "season_weather": [
+        "bright_day",
+        "clear"
+      ],
+      "floor_color": "#8c4d29",
+      "wall_color": "#9b927d",
+      "objects": [
+        "Easel",
+        "MemorialPortrait",
+        "FlowerArrangement",
+        "FlowerStand",
+        "RedCarpet",
+        "WoodenPodium",
+        "Microphone",
+        "ChurchPew",
+        "ArchedWindow",
+        "MeatloafTray",
+        "GradedPaper"
+      ]
+    },
+    "Church_Exterior": {
+      "appearances": 1,
+      "reels": [
+        "Df5iTKUh8ZY"
+      ],
+      "season_weather": [
+        "summer",
+        "sunny"
+      ],
+      "floor_color": "#cccccc",
+      "wall_color": "#7fa5c4",
+      "objects": [
+        "StoneChurchArch",
+        "BlackLantern",
+        "StoneWalkway",
+        "GrassLawn",
+        "PicketFence",
+        "CrossInsignia"
+      ]
+    },
+    "Boat_Deck": {
+      "appearances": 1,
+      "reels": [
+        "Df5iTKUh8ZY"
+      ],
+      "season_weather": [
+        "summer",
+        "sunny"
+      ],
+      "floor_color": "#e0d7c3",
+      "wall_color": "#58b0e3",
+      "objects": [
+        "BoatRailing",
+        "LifeRing",
+        "HullPlating"
+      ]
+    },
+    "Island_Beach": {
+      "appearances": 1,
+      "reels": [
+        "Df5iTKUh8ZY"
+      ],
+      "season_weather": [
+        "summer",
+        "sunny"
+      ],
+      "floor_color": "#e8d89e",
+      "wall_color": "#63bdf2",
+      "objects": [
+        "LifeRing",
+        "PalmTree",
+        "WoodenShackRailing"
+      ]
+    },
+    "Ocean_Raft": {
+      "appearances": 1,
+      "reels": [
+        "Df5iTKUh8ZY"
+      ],
+      "season_weather": [
+        "summer",
+        "night"
+      ],
+      "floor_color": "#654321",
+      "wall_color": "#111c2e",
+      "objects": [
+        "WoodenRaft",
+        "SailCloth"
+      ]
+    },
+    "House_Interior": {
+      "appearances": 1,
+      "reels": [
+        "Df5iTKUh8ZY"
+      ],
+      "season_weather": [
+        "bright_day",
+        "clear"
+      ],
+      "floor_color": "#b88a57",
+      "wall_color": "#f2edd9",
+      "objects": [
+        "Doorway",
+        "Curtain",
+        "WallFrame",
+        "RedArmchair",
+        "SandwichPlatterStack"
+      ]
+    },
+    "School_ExteriorCourtyard": {
+      "appearances": 1,
+      "reels": [
+        "Df6LaCxum6q"
+      ],
+      "season_weather": [
+        "spring",
+        "sunny"
+      ],
+      "floor_color": "#7CB342",
+      "wall_color": "#5DADE2",
+      "objects": [
+        "Walker",
+        "StreetLight",
+        "ConcretePlanter",
+        "SchoolSign",
+        "ExteriorWindow",
+        "Handbag",
+        "Bench"
+      ]
+    },
+    "School_RunningTrack": {
+      "appearances": 1,
+      "reels": [
+        "Df6LaCxum6q"
+      ],
+      "season_weather": [
+        "spring",
+        "sunny"
+      ],
+      "floor_color": "#E74C3C",
+      "wall_color": "#5DADE2",
+      "objects": [
+        "Walker",
+        "TrackLanes",
+        "FinishRibbon",
+        "SchoolBuildingBackdrop",
+        "RefereeChair"
+      ]
+    },
+    "Amusement_ParkRollerCoaster": {
+      "appearances": 1,
+      "reels": [
+        "Df6LaCxum6q"
+      ],
+      "season_weather": [
+        "summer",
+        "sunny"
+      ],
+      "floor_color": "#2ECC71",
+      "wall_color": "#3498DB",
+      "objects": [
+        "RollerCoasterTrack",
+        "CoasterCar",
+        "SafetyHarnesses",
+        "SupportPillars",
+        "Balloons"
+      ]
+    },
+    "School_AuditoriumStage": {
+      "appearances": 1,
+      "reels": [
+        "Df6LaCxum6q"
+      ],
+      "season_weather": [
+        "spring",
+        "clear"
+      ],
+      "floor_color": "#2C3E50",
+      "wall_color": "#1A5276",
+      "objects": [
+        "StagePlatform",
+        "BackdropBanner",
+        "StageLights"
+      ]
+    },
+    "Suburban_StreetHill": {
+      "appearances": 1,
+      "reels": [
+        "Df6LaCxum6q"
+      ],
+      "season_weather": [
+        "spring",
+        "sunny"
+      ],
+      "floor_color": "#7F8C8D",
+      "wall_color": "#5DADE2",
+      "objects": [
+        "Skateboard",
+        "Handbag",
+        "SuburbanHouses",
+        "StreetLamp",
+        "PicketFence",
+        "Sidewalk"
+      ]
+    },
+    "House_FrontPorch": {
+      "appearances": 1,
+      "reels": [
+        "Df6LaCxum6q"
+      ],
+      "season_weather": [
+        "spring",
+        "sunny"
+      ],
+      "floor_color": "#27AE60",
+      "wall_color": "#FADBD8",
+      "objects": [
+        "PorchRailings",
+        "Walker",
+        "PorchColumns",
+        "LawnGrass"
+      ]
+    },
+    "SchoolHallway": {
+      "appearances": 1,
+      "reels": [
+        "Df6y_7SMIyk"
+      ],
+      "season_weather": [
+        "bright_day",
+        "sunny"
+      ],
+      "floor_color": "#a8d5bc",
+      "wall_color": "#c1e7d0",
+      "objects": [
+        "Locker",
+        "Door",
+        "Sign"
+      ]
+    },
+    "SchoolExterior": {
+      "appearances": 1,
+      "reels": [
+        "Df6y_7SMIyk"
+      ],
+      "season_weather": [
+        "bright_day",
+        "sunny"
+      ],
+      "floor_color": "#4a7c59",
+      "wall_color": "#b22222",
+      "objects": [
+        "BrickWall",
+        "SchoolCrossingSign",
+        "Playground",
+        "PineTree",
+        "StreetLight",
+        "ChairPile"
+      ]
+    },
+    "Doctor_ClinicRoom": {
+      "appearances": 1,
+      "reels": [
+        "Df8xaJkh3ae"
+      ],
+      "season_weather": [
+        "spring",
+        "clear"
+      ],
+      "floor_color": "#CCD8E3",
+      "wall_color": "#6FA8DC",
+      "objects": [
+        "HospitalBed",
+        "BlueMattress",
+        "Stethoscope",
+        "MedicalMonitor",
+        "VitalSignsChart",
+        "EyeTestSnellenChart",
+        "NovemberCalendar",
+        "DoctorLabCoat",
+        "SmolderingHairFX",
+        "WallOutlet"
+      ]
+    },
+    "Street_ConvertibleCar": {
+      "appearances": 1,
+      "reels": [
+        "Df8xaJkh3ae"
+      ],
+      "season_weather": [
+        "summer",
+        "clear"
+      ],
+      "floor_color": "#2C2C2C",
+      "wall_color": "#1C2430",
+      "objects": [
+        "LightGreenConvertibleCar",
+        "SteeringWheel",
+        "CarSeat",
+        "StreetLamp",
+        "SidewalkCurb",
+        "DarkThundercloud"
+      ]
+    },
+    "School_FootballStadium": {
+      "appearances": 1,
+      "reels": [
+        "Df8xaJkh3ae"
+      ],
+      "season_weather": [
+        "autumn",
+        "stormy"
+      ],
+      "floor_color": "#5D8A3A",
+      "wall_color": "#2C3440",
+      "objects": [
+        "StadiumBleachers",
+        "SpectatorCrowd",
+        "GoalPostBanner",
+        "PinkUmbrella",
+        "DarkThundercloud",
+        "LightningBoltFX"
+      ]
+    },
+    "TicketBooth_Fairground": {
+      "appearances": 1,
+      "reels": [
+        "Df8xaJkh3ae"
+      ],
+      "season_weather": [
+        "summer",
+        "stormy"
+      ],
+      "floor_color": "#D1D5DB",
+      "wall_color": "#232B38",
+      "objects": [
+        "TicketKioskBooth",
+        "TicketsSignboard",
+        "RedRopeStanchion",
+        "StripedAwning"
+      ]
+    },
+    "School_PhotoBoardDisplay": {
+      "appearances": 1,
+      "reels": [
+        "Df8xaJkh3ae"
+      ],
+      "season_weather": [
+        "spring",
+        "clear"
+      ],
+      "floor_color": "#769B4B",
+      "wall_color": "#4A5568",
+      "objects": [
+        "WoodenCorkboardEasel",
+        "PolaroidPhotos",
+        "RedPushPins",
+        "EvidencePhotographs"
+      ]
+    },
+    "SummerCamp_Cabin": {
+      "appearances": 1,
+      "reels": [
+        "Df8xaJkh3ae"
+      ],
+      "season_weather": [
+        "summer",
+        "raining"
+      ],
+      "floor_color": "#638541",
+      "wall_color": "#5A3D28",
+      "objects": [
+        "LogCabinPorch",
+        "WoodenBench",
+        "CampSignboard",
+        "RaincloudFX",
+        "RainDropsFX",
+        "PinkUmbrella"
+      ]
+    },
+    "TownSquare": {
+      "appearances": 1,
+      "reels": [
+        "Df92gswv6_I"
+      ],
+      "season_weather": [
+        "bright_day",
+        "clear"
+      ],
+      "floor_color": "#c59858",
+      "wall_color": "#8ea8bd",
+      "objects": [
+        "GiantHand",
+        "ConcentricChairs",
+        "WoodenChair",
+        "ClockTower",
+        "TownHouses",
+        "CobblestonePlaza",
+        "TicketNumberPaper",
+        "WoodenTable",
+        "CeramicPlates",
+        "BlackBear",
+        "MarketStall"
+      ]
+    },
+    "Bank_Interior": {
+      "appearances": 1,
+      "reels": [
+        "Df92gswv6_I"
+      ],
+      "season_weather": [
+        "bright_day",
+        "clear"
+      ],
+      "floor_color": "#e0d0b4",
+      "wall_color": "#f8f3eb",
+      "objects": [
+        "TellerCounter",
+        "ServiceDisplaySign",
+        "GiantHourglass",
+        "VelvetRopeStanchion",
+        "HangingSphereLight",
+        "BankPartitions"
+      ]
+    },
+    "Bakery_Interior": {
+      "appearances": 1,
+      "reels": [
+        "Df92gswv6_I"
+      ],
+      "season_weather": [
+        "bright_day",
+        "clear"
+      ],
+      "floor_color": "#946237",
+      "wall_color": "#f4ede3",
+      "objects": [
+        "BreadShelf",
+        "BreadLoaf",
+        "TicketDispenserStand",
+        "PendantSphereLight",
+        "BakeryCounter",
+        "BlackBear"
+      ]
+    },
+    "Town_BurningLibrary": {
+      "appearances": 1,
+      "reels": [
+        "Df92gswv6_I"
+      ],
+      "season_weather": [
+        "bright_day",
+        "sunny"
+      ],
+      "floor_color": "#8c765c",
+      "wall_color": "#b88c60",
+      "objects": [
+        "LibraryBuilding",
+        "LibrarySign",
+        "FireFx",
+        "SmokeColumn",
+        "TownHouses",
+        "CobblestoneStreet"
+      ]
+    },
+    "School_OutdoorBench": {
+      "appearances": 1,
+      "reels": [
+        "Df_U-EihgxF"
+      ],
+      "season_weather": [
+        "summer",
+        "sunny"
+      ],
+      "floor_color": "#d7d3b8",
+      "wall_color": "#7bb5ea",
+      "objects": [
+        "WoodenBenchDesk",
+        "BlueFolder",
+        "Pencil"
+      ]
+    },
+    "Outdoor_Patio": {
+      "appearances": 1,
+      "reels": [
+        "Df_U-EihgxF"
+      ],
+      "season_weather": [
+        "summer",
+        "sunny"
+      ],
+      "floor_color": "#e0dcbf",
+      "wall_color": "#76aae3",
+      "objects": [
+        "ClawfootBathtub",
+        "Bench",
+        "OutdoorLantern",
+        "WoodenTable",
+        "ScratchMarksDecal"
+      ]
+    },
+    "RollingHills_Field": {
+      "appearances": 1,
+      "reels": [
+        "Df_U-EihgxF"
+      ],
+      "season_weather": [
+        "summer",
+        "clear"
+      ],
+      "floor_color": "#71a850",
+      "wall_color": "#8ec6f7",
+      "objects": [
+        "RollingGreenHills",
+        "FlowerPot",
+        "ClawfootBathtub",
+        "GrandPiano",
+        "MiniatureHouseModel",
+        "Daisies",
+        "CartoonClouds"
+      ]
+    },
+    "Girl_House_Exterior": {
+      "appearances": 1,
+      "reels": [
+        "Df_U-EihgxF"
+      ],
+      "season_weather": [
+        "summer",
+        "sunny"
+      ],
+      "floor_color": "#6aa24c",
+      "wall_color": "#eae6db",
+      "objects": [
+        "ModernTwoStoryHouse",
+        "WoodenPorchSteps",
+        "WhitePicketFence",
+        "LargeSquarePlanters",
+        "CactusPlanters",
+        "StonePaverWalkway",
+        "RedRose",
+        "HeartIcons"
+      ]
+    },
+    "Girl_House_Rooftop": {
+      "appearances": 1,
+      "reels": [
+        "Df_U-EihgxF"
+      ],
+      "season_weather": [
+        "summer",
+        "sunny"
+      ],
+      "floor_color": "#7d8288",
+      "wall_color": "#89c5f8",
+      "objects": [
+        "RoofLedge",
+        "RedCompactCar",
+        "GingerTabbyCat",
+        "BellCollar",
+        "GrandPiano",
+        "DarkRoofTiles",
+        "RedRose"
+      ]
+    },
+    "House_Kitchen": {
+      "appearances": 1,
+      "reels": [
+        "DgANel8NfcN"
+      ],
+      "season_weather": [
+        "summer",
+        "night"
+      ],
+      "floor_color": "#B23B3B",
+      "wall_color": "#D0C0A0",
+      "objects": [
+        "Fridge",
+        "Cabinet",
+        "PaperDrawings",
+        "Table",
+        "CheckeredTablecloth",
+        "Phone",
+        "WallClock"
+      ]
+    },
+    "Car_Interior": {
+      "appearances": 1,
+      "reels": [
+        "DgANel8NfcN"
+      ],
+      "season_weather": [
+        "summer",
+        "clear"
+      ],
+      "floor_color": "#222222",
+      "wall_color": "#305577",
+      "objects": [
+        "CarSeat",
+        "SteeringWheel",
+        "RearviewMirror",
+        "Dashboard",
+        "LightUpSneakers",
+        "WindshieldWipers"
+      ]
+    },
+    "Highway_Rain_Night": {
+      "appearances": 1,
+      "reels": [
+        "DgANel8NfcN"
+      ],
+      "season_weather": [
+        "summer",
+        "raining"
+      ],
+      "floor_color": "#1E1E1E",
+      "wall_color": "#0F1520",
+      "objects": [
+        "Road",
+        "HighwaySign",
+        "CarHeadlights",
+        "SkidMarks",
+        "TrafficCone",
+        "PoliceCar",
+        "RedPickupTruck"
+      ]
+    },
+    "Desert_Sunset_Highway": {
+      "appearances": 1,
+      "reels": [
+        "DgANel8NfcN"
+      ],
+      "season_weather": [
+        "summer",
+        "sunset"
+      ],
+      "floor_color": "#C27D44",
+      "wall_color": "#E08038",
+      "objects": [
+        "DesertCactus",
+        "WrongWaySign",
+        "Sun",
+        "TrafficJamCars",
+        "RedPickupTruck",
+        "GreenCar",
+        "BlueWagon",
+        "PinkCar",
+        "YellowCar",
+        "CarSeat",
+        "SteeringWheel"
+      ]
+    },
+    "Suburban_House_Sunrise": {
+      "appearances": 1,
+      "reels": [
+        "DgANel8NfcN"
+      ],
+      "season_weather": [
+        "spring",
+        "clear"
+      ],
+      "floor_color": "#5B8C3E",
+      "wall_color": "#DCE0CC",
+      "objects": [
+        "House",
+        "Porch",
+        "DeckRailing",
+        "FrontDoor",
+        "Walkway",
+        "Mailbox",
+        "Bathrobe",
+        "RedPickupTruck"
+      ]
+    },
+    "Stadium_Bleachers": {
+      "appearances": 1,
+      "reels": [
+        "DgBQzirBNGX"
+      ],
+      "season_weather": [
+        "summer",
+        "clear"
+      ],
+      "floor_color": "#2C4082",
+      "wall_color": "#749FCB",
+      "objects": [
+        "StadiumSeating",
+        "HotDog",
+        "KissCamGraphic",
+        "TigerMascotSuit",
+        "StadiumRoof",
+        "BigScreenDisplay",
+        "SoccerBall"
+      ]
+    },
+    "Stadium_Field": {
+      "appearances": 1,
+      "reels": [
+        "DgBQzirBNGX"
+      ],
+      "season_weather": [
+        "summer",
+        "clear"
+      ],
+      "floor_color": "#8FA34E",
+      "wall_color": "#6BA4DC",
+      "objects": [
+        "SoccerPitch",
+        "SoccerGoal",
+        "SoccerBall",
+        "Floodlights",
+        "BleachersBackground"
+      ]
+    },
+    "Stadium_ConcessionStand": {
+      "appearances": 1,
+      "reels": [
+        "DgBQzirBNGX"
+      ],
+      "season_weather": [
+        "summer",
+        "clear"
+      ],
+      "floor_color": "#E2E2E2",
+      "wall_color": "#FFFFFF",
+      "objects": [
+        "ConcessionCounter",
+        "MenuBoard",
+        "HotDogTray",
+        "StanchionRope",
+        "CashStack",
+        "BroadcastCamera",
+        "CameraBoothWindow"
+      ]
+    },
+    "TownSquare_Stage": {
+      "appearances": 1,
+      "reels": [
+        "DgBliT3NkKM"
+      ],
+      "season_weather": [
+        "summer",
+        "sunny"
+      ],
+      "floor_color": "#D2C2A0",
+      "wall_color": "#A04040",
+      "objects": [
+        "RedCarpet",
+        "FloralArch",
+        "Podium",
+        "GoldenCrown",
+        "Pillar",
+        "RiddleCard",
+        "GraduationCap",
+        "GraduationGown",
+        "FlowerPot",
+        "Banner",
+        "BrickBuilding"
+      ]
+    },
+    "Room_Study": {
+      "appearances": 1,
+      "reels": [
+        "DgBliT3NkKM"
+      ],
+      "season_weather": [
+        "bright_day",
+        "clear"
+      ],
+      "floor_color": "#6E4725",
+      "wall_color": "#3A5A9B",
+      "objects": [
+        "WoodenDesk",
+        "Window",
+        "PurpleCurtains",
+        "TestPaper",
+        "GradeFSign"
+      ]
+    },
+    "TownSquare_Street": {
+      "appearances": 1,
+      "reels": [
+        "DgBliT3NkKM"
+      ],
+      "season_weather": [
+        "summer",
+        "sunny"
+      ],
+      "floor_color": "#BEB6A8",
+      "wall_color": "#D8A880",
+      "objects": [
+        "CobblestonePavement",
+        "EuropeanBuilding",
+        "WindowShutters",
+        "StreetLight",
+        "CafeTable",
+        "Chair"
+      ]
+    },
+    "TownSquare_Chess": {
+      "appearances": 1,
+      "reels": [
+        "DgBliT3NkKM"
+      ],
+      "season_weather": [
+        "summer",
+        "sunny"
+      ],
+      "floor_color": "#BEB6A8",
+      "wall_color": "#A8C8E8",
+      "objects": [
+        "WoodenTable",
+        "Chessboard",
+        "ChessPieces",
+        "SunUmbrella",
+        "Glasses"
+      ]
+    },
+    "Street_BusStop": {
+      "appearances": 1,
+      "reels": [
+        "DgBliT3NkKM"
+      ],
+      "season_weather": [
+        "summer",
+        "sunny"
+      ],
+      "floor_color": "#BEB6A8",
+      "wall_color": "#90B0D0",
+      "objects": [
+        "CityBus",
+        "BusStopSign",
+        "Briefcase",
+        "Glasses"
+      ]
+    },
+    "Street_RobotStand": {
+      "appearances": 1,
+      "reels": [
+        "DgBliT3NkKM"
+      ],
+      "season_weather": [
+        "summer",
+        "sunny"
+      ],
+      "floor_color": "#BEB6A8",
+      "wall_color": "#90B0D0",
+      "objects": [
+        "BlueCanopyStand",
+        "RobotProp",
+        "SodaCup",
+        "ExplosionEffect",
+        "GearIcon"
+      ]
+    },
+    "Street_Cafe": {
+      "appearances": 1,
+      "reels": [
+        "DgBliT3NkKM"
+      ],
+      "season_weather": [
+        "summer",
+        "sunny"
+      ],
+      "floor_color": "#BEB6A8",
+      "wall_color": "#E5CCA0",
+      "objects": [
+        "StoneLedge",
+        "Sandwich",
+        "OutdoorTable",
+        "CafeChair",
+        "Awning"
+      ]
+    },
+    "HotSpring_Spa": {
+      "appearances": 1,
+      "reels": [
+        "DgD1WZSOwNB"
+      ],
+      "season_weather": [
+        "bright_day",
+        "clear"
+      ],
+      "floor_color": "#7DAEA9",
+      "wall_color": "#7C5A3E",
+      "objects": [
+        "HotSpringPool",
+        "ShojiScreen",
+        "PaperLantern",
+        "NorenCurtain",
+        "WoodenDoor",
+        "RiverRock"
+      ]
+    },
+    "Street_Exterior": {
+      "appearances": 1,
+      "reels": [
+        "DgD1WZSOwNB"
+      ],
+      "season_weather": [
+        "bright_day",
+        "sunny"
+      ],
+      "floor_color": "#888888",
+      "wall_color": "#99CCFF",
+      "objects": [
+        "Bus",
+        "Road",
+        "Pavement",
+        "TraditionalBuilding"
+      ]
+    },
+    "LockerRoom_Interior": {
+      "appearances": 1,
+      "reels": [
+        "DgD1WZSOwNB"
+      ],
+      "season_weather": [
+        "bright_day",
+        "clear"
+      ],
+      "floor_color": "#D2B48C",
+      "wall_color": "#F5F5DC",
+      "objects": [
+        "Bench",
+        "Smartphone",
+        "Towel",
+        "WoodenFloor"
+      ]
+    },
+    "ControlRoom_Wall": {
+      "appearances": 1,
+      "reels": [
+        "DgD1WZSOwNB"
+      ],
+      "season_weather": [
+        "bright_day",
+        "clear"
+      ],
+      "floor_color": "#C0C0C0",
+      "wall_color": "#D3D3D3",
+      "objects": [
+        "Clock",
+        "HeaterSwitch",
+        "IndicatorLight",
+        "ControlPanel"
+      ]
+    },
+    "BookWorld_VillageStreet": {
+      "appearances": 1,
+      "reels": [
+        "DgDRRc-sfXN"
+      ],
+      "season_weather": [
+        "summer",
+        "sunset"
+      ],
+      "floor_color": "#2a221b",
+      "wall_color": "#d9b38c",
+      "objects": [
+        "House",
+        "StreetLight",
+        "ClockTower",
+        "Gate",
+        "Door",
+        "SlitWindow",
+        "TrashCan",
+        "Bench",
+        "Avatar",
+        "GiantFinger",
+        "GiantEye"
+      ]
+    },
+    "BookWorld_GateInterior": {
+      "appearances": 1,
+      "reels": [
+        "DgDRRc-sfXN"
+      ],
+      "season_weather": [
+        "summer",
+        "sunset"
+      ],
+      "floor_color": "#3b2b1e",
+      "wall_color": "#5c3a21",
+      "objects": [
+        "WoodenGate",
+        "TallyMarks",
+        "Gatekeeper",
+        "SlitWindow",
+        "Crowd",
+        "Table",
+        "Bread"
+      ]
+    },
+    "BookWorld_PageOverview": {
+      "appearances": 1,
+      "reels": [
+        "DgDRRc-sfXN"
+      ],
+      "season_weather": [
+        "bright_day",
+        "clear"
+      ],
+      "floor_color": "#e6d5b8",
+      "wall_color": "#87ceeb",
+      "objects": [
+        "MiniatureHouses",
+        "BookSpine",
+        "PrintedText",
+        "GiantThumb",
+        "GiantFinger"
+      ]
+    },
+    "Park_Grass": {
+      "appearances": 1,
+      "reels": [
+        "DgE5b8LPVAw"
+      ],
+      "season_weather": [
+        "bright_day",
+        "clear"
+      ],
+      "floor_color": "#5b9c48",
+      "wall_color": "#87ceeb",
+      "objects": [
+        "GrassField",
+        "DeciduousTree",
+        "Leaves"
+      ]
+    },
+    "Street_DinerExterior": {
+      "appearances": 1,
+      "reels": [
+        "DgE5b8LPVAw"
+      ],
+      "season_weather": [
+        "bright_day",
+        "sunny"
+      ],
+      "floor_color": "#949aa5",
+      "wall_color": "#e05244",
+      "objects": [
+        "CobblestoneStreet",
+        "RedWhiteAwning",
+        "StorefrontWindow",
+        "DinerSign"
+      ]
+    },
+    "Dentist_WaitingRoom": {
+      "appearances": 1,
+      "reels": [
+        "DgE5b8LPVAw"
+      ],
+      "season_weather": [
+        "bright_day",
+        "clear"
+      ],
+      "floor_color": "#b88c56",
+      "wall_color": "#d0edd8",
+      "objects": [
+        "ReceptionDesk",
+        "PottedPlant",
+        "BlueWaitingChairs",
+        "DentistPoster",
+        "WallCalendar",
+        "ComputerMonitor"
+      ]
+    },
+    "Store_CologneAisle": {
+      "appearances": 1,
+      "reels": [
+        "DgE5b8LPVAw"
+      ],
+      "season_weather": [
+        "bright_day",
+        "clear"
+      ],
+      "floor_color": "#d9d9d9",
+      "wall_color": "#aed2be",
+      "objects": [
+        "DisplayShelf",
+        "CologneBottle",
+        "PerfumeBottle",
+        "StoreLighting"
+      ]
+    },
+    "School_Bleachers": {
+      "appearances": 1,
+      "reels": [
+        "DgE5b8LPVAw"
+      ],
+      "season_weather": [
+        "bright_day",
+        "sunny"
+      ],
+      "floor_color": "#4a8a38",
+      "wall_color": "#7da7d9",
+      "objects": [
+        "MetalBleachers",
+        "SteelFrame",
+        "GrassField"
+      ]
+    },
+    "School_OutdoorCafeteria": {
+      "appearances": 1,
+      "reels": [
+        "DgE5b8LPVAw"
+      ],
+      "season_weather": [
+        "bright_day",
+        "sunny"
+      ],
+      "floor_color": "#8c92a0",
+      "wall_color": "#b56b4f",
+      "objects": [
+        "RoundWoodenTable",
+        "RedWhiteUmbrella",
+        "FoodTray",
+        "Burger",
+        "JuiceBox",
+        "WoodenBench"
+      ]
+    },
+    "School_LockerRoom": {
+      "appearances": 1,
+      "reels": [
+        "DgE5b8LPVAw"
+      ],
+      "season_weather": [
+        "bright_day",
+        "clear"
+      ],
+      "floor_color": "#c4beba",
+      "wall_color": "#1e488f",
+      "objects": [
+        "BlueLockers",
+        "Clipboard",
+        "SuspectListPaper",
+        "TacticalMapDiagram"
+      ]
+    },
+    "Diner_Interior": {
+      "appearances": 1,
+      "reels": [
+        "DgE5b8LPVAw"
+      ],
+      "season_weather": [
+        "bright_day",
+        "clear"
+      ],
+      "floor_color": "#1a1a1a",
+      "wall_color": "#f2ebd9",
+      "objects": [
+        "TealDinerBooth",
+        "WhiteDinerTable",
+        "Milkshake",
+        "Straw",
+        "CheckeredFloorTiles",
+        "FramedPicture",
+        "RedHangingLamp"
+      ]
+    },
+    "Shop": {
+      "appearances": 1,
+      "reels": [
+        "DgEXh3Ouqmp"
+      ],
+      "season_weather": [
+        "bright_day",
+        "sunny"
+      ],
+      "floor_color": "#d9d9d9",
+      "wall_color": "#ffffff",
+      "objects": [
+        "SlushieMachine",
+        "Shelves",
+        "BeverageCups",
+        "SnackDisplays",
+        "Refrigerators"
+      ]
+    },
+    "Park_Courtyard": {
+      "appearances": 1,
+      "reels": [
+        "DgEXh3Ouqmp"
+      ],
+      "season_weather": [
+        "bright_day",
+        "sunny"
+      ],
+      "floor_color": "#4a7c3b",
+      "wall_color": "#d0e1fd",
+      "objects": [
+        "Bench",
+        "BrickBuildingFacade",
+        "Windows",
+        "Grass",
+        "HeartEffect"
+      ]
+    },
+    "Gymnasium": {
+      "appearances": 1,
+      "reels": [
+        "DgEXh3Ouqmp"
+      ],
+      "season_weather": [
+        "bright_day",
+        "sunny"
+      ],
+      "floor_color": "#e0a96d",
+      "wall_color": "#ffffff",
+      "objects": [
+        "BasketballCourtFloor",
+        "Bleachers",
+        "BasketballHoop",
+        "FloorLines"
+      ]
+    },
+    "SplitBorder_Street": {
+      "appearances": 1,
+      "reels": [
+        "DgFYyQjBsdd"
+      ],
+      "season_weather": [
+        "summer_and_winter_split",
+        "clear"
+      ],
+      "floor_color": "#8c7d6b",
+      "wall_color": "#78a7d7",
+      "objects": [
+        "GlowingBorderLine",
+        "TownHouses",
+        "ClockTower",
+        "LowPolyTrees",
+        "StreetLamps",
+        "WarningSignboard",
+        "WoodenBench",
+        "IceCreamCone",
+        "IcePigeons",
+        "FrozenSneezingManStatue",
+        "FrozenJumpingDog",
+        "FrozenCatStatue",
+        "FrozenGirlIvy",
+        "RedBalloon",
+        "ToyFlowersOnSticks",
+        "MetalChainlinkFence",
+        "Bulldozers",
+        "YellowConstructionHardhat",
+        "NeckstrapCamera",
+        "MeasurementTape",
+        "PaperNotes",
+        "RoyalMegaphone",
+        "WoodenStagePodium",
+        "ProtestSigns",
+        "CrownHat"
+      ]
+    },
+    "Boy_Bedroom": {
+      "appearances": 1,
+      "reels": [
+        "DgFYyQjBsdd"
+      ],
+      "season_weather": [
+        "bright_day",
+        "clear"
+      ],
+      "floor_color": "#ba8c59",
+      "wall_color": "#6389a8",
+      "objects": [
+        "SingleBed",
+        "RedRug",
+        "WallPhotoCollage",
+        "PhotoStack",
+        "WoodenDesk",
+        "Pillow",
+        "BedBlanket",
+        "OpenDoorway"
+      ]
+    },
+    "Boy_LivingRoom": {
+      "appearances": 1,
+      "reels": [
+        "DgFYyQjBsdd"
+      ],
+      "season_weather": [
+        "bright_day",
+        "clear"
+      ],
+      "floor_color": "#c49a6c",
+      "wall_color": "#d2d0c8",
+      "objects": [
+        "FlatScreenTV",
+        "BlackMediaConsoleTable",
+        "CeilingLightFixture",
+        "RedCircularRug",
+        "RoyalNewsBroadcastGraphic"
+      ]
+    },
+    "Town_SchoolClassroom": {
+      "appearances": 1,
+      "reels": [
+        "DgFYyQjBsdd"
+      ],
+      "season_weather": [
+        "bright_day",
+        "clear"
+      ],
+      "floor_color": "#e0cbb2",
+      "wall_color": "#c45c3d",
+      "objects": [
+        "SchoolDesks",
+        "ClassroomChairs",
+        "LargeGlassWindows",
+        "WhiteboardSign"
+      ]
+    },
+    "SplitBorder_SunsetDusk": {
+      "appearances": 1,
+      "reels": [
+        "DgFYyQjBsdd"
+      ],
+      "season_weather": [
+        "autumn",
+        "sunset"
+      ],
+      "floor_color": "#725f54",
+      "wall_color": "#8b4f4f",
+      "objects": [
+        "GlowingBorderLine",
+        "StreetLampsLit",
+        "GlowingFloatingMotes",
+        "MetalConstructionFence",
+        "DemolitionWarningSign",
+        "Backpack",
+        "BulldozersParked"
+      ]
+    },
+    "Beach_Promenade": {
+      "appearances": 1,
+      "reels": [
+        "DgGaRUgNd5Z"
+      ],
+      "season_weather": [
+        "summer",
+        "sunny"
+      ],
+      "floor_color": "#826b52",
+      "wall_color": "#76b7e8",
+      "objects": [
+        "WoodPlankDeck",
+        "PastelIceCreamCart",
+        "StringLights",
+        "IceCreamCone",
+        "PalmTrees",
+        "BeachCanopy"
+      ]
+    },
+    "Classroom_Sunset": {
+      "appearances": 1,
+      "reels": [
+        "DgGaRUgNd5Z"
+      ],
+      "season_weather": [
+        "summer",
+        "sunset"
+      ],
+      "floor_color": "#5a4534",
+      "wall_color": "#d38b55",
+      "objects": [
+        "WoodenStudentDesks",
+        "SmartPhone",
+        "BrokenHeartEmojiScreen",
+        "ClassroomWindows",
+        "SunsetBackdrop"
+      ]
+    },
+    "School_BehindGym_Alley": {
+      "appearances": 1,
+      "reels": [
+        "DgGaRUgNd5Z"
+      ],
+      "season_weather": [
+        "bright_day",
+        "clear"
+      ],
+      "floor_color": "#7a7d84",
+      "wall_color": "#94453e",
+      "objects": [
+        "RedBrickExteriorWall",
+        "DoubleMetalEmergencyExitDoors",
+        "OverheadDoorCanopy",
+        "ExteriorWallSconceLamp",
+        "MetalBicycleRack",
+        "ParkedBicycle",
+        "ConcretePavement"
+      ]
+    },
+    "Street_Storefront": {
+      "appearances": 1,
+      "reels": [
+        "DgGuyo2P64T"
+      ],
+      "season_weather": [
+        "summer",
+        "sunny"
+      ],
+      "floor_color": "#D3D3D3",
+      "wall_color": "#2E5C38",
+      "objects": [
+        "FlowerBouquet",
+        "StorefrontAwning",
+        "BrickWall",
+        "Sidewalk",
+        "GlassWindow",
+        "Pavement"
+      ]
+    },
+    "Street_MarsSky": {
+      "appearances": 1,
+      "reels": [
+        "DgGuyo2P64T"
+      ],
+      "season_weather": [
+        "summer",
+        "clear"
+      ],
+      "floor_color": "#6E6E6E",
+      "wall_color": "#87CEEB",
+      "objects": [
+        "StreetLamp",
+        "MarsPlanetSphere",
+        "CityBuildings",
+        "WhiteCar",
+        "Sidewalk",
+        "FlowerBouquet"
+      ]
+    },
+    "Backyard_RocketLaunchpad": {
+      "appearances": 1,
+      "reels": [
+        "DgGuyo2P64T"
+      ],
+      "season_weather": [
+        "summer",
+        "sunny"
+      ],
+      "floor_color": "#4A7C3A",
+      "wall_color": "#7EC0EE",
+      "objects": [
+        "GiantRocketShip",
+        "RocketFins",
+        "RocketDoorway",
+        "WrenchTool",
+        "LaunchTowerScaffolding",
+        "PineTrees",
+        "SuburbanHouse",
+        "BoardingRamp",
+        "DigitalCountdownSign"
+      ]
+    },
+    "City_Square_Billboard": {
+      "appearances": 1,
+      "reels": [
+        "DgGuyo2P64T"
+      ],
+      "season_weather": [
+        "summer",
+        "sunny"
+      ],
+      "floor_color": "#E5E5E5",
+      "wall_color": "#8C92AC",
+      "objects": [
+        "BillboardSign",
+        "BillboardSupportBeams",
+        "PizzaGraphicIllustration",
+        "RocketGraphicIllustration",
+        "CityBrickApartments",
+        "GlassOfficeBuildings"
+      ]
+    },
+    "Suburban_Street_BoardingLine": {
+      "appearances": 1,
+      "reels": [
+        "DgGuyo2P64T"
+      ],
+      "season_weather": [
+        "summer",
+        "sunny"
+      ],
+      "floor_color": "#5A5A5A",
+      "wall_color": "#87CEEB",
+      "objects": [
+        "SuburbanHouses",
+        "GiantRocketShip",
+        "StreetLights",
+        "WhitePicketFence",
+        "FootballJerseys",
+        "RoyalCrown",
+        "RedRoyalCape",
+        "LineRopeBarriers"
+      ]
+    },
+    "City_EmptyStreets_And_Park": {
+      "appearances": 1,
+      "reels": [
+        "DgGuyo2P64T"
+      ],
+      "season_weather": [
+        "summer",
+        "clear"
+      ],
+      "floor_color": "#808080",
+      "wall_color": "#87CEEB",
+      "objects": [
+        "TrafficLight",
+        "PedestrianCrosswalk",
+        "PlaygroundSwingSet",
+        "ParkBench",
+        "EmptyCityApartments"
+      ]
+    },
+    "Crush_House_FrontPorch": {
+      "appearances": 1,
+      "reels": [
+        "DgGuyo2P64T"
+      ],
+      "season_weather": [
+        "summer",
+        "clear"
+      ],
+      "floor_color": "#B8860B",
+      "wall_color": "#4682B4",
+      "objects": [
+        "RedFrontDoor",
+        "PorchSteps",
+        "DoorLanterns",
+        "StoneColumns",
+        "Mailbox",
+        "FrontLawnGrass",
+        "DoorMat",
+        "PizzaSlices"
+      ]
+    },
+    "Crush_Backyard_LaunchSite": {
+      "appearances": 1,
+      "reels": [
+        "DgGuyo2P64T"
+      ],
+      "season_weather": [
+        "summer",
+        "clear"
+      ],
+      "floor_color": "#4C8A36",
+      "wall_color": "#87CEEB",
+      "objects": [
+        "WoodenPerimeterFence",
+        "LaunchPadGantry",
+        "LaunchPadScorchFire",
+        "SmokePlume",
+        "PaperNoteHandwritten",
+        "AdhesiveTape"
+      ]
+    },
+    "OuterSpace_MarsOrbit": {
+      "appearances": 1,
+      "reels": [
+        "DgGuyo2P64T"
+      ],
+      "season_weather": [
+        "winter",
+        "night"
+      ],
+      "floor_color": "#0B0B12",
+      "wall_color": "#000000",
+      "objects": [
+        "SpaceshipRocket",
+        "RocketExhaustFire",
+        "MarsPlanetSphere",
+        "SpaceNebulaClouds"
+      ]
+    },
+    "Town_Island_Aerial": {
+      "appearances": 1,
+      "reels": [
+        "DgH2t9ohi73"
+      ],
+      "season_weather": [
+        "spring",
+        "clear"
+      ],
+      "floor_color": "#7cb342",
+      "wall_color": "#5b8ba8",
+      "objects": [
+        "CherryBlossomTree",
+        "WoodenHouse",
+        "Dock",
+        "RowBoat",
+        "RiverWater",
+        "DeadTreeForest",
+        "PerimeterBuoy"
+      ]
+    },
+    "Festival_Plaza": {
+      "appearances": 1,
+      "reels": [
+        "DgH2t9ohi73"
+      ],
+      "season_weather": [
+        "spring",
+        "sunny"
+      ],
+      "floor_color": "#e0c39e",
+      "wall_color": "#5c3317",
+      "objects": [
+        "TieredCake",
+        "NumberCandles",
+        "BalloonCluster",
+        "GiftBox",
+        "HappyAmosBanner",
+        "StreetLantern"
+      ]
+    },
+    "Town_Street_Dock": {
+      "appearances": 1,
+      "reels": [
+        "DgH2t9ohi73"
+      ],
+      "season_weather": [
+        "spring",
+        "sunny"
+      ],
+      "floor_color": "#5a8f3d",
+      "wall_color": "#6fa8dc",
+      "objects": [
+        "StillwaterArch",
+        "FishSculpture",
+        "WoodenPier",
+        "StreetLight",
+        "Fence",
+        "FlowerBed",
+        "PicketFence",
+        "Barrel"
+      ]
+    },
+    "Hospital_Exterior": {
+      "appearances": 1,
+      "reels": [
+        "DgH2t9ohi73"
+      ],
+      "season_weather": [
+        "spring",
+        "sunny"
+      ],
+      "floor_color": "#e5d5be",
+      "wall_color": "#e8dfd8",
+      "objects": [
+        "HospitalSign",
+        "RedCrossEmblem",
+        "Pillar",
+        "EntranceDoor",
+        "HedgeBush",
+        "InformationSign"
+      ]
+    },
+    "Jail_Exterior": {
+      "appearances": 1,
+      "reels": [
+        "DgH2t9ohi73"
+      ],
+      "season_weather": [
+        "spring",
+        "sunny"
+      ],
+      "floor_color": "#6aa84f",
+      "wall_color": "#7f7f7f",
+      "objects": [
+        "StoneWall",
+        "WoodBarGate",
+        "JailSign",
+        "SleepingBench",
+        "Newspaper",
+        "FlowerBed"
+      ]
+    },
+    "Dead_Forest_Riverbank": {
+      "appearances": 1,
+      "reels": [
+        "DgH2t9ohi73"
+      ],
+      "season_weather": [
+        "autumn",
+        "foggy"
+      ],
+      "floor_color": "#4a5568",
+      "wall_color": "#7c8594",
+      "objects": [
+        "DeadTree",
+        "Stump",
+        "RiverWater",
+        "WarningSign",
+        "NoCrossingSign",
+        "BuoyRope"
+      ]
+    },
+    "House_LivingRoom": {
+      "appearances": 1,
+      "reels": [
+        "DgH2t9ohi73"
+      ],
+      "season_weather": [
+        "bright_day",
+        "clear"
+      ],
+      "floor_color": "#b8860b",
+      "wall_color": "#deb887",
+      "objects": [
+        "FramedPhoto",
+        "Bookshelf",
+        "BookStack",
+        "CoffeeMug",
+        "Table",
+        "Curtain",
+        "Window",
+        "Sink"
+      ]
+    },
+    "Church_Hall": {
+      "appearances": 1,
+      "reels": [
+        "DgH2t9ohi73"
+      ],
+      "season_weather": [
+        "winter",
+        "night"
+      ],
+      "floor_color": "#4a2e18",
+      "wall_color": "#663b1e",
+      "objects": [
+        "RedRunnerCarpet",
+        "WoodenPew",
+        "AltarTable",
+        "Candle",
+        "LawOfStillwaterTablet",
+        "StainedGlassWindow",
+        "PlaidCoat"
+      ]
+    },
+    "River_Boundary": {
+      "appearances": 1,
+      "reels": [
+        "DgH2t9ohi73"
+      ],
+      "season_weather": [
+        "autumn",
+        "foggy"
+      ],
+      "floor_color": "#637d7a",
+      "wall_color": "#5a646e",
+      "objects": [
+        "RowBoat",
+        "RedWhiteBuoy",
+        "FloatingRope",
+        "MarkerPole",
+        "DockPiling",
+        "PlaidJacket"
+      ]
+    },
+    "Mansion_Entrance": {
+      "appearances": 1,
+      "reels": [
+        "DgHOwcIt4NU"
+      ],
+      "season_weather": [
+        "bright_day",
+        "sunny"
+      ],
+      "floor_color": "#D3D3D3",
+      "wall_color": "#D2B48C",
+      "objects": [
+        "StoneSteps",
+        "LargeWoodDoubleDoors",
+        "WallLanterns",
+        "StoneArchway",
+        "FireExtinguisher",
+        "FlowerBouquet",
+        "Ashes",
+        "DoorHandles"
+      ]
+    },
+    "Street_Suburban": {
+      "appearances": 1,
+      "reels": [
+        "DgHOwcIt4NU"
+      ],
+      "season_weather": [
+        "bright_day",
+        "sunny"
+      ],
+      "floor_color": "#808080",
+      "wall_color": "#87CEEB",
+      "objects": [
+        "FireTruck",
+        "FireHydrant",
+        "Sidewalk",
+        "AsphaltRoad",
+        "StreetLamp",
+        "Mailbox",
+        "Fence"
+      ]
+    },
+    "Mansion_CourtyardGate": {
+      "appearances": 1,
+      "reels": [
+        "DgHOwcIt4NU"
+      ],
+      "season_weather": [
+        "bright_day",
+        "sunny"
+      ],
+      "floor_color": "#C0C0C0",
+      "wall_color": "#87CEEB",
+      "objects": [
+        "BlackIronGate",
+        "StonePillars",
+        "AbandonedBouquets",
+        "GiftBoxes",
+        "CobblestoneWalkway",
+        "Hedges",
+        "StoneBenches",
+        "GrassLawn"
+      ]
+    },
+    "Mansion_UpperWindow": {
+      "appearances": 1,
+      "reels": [
+        "DgHOwcIt4NU"
+      ],
+      "season_weather": [
+        "bright_day",
+        "sunny"
+      ],
+      "floor_color": "#D3D3D3",
+      "wall_color": "#E0DACB",
+      "objects": [
+        "StoneWindowFrame",
+        "GlassPanes",
+        "WindowFlowerBox",
+        "FloralBulbs",
+        "Curtains"
+      ]
+    },
+    "Mansion_InteriorFoyer": {
+      "appearances": 1,
+      "reels": [
+        "DgHOwcIt4NU"
+      ],
+      "season_weather": [
+        "bright_day",
+        "clear"
+      ],
+      "floor_color": "#8B0000",
+      "wall_color": "#F5DEB3",
+      "objects": [
+        "Chandelier",
+        "RedCarpetRunner",
+        "Bookshelves",
+        "GothicArchedWindows",
+        "WallSconces"
+      ]
+    }
+  },
+  "caveat": "Colours are approximate hex guesses from the vision model, not sampled pixels."
+}

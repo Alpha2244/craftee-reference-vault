@@ -1,0 +1,154 @@
+{
+  "idle": {
+    "count": 11,
+    "median_shot_duration_s": 1.233,
+    "facing": {
+      "front": 0.636,
+      "three_quarter_left": 0.182,
+      "three_quarter_right": 0.091,
+      "back": 0.091
+    },
+    "usually_filmed_as": {
+      "mcu": 0.455,
+      "ws": 0.273,
+      "ms": 0.273
+    },
+    "camera_motion_during": {},
+    "measured_subject_motion_median": null,
+    "pose_examples": [
+      "standing on steps in black suit with tie",
+      "standing behind cake watching",
+      "standing next to blonde girl looking sad",
+      "standing on porch watching",
+      "being held by the head in pink pajamas",
+      "standing in front of house next to pillar",
+      "arms crossed in front of chest",
+      "standing on bridge facing away"
+    ],
+    "holding_examples": [
+      "none"
+    ],
+    "reference_crops": [
+      "motion_refs/idle/DghVkR2yGkj_15.jpg",
+      "motion_refs/idle/DghVkR2yGkj_11.jpg",
+      "motion_refs/idle/DghVkR2yGkj_14.jpg",
+      "motion_refs/idle/DghVkR2yGkj_8.jpg",
+      "motion_refs/idle/Dgh5dUMSUZN_15.jpg",
+      "motion_refs/idle/Dgh5dUMSUZN_12.jpg"
+    ]
+  },
+  "hold_item": {
+    "count": 2,
+    "median_shot_duration_s": 1.6669999999999998,
+    "facing": {
+      "front": 1.0
+    },
+    "usually_filmed_as": {
+      "ms": 0.5,
+      "mcu": 0.5
+    },
+    "camera_motion_during": {},
+    "measured_subject_motion_median": null,
+    "pose_examples": [
+      "holding whistle up to face",
+      "reaching down grabbing another character by the head"
+    ],
+    "holding_examples": [
+      "whistle",
+      "character_head"
+    ],
+    "reference_crops": [
+      "motion_refs/hold_item/Dgh5dUMSUZN_9.jpg",
+      "motion_refs/hold_item/Dgh5dUMSUZN_14.jpg"
+    ]
+  },
+  "walk": {
+    "count": 2,
+    "median_shot_duration_s": 1.4165,
+    "facing": {
+      "three_quarter_left": 0.5,
+      "front": 0.5
+    },
+    "usually_filmed_as": {
+      "ms": 0.5,
+      "ws": 0.5
+    },
+    "camera_motion_during": {},
+    "measured_subject_motion_median": null,
+    "pose_examples": [
+      "walking forward with arms out",
+      "walking down path carrying a suitcase"
+    ],
+    "holding_examples": [
+      "none",
+      "suitcase"
+    ],
+    "reference_crops": [
+      "motion_refs/walk/Dgh5dUMSUZN_10.jpg",
+      "motion_refs/walk/Dgh5dUMSUZN_13.jpg"
+    ]
+  },
+  "jump": {
+    "count": 1,
+    "median_shot_duration_s": 2.7,
+    "facing": {
+      "front": 1.0
+    },
+    "usually_filmed_as": {
+      "ms": 1.0
+    },
+    "camera_motion_during": {},
+    "measured_subject_motion_median": null,
+    "pose_examples": [
+      "sitting/bouncing on top of a birthday cake"
+    ],
+    "holding_examples": [
+      "none"
+    ],
+    "reference_crops": [
+      "motion_refs/jump/Dgh5dUMSUZN_11.jpg"
+    ]
+  },
+  "talk": {
+    "count": 1,
+    "median_shot_duration_s": 1.7,
+    "facing": {
+      "three_quarter_left": 1.0
+    },
+    "usually_filmed_as": {
+      "ms": 1.0
+    },
+    "camera_motion_during": {},
+    "measured_subject_motion_median": null,
+    "pose_examples": [
+      "standing on porch talking happily"
+    ],
+    "holding_examples": [
+      "none"
+    ],
+    "reference_crops": [
+      "motion_refs/talk/Dgh5dUMSUZN_12.jpg"
+    ]
+  },
+  "recoil": {
+    "count": 1,
+    "median_shot_duration_s": 0.667,
+    "facing": {
+      "front": 1.0
+    },
+    "usually_filmed_as": {
+      "mcu": 1.0
+    },
+    "camera_motion_during": {},
+    "measured_subject_motion_median": null,
+    "pose_examples": [
+      "arms raised in shock"
+    ],
+    "holding_examples": [
+      "none"
+    ],
+    "reference_crops": [
+      "motion_refs/recoil/DghVkR2yGkj_12.jpg"
+    ]
+  }
+}

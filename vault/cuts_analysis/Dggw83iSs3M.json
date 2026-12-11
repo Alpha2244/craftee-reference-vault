@@ -1,0 +1,257 @@
+{
+  "reel_id": "Dggw83iSs3M",
+  "complete": false,
+  "roster": {
+    "Explorer_Guy": {
+      "first_cut": 0,
+      "appearance": {
+        "hair_style": "short_parted",
+        "hair_color_name": "brown",
+        "hair_hex": "#4d3319",
+        "skin_hex": "#c4926b",
+        "top_desc": "dark blue jacket with tan utility vest over dark green shirt",
+        "top_color_name": "blue",
+        "top_hex": "#1b2d4f",
+        "top_pattern": "solid",
+        "bottom_desc": "dark blue pants",
+        "bottom_color_name": "blue",
+        "bottom_hex": "#233352",
+        "shoes": "tan boots",
+        "accessories": [
+          "vest badges"
+        ],
+        "face_style": "blocky simple",
+        "body_type": "classic_blocky",
+        "notable": "has badges on utility vest"
+      }
+    },
+    "Giant_Bear": {
+      "first_cut": 0,
+      "appearance": {
+        "hair_style": "none",
+        "hair_color_name": "brown",
+        "hair_hex": "#5c3a21",
+        "skin_hex": "#5c3a21",
+        "top_desc": "brown fur texture",
+        "top_color_name": "brown",
+        "top_hex": "#5c3a21",
+        "top_pattern": "solid",
+        "bottom_desc": "none",
+        "bottom_color_name": "other",
+        "bottom_hex": "#5c3a21",
+        "shoes": "none",
+        "accessories": [
+          "multiple glowing eyes"
+        ],
+        "face_style": "blocky bear head",
+        "body_type": "classic_blocky",
+        "notable": "giant brown bear with multiple glowing eyes"
+      }
+    },
+    "River_Guy": {
+      "first_cut": 8,
+      "appearance": {
+        "hair_style": "messy_short_hair",
+        "hair_color_name": "black",
+        "hair_hex": "#1a1a1a",
+        "skin_hex": "#d9a073",
+        "top_desc": "brown winter jacket with fur trim",
+        "top_color_name": "brown",
+        "top_hex": "#3d2817",
+        "top_pattern": "solid",
+        "bottom_desc": "dark pants",
+        "bottom_color_name": "black",
+        "bottom_hex": "#1a1a1a",
+        "shoes": "none visible",
+        "accessories": [],
+        "face_style": "closed x eyes and stitched mouth",
+        "body_type": "classic_blocky",
+        "notable": "carrying a blue egg"
+      }
+    },
+    "Glow_Otter": {
+      "first_cut": 8,
+      "appearance": {
+        "hair_style": "none",
+        "hair_color_name": "other",
+        "hair_hex": "#000000",
+        "skin_hex": "#1e382b",
+        "top_desc": "glowing green markings",
+        "top_color_name": "green",
+        "top_hex": "#2ecc71",
+        "top_pattern": "solid",
+        "bottom_desc": "none",
+        "bottom_color_name": "other",
+        "bottom_hex": "#000000",
+        "shoes": "none",
+        "accessories": [],
+        "face_style": "animal",
+        "body_type": "other",
+        "notable": "glowing otter creature"
+      }
+    }
+  },
+  "cuts": [
+    {
+      "cut_index": 0,
+      "t0": 0.1,
+      "dur": 2.5,
+      "shot_size": "ws",
+      "camera_angle": "low",
+      "setting": "outdoor village field",
+      "focus_object": "village scenery",
+      "characters": []
+    },
+    {
+      "cut_index": 1,
+      "t0": 2.6,
+      "dur": 1.1,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "outdoor village field",
+      "focus_object": "character holding egg",
+      "characters": []
+    },
+    {
+      "cut_index": 2,
+      "t0": 3.7,
+      "dur": 0.533,
+      "shot_size": "cu",
+      "camera_angle": "low",
+      "setting": "outdoor grass field",
+      "focus_object": "white egg on grass",
+      "characters": []
+    },
+    {
+      "cut_index": 3,
+      "t0": 4.233,
+      "dur": 0.5,
+      "shot_size": "cu",
+      "camera_angle": "low",
+      "setting": "magical forest nest",
+      "focus_object": "glowing green egg in nest",
+      "characters": []
+    },
+    {
+      "cut_index": 4,
+      "t0": 4.733,
+      "dur": 0.5,
+      "shot_size": "cu",
+      "camera_angle": "low",
+      "setting": "volcanic lava landscape",
+      "focus_object": "glowing orange egg in lava",
+      "characters": []
+    },
+    {
+      "cut_index": 5,
+      "t0": 5.233,
+      "dur": 1.5,
+      "shot_size": "ms",
+      "camera_angle": "low",
+      "setting": "magical forest nest",
+      "focus_object": "giant bear behind nest",
+      "characters": []
+    },
+    {
+      "cut_index": 6,
+      "t0": 6.733,
+      "dur": 2.434,
+      "shot_size": "ews",
+      "camera_angle": "top_down",
+      "setting": "aerial view of multi-biome world",
+      "focus_object": "landscape view",
+      "characters": []
+    },
+    {
+      "cut_index": 7,
+      "t0": 9.167,
+      "dur": 1.433,
+      "shot_size": "mcu",
+      "camera_angle": "eye",
+      "setting": "village gate entrance",
+      "focus_object": "character upper body",
+      "characters": []
+    },
+    {
+      "cut_index": 8,
+      "t0": 10.6,
+      "dur": 2.9,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "outdoor grassy field by wooden fence",
+      "focus_object": "Explorer_Guy",
+      "characters": []
+    },
+    {
+      "cut_index": 9,
+      "t0": 13.5,
+      "dur": 2.733,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "outdoor grassy landscape with mountains",
+      "focus_object": "Explorer_Guy",
+      "characters": []
+    },
+    {
+      "cut_index": 10,
+      "t0": 16.233,
+      "dur": 2.1,
+      "shot_size": "ws",
+      "camera_angle": "high",
+      "setting": "path near field and trees",
+      "focus_object": "path",
+      "characters": []
+    },
+    {
+      "cut_index": 11,
+      "t0": 18.333,
+      "dur": 1.767,
+      "shot_size": "cu",
+      "camera_angle": "high",
+      "setting": "grassy field",
+      "focus_object": "eggs",
+      "characters": []
+    },
+    {
+      "cut_index": 12,
+      "t0": 20.1,
+      "dur": 1.367,
+      "shot_size": "cu",
+      "camera_angle": "eye",
+      "setting": "house window sill with stone wall",
+      "focus_object": "white egg",
+      "characters": []
+    },
+    {
+      "cut_index": 13,
+      "t0": 21.467,
+      "dur": 1.2,
+      "shot_size": "ws",
+      "camera_angle": "low",
+      "setting": "snowy forest with glowing green egg",
+      "focus_object": "green egg in nest",
+      "characters": []
+    },
+    {
+      "cut_index": 14,
+      "t0": 22.667,
+      "dur": 2.0,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "riverbank with wooden bridge",
+      "focus_object": "Glow_Otter",
+      "characters": []
+    },
+    {
+      "cut_index": 15,
+      "t0": 24.667,
+      "dur": 2.0,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "icy blue interior room",
+      "focus_object": "River_Guy",
+      "characters": []
+    }
+  ],
+  "model_calls": 2
+}

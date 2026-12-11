@@ -1,0 +1,124 @@
+{
+  "note": "subject_height_ratio = main character's visible box height / frame height. Use it to place the 3D camera.",
+  "shot_types": {
+    "ms": {
+      "count": 22,
+      "median_duration_s": 1.52,
+      "subject_height_ratio_median": 0.444,
+      "subject_center_x_median": 0.474,
+      "subject_center_y_median": 0.55,
+      "subject_feet_y_median": 0.772,
+      "camera_angle": {
+        "eye": 0.909,
+        "low": 0.091
+      },
+      "camera_motion": {},
+      "usually_followed_by": {
+        "ms": 0.6,
+        "ws": 0.2,
+        "mcu": 0.1,
+        "cu": 0.05
+      }
+    },
+    "ws": {
+      "count": 12,
+      "median_duration_s": 1.37,
+      "subject_height_ratio_median": 0.353,
+      "subject_center_x_median": 0.317,
+      "subject_center_y_median": 0.502,
+      "subject_feet_y_median": 0.679,
+      "camera_angle": {
+        "low": 0.417,
+        "eye": 0.333,
+        "high": 0.25
+      },
+      "camera_motion": {},
+      "usually_followed_by": {
+        "ms": 0.5,
+        "mcu": 0.25,
+        "ws": 0.167,
+        "cu": 0.083
+      }
+    },
+    "mcu": {
+      "count": 8,
+      "median_duration_s": 1.0,
+      "subject_height_ratio_median": 0.6125,
+      "subject_center_x_median": 0.5,
+      "subject_center_y_median": 0.6815,
+      "subject_feet_y_median": 1.0,
+      "camera_angle": {
+        "eye": 0.875,
+        "low": 0.125
+      },
+      "camera_motion": {},
+      "usually_followed_by": {
+        "ms": 0.429,
+        "ws": 0.286,
+        "mcu": 0.286
+      }
+    },
+    "cu": {
+      "count": 5,
+      "median_duration_s": 0.53,
+      "subject_height_ratio_median": null,
+      "subject_center_x_median": null,
+      "subject_center_y_median": null,
+      "subject_feet_y_median": null,
+      "camera_angle": {
+        "low": 0.6,
+        "high": 0.2,
+        "eye": 0.2
+      },
+      "camera_motion": {},
+      "usually_followed_by": {
+        "cu": 0.6,
+        "ms": 0.2,
+        "ws": 0.2
+      }
+    },
+    "ews": {
+      "count": 1,
+      "median_duration_s": 2.43,
+      "subject_height_ratio_median": null,
+      "subject_center_x_median": null,
+      "subject_center_y_median": null,
+      "subject_feet_y_median": null,
+      "camera_angle": {
+        "top_down": 1.0
+      },
+      "camera_motion": {},
+      "usually_followed_by": {
+        "mcu": 1.0
+      }
+    }
+  },
+  "pacing": {
+    "median_cut_s": 1.4835,
+    "hook_first_3s_shot_sizes": {
+      "ms": 0.556,
+      "ws": 0.444
+    },
+    "hook_median_cut_s": 1.1
+  },
+  "measured_camera_motion": {
+    "labels": {
+      "subject_dominant": 0.259,
+      "slow_push_in": 0.238,
+      "drift_or_parallax": 0.171,
+      "push_in": 0.079,
+      "unmeasured": 0.043,
+      "slow_pan_left": 0.037,
+      "slow_pull_out": 0.035,
+      "slow_pan_right": 0.033,
+      "static": 0.032,
+      "slow_tilt_up": 0.017,
+      "pull_out": 0.014,
+      "slow_tilt_down": 0.009
+    },
+    "median_subject_motion": 0.35,
+    "median_scene_flow_per_s": 0.0529,
+    "reels_measured": 68,
+    "caveat": "frames_4fps measurements are approximate for slow drift; video_12fps ones are better."
+  }
+}

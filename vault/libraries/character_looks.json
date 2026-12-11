@@ -1,0 +1,378 @@
+{
+  "looks": [
+    {
+      "id": "look_001",
+      "key": "blonde_pigtails|blonde|yellow|solid|white",
+      "sightings": 5,
+      "reels": [
+        "Dgh5dUMSUZN"
+      ],
+      "appearance": {
+        "hair_style": "blonde_pigtails",
+        "hair_color_name": "blonde",
+        "top_desc": "yellow cardigan over white shirt",
+        "top_color_name": "yellow",
+        "top_pattern": "solid",
+        "bottom_desc": "white pants",
+        "bottom_color_name": "white",
+        "shoes": "white shoes",
+        "face_style": "deadpan dots",
+        "body_type": "classic_blocky",
+        "notable": "blonde pigtails",
+        "hair_hex": "#e5d175",
+        "skin_hex": "#f5f5f5",
+        "top_hex": "#dfdc9a",
+        "bottom_hex": "#f0f0f0",
+        "accessories": [
+          "chain necklace"
+        ]
+      },
+      "common_expressions": {
+        "annoyed": 0.4,
+        "deadpan": 0.4,
+        "happy": 0.2
+      },
+      "common_actions": {
+        "idle": 0.6,
+        "talk": 0.2,
+        "hold_item": 0.2
+      },
+      "reference_crops": [
+        "characters/look_001/Dgh5dUMSUZN_15.jpg",
+        "characters/look_001/Dgh5dUMSUZN_12.jpg",
+        "characters/look_001/Dgh5dUMSUZN_14.jpg",
+        "characters/look_001/Dgh5dUMSUZN_11.jpg"
+      ]
+    },
+    {
+      "id": "look_002",
+      "key": "bald_or_smooth_blonde_cap|blonde|yellow|solid|white",
+      "sightings": 2,
+      "reels": [
+        "Dgh5dUMSUZN"
+      ],
+      "appearance": {
+        "hair_style": "bald_or_smooth_blonde_cap",
+        "hair_color_name": "blonde",
+        "top_desc": "yellowish casual shirt with chain necklace",
+        "top_color_name": "yellow",
+        "top_pattern": "solid",
+        "bottom_desc": "white pants",
+        "bottom_color_name": "white",
+        "shoes": "white shoes",
+        "face_style": "happy face",
+        "body_type": "classic_blocky",
+        "notable": "blonde theme with big smile",
+        "hair_hex": "#ebd286",
+        "skin_hex": "#f5f5f5",
+        "top_hex": "#d4c885",
+        "bottom_hex": "#ffffff",
+        "accessories": [
+          "chain necklace"
+        ]
+      },
+      "common_expressions": {
+        "happy": 0.5,
+        "sad": 0.5
+      },
+      "common_actions": {
+        "jump": 0.5,
+        "walk": 0.5
+      },
+      "reference_crops": [
+        "characters/look_002/Dgh5dUMSUZN_11.jpg",
+        "characters/look_002/Dgh5dUMSUZN_13.jpg"
+      ]
+    },
+    {
+      "id": "look_003",
+      "key": "bald|none|grey|solid|black",
+      "sightings": 2,
+      "reels": [
+        "Dgh5dUMSUZN"
+      ],
+      "appearance": {
+        "hair_style": "bald",
+        "hair_color_name": "none",
+        "top_desc": "damaged grey shirt with blood stain",
+        "top_color_name": "grey",
+        "top_pattern": "solid",
+        "bottom_desc": "dark pants",
+        "bottom_color_name": "black",
+        "shoes": "shoes",
+        "face_style": "crying face",
+        "body_type": "classic_blocky",
+        "notable": "crying expression with tears",
+        "hair_hex": "#f5f5f5",
+        "skin_hex": "#f5f5f5",
+        "top_hex": "#8a8a8a",
+        "bottom_hex": "#1a1a1a",
+        "accessories": []
+      },
+      "common_expressions": {
+        "sad": 0.5,
+        "cry": 0.5
+      },
+      "common_actions": {
+        "idle": 1.0
+      },
+      "reference_crops": [
+        "characters/look_003/Dgh5dUMSUZN_12.jpg",
+        "characters/look_003/Dgh5dUMSUZN_14.jpg"
+      ]
+    },
+    {
+      "id": "look_004",
+      "key": "short_spiky_split_hair|blonde|multi|logo|multi",
+      "sightings": 2,
+      "reels": [
+        "DghVkR2yGkj"
+      ],
+      "appearance": {
+        "hair_style": "short_spiky_split_hair",
+        "hair_color_name": "blonde",
+        "top_desc": "split sun and moon themed jacket",
+        "top_color_name": "multi",
+        "top_pattern": "logo",
+        "bottom_desc": "split dark pants",
+        "bottom_color_name": "multi",
+        "shoes": "other",
+        "face_style": "split design face",
+        "body_type": "classic_blocky",
+        "notable": "half sun half moon themed outfit",
+        "hair_hex": "#ffffaa",
+        "skin_hex": "#ffffff",
+        "top_hex": "#556688",
+        "bottom_hex": "#223355",
+        "accessories": []
+      },
+      "common_expressions": {
+        "neutral": 1.0
+      },
+      "common_actions": {
+        "idle": 1.0
+      },
+      "reference_crops": [
+        "characters/look_004/DghVkR2yGkj_14.jpg",
+        "characters/look_004/DghVkR2yGkj_10.jpg"
+      ]
+    },
+    {
+      "id": "look_005",
+      "key": "short_blonde_hair_with_stubble|blonde|black|solid|black",
+      "sightings": 2,
+      "reels": [
+        "DghVkR2yGkj"
+      ],
+      "appearance": {
+        "hair_style": "short_blonde_hair_with_stubble",
+        "hair_color_name": "blonde",
+        "top_desc": "dark jacket with open collar",
+        "top_color_name": "black",
+        "top_pattern": "solid",
+        "bottom_desc": "dark trousers",
+        "bottom_color_name": "black",
+        "shoes": "other",
+        "face_style": "detailed expression face",
+        "body_type": "classic_blocky",
+        "notable": "facial stubble and dropped jaw",
+        "hair_hex": "#ffee33",
+        "skin_hex": "#e0bc85",
+        "top_hex": "#222222",
+        "bottom_hex": "#222222",
+        "accessories": []
+      },
+      "common_expressions": {
+        "annoyed": 0.5,
+        "surprised": 0.5
+      },
+      "common_actions": {
+        "idle": 0.5,
+        "recoil": 0.5
+      },
+      "reference_crops": [
+        "characters/look_005/DghVkR2yGkj_12.jpg",
+        "characters/look_005/DghVkR2yGkj_11.jpg"
+      ]
+    },
+    {
+      "id": "look_006",
+      "key": "short_black_slicked|black|black|solid|black",
+      "sightings": 1,
+      "reels": [
+        "Dgh5dUMSUZN"
+      ],
+      "appearance": {
+        "hair_style": "short_black_slicked",
+        "hair_color_name": "black",
+        "top_desc": "black suit jacket and white shirt with black tie",
+        "top_color_name": "black",
+        "top_pattern": "solid",
+        "bottom_desc": "black suit trousers",
+        "bottom_color_name": "black",
+        "shoes": "black shoes",
+        "face_style": "default",
+        "body_type": "classic_blocky",
+        "notable": "wearing formal suit",
+        "hair_hex": "#1a1a1a",
+        "skin_hex": "#f5f5f5",
+        "top_hex": "#1a1a1a",
+        "bottom_hex": "#1a1a1a",
+        "accessories": []
+      },
+      "common_expressions": {
+        "annoyed": 1.0
+      },
+      "common_actions": {
+        "idle": 1.0
+      },
+      "reference_crops": [
+        "characters/look_006/Dgh5dUMSUZN_8.jpg"
+      ]
+    },
+    {
+      "id": "look_007",
+      "key": "short_messy_brown|brown|beige|solid|black",
+      "sightings": 1,
+      "reels": [
+        "Dgh5dUMSUZN"
+      ],
+      "appearance": {
+        "hair_style": "short_messy_brown",
+        "hair_color_name": "brown",
+        "top_desc": "dirty light colored t-shirt",
+        "top_color_name": "beige",
+        "top_pattern": "solid",
+        "bottom_desc": "dark work trousers",
+        "bottom_color_name": "black",
+        "shoes": "dark shoes",
+        "face_style": "default",
+        "body_type": "classic_blocky",
+        "notable": "mining outfit with pickaxe",
+        "hair_hex": "#5c3a21",
+        "skin_hex": "#f5f5f5",
+        "top_hex": "#dcd0bb",
+        "bottom_hex": "#2e2b29",
+        "accessories": [
+          "pickaxe"
+        ]
+      },
+      "common_expressions": {
+        "angry": 1.0
+      },
+      "common_actions": {
+        "hold_item": 1.0
+      },
+      "reference_crops": [
+        "characters/look_007/Dgh5dUMSUZN_9.jpg"
+      ]
+    },
+    {
+      "id": "look_008",
+      "key": "long_side_braid|red|black|solid|black",
+      "sightings": 1,
+      "reels": [
+        "Dgh5dUMSUZN"
+      ],
+      "appearance": {
+        "hair_style": "long_side_braid",
+        "hair_color_name": "red",
+        "top_desc": "black suit jacket with white ruffed cravat",
+        "top_color_name": "black",
+        "top_pattern": "solid",
+        "bottom_desc": "black pants",
+        "bottom_color_name": "black",
+        "shoes": "black shoes",
+        "face_style": "deadpan dots",
+        "body_type": "classic_blocky",
+        "notable": "red braid",
+        "hair_hex": "#b53310",
+        "skin_hex": "#f5f5f5",
+        "top_hex": "#1a1a1a",
+        "bottom_hex": "#1a1a1a",
+        "accessories": []
+      },
+      "common_expressions": {
+        "deadpan": 1.0
+      },
+      "common_actions": {
+        "walk": 1.0
+      },
+      "reference_crops": [
+        "characters/look_008/Dgh5dUMSUZN_10.jpg"
+      ]
+    },
+    {
+      "id": "look_009",
+      "key": "glowing_wavy_hair|white|grey|logo|black",
+      "sightings": 1,
+      "reels": [
+        "DghVkR2yGkj"
+      ],
+      "appearance": {
+        "hair_style": "glowing_wavy_hair",
+        "hair_color_name": "white",
+        "top_desc": "grey jacket with crescent logo",
+        "top_color_name": "grey",
+        "top_pattern": "logo",
+        "bottom_desc": "dark pants",
+        "bottom_color_name": "black",
+        "shoes": "other",
+        "face_style": "simple smiley face",
+        "body_type": "classic_blocky",
+        "notable": "glowing aura in snowy environment",
+        "hair_hex": "#ffffff",
+        "skin_hex": "#ffffff",
+        "top_hex": "#666666",
+        "bottom_hex": "#333333",
+        "accessories": []
+      },
+      "common_expressions": {
+        "neutral": 1.0
+      },
+      "common_actions": {
+        "idle": 1.0
+      },
+      "reference_crops": [
+        "characters/look_009/DghVkR2yGkj_8.jpg"
+      ]
+    },
+    {
+      "id": "look_010",
+      "key": "short_messy|white|brown|solid|light_blue",
+      "sightings": 1,
+      "reels": [
+        "DghVkR2yGkj"
+      ],
+      "appearance": {
+        "hair_style": "short_messy",
+        "hair_color_name": "white",
+        "top_desc": "brown_shirt",
+        "top_color_name": "brown",
+        "top_pattern": "solid",
+        "bottom_desc": "ice_covered_pants",
+        "bottom_color_name": "light_blue",
+        "shoes": "none_visible",
+        "face_style": "simple_eyes_mouth",
+        "body_type": "classic_blocky",
+        "notable": "frozen_ice_effect",
+        "hair_hex": "#eeeeee",
+        "skin_hex": "#f5d0b0",
+        "top_hex": "#664422",
+        "bottom_hex": "#aaddff",
+        "accessories": []
+      },
+      "common_expressions": {
+        "surprised": 1.0
+      },
+      "common_actions": {
+        "idle": 1.0
+      },
+      "reference_crops": [
+        "characters/look_010/DghVkR2yGkj_15.jpg"
+      ]
+    }
+  ],
+  "possibly_same_character_in_different_outfits": [],
+  "note": "A look is one outfit+hair combination. Merging looks into characters needs a human/Claude review of the crops."
+}
