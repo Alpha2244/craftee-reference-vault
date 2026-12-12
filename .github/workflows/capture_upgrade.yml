@@ -82,6 +82,7 @@ jobs:
         if: ${{ contains(inputs.stages, 'cuts') }}
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
           MAX_REELS_PER_RUN: ${{ inputs.max_reels }}
           CUTS_PER_CALL: ${{ inputs.cuts_per_call }}
           CALL_COOLDOWN_SEC: ${{ inputs.cooldown_sec }}
@@ -91,6 +92,7 @@ jobs:
         if: ${{ contains(inputs.stages, 'motion') }}
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
           MOTION_REELS_PER_RUN: ${{ inputs.motion_reels }}
           CALL_COOLDOWN_SEC: ${{ inputs.cooldown_sec }}
         run: python scripts/capture/analyze_motion.py
