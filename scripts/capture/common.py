@@ -126,7 +126,7 @@ def set_provider_order(order: list[str]) -> None:
 def provider_order() -> list[str]:
     if getattr(_TL, "order", None):
         return _TL.order
-    raw = os.environ.get("PROVIDER_ORDER", "groq,openrouter,cloudflare,gemini")
+    raw = os.environ.get("PROVIDER_ORDER", "gemini,openrouter,cloudflare,groq")
     return [x.strip() for x in raw.split(",") if x.strip()]
 
 
@@ -219,7 +219,7 @@ def _http_fail(provider: str, model: str, e: urllib.error.HTTPError) -> _Fail:
 
 def _post(url: str, headers: dict, payload: dict):
     req = urllib.request.Request(url, data=json.dumps(payload).encode("utf-8"), headers={**UA, **headers}, method="POST")
-    with urllib.request.urlopen(req, timeout=120) as resp:
+    with urllib.request.urlopen(req, timeout=75) as resp:
         return json.loads(resp.read().decode("utf-8"))
 
 
@@ -250,7 +250,7 @@ def _try_openai(provider: str, base: str, key: str, model: str, prompt: str, ima
                     retry=10.0 if code in (429, 502, 503) else None, dead=code in (400, 401, 403, 404))
     text = ((data.get("choices") or [{}])[0].get("message") or {}).get("content")
     if not text or not str(text).strip():
-        raise _Fail(f"{provider}:{model} returned an empty answer", retry=None)
+        raise _Fail(f"{provider}:{model} returned an empty answer", retry=None, dead=True)
     return extract_json_safely(text)
 
 
@@ -281,8 +281,6 @@ def call_gemini(api_key: str, prompt: str, image_paths: list[str], temperature: 
             for model in models_:
                 if (provider, model) in DEAD:
                     continue
-                if time.time() - started > budget:
-                    raise RuntimeError(f"Vision providers busy/limited for over {int(budget)}s. Last error: {last_err}")
                 try:
                     if provider == "gemini":
                         out = _try_gemini(key, model, prompt, image_paths, temperature)
@@ -297,7 +295,8 @@ def call_gemini(api_key: str, prompt: str, image_paths: list[str], temperature: 
                 except _Fail as fail:
                     f = fail          # Python deletes the 'as' name after the block, so keep our own copy
                 except Exception as e:  # noqa: BLE001 - any odd reply from one model must only skip that model
-                    f = _Fail(f"{provider}:{model} {type(e).__name__}: {e}", retry=3.0)
+                    f = _Fail(f"{provider}:{model} {type(e).__name__}: {e}", retry=3.0,
+                              dead=isinstance(e, json.JSONDecodeError))
                 last_err = str(f)
                 if f.dead:
                     DEAD.add((provider, model))
