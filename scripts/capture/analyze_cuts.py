@@ -9,7 +9,7 @@ Design rules that fix problems in the old analyzer:
   * Resumable. Progress is saved after every batch; a killed or rate-limited run loses nothing.
   * Closed vocabularies. Unknown values are kept as "other" + raw text so nothing is silently lost.
 
-Env: GEMINI_API_KEY (required), MAX_REELS_PER_RUN (6), CUTS_PER_CALL (8), CALL_COOLDOWN_SEC (4),
+Env: GEMINI_API_KEY (required), MAX_REELS_PER_RUN (6), CUTS_PER_CALL (4), CALL_COOLDOWN_SEC (12),
      REELS (comma list to force specific reels), REDO_FALLBACK_FIRST (1 = reels whose old blueprint was fabricated go first)
 """
 from __future__ import annotations
@@ -33,10 +33,15 @@ VOCAB = {
     "mouth": ["closed", "smile", "open_small", "open_wide", "o_shape", "frown", "teeth", "tongue_out", "other"],
     "eyes": ["open", "wide", "closed", "squint", "sparkle", "tears", "side_glance", "spiral", "hearts", "other"],
     "brows": ["neutral", "raised", "furrowed", "worried", "none_visible", "other"],
+    "effect": ["glow", "aura", "fire", "ice_freeze", "lightning", "smoke_dust", "sparkles", "explosion", "speed_lines",
+               "impact_flash", "rain_snow", "shadow_dark", "screen_shake", "text_pop", "other"],
     "action": ["idle", "talk", "walk", "run", "jump", "fall", "fly_float", "sit", "lie_down", "crouch", "wave",
                "point", "hold_item", "throw", "punch_hit", "kick", "dance", "hug", "push_pull", "carry", "ride",
                "look_around", "shrug", "facepalm", "recoil", "cheer", "clap", "crawl", "stumble", "other"],
 }
+
+SCHEMA = 3  # 3 = backgrounds + effects + rig types; older partial files are redone once
+LIGHTING = ["bright_day", "overcast", "dim_indoor", "warm_indoor", "night", "sunset", "neon", "stormy", "snow", "other"]
 
 APPEARANCE_FIELDS = ["hair_style", "hair_color_name", "hair_hex", "skin_hex", "top_desc", "top_color_name",
                      "top_hex", "top_pattern", "bottom_desc", "bottom_color_name", "bottom_hex", "shoes",
@@ -65,6 +70,11 @@ Rules:
 - Describe only what you can see. Use null / "other" instead of guessing. Never invent objects or characters.
 - hair_hex / skin_hex / top_hex / bottom_hex are your best estimate of the dominant colour as #rrggbb.
 - Captions are burned into the frames; ignore them as content.
+- EFFECTS: list visual effects (glow, aura, fire, freeze, lightning, particles, speed lines...) that are drawn on top of
+  or around characters/objects. Empty list when there are none. Do not count normal lighting as an effect.
+- BACKGROUND matters as much as characters: describe the place so it can be rebuilt from blocks. Give the main
+  background/set objects (max 5, e.g. lockers, bed, tree, counter) with a tight box and dominant colour. Include
+  floor and wall materials/colours, lighting and sky. Describe the scene even when no character is visible.
 - Use ONLY these vocabulary values:
 {vocab}
 
@@ -73,8 +83,14 @@ Return ONE JSON object, nothing else:
  "new_characters": [ {{"label": str, "hair_style": str, "hair_color_name": str, "hair_hex": str, "skin_hex": str,
      "top_desc": str, "top_color_name": str, "top_hex": str, "top_pattern": "solid|striped|graphic_text|logo|plaid|other",
      "bottom_desc": str, "bottom_color_name": str, "bottom_hex": str, "shoes": str, "accessories": [str],
-     "face_style": str, "body_type": "classic_blocky|rthro|slim|bulky|other", "notable": str}} ],
+     "face_style": str, "body_type": "classic_blocky|rthro|slim|bulky|armor_suit|creature|glow_entity|ghost|prop_object|other",
+     "notable": str}} ],
  "cuts": [ {{"cut_index": int, "shot_size": str, "camera_angle": str, "setting": str, "focus_object": str,
+     "effects": [ {{"type": "effect vocab value", "box": [ymin,xmin,ymax,xmax] or null, "note": "<=8 words"}} ],
+     "background": {{"place_type": "snake_case place name", "layout": "<=20 words: what is where, left/right/behind",
+        "key_objects": [ {{"name": str, "box": [ymin,xmin,ymax,xmax], "color_hex": str}} ],
+        "floor": str, "walls": str, "lighting": "{'|'.join(LIGHTING)}", "sky_or_ceiling": str,
+        "depth": "shallow|medium|deep", "effects": str}},
      "characters": [ {{"label": str, "box": [ymin,xmin,ymax,xmax], "face_box": [ymin,xmin,ymax,xmax] or null,
         "visible": str, "facing": str, "expression": str, "mouth": str, "eyes": str, "brows": str,
         "action": str, "pose": "<=12 words describing body pose", "holding": str, "emotion_note": str}} ] }} ]
@@ -112,6 +128,26 @@ def clean_character(ch: dict) -> dict | None:
     return out
 
 
+def clean_background(bg) -> dict | None:
+    if not isinstance(bg, dict):
+        return None
+    objs = []
+    for o in (bg.get("key_objects") or [])[:6]:
+        if isinstance(o, dict) and o.get("name"):
+            objs.append({"name": str(o["name"]).strip().lower().replace(" ", "_")[:40],
+                         "box": C.clean_box(o.get("box")), "color_hex": str(o.get("color_hex") or "")[:9]})
+    light = str(bg.get("lighting") or "").strip().lower().replace(" ", "_")
+    return {
+        "place_type": str(bg.get("place_type") or "").strip().lower().replace(" ", "_")[:40],
+        "layout": str(bg.get("layout") or "")[:160],
+        "key_objects": objs,
+        "floor": str(bg.get("floor") or "")[:60], "walls": str(bg.get("walls") or "")[:60],
+        "lighting": light if light in LIGHTING else "other",
+        "sky_or_ceiling": str(bg.get("sky_or_ceiling") or "")[:60],
+        "depth": str(bg.get("depth") or "")[:10], "effects": str(bg.get("effects") or "")[:60],
+    }
+
+
 def clean_cut(entry: dict, cut: dict) -> dict:
     out = {"cut_index": cut["cut_index"], "t0": cut["t0"], "dur": cut["dur"]}
     for key in ("shot_size", "camera_angle"):
@@ -121,6 +157,15 @@ def clean_cut(entry: dict, cut: dict) -> dict:
             out[f"{key}_raw"] = raw
     out["setting"] = str(entry.get("setting") or "")[:80]
     out["focus_object"] = str(entry.get("focus_object") or "")[:60]
+    out["background"] = clean_background(entry.get("background"))
+    effects = []
+    for ef in (entry.get("effects") or [])[:4]:
+        if isinstance(ef, dict):
+            t, raw = norm(ef.get("type"), "effect")
+            if t:
+                effects.append({"type": t, "box": C.clean_box(ef.get("box")), "note": str(ef.get("note") or "")[:60],
+                                **({"type_raw": raw} if raw else {})})
+    out["effects"] = effects
     chars = [c for c in (clean_character(x) for x in entry.get("characters") or []) if c]
     out["characters"] = chars
     # measured framing of the main subject (largest box): the numbers the 3D camera needs
@@ -159,7 +204,9 @@ def analyze_reel(api_key: str, reel: str, per_call: int, cooldown: float) -> str
     if not cuts:
         return "skipped"
     out_path = os.path.join(C.CUTS_DIR, f"{reel}.json")
-    state = C.read_json(out_path, None) or {"reel_id": reel, "complete": False, "roster": {}, "cuts": []}
+    state = C.read_json(out_path, None)
+    if not state or state.get("schema") != SCHEMA:   # first run, or an older partial file without backgrounds
+        state = {"reel_id": reel, "schema": SCHEMA, "complete": False, "roster": {}, "cuts": []}
     done = {c["cut_index"] for c in state["cuts"]}
     todo = [c for c in cuts if c["cut_index"] not in done and os.path.exists(os.path.join(C.FRAMES_DIR, reel, c["frame"]))]
     hint = reel_hint(reel)
@@ -231,8 +278,8 @@ def main():
         print("[Cuts] GEMINI_API_KEY missing; nothing analysed (no fake data written).", flush=True)
         return 0
     limit = int(os.environ.get("MAX_REELS_PER_RUN", "6"))
-    per_call = int(os.environ.get("CUTS_PER_CALL", "8"))
-    cooldown = float(os.environ.get("CALL_COOLDOWN_SEC", "4"))
+    per_call = int(os.environ.get("CUTS_PER_CALL", "4"))
+    cooldown = float(os.environ.get("CALL_COOLDOWN_SEC", "12"))
     failures = 0
     for reel in pick_reels(limit):
         status = analyze_reel(api_key, reel, per_call, cooldown)
