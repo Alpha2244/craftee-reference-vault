@@ -100,54 +100,157 @@ def extract_json_safely(raw_text: str):
         raise
 
 
+# ---- providers: Gemini (direct) and OpenRouter (free vision models). Either key alone is enough.
+import threading
+
+_TL = threading.local()          # per-thread: preferred provider order + last model that answered
+DEAD: set = set()                # (provider, model) pairs that are out of daily quota / not found: skipped for the whole run
+_OR_CACHE: list | None = None
+OR_URL = "https://openrouter.ai/api/v1"
+
+
+def any_key() -> bool:
+    return bool(os.environ.get("GEMINI_API_KEY", "").strip() or os.environ.get("OPENROUTER_API_KEY", "").strip())
+
+
+def last_model() -> str:
+    return getattr(_TL, "last", "unknown")
+
+
+def set_provider_order(order: list[str]) -> None:
+    _TL.order = order
+
+
+def provider_order() -> list[str]:
+    if getattr(_TL, "order", None):
+        return _TL.order
+    raw = os.environ.get("PROVIDER_ORDER", "gemini,openrouter")
+    return [x.strip() for x in raw.split(",") if x.strip()]
+
+
+def openrouter_models() -> list[str]:
+    """Free vision-capable models, discovered live (the free list changes often). Override with OPENROUTER_MODELS."""
+    global _OR_CACHE
+    raw = os.environ.get("OPENROUTER_MODELS", "").strip()
+    if raw:
+        return [m.strip() for m in raw.split(",") if m.strip()]
+    if _OR_CACHE is not None:
+        return _OR_CACHE
+    found: list[str] = []
+    try:
+        with urllib.request.urlopen(urllib.request.Request(f"{OR_URL}/models"), timeout=30) as resp:
+            data = json.loads(resp.read().decode("utf-8")).get("data", [])
+        vision = [m for m in data if str(m.get("id", "")).endswith(":free")
+                  and "image" in ((m.get("architecture") or {}).get("input_modalities") or [])]
+        vision.sort(key=lambda m: -(m.get("context_length") or 0))
+        found = [m["id"] for m in vision][:6]
+        if any(m.get("id") == "openrouter/free" for m in data):   # the router picks a free vision model by itself
+            found.insert(0, "openrouter/free")
+    except (urllib.error.URLError, TimeoutError, json.JSONDecodeError, OSError) as e:
+        print(f"[OpenRouter] could not list models: {e}", flush=True)
+    _OR_CACHE = found
+    print(f"[OpenRouter] free vision models: {found}", flush=True)
+    return found
+
+
+class _Fail(Exception):
+    def __init__(self, msg, retry=None, dead=False):
+        super().__init__(msg)
+        self.retry, self.dead = retry, dead
+
+
+def _http_fail(provider: str, model: str, e: urllib.error.HTTPError) -> _Fail:
+    err = e.read().decode("utf-8", errors="ignore")
+    msg = f"{provider}:{model} HTTP {e.code}: {err[:200]}"
+    print(f"[Vision] {msg[:240]}", flush=True)
+    daily = e.code == 429 and re.search(r"PerDay|per day|per-day|daily|free-models-per-day", err, re.IGNORECASE)
+    if daily or e.code in (401, 403, 404):
+        return _Fail(msg, dead=True)
+    m = re.search(r'"retryDelay"\s*:\s*"(\d+(?:\.\d+)?)s"', err)
+    retry = float(m.group(1)) + 1.0 if m else (15.0 if e.code == 429 else 8.0)
+    return _Fail(msg, retry=min(65.0, retry) if e.code in (429, 503, 502, 500) else None)
+
+
+def _post(url: str, headers: dict, payload: dict):
+    req = urllib.request.Request(url, data=json.dumps(payload).encode("utf-8"), headers=headers, method="POST")
+    with urllib.request.urlopen(req, timeout=120) as resp:
+        return json.loads(resp.read().decode("utf-8"))
+
+
+def _b64(path: str) -> str:
+    with open(path, "rb") as f:
+        return base64.b64encode(f.read()).decode("ascii")
+
+
+def _try_gemini(key: str, model: str, prompt: str, images: list[str], temperature: float):
+    parts = [{"text": prompt}] + [{"inline_data": {"mime_type": "image/jpeg", "data": _b64(p)}} for p in images]
+    url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={key}"
+    data = _post(url, {"Content-Type": "application/json"},
+                 {"contents": [{"parts": parts}], "generationConfig": {"temperature": temperature, "responseMimeType": "application/json"}})
+    return extract_json_safely(data["candidates"][0]["content"]["parts"][0]["text"])
+
+
+def _try_openrouter(key: str, model: str, prompt: str, images: list[str], temperature: float):
+    content = [{"type": "text", "text": prompt}] + [
+        {"type": "image_url", "image_url": {"url": "data:image/jpeg;base64," + _b64(p)}} for p in images]
+    data = _post(f"{OR_URL}/chat/completions",
+                 {"Content-Type": "application/json", "Authorization": f"Bearer {key}",
+                  "HTTP-Referer": "https://github.com/Alpha2244/craftee-reference-vault", "X-Title": "craftee vault capture"},
+                 {"model": model, "messages": [{"role": "user", "content": content}], "temperature": temperature, "max_tokens": 8000})
+    if isinstance(data, dict) and data.get("error"):            # OpenRouter can answer 200 with an error body
+        code = (data["error"] or {}).get("code")
+        raise _Fail(f"openrouter:{model} error {code}: {str(data['error'])[:160]}",
+                    retry=10.0 if code in (429, 502, 503) else None, dead=code in (401, 403, 404))
+    return extract_json_safely(data["choices"][0]["message"]["content"])
+
+
 def call_gemini(api_key: str, prompt: str, image_paths: list[str], temperature: float = 0.2):
-    """One multimodal call. Tries each model in turn; backs off on 429/503. Raises RuntimeError if all fail.
+    """One multimodal call using whichever providers have a key (name kept for the existing scripts).
 
-    Unlike the old analyzer there is NO invented fallback: if the API fails, the caller records nothing.
+    Round 1 tries every (provider, model) once WITHOUT waiting, so a rate-limited provider immediately hands over to the
+    other one. Only if everything is limited does it wait (Google's own retry delay) and go round again, within a time budget.
+    Models out of daily quota are skipped for the rest of the run. No invented fallback: raises RuntimeError if all fail.
     """
-    parts = [{"text": prompt}]
-    for p in image_paths:
-        with open(p, "rb") as f:
-            parts.append({"inline_data": {"mime_type": "image/jpeg", "data": base64.b64encode(f.read()).decode("ascii")}})
-    body = json.dumps({
-        "contents": [{"parts": parts}],
-        "generationConfig": {"temperature": temperature, "responseMimeType": "application/json"},
-    }).encode("utf-8")
-
-    last_err = "no model tried"
-    budget = float(os.environ.get("GEMINI_CALL_BUDGET_SEC", "150"))   # never spend longer than this on one batch
+    keys = {"gemini": (api_key or os.environ.get("GEMINI_API_KEY", "")).strip(),
+            "openrouter": os.environ.get("OPENROUTER_API_KEY", "").strip()}
+    budget = float(os.environ.get("GEMINI_CALL_BUDGET_SEC", "150"))
     started = time.time()
-    for model in models():
-        url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={api_key}"
-        for attempt in range(2):
-            if time.time() - started > budget:
-                raise RuntimeError(f"Gemini busy/limited for over {int(budget)}s. Last error: {last_err}")
-            req = urllib.request.Request(url, data=body, headers={"Content-Type": "application/json"}, method="POST")
-            try:
-                with urllib.request.urlopen(req, timeout=120) as resp:
-                    data = json.loads(resp.read().decode("utf-8"))
-                text = data["candidates"][0]["content"]["parts"][0]["text"]
-                return extract_json_safely(text)
-            except urllib.error.HTTPError as e:
-                err = e.read().decode("utf-8", errors="ignore")
-                last_err = f"{model} HTTP {e.code}: {err[:200]}"
-                print(f"[Gemini] {last_err[:230]}", flush=True)
-                if e.code == 429 and re.search(r"PerDay|per day|daily", err, re.IGNORECASE):
-                    break                      # this model's DAILY quota is gone: waiting is useless, try the next model
-                if e.code in (429, 503) and attempt == 0:
-                    m = re.search(r'"retryDelay"\s*:\s*"(\d+(?:\.\d+)?)s"', err)
-                    wait = min(65.0, float(m.group(1)) + 1.0) if m else (15.0 if e.code == 429 else 8.0)
-                    print(f"[Gemini] waiting {wait:.0f}s then retrying {model} once", flush=True)
-                    time.sleep(wait)
+    last_err = "no provider with a key"
+    for rnd in range(3):
+        waits = []
+        for provider in provider_order():
+            key = keys.get(provider)
+            if not key:
+                continue
+            models_ = models() if provider == "gemini" else openrouter_models()
+            for model in models_:
+                if (provider, model) in DEAD:
                     continue
-                break  # 400/403/404 or second failure: next model
-            except (KeyError, IndexError, json.JSONDecodeError, urllib.error.URLError, TimeoutError) as e:
-                last_err = f"{model} {type(e).__name__}: {e}"
-                if attempt == 0:
-                    time.sleep(5)
-                    continue
-                break
-    raise RuntimeError(f"All Gemini models failed. Last error: {last_err}")
+                if time.time() - started > budget:
+                    raise RuntimeError(f"Vision providers busy/limited for over {int(budget)}s. Last error: {last_err}")
+                try:
+                    out = (_try_gemini if provider == "gemini" else _try_openrouter)(key, model, prompt, image_paths, temperature)
+                    _TL.last = f"{provider}:{model}"
+                    return out
+                except urllib.error.HTTPError as e:
+                    f = _http_fail(provider, model, e)
+                except _Fail as f:
+                    pass
+                except (KeyError, IndexError, TypeError, json.JSONDecodeError, urllib.error.URLError, TimeoutError, OSError) as e:
+                    f = _Fail(f"{provider}:{model} {type(e).__name__}: {e}", retry=3.0)
+                last_err = str(f)
+                if f.dead:
+                    DEAD.add((provider, model))
+                elif f.retry:
+                    waits.append(f.retry)
+        if not waits:
+            break
+        wait = min(65.0, min(waits))      # the shortest hint = when the first model is likely usable again
+        if time.time() - started + wait > budget:
+            break
+        print(f"[Vision] everything limited; waiting {wait:.0f}s (round {rnd + 1}/3)", flush=True)
+        time.sleep(wait)
+    raise RuntimeError(f"All vision providers failed. Last error: {last_err}")
 
 
 # ---------------------------------------------------------------- boxes / crops
