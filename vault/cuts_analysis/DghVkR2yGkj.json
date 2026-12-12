@@ -151,6 +151,29 @@
         "body_type": "classic_blocky",
         "notable": "hair emits intense bright yellow light"
       }
+    },
+    "YellowHair_striped_sweater": {
+      "first_cut": 22,
+      "appearance": {
+        "hair_style": "short_bowl",
+        "hair_color_name": "blonde",
+        "hair_hex": "#e6c87a",
+        "skin_hex": "#f5d98b",
+        "top_desc": "long-sleeve sweater with horizontal stripes and patterned yoke",
+        "top_color_name": "brown",
+        "top_hex": "#9a8563",
+        "top_pattern": "striped",
+        "bottom_desc": "dark olive trousers",
+        "bottom_color_name": "olive",
+        "bottom_hex": "#66684f",
+        "shoes": "none_visible",
+        "accessories": [
+          "glasses"
+        ],
+        "face_style": "rectangular glasses, heart eye, small mustache-like mouth",
+        "body_type": "classic_blocky",
+        "notable": "Glowing yellow dad figure with glasses and striped sweater"
+      }
     }
   },
   "cuts": [
@@ -2065,7 +2088,476 @@
         "bottom_y": 1.0
       },
       "model_used": "openrouter:openrouter/free"
+    },
+    {
+      "cut_index": 22,
+      "t0": 21.767,
+      "dur": 0.8,
+      "shot_size": "ots",
+      "camera_angle": "eye",
+      "setting": "space_sun_disc",
+      "focus_object": "YellowHair_striped_sweater",
+      "background": {
+        "place_type": "space_sun_disc",
+        "layout": "Glowing pillars center-left behind dad, town buildings right background, large sun orb top-right, dark space sky left",
+        "key_objects": [
+          {
+            "name": "glowing_pillar",
+            "box": [
+              210.0,
+              205.0,
+              505.0,
+              445.0
+            ],
+            "color_hex": "#e8c97a"
+          },
+          {
+            "name": "town_buildings",
+            "box": [
+              335.0,
+              640.0,
+              450.0,
+              1000.0
+            ],
+            "color_hex": "#b8a888"
+          },
+          {
+            "name": "sun_orb",
+            "box": [
+              0.0,
+              610.0,
+              365.0,
+              1000.0
+            ],
+            "color_hex": "#ffe98a"
+          },
+          {
+            "name": "lamp_post",
+            "box": [
+              305.0,
+              545.0,
+              520.0,
+              675.0
+            ],
+            "color_hex": "#f5d98b"
+          },
+          {
+            "name": "railing",
+            "box": [
+              440.0,
+              790.0,
+              610.0,
+              1000.0
+            ],
+            "color_hex": "#d9c08a"
+          }
+        ],
+        "floor": "pale yellow glowing platform with sun emblem",
+        "walls": "low stone railing, no walls",
+        "lighting": "night",
+        "sky_or_ceiling": "black space sky with stars",
+        "depth": "medium",
+        "effects": "strong yellow glow from sun, pillars and characters"
+      },
+      "effects": [
+        {
+          "type": "glow",
+          "box": [
+            400.0,
+            170.0,
+            865.0,
+            795.0
+          ],
+          "note": "yellow aura around central character"
+        },
+        {
+          "type": "glow",
+          "box": [
+            0.0,
+            600.0,
+            360.0,
+            1000.0
+          ],
+          "note": "large glowing sun top right"
+        }
+      ],
+      "characters": [
+        {
+          "label": "YellowHair_striped_sweater",
+          "box": [
+            400.0,
+            170.0,
+            865.0,
+            795.0
+          ],
+          "face_box": [
+            405.0,
+            345.0,
+            525.0,
+            580.0
+          ],
+          "pose": "standing facing front arms at sides",
+          "holding": "none",
+          "emotion_note": "calm glowing dad facing camera",
+          "visible": "full_body",
+          "facing": "front",
+          "expression": "happy",
+          "mouth": "open_small",
+          "eyes": "other",
+          "brows": "none_visible",
+          "action": "idle"
+        },
+        {
+          "label": "Moon_glowing_dark_top",
+          "box": [
+            390.0,
+            0.0,
+            1000.0,
+            185.0
+          ],
+          "face_box": null,
+          "pose": "foreground back of head and shoulder left",
+          "holding": "none",
+          "emotion_note": "partial foreground figure seen from behind",
+          "visible": "partial",
+          "facing": "back",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "other",
+          "brows": "none_visible",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "YellowHair_striped_sweater",
+        "height_ratio": 0.465,
+        "center_x": 0.482,
+        "center_y": 0.632,
+        "bottom_y": 0.865
+      },
+      "model_used": "openrouter:openrouter/free"
+    },
+    {
+      "cut_index": 23,
+      "t0": 22.567,
+      "dur": 1.0,
+      "shot_size": "two",
+      "camera_angle": "eye",
+      "setting": "space_sun_disc",
+      "focus_object": "Moon_glowing_dark_top and YellowHair_striped_sweater",
+      "background": {
+        "place_type": "space_sun_disc",
+        "layout": "Ringed planet top center in black space, pillars left and right, two characters on glowing sun disc platform below",
+        "key_objects": [
+          {
+            "name": "ringed_planet",
+            "box": [
+              0.0,
+              165.0,
+              280.0,
+              810.0
+            ],
+            "color_hex": "#8a7aa8"
+          },
+          {
+            "name": "glowing_pillar_right",
+            "box": [
+              275.0,
+              775.0,
+              625.0,
+              905.0
+            ],
+            "color_hex": "#e8c97a"
+          },
+          {
+            "name": "white_pillars_left",
+            "box": [
+              325.0,
+              65.0,
+              610.0,
+              210.0
+            ],
+            "color_hex": "#d8d8e8"
+          },
+          {
+            "name": "small_moon",
+            "box": [
+              275.0,
+              155.0,
+              345.0,
+              245.0
+            ],
+            "color_hex": "#fff2b0"
+          }
+        ],
+        "floor": "pale cream and yellow glowing platform with sun emblem",
+        "walls": "low railing at platform edge",
+        "lighting": "night",
+        "sky_or_ceiling": "black space sky with stars",
+        "depth": "deep",
+        "effects": "yellow glow beam across planet ring, sparkles near moon char"
+      },
+      "effects": [
+        {
+          "type": "glow",
+          "box": [
+            395.0,
+            160.0,
+            510.0,
+            360.0
+          ],
+          "note": "white glow around moon head"
+        },
+        {
+          "type": "sparkles",
+          "box": [
+            415.0,
+            365.0,
+            475.0,
+            410.0
+          ],
+          "note": "plus sparkles near moon character"
+        },
+        {
+          "type": "glow",
+          "box": [
+            170.0,
+            0.0,
+            260.0,
+            1000.0
+          ],
+          "note": "horizontal yellow beam across ring"
+        }
+      ],
+      "characters": [
+        {
+          "label": "Moon_glowing_dark_top",
+          "box": [
+            395.0,
+            40.0,
+            730.0,
+            475.0
+          ],
+          "face_box": [
+            395.0,
+            165.0,
+            505.0,
+            355.0
+          ],
+          "pose": "standing arms wide holding small figure front",
+          "holding": "SunMoon_split small figure",
+          "emotion_note": "glowing moon figure smiling",
+          "visible": "full_body",
+          "facing": "front",
+          "expression": "happy",
+          "mouth": "smile",
+          "eyes": "closed",
+          "brows": "none_visible",
+          "action": "hold_item"
+        },
+        {
+          "label": "SunMoon_split",
+          "box": [
+            490.0,
+            155.0,
+            620.0,
+            300.0
+          ],
+          "face_box": [
+            490.0,
+            180.0,
+            560.0,
+            275.0
+          ],
+          "pose": "small figure held at chest arms crossed",
+          "holding": "none",
+          "emotion_note": "small split figure being held",
+          "visible": "partial",
+          "facing": "front",
+          "expression": "happy",
+          "mouth": "smile",
+          "eyes": "open",
+          "brows": "none_visible",
+          "action": "idle"
+        },
+        {
+          "label": "YellowHair_striped_sweater",
+          "box": [
+            400.0,
+            500.0,
+            725.0,
+            905.0
+          ],
+          "face_box": [
+            400.0,
+            635.0,
+            485.0,
+            790.0
+          ],
+          "pose": "standing right arm raised outward left arm down",
+          "holding": "none",
+          "emotion_note": "dad gesturing beside moon figure",
+          "visible": "full_body",
+          "facing": "front",
+          "expression": "neutral",
+          "mouth": "open_small",
+          "eyes": "other",
+          "brows": "none_visible",
+          "action": "other"
+        }
+      ],
+      "main_subject": {
+        "label": "Moon_glowing_dark_top",
+        "height_ratio": 0.335,
+        "center_x": 0.258,
+        "center_y": 0.562,
+        "bottom_y": 0.73
+      },
+      "model_used": "openrouter:openrouter/free"
+    },
+    {
+      "cut_index": 24,
+      "t0": 23.567,
+      "dur": 0.966,
+      "shot_size": "mcu",
+      "camera_angle": "eye",
+      "setting": "space_sun_disc",
+      "focus_object": "Moon_glowing_dark_top holding SunMoon_split",
+      "background": {
+        "place_type": "space_sun_disc",
+        "layout": "Close on glowing moon character holding split sun-moon figure, dark space and pillars behind, yellow platform edge right",
+        "key_objects": [
+          {
+            "name": "white_pillars_left",
+            "box": [
+              160.0,
+              0.0,
+              430.0,
+              390.0
+            ],
+            "color_hex": "#a8b8d8"
+          },
+          {
+            "name": "small_asteroid",
+            "box": [
+              230.0,
+              720.0,
+              320.0,
+              830.0
+            ],
+            "color_hex": "#6a6a7a"
+          },
+          {
+            "name": "yellow_platform_edge",
+            "box": [
+              620.0,
+              760.0,
+              1000.0,
+              1000.0
+            ],
+            "color_hex": "#ffdd55"
+          }
+        ],
+        "floor": "bright white-yellow platform below",
+        "walls": "none, open space",
+        "lighting": "night",
+        "sky_or_ceiling": "black space sky with stars",
+        "depth": "shallow",
+        "effects": "purple-white glow around head, white sparkle plus shapes"
+      },
+      "effects": [
+        {
+          "type": "glow",
+          "box": [
+            165.0,
+            230.0,
+            445.0,
+            690.0
+          ],
+          "note": "purple white aura around head"
+        },
+        {
+          "type": "sparkles",
+          "box": [
+            165.0,
+            600.0,
+            260.0,
+            700.0
+          ],
+          "note": "white plus sparkles around characters"
+        },
+        {
+          "type": "sparkles",
+          "box": [
+            430.0,
+            640.0,
+            540.0,
+            760.0
+          ],
+          "note": "white plus sparkle near small figure"
+        }
+      ],
+      "characters": [
+        {
+          "label": "Moon_glowing_dark_top",
+          "box": [
+            170.0,
+            0.0,
+            1000.0,
+            1000.0
+          ],
+          "face_box": [
+            170.0,
+            235.0,
+            440.0,
+            685.0
+          ],
+          "pose": "arms wide holding small figure in front chest",
+          "holding": "SunMoon_split small figure",
+          "emotion_note": "excited shouting expression while holding figure",
+          "visible": "partial",
+          "facing": "front",
+          "expression": "excited",
+          "mouth": "open_wide",
+          "eyes": "closed",
+          "brows": "furrowed",
+          "action": "hold_item"
+        },
+        {
+          "label": "SunMoon_split",
+          "box": [
+            435.0,
+            325.0,
+            785.0,
+            680.0
+          ],
+          "face_box": [
+            435.0,
+            360.0,
+            580.0,
+            625.0
+          ],
+          "pose": "small figure arms crossed in front blue top",
+          "holding": "none",
+          "emotion_note": "happy split sun-moon figure smiling",
+          "visible": "full_body",
+          "facing": "front",
+          "expression": "big_smile",
+          "mouth": "smile",
+          "eyes": "closed",
+          "brows": "none_visible",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "Moon_glowing_dark_top",
+        "height_ratio": 0.83,
+        "center_x": 0.5,
+        "center_y": 0.585,
+        "bottom_y": 1.0
+      },
+      "model_used": "openrouter:openrouter/free"
     }
   ],
-  "model_calls": 6
+  "model_calls": 7
 }
