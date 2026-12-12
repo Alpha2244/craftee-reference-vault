@@ -44,6 +44,12 @@ def load_all():
     for p in sorted(glob.glob(os.path.join(C.CUTS_DIR, "*.json"))):
         d = C.read_json(p, None)
         if d and d.get("cuts"):
+            for c in d["cuts"]:     # boxes/colours from non-Gemini models are unreliable: keep the text, drop boxes
+                mu = c.get("model_used")
+                if mu and not mu.startswith("gemini:"):
+                    c["characters"] = []
+                    if isinstance(c.get("background"), dict):
+                        c["background"]["key_objects"] = []
             analyses[d["reel_id"]] = d
     for p in sorted(glob.glob(os.path.join(C.CAMERA_DIR, "*.json"))):
         d = C.read_json(p, None)
