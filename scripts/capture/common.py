@@ -110,7 +110,8 @@ OR_URL = "https://openrouter.ai/api/v1"
 
 
 def any_key() -> bool:
-    return bool(os.environ.get("GEMINI_API_KEY", "").strip() or os.environ.get("OPENROUTER_API_KEY", "").strip())
+    return any(os.environ.get(k, "").strip() for k in
+               ("GROQ_API_KEY", "OPENROUTER_API_KEY", "GEMINI_API_KEY", "CLOUDFLARE_API_TOKEN"))
 
 
 def last_model() -> str:
@@ -124,7 +125,7 @@ def set_provider_order(order: list[str]) -> None:
 def provider_order() -> list[str]:
     if getattr(_TL, "order", None):
         return _TL.order
-    raw = os.environ.get("PROVIDER_ORDER", "gemini,openrouter")
+    raw = os.environ.get("PROVIDER_ORDER", "groq,openrouter,cloudflare,gemini")
     return [x.strip() for x in raw.split(",") if x.strip()]
 
 
@@ -153,6 +154,48 @@ def openrouter_models() -> list[str]:
     return found
 
 
+GROQ_URL = "https://api.groq.com/openai/v1"
+MAX_IMAGES = {"groq": 3}          # Groq accepts at most 3 images per request; bigger batches skip that provider
+_GROQ_CACHE: list | None = None
+_VISION_HINT = re.compile(r"scout|maverick|vision|qwen|llama-4|pixtral|gemma|-vl|vl-|kimi", re.I)
+_NOT_CHAT = re.compile(r"whisper|tts|guard|safeguard|embed|prompt-guard|orpheus|compound", re.I)
+
+
+def groq_models() -> list[str]:
+    """Groq has no 'vision' flag in its model list, so pick likely vision models by name; models that refuse images are
+    marked dead after one failed try. Override with GROQ_MODELS."""
+    global _GROQ_CACHE
+    raw = os.environ.get("GROQ_MODELS", "").strip()
+    if raw:
+        return [m.strip() for m in raw.split(",") if m.strip()]
+    if _GROQ_CACHE is not None:
+        return _GROQ_CACHE
+    found: list[str] = []
+    try:
+        req = urllib.request.Request(f"{GROQ_URL}/models", headers={"Authorization": "Bearer " + os.environ.get("GROQ_API_KEY", "").strip()})
+        with urllib.request.urlopen(req, timeout=30) as resp:
+            ids = [m.get("id", "") for m in json.loads(resp.read().decode("utf-8")).get("data", [])]
+        found = [i for i in ids if _VISION_HINT.search(i) and not _NOT_CHAT.search(i)]
+        found.sort(key=lambda i: (0 if re.search(r"scout|vision|vl", i, re.I) else 1, i))
+        found = found[:6]
+    except (urllib.error.URLError, TimeoutError, json.JSONDecodeError, OSError) as e:
+        print(f"[Groq] could not list models: {e}", flush=True)
+    _GROQ_CACHE = found
+    print(f"[Groq] candidate vision models: {found}", flush=True)
+    return found
+
+
+def cloudflare_models() -> list[str]:
+    raw = os.environ.get("CLOUDFLARE_MODELS", "").strip()
+    if raw:
+        return [m.strip() for m in raw.split(",") if m.strip()]
+    return ["@cf/mistralai/mistral-small-3.1-24b-instruct", "@cf/google/gemma-4-26b-a4b-it"]
+
+
+def cloudflare_ready() -> bool:
+    return bool(os.environ.get("CLOUDFLARE_API_TOKEN", "").strip() and os.environ.get("CLOUDFLARE_ACCOUNT_ID", "").strip())
+
+
 class _Fail(Exception):
     def __init__(self, msg, retry=None, dead=False):
         super().__init__(msg)
@@ -164,7 +207,7 @@ def _http_fail(provider: str, model: str, e: urllib.error.HTTPError) -> _Fail:
     msg = f"{provider}:{model} HTTP {e.code}: {err[:200]}"
     print(f"[Vision] {msg[:240]}", flush=True)
     daily = e.code == 429 and re.search(r"PerDay|per day|per-day|daily|free-models-per-day", err, re.IGNORECASE)
-    if daily or e.code in (401, 403, 404):
+    if daily or e.code in (400, 401, 403, 404):
         return _Fail(msg, dead=True)
     m = re.search(r'"retryDelay"\s*:\s*"(\d+(?:\.\d+)?)s"', err)
     retry = float(m.group(1)) + 1.0 if m else (15.0 if e.code == 429 else 8.0)
@@ -190,17 +233,18 @@ def _try_gemini(key: str, model: str, prompt: str, images: list[str], temperatur
     return extract_json_safely(data["candidates"][0]["content"]["parts"][0]["text"])
 
 
-def _try_openrouter(key: str, model: str, prompt: str, images: list[str], temperature: float):
+def _try_openai(provider: str, base: str, key: str, model: str, prompt: str, images: list[str], temperature: float):
     content = [{"type": "text", "text": prompt}] + [
         {"type": "image_url", "image_url": {"url": "data:image/jpeg;base64," + _b64(p)}} for p in images]
-    data = _post(f"{OR_URL}/chat/completions",
-                 {"Content-Type": "application/json", "Authorization": f"Bearer {key}",
-                  "HTTP-Referer": "https://github.com/Alpha2244/craftee-reference-vault", "X-Title": "craftee vault capture"},
+    headers = {"Content-Type": "application/json", "Authorization": f"Bearer {key}"}
+    if provider == "openrouter":
+        headers.update({"HTTP-Referer": "https://github.com/Alpha2244/craftee-reference-vault", "X-Title": "craftee vault capture"})
+    data = _post(f"{base}/chat/completions", headers,
                  {"model": model, "messages": [{"role": "user", "content": content}], "temperature": temperature, "max_tokens": 8000})
-    if isinstance(data, dict) and data.get("error"):            # OpenRouter can answer 200 with an error body
-        code = (data["error"] or {}).get("code")
-        raise _Fail(f"openrouter:{model} error {code}: {str(data['error'])[:160]}",
-                    retry=10.0 if code in (429, 502, 503) else None, dead=code in (401, 403, 404))
+    if isinstance(data, dict) and data.get("error"):            # some providers answer 200 with an error body
+        code = (data["error"] or {}).get("code") if isinstance(data["error"], dict) else None
+        raise _Fail(f"{provider}:{model} error {code}: {str(data['error'])[:160]}",
+                    retry=10.0 if code in (429, 502, 503) else None, dead=code in (400, 401, 403, 404))
     return extract_json_safely(data["choices"][0]["message"]["content"])
 
 
@@ -212,7 +256,9 @@ def call_gemini(api_key: str, prompt: str, image_paths: list[str], temperature: 
     Models out of daily quota are skipped for the rest of the run. No invented fallback: raises RuntimeError if all fail.
     """
     keys = {"gemini": (api_key or os.environ.get("GEMINI_API_KEY", "")).strip(),
-            "openrouter": os.environ.get("OPENROUTER_API_KEY", "").strip()}
+            "openrouter": os.environ.get("OPENROUTER_API_KEY", "").strip(),
+            "groq": os.environ.get("GROQ_API_KEY", "").strip(),
+            "cloudflare": os.environ.get("CLOUDFLARE_API_TOKEN", "").strip() if cloudflare_ready() else ""}
     budget = float(os.environ.get("GEMINI_CALL_BUDGET_SEC", "150"))
     started = time.time()
     last_err = "no provider with a key"
@@ -222,14 +268,22 @@ def call_gemini(api_key: str, prompt: str, image_paths: list[str], temperature: 
             key = keys.get(provider)
             if not key:
                 continue
-            models_ = models() if provider == "gemini" else openrouter_models()
+            if len(image_paths) > MAX_IMAGES.get(provider, 99):
+                continue
+            models_ = {"gemini": models, "openrouter": openrouter_models, "groq": groq_models,
+                       "cloudflare": cloudflare_models}.get(provider, lambda: [])()
             for model in models_:
                 if (provider, model) in DEAD:
                     continue
                 if time.time() - started > budget:
                     raise RuntimeError(f"Vision providers busy/limited for over {int(budget)}s. Last error: {last_err}")
                 try:
-                    out = (_try_gemini if provider == "gemini" else _try_openrouter)(key, model, prompt, image_paths, temperature)
+                    if provider == "gemini":
+                        out = _try_gemini(key, model, prompt, image_paths, temperature)
+                    else:
+                        base = {"openrouter": OR_URL, "groq": GROQ_URL, "cloudflare":
+                                f"https://api.cloudflare.com/client/v4/accounts/{os.environ.get('CLOUDFLARE_ACCOUNT_ID', '').strip()}/ai/v1"}[provider]
+                        out = _try_openai(provider, base, key, model, prompt, image_paths, temperature)
                     _TL.last = f"{provider}:{model}"
                     return out
                 except urllib.error.HTTPError as e:
