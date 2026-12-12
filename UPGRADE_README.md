@@ -49,3 +49,9 @@ Overview images for quick review: `characters/_overview.jpg`, `expressions/_shee
 - Camera numbers from 4 fps frames are good for push-ins and pans, approximate for slow drift.
 - Model-written hex colours are guesses; use `measured_palette` for matching.
 - Repo size: the repo is already ~3.7 GB; this adds roughly 30-60 MB of small crops.
+
+## Vision providers (v5)
+Order tried per request: Groq -> OpenRouter -> Cloudflare Workers AI -> Gemini. Any one key is enough; missing keys are skipped.
+Secrets (set only the ones you have): GROQ_API_KEY, OPENROUTER_API_KEY, GEMINI_API_KEY, CLOUDFLARE_API_TOKEN + CLOUDFLARE_ACCOUNT_ID.
+Each analysed cut records `model_used`. Batches are 3 frames per request (Groq's image limit).
+Override: PROVIDER_ORDER, GROQ_MODELS, OPENROUTER_MODELS, CLOUDFLARE_MODELS, GEMINI_MODELS.
