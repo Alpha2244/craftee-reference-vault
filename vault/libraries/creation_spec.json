@@ -8,15 +8,15 @@
     "median_cut_s": 1.233,
     "hook_first_3s_shot_sizes": {
       "ms": 0.692,
-      "ws": 0.231,
-      "mcu": 0.038,
-      "ews": 0.038
+      "ws": 0.154,
+      "ews": 0.115,
+      "mcu": 0.038
     },
     "default_shot": {
       "type": "ms",
-      "subject_height_ratio": 0.47,
-      "subject_center_x": 0.499,
-      "feet_y": 0.818
+      "subject_height_ratio": 0.457,
+      "subject_center_x": 0.5,
+      "feet_y": 0.793
     },
     "camera_motion_labels": {
       "subject_dominant": 0.259,
@@ -33,106 +33,106 @@
       "slow_tilt_down": 0.009
     },
     "editing": {
-      "reels_counted": 7,
-      "cuts_per_reel_median": 92,
+      "reels_counted": 6,
+      "cuts_per_reel_median": 62.0,
       "first_cut_shot": {
-        "ms": 0.714,
-        "ws": 0.286
+        "ms": 0.833,
+        "ws": 0.167
       },
       "last_cut_shot": {
-        "ms": 0.714,
-        "ews": 0.143,
-        "mcu": 0.143
+        "ms": 0.667,
+        "ews": 0.167,
+        "mcu": 0.167
       },
       "median_cut_s_by_position_decile": {
-        "0": 1.12,
-        "1": 1.07,
-        "2": 1.3,
-        "3": 1.4,
-        "4": 1.33,
-        "5": 1.2,
-        "6": 1.07,
-        "7": 1.27,
-        "8": 1.3,
-        "9": 1.3
+        "0": 1.13,
+        "1": 1.08,
+        "2": 1.43,
+        "3": 1.43,
+        "4": 1.3,
+        "5": 1.22,
+        "6": 1.02,
+        "7": 1.3,
+        "8": 1.35,
+        "9": 1.27
       },
       "characters_per_cut": {
-        "1": 0.516,
-        "0": 0.3,
-        "2": 0.156,
-        "3": 0.021,
-        "4": 0.007
+        "1": 0.512,
+        "0": 0.322,
+        "2": 0.143,
+        "3": 0.015,
+        "4": 0.008
       },
-      "share_cuts_without_characters": 0.3,
-      "distinct_places_per_reel_median": 0
+      "share_cuts_without_characters": 0.322,
+      "distinct_places_per_reel_median": 0.0
     }
   },
   "cast": {
-    "looks": 68,
+    "looks": 71,
     "file": "libraries/character_looks.json",
     "overview_image": "characters/_overview.jpg"
   },
   "expressions": {
-    "neutral": 140,
-    "happy": 114,
-    "surprised": 57,
-    "angry": 46,
-    "sad": 40,
-    "annoyed": 36,
-    "worried": 15,
-    "deadpan": 10,
-    "scared": 9,
-    "smug": 4,
-    "big_smile": 2,
+    "neutral": 116,
+    "happy": 93,
+    "surprised": 47,
+    "angry": 39,
+    "sad": 33,
+    "annoyed": 23,
+    "worried": 11,
+    "scared": 8,
+    "deadpan": 8,
+    "big_smile": 3,
+    "smug": 2,
     "laugh": 2,
-    "love": 2,
+    "excited": 2,
     "determined": 1,
-    "excited": 1,
-    "sleepy": 1,
-    "confused": 1,
     "wink": 1
   },
   "expressions_file": "libraries/expression_library.json",
   "actions": {
-    "idle": 353,
-    "hold_item": 46,
-    "talk": 39,
-    "walk": 39,
-    "sit": 25,
-    "fly_float": 11,
-    "run": 10,
-    "wave": 5,
+    "idle": 303,
+    "talk": 28,
+    "walk": 28,
+    "sit": 27,
+    "hold_item": 16,
+    "fly_float": 10,
+    "wave": 7,
+    "run": 5,
     "lie_down": 5,
-    "recoil": 4,
-    "look_around": 3,
     "fall": 3,
-    "carry": 3,
+    "recoil": 3,
     "hug": 2,
-    "dance": 2,
-    "point": 1,
-    "jump": 1,
-    "cheer": 1,
-    "shrug": 1,
+    "look_around": 2,
+    "point": 2,
+    "carry": 1,
+    "dance": 1,
     "crouch": 1
   },
   "actions_file": "libraries/motion_library.json",
   "movement_types_measured": [
     "stationary",
-    "other",
     "walk",
+    "other",
+    "fly_float",
+    "turn",
     "run",
     "stand_up",
-    "fly_float",
+    "dance",
     "shake_tremble",
-    "dance"
+    "fight_hit"
   ],
   "sets": {
-    "places": 34,
+    "places": 37,
     "file": "libraries/backgrounds.json"
   },
   "effects": {
-    "glow": 7,
-    "sparkles": 1
+    "glow": 33,
+    "sparkles": 9,
+    "aura": 3,
+    "smoke_dust": 3,
+    "rain_snow": 2,
+    "ice_freeze": 2
   },
   "effects_file": "libraries/effects_library.json",
   "shot_sequences_file": "libraries/shot_sequences.json",
@@ -140,17 +140,17 @@
     "reels_in_vault": 105,
     "reels_with_real_vision_blueprint": 37,
     "reels_with_fabricated_fallback_blueprint": 68,
-    "reels_cut_analysed_complete": 7,
-    "reels_cut_analysed_partial": 3,
+    "reels_cut_analysed_complete": 6,
+    "reels_cut_analysed_partial": 4,
     "reels_camera_measured": 68,
-    "reels_with_motion_timelines": 3,
-    "cuts_analysed": 614,
+    "reels_with_motion_timelines": 5,
+    "cuts_analysed": 518,
     "warning": "Blueprints marked fabricated were written by the offline fallback and must not be trusted for places/objects."
   },
   "open_gaps": [
     {
       "what": "reels not yet vision-analysed",
-      "count": 98,
+      "count": 99,
       "fix": "keep running the workflow (stage cuts)"
     },
     {
@@ -161,14 +161,11 @@
     {
       "what": "expressions with fewer than 5 samples",
       "detail": {
-        "smug": 4,
-        "big_smile": 2,
+        "big_smile": 3,
+        "smug": 2,
         "laugh": 2,
-        "love": 2,
+        "excited": 2,
         "determined": 1,
-        "excited": 1,
-        "sleepy": 1,
-        "confused": 1,
         "wink": 1
       },
       "fix": "more reels analysed, or send reels that use these faces"
@@ -176,23 +173,20 @@
     {
       "what": "actions with fewer than 5 samples",
       "detail": {
-        "recoil": 4,
-        "look_around": 3,
         "fall": 3,
-        "carry": 3,
+        "recoil": 3,
         "hug": 2,
-        "dance": 2,
-        "point": 1,
-        "jump": 1,
-        "cheer": 1,
-        "shrug": 1,
+        "look_around": 2,
+        "point": 2,
+        "carry": 1,
+        "dance": 1,
         "crouch": 1
       },
       "fix": "more reels analysed"
     },
     {
       "what": "outfit looks seen only once",
-      "count": 8,
+      "count": 12,
       "ids": [
         "look_068",
         "look_069",
@@ -201,63 +195,66 @@
         "look_072",
         "look_073",
         "look_074",
-        "look_088"
+        "look_088",
+        "look_099",
+        "look_100",
+        "look_101",
+        "look_102"
       ]
     },
     {
       "what": "looks with no front-facing reference",
-      "count": 14,
+      "count": 17,
       "ids": [
         "look_032",
-        "look_037",
         "look_044",
         "look_083",
         "look_055",
         "look_057",
         "look_058",
+        "look_094",
+        "look_095",
         "look_087",
         "look_068",
         "look_070",
         "look_071",
         "look_072",
         "look_074",
-        "look_088"
+        "look_088",
+        "look_100",
+        "look_102"
       ]
     },
     {
       "what": "places with fewer than 2 clean reference frames",
-      "count": 32,
+      "count": 26,
       "ids": [
         "village_meadow",
         "field_fence",
         "grassy_ground",
         "mystical_nest",
         "volcano_exterior",
-        "tundra_clearing",
         "layered_valley_biome",
-        "timbered_house_exterior",
         "grassy_hills",
         "grassy_field",
         "path_near_hills",
         "lawn",
         "cottage_window",
-        "frozen_forest",
         "canal_valley",
         "ice_room",
-        "cobblestone_street",
         "grassland_meadow",
         "outdoor_meadow",
         "mountain_forest",
         "dark_forest",
-        "farm_gate",
         "dirt_farmland",
         "mine_shaft",
-        "decayed_building",
         "suburban_street",
         "mansion_exterior",
         "mansion_lawn",
         "forest_clearing",
-        "deep_dark_pit"
+        "deep_dark_pit",
+        "black_screen",
+        "pine_forest"
       ]
     },
     {

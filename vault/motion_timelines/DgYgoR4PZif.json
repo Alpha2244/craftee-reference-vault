@@ -1,0 +1,990 @@
+{
+  "reel_id": "DgYgoR4PZif",
+  "schema": 1,
+  "complete": false,
+  "cuts": [
+    {
+      "cut_index": 0,
+      "t0": 0.067,
+      "dur": 0.933,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "Blonde_Suit",
+          "start": {
+            "x": 0.35,
+            "y": 0.0,
+            "height": 0.5
+          },
+          "end": {
+            "x": 0.85,
+            "y": 0.0,
+            "height": 0.5
+          },
+          "movement": "walk",
+          "direction": "right",
+          "speed": "normal",
+          "pose_start": "standing with arms out",
+          "pose_end": "walking forward",
+          "mouth_moving": false,
+          "note": "slight bounce as they walk"
+        },
+        {
+          "label": "Teacher_Yellow",
+          "start": {
+            "x": 0.3,
+            "y": 0.63,
+            "height": 0.37
+          },
+          "end": {
+            "x": 0.85,
+            "y": 0.5,
+            "height": 0.37
+          },
+          "movement": "walk",
+          "direction": "right",
+          "speed": "normal",
+          "pose_start": "standing with hands on hips",
+          "pose_end": "walking forward",
+          "mouth_moving": false,
+          "note": "slight bounce as they walk"
+        }
+      ],
+      "model_used": "openrouter:openrouter/free"
+    },
+    {
+      "cut_index": 1,
+      "t0": 1.0,
+      "dur": 1.7,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "Blonde_Suit",
+          "start": {
+            "x": 0.385,
+            "y": 0.165,
+            "height": 0.425
+          },
+          "end": {
+            "x": 0.85,
+            "y": 0.0,
+            "height": 0.5
+          },
+          "movement": "walk",
+          "direction": "right",
+          "speed": "normal",
+          "pose_start": "standing with arms out",
+          "pose_end": "talking while walking",
+          "mouth_moving": true,
+          "note": "mouth open, expressive gestures"
+        },
+        {
+          "label": "Teacher_Yellow",
+          "start": {
+            "x": 0.365,
+            "y": 0.525,
+            "height": 0.475
+          },
+          "end": {
+            "x": 0.85,
+            "y": 0.0,
+            "height": 0.5
+          },
+          "movement": "walk",
+          "direction": "right",
+          "speed": "normal",
+          "pose_start": "standing with hands on hips",
+          "pose_end": "talking while walking",
+          "mouth_moving": true,
+          "note": "mouth open, expressive gestures"
+        }
+      ],
+      "model_used": "openrouter:openrouter/free"
+    },
+    {
+      "cut_index": 2,
+      "t0": 2.7,
+      "dur": 0.9,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "Principal_Bald",
+          "start": {
+            "x": 0.395,
+            "y": 0.0,
+            "height": 0.205
+          },
+          "end": {
+            "x": 0.85,
+            "y": 0.2,
+            "height": 0.205
+          },
+          "movement": "walk",
+          "direction": "right",
+          "speed": "normal",
+          "pose_start": "standing with back turned",
+          "pose_end": "turning to face forward",
+          "mouth_moving": true,
+          "note": "surprised expression, mouth open"
+        }
+      ],
+      "model_used": "openrouter:openrouter/free"
+    },
+    {
+      "cut_index": 5,
+      "t0": 4.7,
+      "dur": 1.8,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "Teacher_Yellow",
+          "start": {
+            "x": 0.5,
+            "y": 0.5,
+            "height": 0.5
+          },
+          "end": {
+            "x": 0.5,
+            "y": 0.5,
+            "height": 0.5
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "Standing facing forward",
+          "pose_end": "Standing facing forward",
+          "mouth_moving": true,
+          "note": "Subtitles change rapidly"
+        }
+      ],
+      "model_used": "openrouter:nvidia/nemotron-3.5-super-vl:free"
+    },
+    {
+      "cut_index": 6,
+      "t0": 6.5,
+      "dur": 1.6,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "Teacher_Yellow",
+          "start": {
+            "x": 0.5,
+            "y": 0.5,
+            "height": 0.5
+          },
+          "end": {
+            "x": 0.9,
+            "y": 0.3,
+            "height": 0.4
+          },
+          "movement": "turn",
+          "direction": "away_from_camera",
+          "speed": "normal",
+          "pose_start": "Standing facing forward arms out",
+          "pose_end": "Back to camera",
+          "mouth_moving": true,
+          "note": "Turns to show back of head"
+        }
+      ],
+      "model_used": "openrouter:nvidia/nemotron-3.5-super-vl:free"
+    },
+    {
+      "cut_index": 7,
+      "t0": 8.1,
+      "dur": 0.9,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "Teacher_Yellow",
+          "start": {
+            "x": 0.2,
+            "y": 0.4,
+            "height": 0.3
+          },
+          "end": {
+            "x": 0.8,
+            "y": 0.5,
+            "height": 0.5
+          },
+          "movement": "turn",
+          "direction": "toward_camera",
+          "speed": "fast",
+          "pose_start": "Back to camera",
+          "pose_end": "Facing camera angry",
+          "mouth_moving": true,
+          "note": "Turns around with angry expression"
+        }
+      ],
+      "model_used": "openrouter:nvidia/nemotron-3.5-super-vl:free"
+    },
+    {
+      "cut_index": 8,
+      "t0": 9.0,
+      "dur": 1.933,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "Green_Jacket_Boy",
+          "start": {
+            "x": 0.35,
+            "y": 0.71,
+            "height": 0.57
+          },
+          "end": {
+            "x": 0.35,
+            "y": 0.71,
+            "height": 0.57
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "Sitting at desk, facing forward",
+          "pose_end": "Sitting at desk, facing forward",
+          "mouth_moving": false,
+          "note": "Head tilts slightly, text overlay appears"
+        }
+      ],
+      "model_used": "groq:qwen/qwen3.8-27b"
+    },
+    {
+      "cut_index": 9,
+      "t0": 10.933,
+      "dur": 1.0,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "Teacher_Yellow",
+          "start": {
+            "x": 0.72,
+            "y": 0.23,
+            "height": 0.42
+          },
+          "end": {
+            "x": 0.72,
+            "y": 0.23,
+            "height": 0.42
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "Sitting at desk, mouth open",
+          "pose_end": "Sitting at desk, mouth open",
+          "mouth_moving": true,
+          "note": "Clock visible in background, speaking"
+        }
+      ],
+      "model_used": "groq:qwen/qwen3.8-27b"
+    },
+    {
+      "cut_index": 10,
+      "t0": 11.933,
+      "dur": 1.567,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "Colorful_Sweater_Girl",
+          "start": {
+            "x": 0.62,
+            "y": 0.26,
+            "height": 0.53
+          },
+          "end": {
+            "x": 0.62,
+            "y": 0.26,
+            "height": 0.53
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "Sitting at desk, angry expression",
+          "pose_end": "Sitting at desk, angry expression",
+          "mouth_moving": false,
+          "note": "Holding pink paper, glaring"
+        },
+        {
+          "label": "Green_Jacket_Boy",
+          "start": {
+            "x": 0.35,
+            "y": 0.6,
+            "height": 0.36
+          },
+          "end": {
+            "x": 0.35,
+            "y": 0.6,
+            "height": 0.36
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "Sitting at desk, facing forward",
+          "pose_end": "Sitting at desk, facing forward",
+          "mouth_moving": false,
+          "note": "Listening to teacher"
+        }
+      ],
+      "model_used": "groq:qwen/qwen3.8-27b"
+    },
+    {
+      "cut_index": 12,
+      "t0": 14.233,
+      "dur": 1.034,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "Blonde_Suit",
+          "start": {
+            "x": 0.357,
+            "y": 0.169,
+            "height": 0.302
+          },
+          "end": {
+            "x": 0.357,
+            "y": 0.169,
+            "height": 0.302
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "sitting shocked",
+          "pose_end": "sitting shocked",
+          "mouth_moving": null,
+          "note": "reacts to dialogue"
+        }
+      ],
+      "model_used": "openrouter:nvidia/nemotron-3.5-super-vl:free"
+    },
+    {
+      "cut_index": 13,
+      "t0": 15.267,
+      "dur": 1.266,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "Teacher_Yellow",
+          "start": {
+            "x": 0.259,
+            "y": 0.303,
+            "height": 0.507
+          },
+          "end": {
+            "x": 0.259,
+            "y": 0.303,
+            "height": 0.507
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "chewing hand over mouth",
+          "pose_end": "chewing hand over mouth",
+          "mouth_moving": true,
+          "note": "text says chewing"
+        }
+      ],
+      "model_used": "openrouter:nvidia/nemotron-3.5-super-vl:free"
+    },
+    {
+      "cut_index": 14,
+      "t0": 16.533,
+      "dur": 1.6,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "Teacher_Yellow",
+          "start": {
+            "x": 0.154,
+            "y": 0.042,
+            "height": 0.531
+          },
+          "end": {
+            "x": 0.154,
+            "y": 0.042,
+            "height": 0.531
+          },
+          "movement": "fight_hit",
+          "direction": "right",
+          "speed": "normal",
+          "pose_start": "standing holding book",
+          "pose_end": "hitting boy",
+          "mouth_moving": null,
+          "note": "hits boy with book"
+        },
+        {
+          "label": "Blonde_Suit",
+          "start": {
+            "x": 0.268,
+            "y": 0.742,
+            "height": 0.258
+          },
+          "end": {
+            "x": 0.268,
+            "y": 0.742,
+            "height": 0.258
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "sitting sad",
+          "pose_end": "sitting sad",
+          "mouth_moving": null,
+          "note": "victim of hit"
+        }
+      ],
+      "model_used": "openrouter:nvidia/nemotron-3.5-super-vl:free"
+    },
+    {
+      "cut_index": 15,
+      "t0": 18.133,
+      "dur": 1.3,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "Purple_Shirt_Boy",
+          "start": {
+            "x": 0.33,
+            "y": 0.52,
+            "height": 0.7
+          },
+          "end": {
+            "x": 0.33,
+            "y": 0.52,
+            "height": 0.7
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "Sitting at desk, smiling",
+          "pose_end": "Sitting at desk, smiling",
+          "mouth_moving": true,
+          "note": "Head tilts slightly, mouth changes shape for speech"
+        }
+      ],
+      "model_used": "groq:qwen/qwen3.8-27b"
+    },
+    {
+      "cut_index": 17,
+      "t0": 19.967,
+      "dur": 1.633,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "Purple_Shirt_Boy",
+          "start": {
+            "x": 0.47,
+            "y": 0.28,
+            "height": 0.5
+          },
+          "end": {
+            "x": 0.47,
+            "y": 0.28,
+            "height": 0.5
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "Sitting at desk, smiling",
+          "pose_end": "Sitting at desk, smiling",
+          "mouth_moving": true,
+          "note": "Camera pans right across the room"
+        },
+        {
+          "label": "Brown_Hair_Girl",
+          "start": {
+            "x": 0.48,
+            "y": 0.45,
+            "height": 0.3
+          },
+          "end": {
+            "x": 0.48,
+            "y": 0.45,
+            "height": 0.3
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "Sitting at desk, facing forward",
+          "pose_end": "Sitting at desk, facing forward",
+          "mouth_moving": null,
+          "note": "Visible in background, remains still"
+        }
+      ],
+      "model_used": "groq:qwen/qwen3.8-27b"
+    },
+    {
+      "cut_index": 18,
+      "t0": 21.6,
+      "dur": 2.333,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "Teacher_Yellow",
+          "start": {
+            "x": 0.48,
+            "y": 0.55,
+            "height": 0.7
+          },
+          "end": {
+            "x": 0.48,
+            "y": 0.55,
+            "height": 0.7
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "Standing, gesturing with arm",
+          "pose_end": "Standing, gesturing with arm",
+          "mouth_moving": true,
+          "note": "Arm raises and lowers while speaking"
+        }
+      ],
+      "model_used": "groq:qwen/qwen3.8-27b"
+    },
+    {
+      "cut_index": 20,
+      "t0": 24.567,
+      "dur": 0.966,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "Purple_Shirt_Boy",
+          "start": {
+            "x": 0.56,
+            "y": 0.5,
+            "height": 0.51
+          },
+          "end": {
+            "x": 0.85,
+            "y": 0.6,
+            "height": 0.3
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "sitting, worried expression",
+          "pose_end": "sitting, smiling expression",
+          "mouth_moving": true,
+          "note": "expression shifts from sad to happy"
+        }
+      ],
+      "model_used": "openrouter:openrouter/free"
+    },
+    {
+      "cut_index": 21,
+      "t0": 25.533,
+      "dur": 1.6,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "Blonde_Suit",
+          "start": {
+            "x": 0.48,
+            "y": 0.13,
+            "height": 0.27
+          },
+          "end": {
+            "x": 0.95,
+            "y": 0.13,
+            "height": 0.27
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "sitting at desk",
+          "pose_end": "sitting at desk",
+          "mouth_moving": true,
+          "note": "camera pans right across row"
+        },
+        {
+          "label": "Purple_Shirt_Boy",
+          "start": {
+            "x": 0.57,
+            "y": 0.75,
+            "height": 0.49
+          },
+          "end": {
+            "x": 0.95,
+            "y": 0.75,
+            "height": 0.49
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "sitting at desk",
+          "pose_end": "sitting at desk",
+          "mouth_moving": true,
+          "note": "camera pans right across row"
+        }
+      ],
+      "model_used": "openrouter:openrouter/free"
+    },
+    {
+      "cut_index": 22,
+      "t0": 27.133,
+      "dur": 0.967,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "Teacher_Yellow",
+          "start": {
+            "x": 0.6,
+            "y": 0.36,
+            "height": 0.34
+          },
+          "end": {
+            "x": 0.85,
+            "y": 0.45,
+            "height": 0.2
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "standing, talking close up",
+          "pose_end": "standing at desk",
+          "mouth_moving": true,
+          "note": "foreground head blocks lower view"
+        }
+      ],
+      "model_used": "openrouter:openrouter/free"
+    },
+    {
+      "cut_index": 23,
+      "t0": 28.1,
+      "dur": 1.8,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "Purple_Shirt_Boy",
+          "start": {
+            "x": 0.562,
+            "y": 0.333,
+            "height": 0.345
+          },
+          "end": {
+            "x": 0.562,
+            "y": 0.333,
+            "height": 0.345
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "sitting at table",
+          "pose_end": "sitting at table",
+          "mouth_moving": null,
+          "note": "subtitles change across frames"
+        },
+        {
+          "label": "Brown_Hair_Girl",
+          "start": {
+            "x": 0.535,
+            "y": 0.632,
+            "height": 0.155
+          },
+          "end": {
+            "x": 0.535,
+            "y": 0.632,
+            "height": 0.155
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "standing near table",
+          "pose_end": "standing near table",
+          "mouth_moving": null,
+          "note": "subtitles change across frames"
+        }
+      ],
+      "model_used": "openrouter:nvidia/nemotron-3.5-super-vl:free"
+    },
+    {
+      "cut_index": 24,
+      "t0": 29.9,
+      "dur": 1.867,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "Teacher_Yellow",
+          "start": {
+            "x": 0.66,
+            "y": 0.635,
+            "height": 0.717
+          },
+          "end": {
+            "x": 0.66,
+            "y": 0.635,
+            "height": 0.717
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "sitting at desk",
+          "pose_end": "sitting at desk",
+          "mouth_moving": true,
+          "note": "subtitles change across frames"
+        }
+      ],
+      "model_used": "openrouter:nvidia/nemotron-3.5-super-vl:free"
+    },
+    {
+      "cut_index": 25,
+      "t0": 31.767,
+      "dur": 1.7,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "Teacher_Yellow",
+          "start": {
+            "x": 0.531,
+            "y": 0.515,
+            "height": 0.958
+          },
+          "end": {
+            "x": 0.531,
+            "y": 0.515,
+            "height": 0.958
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "sitting close up",
+          "pose_end": "sitting close up",
+          "mouth_moving": true,
+          "note": "facial expression changes slightly"
+        }
+      ],
+      "model_used": "openrouter:nvidia/nemotron-3.5-super-vl:free"
+    },
+    {
+      "cut_index": 26,
+      "t0": 33.467,
+      "dur": 0.766,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "Orange_Hoodie_Boy",
+          "start": {
+            "x": 0.53,
+            "y": 0.5,
+            "height": 0.56
+          },
+          "end": {
+            "x": 0.53,
+            "y": 0.5,
+            "height": 0.56
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "Sitting at desk, smiling",
+          "pose_end": "Sitting at desk, smiling",
+          "mouth_moving": false,
+          "note": "Head bobs slightly up and down"
+        },
+        {
+          "label": "Green_Jacket_Boy",
+          "start": {
+            "x": 0.5,
+            "y": 0.75,
+            "height": 0.49
+          },
+          "end": {
+            "x": 0.5,
+            "y": 0.75,
+            "height": 0.49
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "Sitting at desk, smiling",
+          "pose_end": "Sitting at desk, smiling",
+          "mouth_moving": false,
+          "note": "Head bobs slightly up and down"
+        }
+      ],
+      "model_used": "groq:qwen/qwen3.8-27b"
+    },
+    {
+      "cut_index": 28,
+      "t0": 34.733,
+      "dur": 1.534,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "Teacher_Yellow",
+          "start": {
+            "x": 0.5,
+            "y": 0.6,
+            "height": 0.78
+          },
+          "end": {
+            "x": 0.5,
+            "y": 0.6,
+            "height": 0.78
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "Sitting at desk, frowning",
+          "pose_end": "Sitting at desk, frowning",
+          "mouth_moving": false,
+          "note": "Holding a drink with a straw"
+        }
+      ],
+      "model_used": "groq:qwen/qwen3.8-27b"
+    },
+    {
+      "cut_index": 29,
+      "t0": 36.267,
+      "dur": 1.066,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "Leo_Purple",
+          "start": {
+            "x": 0.31,
+            "y": 0.67,
+            "height": 0.67
+          },
+          "end": {
+            "x": 0.31,
+            "y": 0.67,
+            "height": 0.67
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "Sitting at desk, smiling",
+          "pose_end": "Sitting at desk, smiling",
+          "mouth_moving": false,
+          "note": "Camera pans away to the right"
+        }
+      ],
+      "model_used": "groq:qwen/qwen3.8-27b"
+    },
+    {
+      "cut_index": 30,
+      "t0": 37.333,
+      "dur": 2.167,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "Teacher_Yellow",
+          "start": {
+            "x": 0.65,
+            "y": 0.66,
+            "height": 0.67
+          },
+          "end": {
+            "x": 0.65,
+            "y": 0.66,
+            "height": 0.67
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "sitting at desk",
+          "pose_end": "sitting at desk",
+          "mouth_moving": true,
+          "note": "lyrics appear on screen"
+        }
+      ],
+      "model_used": "openrouter:nvidia/nemotron-3.5-super-vl:free"
+    },
+    {
+      "cut_index": 31,
+      "t0": 39.5,
+      "dur": 2.767,
+      "camera_follows_subject": true,
+      "characters": [
+        {
+          "label": "Leo_Purple",
+          "start": {
+            "x": 0.47,
+            "y": 0.27,
+            "height": 0.54
+          },
+          "end": {
+            "x": 0.8,
+            "y": 0.3,
+            "height": 0.4
+          },
+          "movement": "walk",
+          "direction": "right",
+          "speed": "fast",
+          "pose_start": "sitting on bench",
+          "pose_end": "sitting on bench",
+          "mouth_moving": null,
+          "note": "moves from left to right bench"
+        },
+        {
+          "label": "Teacher_Yellow",
+          "start": {
+            "x": 0.59,
+            "y": 0.8,
+            "height": 0.34
+          },
+          "end": {
+            "x": 0.8,
+            "y": 0.5,
+            "height": 0.5
+          },
+          "movement": "stand_up",
+          "direction": "none",
+          "speed": "normal",
+          "pose_start": "sitting on bench",
+          "pose_end": "standing by bag",
+          "mouth_moving": null,
+          "note": "stands up near backpack"
+        }
+      ],
+      "model_used": "openrouter:nvidia/nemotron-3.5-super-vl:free"
+    },
+    {
+      "cut_index": 32,
+      "t0": 42.267,
+      "dur": 1.933,
+      "camera_follows_subject": true,
+      "characters": [
+        {
+          "label": "Leo_Purple",
+          "start": {
+            "x": 0.41,
+            "y": 0.22,
+            "height": 0.44
+          },
+          "end": {
+            "x": 0.2,
+            "y": 0.3,
+            "height": 0.4
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "sitting on bench",
+          "pose_end": "sitting on bench",
+          "mouth_moving": null,
+          "note": "remains seated on left bench"
+        },
+        {
+          "label": "Teacher_Yellow",
+          "start": {
+            "x": 0.55,
+            "y": 0.76,
+            "height": 0.45
+          },
+          "end": {
+            "x": 0.9,
+            "y": 0.5,
+            "height": 0.5
+          },
+          "movement": "walk",
+          "direction": "right",
+          "speed": "normal",
+          "pose_start": "bending for bag",
+          "pose_end": "standing smiling",
+          "mouth_moving": null,
+          "note": "carries backpack across screen"
+        }
+      ],
+      "model_used": "openrouter:nvidia/nemotron-3.5-super-vl:free"
+    }
+  ]
+}

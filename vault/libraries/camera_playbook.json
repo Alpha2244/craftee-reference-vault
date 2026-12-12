@@ -2,19 +2,18 @@
   "note": "subject_height_ratio = main character's visible box height / frame height. Use it to place the 3D camera.",
   "shot_types": {
     "ms": {
-      "count": 318,
+      "count": 260,
       "median_duration_s": 1.23,
-      "subject_height_ratio_median": 0.47,
-      "subject_center_x_median": 0.499,
-      "subject_center_y_median": 0.571,
-      "subject_feet_y_median": 0.818,
+      "subject_height_ratio_median": 0.457,
+      "subject_center_x_median": 0.5,
+      "subject_center_y_median": 0.559,
+      "subject_feet_y_median": 0.793,
       "camera_angle": {
-        "eye": 0.799,
-        "low": 0.138,
-        "high": 0.035,
-        "other": 0.019,
-        "dutch": 0.006,
-        "top_down": 0.003
+        "eye": 0.804,
+        "low": 0.131,
+        "high": 0.031,
+        "other": 0.027,
+        "dutch": 0.008
       },
       "camera_motion": {
         "subject_dominant": 0.458,
@@ -25,25 +24,25 @@
         "slow_pan_left": 0.019
       },
       "usually_followed_by": {
-        "ms": 0.592,
-        "mcu": 0.154,
-        "ws": 0.151,
-        "cu": 0.068
+        "ms": 0.58,
+        "ws": 0.169,
+        "mcu": 0.141,
+        "cu": 0.071
       }
     },
     "ws": {
-      "count": 117,
+      "count": 105,
       "median_duration_s": 1.43,
-      "subject_height_ratio_median": 0.2775,
+      "subject_height_ratio_median": 0.275,
       "subject_center_x_median": 0.5,
-      "subject_center_y_median": 0.5475000000000001,
-      "subject_feet_y_median": 0.6975,
+      "subject_center_y_median": 0.551,
+      "subject_feet_y_median": 0.712,
       "camera_angle": {
-        "eye": 0.709,
-        "low": 0.162,
-        "high": 0.111,
-        "other": 0.009,
-        "top_down": 0.009
+        "eye": 0.705,
+        "low": 0.171,
+        "high": 0.105,
+        "other": 0.01,
+        "top_down": 0.01
       },
       "camera_motion": {
         "subject_dominant": 0.472,
@@ -54,23 +53,23 @@
         "slow_pan_right": 0.038
       },
       "usually_followed_by": {
-        "ms": 0.491,
-        "ws": 0.267,
-        "mcu": 0.121,
-        "cu": 0.086
+        "ms": 0.495,
+        "ws": 0.272,
+        "mcu": 0.097,
+        "cu": 0.097
       }
     },
     "mcu": {
-      "count": 104,
+      "count": 79,
       "median_duration_s": 1.2,
-      "subject_height_ratio_median": 0.615,
+      "subject_height_ratio_median": 0.5675,
       "subject_center_x_median": 0.5,
-      "subject_center_y_median": 0.569,
-      "subject_feet_y_median": 0.95,
+      "subject_center_y_median": 0.567,
+      "subject_feet_y_median": 0.9065,
       "camera_angle": {
-        "eye": 0.788,
-        "low": 0.173,
-        "high": 0.038
+        "eye": 0.835,
+        "low": 0.114,
+        "high": 0.051
       },
       "camera_motion": {
         "subject_dominant": 0.633,
@@ -81,24 +80,24 @@
         "slow_pull_out": 0.033
       },
       "usually_followed_by": {
-        "ms": 0.33,
-        "mcu": 0.33,
-        "ws": 0.233,
-        "cu": 0.058
+        "ms": 0.308,
+        "mcu": 0.308,
+        "ws": 0.244,
+        "cu": 0.064
       }
     },
     "cu": {
-      "count": 49,
-      "median_duration_s": 1.03,
-      "subject_height_ratio_median": 0.6395,
+      "count": 44,
+      "median_duration_s": 1.02,
+      "subject_height_ratio_median": 0.778,
       "subject_center_x_median": 0.5,
-      "subject_center_y_median": 0.5345,
-      "subject_feet_y_median": 0.9515,
+      "subject_center_y_median": 0.522,
+      "subject_feet_y_median": 0.953,
       "camera_angle": {
-        "eye": 0.633,
-        "low": 0.245,
-        "high": 0.102,
-        "top_down": 0.02
+        "eye": 0.614,
+        "low": 0.227,
+        "high": 0.136,
+        "top_down": 0.023
       },
       "camera_motion": {
         "subject_dominant": 0.414,
@@ -109,23 +108,23 @@
         "slow_pan_right": 0.034
       },
       "usually_followed_by": {
-        "ms": 0.49,
-        "cu": 0.204,
-        "ws": 0.184,
-        "mcu": 0.102
+        "ms": 0.477,
+        "ws": 0.205,
+        "cu": 0.205,
+        "mcu": 0.091
       }
     },
     "ecu": {
-      "count": 11,
-      "median_duration_s": 0.97,
-      "subject_height_ratio_median": 0.6685,
-      "subject_center_x_median": 0.524,
-      "subject_center_y_median": 0.5275000000000001,
-      "subject_feet_y_median": 0.8360000000000001,
+      "count": 10,
+      "median_duration_s": 0.83,
+      "subject_height_ratio_median": 0.716,
+      "subject_center_x_median": 0.498,
+      "subject_center_y_median": 0.557,
+      "subject_feet_y_median": 0.922,
       "camera_angle": {
-        "eye": 0.455,
-        "low": 0.455,
-        "other": 0.091
+        "eye": 0.5,
+        "low": 0.4,
+        "other": 0.1
       },
       "camera_motion": {
         "subject_dominant": 0.778,
@@ -133,50 +132,71 @@
         "slow_tilt_down": 0.111
       },
       "usually_followed_by": {
-        "ms": 0.455,
-        "ws": 0.182,
-        "ecu": 0.182,
-        "mcu": 0.091
+        "ms": 0.4,
+        "ws": 0.2,
+        "ecu": 0.2,
+        "mcu": 0.1
       }
     },
     "ews": {
-      "count": 5,
-      "median_duration_s": 2.43,
+      "count": 7,
+      "median_duration_s": 1.8,
       "subject_height_ratio_median": 0.03,
       "subject_center_x_median": 0.512,
       "subject_center_y_median": 0.857,
       "subject_feet_y_median": 0.872,
       "camera_angle": {
-        "high": 1.0
+        "high": 0.571,
+        "low": 0.286,
+        "top_down": 0.143
       },
       "camera_motion": {
         "slow_push_in": 0.5,
         "drift_or_parallax": 0.5
       },
       "usually_followed_by": {
-        "ms": 0.75,
-        "mcu": 0.25
+        "ms": 0.5,
+        "mcu": 0.167,
+        "ews": 0.167,
+        "ots": 0.167
+      }
+    },
+    "ots": {
+      "count": 4,
+      "median_duration_s": 1.2,
+      "subject_height_ratio_median": 0.454,
+      "subject_center_x_median": 0.491,
+      "subject_center_y_median": 0.704,
+      "subject_feet_y_median": 0.9325,
+      "camera_angle": {
+        "eye": 0.75,
+        "high": 0.25
+      },
+      "camera_motion": {},
+      "usually_followed_by": {
+        "ws": 0.5,
+        "ms": 0.25,
+        "two": 0.25
       }
     },
     "ins": {
-      "count": 4,
-      "median_duration_s": 0.9,
+      "count": 3,
+      "median_duration_s": 0.53,
       "subject_height_ratio_median": null,
       "subject_center_x_median": null,
       "subject_center_y_median": null,
       "subject_feet_y_median": null,
       "camera_angle": {
-        "high": 0.75,
-        "eye": 0.25
+        "high": 0.667,
+        "eye": 0.333
       },
       "camera_motion": {
         "subject_dominant": 1.0
       },
       "usually_followed_by": {
-        "mcu": 0.25,
-        "ins": 0.25,
-        "cu": 0.25,
-        "ms": 0.25
+        "mcu": 0.333,
+        "ins": 0.333,
+        "cu": 0.333
       }
     },
     "other": {
@@ -198,43 +218,41 @@
     },
     "two": {
       "count": 2,
-      "median_duration_s": 0.85,
-      "subject_height_ratio_median": 0.9139999999999999,
-      "subject_center_x_median": 0.6699999999999999,
-      "subject_center_y_median": 0.5409999999999999,
-      "subject_feet_y_median": 0.998,
+      "median_duration_s": 1.08,
+      "subject_height_ratio_median": 0.3175,
+      "subject_center_x_median": 0.27749999999999997,
+      "subject_center_y_median": 0.5435000000000001,
+      "subject_feet_y_median": 0.7025,
       "camera_angle": {
-        "low": 0.5,
+        "high": 0.5,
         "eye": 0.5
       },
       "camera_motion": {},
       "usually_followed_by": {
-        "ms": 1.0
+        "mcu": 1.0
       }
     },
-    "ots": {
+    "crowd": {
       "count": 1,
-      "median_duration_s": 1.73,
-      "subject_height_ratio_median": 0.386,
-      "subject_center_x_median": 0.78,
-      "subject_center_y_median": 0.807,
-      "subject_feet_y_median": 1.0,
+      "median_duration_s": 1.6,
+      "subject_height_ratio_median": 0.325,
+      "subject_center_x_median": 0.3,
+      "subject_center_y_median": 0.557,
+      "subject_feet_y_median": 0.72,
       "camera_angle": {
-        "high": 1.0
+        "eye": 1.0
       },
       "camera_motion": {},
-      "usually_followed_by": {
-        "ws": 1.0
-      }
+      "usually_followed_by": {}
     }
   },
   "pacing": {
     "median_cut_s": 1.233,
     "hook_first_3s_shot_sizes": {
       "ms": 0.692,
-      "ws": 0.231,
-      "mcu": 0.038,
-      "ews": 0.038
+      "ws": 0.154,
+      "ews": 0.115,
+      "mcu": 0.038
     },
     "hook_median_cut_s": 1.15
   },

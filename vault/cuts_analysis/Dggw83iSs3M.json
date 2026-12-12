@@ -176,6 +176,136 @@
         "body_type": "bulky",
         "notable": "Colossal dark blocky silhouette titan with horns and jagged teeth"
       }
+    },
+    "Grey_Haired_Villager": {
+      "first_cut": 24,
+      "appearance": {
+        "hair_style": "short_messy",
+        "hair_color_name": "grey",
+        "hair_hex": "#A9A9A9",
+        "skin_hex": "#FFDBAC",
+        "top_desc": "brown top with suspenders and necklace",
+        "top_color_name": "brown",
+        "top_hex": "#8B4513",
+        "top_pattern": "solid",
+        "bottom_desc": "brown skirt or pants",
+        "bottom_color_name": "brown",
+        "bottom_hex": "#5D4037",
+        "shoes": "not_visible",
+        "accessories": [
+          "necklace"
+        ],
+        "face_style": "blocky_roblox",
+        "body_type": "classic_blocky",
+        "notable": "worried expression behind wooden fence"
+      }
+    },
+    "Brown_Jacket_Boy": {
+      "first_cut": 24,
+      "appearance": {
+        "hair_style": "short",
+        "hair_color_name": "brown",
+        "hair_hex": "#5D4037",
+        "skin_hex": "#FFDBAC",
+        "top_desc": "brown jacket",
+        "top_color_name": "brown",
+        "top_hex": "#795548",
+        "top_pattern": "solid",
+        "bottom_desc": "blue jeans",
+        "bottom_color_name": "blue",
+        "bottom_hex": "#1E3A8A",
+        "shoes": "not_visible",
+        "accessories": [],
+        "face_style": "blocky_roblox",
+        "body_type": "classic_blocky",
+        "notable": "back to camera looking at scoreboard"
+      }
+    },
+    "Red_Plaid_Boy": {
+      "first_cut": 24,
+      "appearance": {
+        "hair_style": "short",
+        "hair_color_name": "black",
+        "hair_hex": "#000000",
+        "skin_hex": "#FFDBAC",
+        "top_desc": "red plaid shirt",
+        "top_color_name": "red",
+        "top_hex": "#B71C1C",
+        "top_pattern": "plaid",
+        "bottom_desc": "blue jeans",
+        "bottom_color_name": "blue",
+        "bottom_hex": "#1E3A8A",
+        "shoes": "brown_boots",
+        "accessories": [],
+        "face_style": "blocky_roblox",
+        "body_type": "classic_blocky",
+        "notable": "sitting on crate facing wall"
+      }
+    },
+    "Grey_Suit_Boy": {
+      "first_cut": 24,
+      "appearance": {
+        "hair_style": "short",
+        "hair_color_name": "orange",
+        "hair_hex": "#FF8F00",
+        "skin_hex": "#FFDBAC",
+        "top_desc": "grey suit jacket",
+        "top_color_name": "grey",
+        "top_hex": "#757575",
+        "top_pattern": "solid",
+        "bottom_desc": "black pants",
+        "bottom_color_name": "black",
+        "bottom_hex": "#000000",
+        "shoes": "black_shoes",
+        "accessories": [],
+        "face_style": "blocky_roblox",
+        "body_type": "classic_blocky",
+        "notable": "winking while walking with red ball"
+      }
+    },
+    "RedHair_Axe_Boy": {
+      "first_cut": 27,
+      "appearance": {
+        "hair_style": "medium_shaggy",
+        "hair_color_name": "reddish_brown",
+        "hair_hex": "#9c2f1d",
+        "skin_hex": "#dd8f52",
+        "top_desc": "grey torso with dark brown blocky sleeves",
+        "top_color_name": "grey_and_dark_brown",
+        "top_hex": "#6e6259",
+        "top_pattern": "solid",
+        "bottom_desc": "brown pants with light tan wooden front panels",
+        "bottom_color_name": "brown",
+        "bottom_hex": "#5d4030",
+        "shoes": "dark shoes mostly obscured on stump",
+        "accessories": [
+          "axe_on_back"
+        ],
+        "face_style": "angry Roblox face with white eyes and straight mouth",
+        "body_type": "classic_blocky",
+        "notable": "red hair, angry expression, arms crossed, standing on tree stump"
+      }
+    },
+    "LongBlackHair_Girl": {
+      "first_cut": 27,
+      "appearance": {
+        "hair_style": "long_straight",
+        "hair_color_name": "black",
+        "hair_hex": "#111111",
+        "skin_hex": "#e8b88a",
+        "top_desc": "white hoodie with white blocky sleeves",
+        "top_color_name": "white",
+        "top_hex": "#f4f4f4",
+        "top_pattern": "solid",
+        "bottom_desc": "dark brown pants",
+        "bottom_color_name": "dark_brown",
+        "bottom_hex": "#3a2a20",
+        "shoes": "dark shoes",
+        "accessories": [],
+        "face_style": "none_visible_back_view",
+        "body_type": "classic_blocky",
+        "notable": "long black hair down back, white hoodie, seen from behind on stump"
+      }
     }
   },
   "cuts": [
@@ -1840,7 +1970,586 @@
         "center_y": 0.592,
         "bottom_y": 0.7
       }
+    },
+    {
+      "cut_index": 24,
+      "t0": 38.433,
+      "dur": 1.1,
+      "shot_size": "mcu",
+      "camera_angle": "eye",
+      "setting": "cobblestone_street",
+      "focus_object": "Grey_Haired_Villager",
+      "background": {
+        "place_type": "cobblestone_street",
+        "layout": "Half-timbered houses line the street behind the character. Street lamps with yellow lights are visible. Green grass strip behind houses.",
+        "key_objects": [
+          {
+            "name": "timbered_house",
+            "box": [
+              0.0,
+              0.0,
+              1000.0,
+              400.0
+            ],
+            "color_hex": "#FFC0CB"
+          },
+          {
+            "name": "street_lamp",
+            "box": [
+              600.0,
+              100.0,
+              750.0,
+              550.0
+            ],
+            "color_hex": "#000000"
+          },
+          {
+            "name": "wooden_fence",
+            "box": [
+              0.0,
+              650.0,
+              1000.0,
+              1000.0
+            ],
+            "color_hex": "#8B4513"
+          }
+        ],
+        "floor": "cobblestone_grey",
+        "walls": "pink_timbered_house",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "pale_blue_sky",
+        "depth": "medium",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "Grey_Haired_Villager",
+          "box": [
+            250.0,
+            250.0,
+            750.0,
+            750.0
+          ],
+          "face_box": [
+            350.0,
+            350.0,
+            650.0,
+            550.0
+          ],
+          "pose": "standing behind wooden fence leaning forward",
+          "holding": "null",
+          "emotion_note": "anxious or sad expression",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "worried",
+          "mouth": "frown",
+          "eyes": "wide",
+          "brows": "worried",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "Grey_Haired_Villager",
+        "height_ratio": 0.5,
+        "center_x": 0.5,
+        "center_y": 0.5,
+        "bottom_y": 0.75
+      },
+      "model_used": "openrouter:openrouter/free"
+    },
+    {
+      "cut_index": 25,
+      "t0": 39.533,
+      "dur": 2.734,
+      "shot_size": "ms",
+      "camera_angle": "other",
+      "camera_angle_raw": "ots",
+      "setting": "decayed_building",
+      "focus_object": "scoreboard_wall",
+      "background": {
+        "place_type": "decayed_building",
+        "layout": "Large wooden wall with handwritten scoreboard covers most of frame. Blue sky visible top right. Wooden crate in foreground right.",
+        "key_objects": [
+          {
+            "name": "scoreboard_wall",
+            "box": [
+              0.0,
+              0.0,
+              1000.0,
+              700.0
+            ],
+            "color_hex": "#FFFFFF"
+          },
+          {
+            "name": "wooden_crate",
+            "box": [
+              500.0,
+              800.0,
+              950.0,
+              1000.0
+            ],
+            "color_hex": "#D2B48C"
+          }
+        ],
+        "floor": "grass_green",
+        "walls": "white_wooden_planks",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "blue_sky",
+        "depth": "shallow",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "Brown_Jacket_Boy",
+          "box": [
+            0.0,
+            550.0,
+            450.0,
+            1000.0
+          ],
+          "face_box": null,
+          "pose": "standing with back to camera facing wall",
+          "holding": "null",
+          "emotion_note": "observing scores",
+          "visible": "upper_body",
+          "facing": "back",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "none_visible",
+          "action": "look_around"
+        },
+        {
+          "label": "Red_Plaid_Boy",
+          "box": [
+            500.0,
+            550.0,
+            850.0,
+            800.0
+          ],
+          "face_box": null,
+          "pose": "sitting on wooden crate facing wall",
+          "holding": "null",
+          "emotion_note": "watching scoreboard",
+          "visible": "upper_body",
+          "facing": "back",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "none_visible",
+          "action": "sit"
+        }
+      ],
+      "main_subject": {
+        "label": "Brown_Jacket_Boy",
+        "height_ratio": 0.45,
+        "center_x": 0.775,
+        "center_y": 0.225,
+        "bottom_y": 0.45
+      },
+      "model_used": "openrouter:openrouter/free"
+    },
+    {
+      "cut_index": 26,
+      "t0": 42.267,
+      "dur": 2.166,
+      "shot_size": "ws",
+      "camera_angle": "eye",
+      "setting": "timbered_house_exterior",
+      "focus_object": "Grey_Suit_Boy",
+      "background": {
+        "place_type": "timbered_house_exterior",
+        "layout": "Stone pedestal with statue on left. House with red roof and green door on right background. Cobblestone ground throughout.",
+        "key_objects": [
+          {
+            "name": "statue",
+            "box": [
+              100.0,
+              150.0,
+              450.0,
+              650.0
+            ],
+            "color_hex": "#8B4513"
+          },
+          {
+            "name": "pedestal",
+            "box": [
+              50.0,
+              600.0,
+              500.0,
+              850.0
+            ],
+            "color_hex": "#C0C0C0"
+          },
+          {
+            "name": "house",
+            "box": [
+              350.0,
+              0.0,
+              1000.0,
+              650.0
+            ],
+            "color_hex": "#D32F2F"
+          }
+        ],
+        "floor": "cobblestone_brown",
+        "walls": "stone_and_timber_house",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "blue_sky",
+        "depth": "deep",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "Grey_Suit_Boy",
+          "box": [
+            700.0,
+            500.0,
+            1000.0,
+            850.0
+          ],
+          "face_box": [
+            780.0,
+            520.0,
+            880.0,
+            600.0
+          ],
+          "pose": "walking right holding red ball",
+          "holding": "red_ball",
+          "emotion_note": "playful smirk",
+          "visible": "full_body",
+          "facing": "side_right",
+          "expression": "wink",
+          "mouth": "smile",
+          "eyes": "other",
+          "eyes_raw": "wink",
+          "brows": "neutral",
+          "action": "walk"
+        }
+      ],
+      "main_subject": {
+        "label": "Grey_Suit_Boy",
+        "height_ratio": 0.3,
+        "center_x": 0.675,
+        "center_y": 0.85,
+        "bottom_y": 1.0
+      },
+      "model_used": "openrouter:openrouter/free"
+    },
+    {
+      "cut_index": 27,
+      "t0": 44.433,
+      "dur": 1.834,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "outdoor grass in front of wooden scoreboard wall",
+      "focus_object": "RedHair_Axe_Boy on stump",
+      "background": {
+        "place_type": "timbered_house_exterior",
+        "layout": "Wooden plank scoreboard wall behind character, green grass floor below, tree stump center foreground",
+        "key_objects": [
+          {
+            "name": "wooden_scoreboard_wall",
+            "box": [
+              0.0,
+              0.0,
+              615.0,
+              1000.0
+            ],
+            "color_hex": "#d8cbb8"
+          },
+          {
+            "name": "tree_stump",
+            "box": [
+              705.0,
+              285.0,
+              960.0,
+              715.0
+            ],
+            "color_hex": "#6b3a22"
+          },
+          {
+            "name": "wooden_crate_partial",
+            "box": [
+              805.0,
+              760.0,
+              1000.0,
+              1000.0
+            ],
+            "color_hex": "#cfa96f"
+          }
+        ],
+        "floor": "green grass",
+        "walls": "light weathered wooden planks with painted names and colored",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "none visible, wooden wall fills background",
+        "depth": "shallow",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "RedHair_Axe_Boy",
+          "box": [
+            190.0,
+            115.0,
+            755.0,
+            895.0
+          ],
+          "face_box": [
+            285.0,
+            410.0,
+            390.0,
+            570.0
+          ],
+          "pose": "standing on stump with arms crossed over chest",
+          "holding": "axe behind shoulder",
+          "emotion_note": "angry glare at camera",
+          "visible": "full_body",
+          "facing": "front",
+          "expression": "angry",
+          "mouth": "closed",
+          "eyes": "wide",
+          "brows": "furrowed",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "RedHair_Axe_Boy",
+        "height_ratio": 0.565,
+        "center_x": 0.505,
+        "center_y": 0.472,
+        "bottom_y": 0.755
+      },
+      "model_used": "openrouter:openrouter/free"
+    },
+    {
+      "cut_index": 28,
+      "t0": 46.267,
+      "dur": 1.333,
+      "shot_size": "ots",
+      "camera_angle": "eye",
+      "setting": "farm gate overlooking flower meadow and mountains",
+      "focus_object": "LongBlackHair_Girl from behind",
+      "background": {
+        "place_type": "farm_gate",
+        "layout": "Wooden fence and gate posts midground, flower meadow and mountains behind, stone path foreground right",
+        "key_objects": [
+          {
+            "name": "mountains_left",
+            "box": [
+              85.0,
+              0.0,
+              335.0,
+              385.0
+            ],
+            "color_hex": "#c9b299"
+          },
+          {
+            "name": "flower_meadow_strip",
+            "box": [
+              390.0,
+              0.0,
+              450.0,
+              1000.0
+            ],
+            "color_hex": "#8a6bb0"
+          },
+          {
+            "name": "wooden_fence_left",
+            "box": [
+              475.0,
+              0.0,
+              645.0,
+              235.0
+            ],
+            "color_hex": "#7c4b28"
+          },
+          {
+            "name": "wooden_gate_post",
+            "box": [
+              375.0,
+              690.0,
+              725.0,
+              825.0
+            ],
+            "color_hex": "#6e4426"
+          },
+          {
+            "name": "wooden_fence_right",
+            "box": [
+              445.0,
+              825.0,
+              675.0,
+              1000.0
+            ],
+            "color_hex": "#7c4b28"
+          }
+        ],
+        "floor": "green grass with stone paving foreground",
+        "walls": "none, open outdoor landscape",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "clear blue to pale sky",
+        "depth": "deep",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "LongBlackHair_Girl",
+          "box": [
+            385.0,
+            205.0,
+            845.0,
+            795.0
+          ],
+          "face_box": null,
+          "pose": "sitting on stump facing away toward meadow",
+          "holding": "none",
+          "emotion_note": "back view, face not visible",
+          "visible": "partial",
+          "facing": "back",
+          "expression": "other",
+          "mouth": "other",
+          "eyes": "other",
+          "brows": "none_visible",
+          "action": "sit"
+        }
+      ],
+      "main_subject": {
+        "label": "LongBlackHair_Girl",
+        "height_ratio": 0.46,
+        "center_x": 0.5,
+        "center_y": 0.615,
+        "bottom_y": 0.845
+      },
+      "model_used": "openrouter:openrouter/free"
+    },
+    {
+      "cut_index": 29,
+      "t0": 47.6,
+      "dur": 1.633,
+      "shot_size": "ws",
+      "camera_angle": "eye",
+      "setting": "grass lawn in front of wooden house scoreboard wall",
+      "focus_object": "Brown_Jacket_Boy and Red_Plaid_Boy looking at wall",
+      "background": {
+        "place_type": "timbered_house_exterior",
+        "layout": "Large white wooden gable wall behind, green grass foreground, wooden crate right with small character on it",
+        "key_objects": [
+          {
+            "name": "house_wall",
+            "box": [
+              90.0,
+              0.0,
+              730.0,
+              1000.0
+            ],
+            "color_hex": "#ece5d8"
+          },
+          {
+            "name": "roof_trim",
+            "box": [
+              85.0,
+              0.0,
+              210.0,
+              1000.0
+            ],
+            "color_hex": "#5d3a26"
+          },
+          {
+            "name": "wooden_crate",
+            "box": [
+              660.0,
+              765.0,
+              810.0,
+              1000.0
+            ],
+            "color_hex": "#dcb87e"
+          },
+          {
+            "name": "grass_lawn",
+            "box": [
+              730.0,
+              0.0,
+              1000.0,
+              1000.0
+            ],
+            "color_hex": "#71c24e"
+          },
+          {
+            "name": "distant_mountain",
+            "box": [
+              130.0,
+              0.0,
+              255.0,
+              260.0
+            ],
+            "color_hex": "#9aa0a3"
+          }
+        ],
+        "floor": "bright green grass",
+        "walls": "whitewashed horizontal wooden planks with painted names and ",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "clear blue sky above roof",
+        "depth": "medium",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "Brown_Jacket_Boy",
+          "box": [
+            490.0,
+            375.0,
+            890.0,
+            810.0
+          ],
+          "face_box": null,
+          "pose": "standing with back to camera looking at wall",
+          "holding": "none",
+          "emotion_note": "back view, face not visible",
+          "visible": "full_body",
+          "facing": "back",
+          "expression": "other",
+          "mouth": "other",
+          "eyes": "other",
+          "brows": "none_visible",
+          "action": "idle"
+        },
+        {
+          "label": "Red_Plaid_Boy",
+          "box": [
+            505.0,
+            790.0,
+            680.0,
+            1000.0
+          ],
+          "face_box": null,
+          "pose": "standing on wooden crate facing wall",
+          "holding": "none",
+          "emotion_note": "back view, face not visible",
+          "visible": "partial",
+          "facing": "back",
+          "expression": "other",
+          "mouth": "other",
+          "eyes": "other",
+          "brows": "none_visible",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "Brown_Jacket_Boy",
+        "height_ratio": 0.4,
+        "center_x": 0.593,
+        "center_y": 0.69,
+        "bottom_y": 0.89
+      },
+      "model_used": "openrouter:openrouter/free"
     }
   ],
-  "model_calls": 6
+  "model_calls": 8
 }

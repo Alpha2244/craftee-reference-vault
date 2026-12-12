@@ -1,37 +1,1244 @@
 {
-  "grassland": {
+  "space_sun_disc": {
     "measured_palette": [
       {
-        "hex": "#3d642e",
-        "share": 0.358
+        "hex": "#040213",
+        "share": 0.216
       },
       {
-        "hex": "#224415",
-        "share": 0.235
+        "hex": "#fdf813",
+        "share": 0.205
       },
       {
-        "hex": "#94856a",
-        "share": 0.108
+        "hex": "#b4b7cc",
+        "share": 0.147
       },
       {
-        "hex": "#3285c6",
-        "share": 0.084
+        "hex": "#321f0a",
+        "share": 0.11
       },
       {
-        "hex": "#61a52b",
+        "hex": "#724b41",
+        "share": 0.1
+      },
+      {
+        "hex": "#35357c",
         "share": 0.08
       },
       {
-        "hex": "#e6d392",
-        "share": 0.054
+        "hex": "#fcfaaf",
+        "share": 0.076
       },
       {
-        "hex": "#8fb5bd",
-        "share": 0.041
+        "hex": "#bf8b42",
+        "share": 0.067
+      }
+    ],
+    "cuts": 16,
+    "reels": [
+      "DghVkR2yGkj"
+    ],
+    "key_objects": [
+      {
+        "name": "railing",
+        "seen_in_cuts": 5,
+        "color_hex": "#E0E0E0",
+        "typical_center_xy": [
+          0.59,
+          0.38
+        ],
+        "typical_size_wh": [
+          0.21,
+          0.17
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
       },
       {
-        "hex": "#b9561d",
-        "share": 0.04
+        "name": "sun_orb",
+        "seen_in_cuts": 3,
+        "color_hex": "#FFFF00",
+        "typical_center_xy": [
+          0.5,
+          0.3
+        ],
+        "typical_size_wh": [
+          1.0,
+          0.59
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      },
+      {
+        "name": "city_platform",
+        "seen_in_cuts": 2,
+        "color_hex": "#A89B7B",
+        "typical_center_xy": [
+          0.5,
+          0.46
+        ],
+        "typical_size_wh": [
+          0.88,
+          0.21
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      },
+      {
+        "name": "moon_surface",
+        "seen_in_cuts": 2,
+        "color_hex": "#CFD4DC",
+        "typical_center_xy": [
+          0.5,
+          0.86
+        ],
+        "typical_size_wh": [
+          1.0,
+          0.27
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      },
+      {
+        "name": "glowing_pillar",
+        "seen_in_cuts": 2,
+        "color_hex": "#ffaa00",
+        "typical_center_xy": [
+          0.58,
+          0.44
+        ],
+        "typical_size_wh": [
+          0.23,
+          0.37
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      },
+      {
+        "name": "platform",
+        "seen_in_cuts": 2,
+        "color_hex": "#5D4037",
+        "typical_center_xy": [
+          0.76,
+          0.51
+        ],
+        "typical_size_wh": [
+          0.47,
+          0.97
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      },
+      {
+        "name": "distant_buildings",
+        "seen_in_cuts": 2,
+        "color_hex": "#8a6d4b",
+        "typical_center_xy": [
+          0.61,
+          0.58
+        ],
+        "typical_size_wh": [
+          0.19,
+          0.2
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      },
+      {
+        "name": "crystal_spires",
+        "seen_in_cuts": 2,
+        "color_hex": "#d9d2c2",
+        "typical_center_xy": [
+          0.39,
+          0.33
+        ],
+        "typical_size_wh": [
+          0.28,
+          0.31
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      },
+      {
+        "name": "lamp_post",
+        "seen_in_cuts": 2,
+        "color_hex": "#f5d98b",
+        "typical_center_xy": [
+          0.54,
+          0.61
+        ],
+        "typical_size_wh": [
+          0.2,
+          0.17
+        ],
+        "height_vs_character": null,
+        "scale_samples": 1
+      },
+      {
+        "name": "white_pillars_left",
+        "seen_in_cuts": 2,
+        "color_hex": "#d8d8e8",
+        "typical_center_xy": [
+          0.17,
+          0.38
+        ],
+        "typical_size_wh": [
+          0.27,
+          0.28
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      },
+      {
+        "name": "purple_ringed_planet",
+        "seen_in_cuts": 1,
+        "color_hex": "#6b3ba7",
+        "typical_center_xy": [
+          0.29,
+          0.18
+        ],
+        "typical_size_wh": [
+          0.58,
+          0.36
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      },
+      {
+        "name": "sun_sphere",
+        "seen_in_cuts": 1,
+        "color_hex": "#ffea00",
+        "typical_center_xy": [
+          0.52,
+          0.24
+        ],
+        "typical_size_wh": [
+          0.92,
+          0.47
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      },
+      {
+        "name": "city_buildings",
+        "seen_in_cuts": 1,
+        "color_hex": "#4a3525",
+        "typical_center_xy": [
+          0.51,
+          0.42
+        ],
+        "typical_size_wh": [
+          0.67,
+          0.12
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      },
+      {
+        "name": "glowing_bridge",
+        "seen_in_cuts": 1,
+        "color_hex": "#ffd700",
+        "typical_center_xy": [
+          0.48,
+          0.67
+        ],
+        "typical_size_wh": [
+          0.13,
+          0.45
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      },
+      {
+        "name": "giant_moon_dome",
+        "seen_in_cuts": 1,
+        "color_hex": "#cfd4db",
+        "typical_center_xy": [
+          0.5,
+          0.21
+        ],
+        "typical_size_wh": [
+          1.0,
+          0.42
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      },
+      {
+        "name": "glowing_yellow_arches",
+        "seen_in_cuts": 1,
+        "color_hex": "#ffee33",
+        "typical_center_xy": [
+          0.51,
+          0.44
+        ],
+        "typical_size_wh": [
+          0.61,
+          0.28
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      },
+      {
+        "name": "moon_pillars",
+        "seen_in_cuts": 1,
+        "color_hex": "#E0E0E0",
+        "typical_center_xy": [
+          0.3,
+          0.15
+        ],
+        "typical_size_wh": [
+          0.2,
+          0.3
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      },
+      {
+        "name": "sun_pillars",
+        "seen_in_cuts": 1,
+        "color_hex": "#FFD700",
+        "typical_center_xy": [
+          0.25,
+          0.75
+        ],
+        "typical_size_wh": [
+          0.2,
+          0.3
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      },
+      {
+        "name": "split_disc",
+        "seen_in_cuts": 1,
+        "color_hex": "#FFFFFF",
+        "typical_center_xy": [
+          0.5,
+          0.5
+        ],
+        "typical_size_wh": [
+          0.5,
+          0.7
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      },
+      {
+        "name": "dark_structure",
+        "seen_in_cuts": 1,
+        "color_hex": "#2B2B2B",
+        "typical_center_xy": [
+          0.33,
+          0.65
+        ],
+        "typical_size_wh": [
+          0.65,
+          0.7
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      }
+    ],
+    "floor": "gray moon surface",
+    "walls": "none",
+    "lighting": {
+      "night": 0.688,
+      "bright_day": 0.188,
+      "neon": 0.125
+    },
+    "depth": {
+      "medium": 0.5,
+      "deep": 0.438,
+      "shallow": 0.062
+    },
+    "sky_or_ceiling": "black space sky with stars",
+    "layout_examples": [
+      "Giant glowing sun orb with a city disc platform suspended in space above a moon surface.",
+      "Low-angle view of giant sun sphere above city platform connected by light shaft to moon surface.",
+      "character centered on balcony, purple planet top left, yellow ring across midground",
+      "giant sun sphere top, city build middle, long bridge extending bottom",
+      "wooden walkway centered with yellow arches, giant moon in background"
+    ],
+    "effects_seen": [
+      "glowing sun core and light beam",
+      "sun glow",
+      "floating light specks",
+      "cosmic purple lens flare"
+    ],
+    "reference_frames": [
+      "backgrounds/space_sun_disc/DghVkR2yGkj_0.jpg",
+      "backgrounds/space_sun_disc/DghVkR2yGkj_1.jpg",
+      "backgrounds/space_sun_disc/DghVkR2yGkj_9.jpg",
+      "backgrounds/space_sun_disc/DghVkR2yGkj_17.jpg"
+    ]
+  },
+  "cobblestone_street": {
+    "measured_palette": [
+      {
+        "hex": "#f2aa1c",
+        "share": 0.206
+      },
+      {
+        "hex": "#b9afaf",
+        "share": 0.149
+      },
+      {
+        "hex": "#42291e",
+        "share": 0.149
+      },
+      {
+        "hex": "#fde206",
+        "share": 0.147
+      },
+      {
+        "hex": "#7e6b65",
+        "share": 0.143
+      },
+      {
+        "hex": "#3b8cc8",
+        "share": 0.078
+      },
+      {
+        "hex": "#aa4f11",
+        "share": 0.074
+      },
+      {
+        "hex": "#fae165",
+        "share": 0.055
+      }
+    ],
+    "cuts": 7,
+    "reels": [
+      "Dggw83iSs3M",
+      "DghVkR2yGkj"
+    ],
+    "key_objects": [
+      {
+        "name": "street_lamp",
+        "seen_in_cuts": 2,
+        "color_hex": "#000000",
+        "typical_center_xy": [
+          0.36,
+          0.57
+        ],
+        "typical_size_wh": [
+          0.3,
+          0.1
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      },
+      {
+        "name": "left_building",
+        "seen_in_cuts": 2,
+        "color_hex": "#EAC670",
+        "typical_center_xy": [
+          0.19,
+          0.32
+        ],
+        "typical_size_wh": [
+          0.38,
+          0.64
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      },
+      {
+        "name": "right_building",
+        "seen_in_cuts": 2,
+        "color_hex": "#EAC670",
+        "typical_center_xy": [
+          0.86,
+          0.28
+        ],
+        "typical_size_wh": [
+          0.28,
+          0.56
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      },
+      {
+        "name": "half-timbered_house",
+        "seen_in_cuts": 1,
+        "color_hex": "#F4A460",
+        "typical_center_xy": [
+          0.31,
+          0.44
+        ],
+        "typical_size_wh": [
+          0.61,
+          0.53
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      },
+      {
+        "name": "clapboard_house",
+        "seen_in_cuts": 1,
+        "color_hex": "#8FA9BA",
+        "typical_center_xy": [
+          0.76,
+          0.53
+        ],
+        "typical_size_wh": [
+          0.47,
+          0.24
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      },
+      {
+        "name": "street_lantern_torch",
+        "seen_in_cuts": 1,
+        "color_hex": "#E5A823",
+        "typical_center_xy": [
+          0.4,
+          0.53
+        ],
+        "typical_size_wh": [
+          0.05,
+          0.06
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      },
+      {
+        "name": "timbered_house",
+        "seen_in_cuts": 1,
+        "color_hex": "#FFC0CB",
+        "typical_center_xy": [
+          0.2,
+          0.5
+        ],
+        "typical_size_wh": [
+          0.4,
+          1.0
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      },
+      {
+        "name": "wooden_fence",
+        "seen_in_cuts": 1,
+        "color_hex": "#8B4513",
+        "typical_center_xy": [
+          0.82,
+          0.5
+        ],
+        "typical_size_wh": [
+          0.35,
+          1.0
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      },
+      {
+        "name": "building_facade",
+        "seen_in_cuts": 1,
+        "color_hex": "#9c5717",
+        "typical_center_xy": [
+          0.28,
+          0.2
+        ],
+        "typical_size_wh": [
+          0.57,
+          0.39
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      },
+      {
+        "name": "stone_building_left",
+        "seen_in_cuts": 1,
+        "color_hex": "#6b4929",
+        "typical_center_xy": [
+          0.16,
+          0.3
+        ],
+        "typical_size_wh": [
+          0.32,
+          0.42
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      },
+      {
+        "name": "glowing_wall_background",
+        "seen_in_cuts": 1,
+        "color_hex": "#8c6239",
+        "typical_center_xy": [
+          0.6,
+          0.29
+        ],
+        "typical_size_wh": [
+          0.58,
+          0.51
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      },
+      {
+        "name": "tall_building_right",
+        "seen_in_cuts": 1,
+        "color_hex": "#d9a441",
+        "typical_center_xy": [
+          0.3,
+          0.8
+        ],
+        "typical_size_wh": [
+          0.59,
+          0.41
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      },
+      {
+        "name": "cobblestone_street",
+        "seen_in_cuts": 1,
+        "color_hex": "#e6b93d",
+        "typical_center_xy": [
+          0.78,
+          0.5
+        ],
+        "typical_size_wh": [
+          0.43,
+          1.0
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      },
+      {
+        "name": "crowd_figures",
+        "seen_in_cuts": 1,
+        "color_hex": "#8a5a2b",
+        "typical_center_xy": [
+          0.53,
+          0.65
+        ],
+        "typical_size_wh": [
+          0.18,
+          0.27
+        ],
+        "height_vs_character": null,
+        "scale_samples": 1
+      },
+      {
+        "name": "hanging_pennant_wires",
+        "seen_in_cuts": 1,
+        "color_hex": "#8a6d1f",
+        "typical_center_xy": [
+          0.16,
+          0.3
+        ],
+        "typical_size_wh": [
+          0.22,
+          0.61
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      }
+    ],
+    "floor": "cobblestone paving",
+    "walls": "plaster and wood timber framing",
+    "lighting": {
+      "bright_day": 0.571,
+      "sunset": 0.286,
+      "warm_indoor": 0.143
+    },
+    "depth": {
+      "medium": 0.714,
+      "deep": 0.286
+    },
+    "sky_or_ceiling": "clear blue sky",
+    "layout_examples": [
+      "timber houses left and right, street center, blue beast midground right",
+      "Half-timbered houses line the street behind the character. Street lamps with yellow lights are visible. Green grass strip behind houses.",
+      "Character in center of warm golden alley flanked by stone buildings.",
+      "alley flanked by plaster buildings under bright golden light",
+      "low angle view up alleyway with hanging flags under yellow light"
+    ],
+    "effects_seen": [
+      "none",
+      "intense yellow ambient light",
+      "floating warm particles",
+      "ambient light specks"
+    ],
+    "reference_frames": [
+      "backgrounds/cobblestone_street/Dggw83iSs3M_16.jpg",
+      "backgrounds/cobblestone_street/DghVkR2yGkj_27.jpg",
+      "backgrounds/cobblestone_street/DghVkR2yGkj_5.jpg",
+      "backgrounds/cobblestone_street/Dggw83iSs3M_24.jpg"
+    ]
+  },
+  "timbered_house_exterior": {
+    "measured_palette": [
+      {
+        "hex": "#20251e",
+        "share": 0.207
+      },
+      {
+        "hex": "#ac9d8f",
+        "share": 0.188
+      },
+      {
+        "hex": "#5b5d40",
+        "share": 0.132
+      },
+      {
+        "hex": "#9f7256",
+        "share": 0.12
+      },
+      {
+        "hex": "#5e291b",
+        "share": 0.105
+      },
+      {
+        "hex": "#d7cec1",
+        "share": 0.104
+      },
+      {
+        "hex": "#3c8ac9",
+        "share": 0.094
+      },
+      {
+        "hex": "#83b36c",
+        "share": 0.05
+      }
+    ],
+    "cuts": 4,
+    "reels": [
+      "Dggw83iSs3M"
+    ],
+    "key_objects": [
+      {
+        "name": "timber_cottage",
+        "seen_in_cuts": 1,
+        "color_hex": "#f5e4bd",
+        "typical_center_xy": [
+          0.23,
+          0.36
+        ],
+        "typical_size_wh": [
+          0.45,
+          0.71
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      },
+      {
+        "name": "hedgerow_bush",
+        "seen_in_cuts": 1,
+        "color_hex": "#479326",
+        "typical_center_xy": [
+          0.69,
+          0.39
+        ],
+        "typical_size_wh": [
+          0.48,
+          0.28
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      },
+      {
+        "name": "wooden_fence",
+        "seen_in_cuts": 1,
+        "color_hex": "#6f462a",
+        "typical_center_xy": [
+          0.95,
+          0.59
+        ],
+        "typical_size_wh": [
+          0.1,
+          0.47
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      },
+      {
+        "name": "statue",
+        "seen_in_cuts": 1,
+        "color_hex": "#8B4513",
+        "typical_center_xy": [
+          0.4,
+          0.28
+        ],
+        "typical_size_wh": [
+          0.5,
+          0.35
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      },
+      {
+        "name": "pedestal",
+        "seen_in_cuts": 1,
+        "color_hex": "#C0C0C0",
+        "typical_center_xy": [
+          0.72,
+          0.28
+        ],
+        "typical_size_wh": [
+          0.25,
+          0.45
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      },
+      {
+        "name": "house",
+        "seen_in_cuts": 1,
+        "color_hex": "#D32F2F",
+        "typical_center_xy": [
+          0.33,
+          0.68
+        ],
+        "typical_size_wh": [
+          0.65,
+          0.65
+        ],
+        "height_vs_character": null,
+        "scale_samples": 1
+      },
+      {
+        "name": "wooden_scoreboard_wall",
+        "seen_in_cuts": 1,
+        "color_hex": "#d8cbb8",
+        "typical_center_xy": [
+          0.5,
+          0.31
+        ],
+        "typical_size_wh": [
+          1.0,
+          0.61
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      },
+      {
+        "name": "tree_stump",
+        "seen_in_cuts": 1,
+        "color_hex": "#6b3a22",
+        "typical_center_xy": [
+          0.5,
+          0.83
+        ],
+        "typical_size_wh": [
+          0.43,
+          0.26
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      },
+      {
+        "name": "wooden_crate_partial",
+        "seen_in_cuts": 1,
+        "color_hex": "#cfa96f",
+        "typical_center_xy": [
+          0.88,
+          0.9
+        ],
+        "typical_size_wh": [
+          0.24,
+          0.2
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      },
+      {
+        "name": "house_wall",
+        "seen_in_cuts": 1,
+        "color_hex": "#ece5d8",
+        "typical_center_xy": [
+          0.5,
+          0.41
+        ],
+        "typical_size_wh": [
+          1.0,
+          0.64
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      },
+      {
+        "name": "roof_trim",
+        "seen_in_cuts": 1,
+        "color_hex": "#5d3a26",
+        "typical_center_xy": [
+          0.5,
+          0.15
+        ],
+        "typical_size_wh": [
+          1.0,
+          0.12
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      },
+      {
+        "name": "wooden_crate",
+        "seen_in_cuts": 1,
+        "color_hex": "#dcb87e",
+        "typical_center_xy": [
+          0.88,
+          0.73
+        ],
+        "typical_size_wh": [
+          0.23,
+          0.15
+        ],
+        "height_vs_character": null,
+        "scale_samples": 1
+      },
+      {
+        "name": "grass_lawn",
+        "seen_in_cuts": 1,
+        "color_hex": "#71c24e",
+        "typical_center_xy": [
+          0.5,
+          0.86
+        ],
+        "typical_size_wh": [
+          1.0,
+          0.27
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      },
+      {
+        "name": "distant_mountain",
+        "seen_in_cuts": 1,
+        "color_hex": "#9aa0a3",
+        "typical_center_xy": [
+          0.13,
+          0.19
+        ],
+        "typical_size_wh": [
+          0.26,
+          0.12
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      }
+    ],
+    "floor": "dark cobblestone pavement",
+    "walls": "stone foundation with plaster and dark wood beams",
+    "lighting": {
+      "bright_day": 1.0
+    },
+    "depth": {
+      "shallow": 0.5,
+      "deep": 0.25,
+      "medium": 0.25
+    },
+    "sky_or_ceiling": "pale cloudy sky",
+    "layout_examples": [
+      "timber-frame cottage facade on left, foliage and wooden fence on right",
+      "Stone pedestal with statue on left. House with red roof and green door on right background. Cobblestone ground throughout.",
+      "Wooden plank scoreboard wall behind character, green grass floor below, tree stump center foreground",
+      "Large white wooden gable wall behind, green grass foreground, wooden crate right with small character on it"
+    ],
+    "effects_seen": [
+      "none"
+    ],
+    "reference_frames": [
+      "backgrounds/timbered_house_exterior/Dggw83iSs3M_26.jpg",
+      "backgrounds/timbered_house_exterior/Dggw83iSs3M_29.jpg",
+      "backgrounds/timbered_house_exterior/Dggw83iSs3M_27.jpg",
+      "backgrounds/timbered_house_exterior/Dggw83iSs3M_7.jpg"
+    ]
+  },
+  "frozen_forest": {
+    "measured_palette": [
+      {
+        "hex": "#a5b3e5",
+        "share": 0.229
+      },
+      {
+        "hex": "#313c71",
+        "share": 0.2
+      },
+      {
+        "hex": "#40578e",
+        "share": 0.13
+      },
+      {
+        "hex": "#7487c3",
+        "share": 0.121
+      },
+      {
+        "hex": "#110c11",
+        "share": 0.1
+      },
+      {
+        "hex": "#d0dff3",
+        "share": 0.099
+      },
+      {
+        "hex": "#422f30",
+        "share": 0.078
+      },
+      {
+        "hex": "#726e6b",
+        "share": 0.044
+      }
+    ],
+    "cuts": 3,
+    "reels": [
+      "Dggw83iSs3M",
+      "DghVkR2yGkj"
+    ],
+    "key_objects": [
+      {
+        "name": "snowy_pine_tree",
+        "seen_in_cuts": 2,
+        "color_hex": "#1F222D",
+        "typical_center_xy": [
+          0.65,
+          0.25
+        ],
+        "typical_size_wh": [
+          0.48,
+          0.5
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      },
+      {
+        "name": "glowing_egg",
+        "seen_in_cuts": 1,
+        "color_hex": "#87f892",
+        "typical_center_xy": [
+          0.5,
+          0.5
+        ],
+        "typical_size_wh": [
+          0.27,
+          0.15
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      },
+      {
+        "name": "twig_nest",
+        "seen_in_cuts": 1,
+        "color_hex": "#5e4b37",
+        "typical_center_xy": [
+          0.51,
+          0.6
+        ],
+        "typical_size_wh": [
+          0.73,
+          0.14
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      },
+      {
+        "name": "blue_pine_tree",
+        "seen_in_cuts": 1,
+        "color_hex": "#548cb5",
+        "typical_center_xy": [
+          0.81,
+          0.22
+        ],
+        "typical_size_wh": [
+          0.34,
+          0.37
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      }
+    ],
+    "floor": "blue frozen snow field",
+    "walls": "none",
+    "lighting": {
+      "overcast": 0.333,
+      "snow": 0.333,
+      "dim_indoor": 0.333
+    },
+    "depth": {
+      "medium": 0.667,
+      "deep": 0.333
+    },
+    "sky_or_ceiling": "light blue overcast sky",
+    "layout_examples": [
+      "nest on ground in center foreground, giant creature leg on left, pine trees in background",
+      "Character standing centered on snow ground in front of a dark snow-covered pine tree.",
+      "snowy ground, snowy pine tree on right, large ice circular wall behind"
+    ],
+    "effects_seen": [
+      "luminous green egg radiance",
+      "snowfall and glowing circle",
+      "soft snow particles"
+    ],
+    "reference_frames": [
+      "backgrounds/frozen_forest/Dggw83iSs3M_13.jpg",
+      "backgrounds/frozen_forest/DghVkR2yGkj_3.jpg",
+      "backgrounds/frozen_forest/DghVkR2yGkj_8.jpg"
+    ]
+  },
+  "tundra_clearing": {
+    "measured_palette": [
+      {
+        "hex": "#a3b4de",
+        "share": 0.219
+      },
+      {
+        "hex": "#3e537f",
+        "share": 0.165
+      },
+      {
+        "hex": "#3a9fe1",
+        "share": 0.15
+      },
+      {
+        "hex": "#3f2d30",
+        "share": 0.121
+      },
+      {
+        "hex": "#748bbc",
+        "share": 0.121
+      },
+      {
+        "hex": "#c7d3f2",
+        "share": 0.116
+      },
+      {
+        "hex": "#140e16",
+        "share": 0.081
+      },
+      {
+        "hex": "#987456",
+        "share": 0.026
+      }
+    ],
+    "cuts": 2,
+    "reels": [
+      "Dggw83iSs3M",
+      "DghVkR2yGkj"
+    ],
+    "key_objects": [
+      {
+        "name": "glowing_green_egg",
+        "seen_in_cuts": 1,
+        "color_hex": "#69f88c",
+        "typical_center_xy": [
+          0.18,
+          0.77
+        ],
+        "typical_size_wh": [
+          0.26,
+          0.16
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      },
+      {
+        "name": "straw_nest",
+        "seen_in_cuts": 1,
+        "color_hex": "#5e4b37",
+        "typical_center_xy": [
+          0.26,
+          0.87
+        ],
+        "typical_size_wh": [
+          0.52,
+          0.17
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      },
+      {
+        "name": "blue_pine_trees",
+        "seen_in_cuts": 1,
+        "color_hex": "#5b8a9b",
+        "typical_center_xy": [
+          0.76,
+          0.53
+        ],
+        "typical_size_wh": [
+          0.47,
+          0.25
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      },
+      {
+        "name": "snowy_pine_tree",
+        "seen_in_cuts": 1,
+        "color_hex": "#1a1d2e",
+        "typical_center_xy": [
+          0.34,
+          0.25
+        ],
+        "typical_size_wh": [
+          0.68,
+          0.51
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      }
+    ],
+    "floor": "purple-blue frosted mossy ground",
+    "walls": "distant gray-blue mountain slopes",
+    "lighting": {
+      "bright_day": 0.5,
+      "other": 0.5
+    },
+    "depth": {
+      "deep": 0.5,
+      "medium": 0.5
+    },
+    "sky_or_ceiling": "clear blue sky",
+    "layout_examples": [
+      "low-poly pine trees right and behind, distant mountain ridges under blue sky",
+      "stylized dark pine tree left background, snowy terrain foreground"
+    ],
+    "effects_seen": [
+      "none",
+      "snowflakes and floating light orbs"
+    ],
+    "reference_frames": [
+      "backgrounds/tundra_clearing/DghVkR2yGkj_7.jpg",
+      "backgrounds/tundra_clearing/Dggw83iSs3M_5.jpg"
+    ]
+  },
+  "grassland": {
+    "measured_palette": [
+      {
+        "hex": "#336923",
+        "share": 0.319
+      },
+      {
+        "hex": "#203e13",
+        "share": 0.179
+      },
+      {
+        "hex": "#5a524b",
+        "share": 0.118
+      },
+      {
+        "hex": "#9b9988",
+        "share": 0.113
+      },
+      {
+        "hex": "#3688c6",
+        "share": 0.091
+      },
+      {
+        "hex": "#62a42d",
+        "share": 0.084
+      },
+      {
+        "hex": "#e9d695",
+        "share": 0.05
+      },
+      {
+        "hex": "#bb6023",
+        "share": 0.046
       }
     ],
     "cuts": 2,
@@ -106,6 +1313,284 @@
       "backgrounds/grassland/Dggw83iSs3M_20.jpg"
     ]
   },
+  "farm_gate": {
+    "measured_palette": [
+      {
+        "hex": "#e9a541",
+        "share": 0.267
+      },
+      {
+        "hex": "#253014",
+        "share": 0.192
+      },
+      {
+        "hex": "#9cb4b8",
+        "share": 0.166
+      },
+      {
+        "hex": "#c8a076",
+        "share": 0.094
+      },
+      {
+        "hex": "#65655a",
+        "share": 0.094
+      },
+      {
+        "hex": "#f1d26f",
+        "share": 0.074
+      },
+      {
+        "hex": "#efe7ba",
+        "share": 0.071
+      },
+      {
+        "hex": "#964e18",
+        "share": 0.042
+      }
+    ],
+    "cuts": 2,
+    "reels": [
+      "Dggw83iSs3M"
+    ],
+    "key_objects": [
+      {
+        "name": "wooden_gate",
+        "seen_in_cuts": 1,
+        "color_hex": "#844C27",
+        "typical_center_xy": [
+          0.16,
+          0.6
+        ],
+        "typical_size_wh": [
+          0.31,
+          0.25
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      },
+      {
+        "name": "glowing_sun",
+        "seen_in_cuts": 1,
+        "color_hex": "#FFFFA0",
+        "typical_center_xy": [
+          0.7,
+          0.39
+        ],
+        "typical_size_wh": [
+          0.57,
+          0.24
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      },
+      {
+        "name": "mountains_left",
+        "seen_in_cuts": 1,
+        "color_hex": "#c9b299",
+        "typical_center_xy": [
+          0.19,
+          0.21
+        ],
+        "typical_size_wh": [
+          0.39,
+          0.25
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      },
+      {
+        "name": "flower_meadow_strip",
+        "seen_in_cuts": 1,
+        "color_hex": "#8a6bb0",
+        "typical_center_xy": [
+          0.5,
+          0.42
+        ],
+        "typical_size_wh": [
+          1.0,
+          0.06
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      },
+      {
+        "name": "wooden_fence_left",
+        "seen_in_cuts": 1,
+        "color_hex": "#7c4b28",
+        "typical_center_xy": [
+          0.12,
+          0.56
+        ],
+        "typical_size_wh": [
+          0.23,
+          0.17
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      },
+      {
+        "name": "wooden_gate_post",
+        "seen_in_cuts": 1,
+        "color_hex": "#6e4426",
+        "typical_center_xy": [
+          0.76,
+          0.55
+        ],
+        "typical_size_wh": [
+          0.14,
+          0.35
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      },
+      {
+        "name": "wooden_fence_right",
+        "seen_in_cuts": 1,
+        "color_hex": "#7c4b28",
+        "typical_center_xy": [
+          0.91,
+          0.56
+        ],
+        "typical_size_wh": [
+          0.17,
+          0.23
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      }
+    ],
+    "floor": "flagstone pavers foreground transitioning to grass",
+    "walls": "none",
+    "lighting": {
+      "sunset": 0.5,
+      "bright_day": 0.5
+    },
+    "depth": {
+      "deep": 1.0
+    },
+    "sky_or_ceiling": "golden orange haze",
+    "layout_examples": [
+      "Paved stone path in foreground leading to open wooden gate, sunny meadow beyond.",
+      "Wooden fence and gate posts midground, flower meadow and mountains behind, stone path foreground right"
+    ],
+    "effects_seen": [
+      "bloom flare from bright sun",
+      "none"
+    ],
+    "reference_frames": [
+      "backgrounds/farm_gate/Dggw83iSs3M_23.jpg",
+      "backgrounds/farm_gate/Dggw83iSs3M_28.jpg"
+    ]
+  },
+  "decayed_building": {
+    "measured_palette": [
+      {
+        "hex": "#6d6761",
+        "share": 0.247
+      },
+      {
+        "hex": "#d9cfc2",
+        "share": 0.221
+      },
+      {
+        "hex": "#54413a",
+        "share": 0.132
+      },
+      {
+        "hex": "#21232d",
+        "share": 0.104
+      },
+      {
+        "hex": "#a9acaa",
+        "share": 0.103
+      },
+      {
+        "hex": "#838788",
+        "share": 0.095
+      },
+      {
+        "hex": "#c0915c",
+        "share": 0.053
+      },
+      {
+        "hex": "#57a7d5",
+        "share": 0.044
+      }
+    ],
+    "cuts": 2,
+    "reels": [
+      "Dggw83iSs3M",
+      "Dgh5dUMSUZN"
+    ],
+    "key_objects": [
+      {
+        "name": "scoreboard_wall",
+        "seen_in_cuts": 1,
+        "color_hex": "#FFFFFF",
+        "typical_center_xy": [
+          0.35,
+          0.5
+        ],
+        "typical_size_wh": [
+          0.7,
+          1.0
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      },
+      {
+        "name": "wooden_crate",
+        "seen_in_cuts": 1,
+        "color_hex": "#D2B48C",
+        "typical_center_xy": [
+          0.9,
+          0.72
+        ],
+        "typical_size_wh": [
+          0.2,
+          0.45
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      },
+      {
+        "name": "window",
+        "seen_in_cuts": 1,
+        "color_hex": "#3b4d66",
+        "typical_center_xy": [
+          0.16,
+          0.14
+        ],
+        "typical_size_wh": [
+          0.32,
+          0.29
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      }
+    ],
+    "floor": "grass_green",
+    "walls": "white_wooden_planks",
+    "lighting": {
+      "bright_day": 0.5,
+      "overcast": 0.5
+    },
+    "depth": {
+      "shallow": 1.0
+    },
+    "sky_or_ceiling": "blue_sky",
+    "layout_examples": [
+      "Large wooden wall with handwritten scoreboard covers most of frame. Blue sky visible top right. Wooden crate in foreground right.",
+      "weathered wooden wall left with window, dirt floor ground"
+    ],
+    "effects_seen": [
+      "none"
+    ],
+    "reference_frames": [
+      "backgrounds/decayed_building/Dgh5dUMSUZN_4.jpg",
+      "backgrounds/decayed_building/Dggw83iSs3M_25.jpg"
+    ]
+  },
   "school_courtyard": {
     "measured_palette": [
       {
@@ -113,16 +1598,16 @@
         "share": 0.26
       },
       {
-        "hex": "#4c94dd",
-        "share": 0.161
+        "hex": "#4d94dd",
+        "share": 0.159
       },
       {
         "hex": "#2c3a52",
         "share": 0.144
       },
       {
-        "hex": "#2370dc",
-        "share": 0.133
+        "hex": "#2470dc",
+        "share": 0.137
       },
       {
         "hex": "#57637e",
@@ -133,11 +1618,11 @@
         "share": 0.08
       },
       {
-        "hex": "#9cbad9",
-        "share": 0.075
+        "hex": "#9ebbd9",
+        "share": 0.073
       },
       {
-        "hex": "#d86f54",
+        "hex": "#d86e53",
         "share": 0.013
       }
     ],
@@ -229,39 +1714,210 @@
       "backgrounds/school_courtyard/Dgh5dUMSUZN_1.jpg"
     ]
   },
-  "village_meadow": {
+  "desert_town_courtyard": {
     "measured_palette": [
       {
-        "hex": "#5a9446",
-        "share": 0.259
+        "hex": "#521603",
+        "share": 0.376
       },
       {
-        "hex": "#71a85d",
-        "share": 0.243
+        "hex": "#9b571e",
+        "share": 0.19
       },
       {
-        "hex": "#b2c0b8",
-        "share": 0.185
+        "hex": "#ba763d",
+        "share": 0.133
       },
       {
-        "hex": "#8cb97b",
+        "hex": "#823f0f",
+        "share": 0.114
+      },
+      {
+        "hex": "#230e10",
+        "share": 0.071
+      },
+      {
+        "hex": "#f8e9c7",
+        "share": 0.044
+      },
+      {
+        "hex": "#5e373d",
+        "share": 0.036
+      },
+      {
+        "hex": "#d8b585",
+        "share": 0.036
+      }
+    ],
+    "cuts": 2,
+    "reels": [
+      "DghVkR2yGkj"
+    ],
+    "key_objects": [
+      {
+        "name": "adobe_building",
+        "seen_in_cuts": 2,
+        "color_hex": "#9c572b",
+        "typical_center_xy": [
+          0.14,
+          0.2
+        ],
+        "typical_size_wh": [
+          0.27,
+          0.4
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      },
+      {
+        "name": "courtyard_wall",
+        "seen_in_cuts": 2,
+        "color_hex": "#8c4d28",
+        "typical_center_xy": [
+          0.64,
+          0.25
+        ],
+        "typical_size_wh": [
+          0.71,
+          0.38
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      }
+    ],
+    "floor": "rough brown desert sand",
+    "walls": "adobe sandstone with glowing arches",
+    "lighting": {
+      "sunset": 1.0
+    },
+    "depth": {
+      "medium": 1.0
+    },
+    "sky_or_ceiling": "dark purple evening sky",
+    "layout_examples": [
+      "adobe building left with glowing windows, rear courtyard wall, sandy ground",
+      "empty sand ground in foreground, adobe structures behind with illuminated windows"
+    ],
+    "effects_seen": [
+      "steam rising",
+      "smoke puff cloud"
+    ],
+    "reference_frames": [
+      "backgrounds/desert_town_courtyard/DghVkR2yGkj_13.jpg",
+      "backgrounds/desert_town_courtyard/DghVkR2yGkj_12.jpg"
+    ]
+  },
+  "frozen_planet_surface": {
+    "measured_palette": [
+      {
+        "hex": "#bcbad2",
+        "share": 0.231
+      },
+      {
+        "hex": "#dcd3d7",
+        "share": 0.211
+      },
+      {
+        "hex": "#010102",
+        "share": 0.203
+      },
+      {
+        "hex": "#cfd8f2",
+        "share": 0.141
+      },
+      {
+        "hex": "#9199bf",
         "share": 0.1
       },
       {
-        "hex": "#30652b",
+        "hex": "#6a636a",
+        "share": 0.056
+      },
+      {
+        "hex": "#362c24",
+        "share": 0.046
+      },
+      {
+        "hex": "#f5e528",
+        "share": 0.011
+      }
+    ],
+    "cuts": 2,
+    "reels": [
+      "DghVkR2yGkj"
+    ],
+    "key_objects": [
+      {
+        "name": "frozen_dome_tower",
+        "seen_in_cuts": 2,
+        "color_hex": "#cdd6e4",
+        "typical_center_xy": [
+          0.3,
+          0.35
+        ],
+        "typical_size_wh": [
+          0.6,
+          0.7
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      }
+    ],
+    "floor": "white snowy terrain",
+    "walls": "frosty concrete curved tower",
+    "lighting": {
+      "other": 1.0
+    },
+    "depth": {
+      "deep": 1.0
+    },
+    "sky_or_ceiling": "black outer space with floating asteroids",
+    "layout_examples": [
+      "cylindrical white building with icicles on left, flat icy plain stretching right",
+      "frozen building on left, open icy expanse behind under space sky"
+    ],
+    "effects_seen": [
+      "floating orbs",
+      "frost mist and particles"
+    ],
+    "reference_frames": [
+      "backgrounds/frozen_planet_surface/DghVkR2yGkj_14.jpg",
+      "backgrounds/frozen_planet_surface/DghVkR2yGkj_15.jpg"
+    ]
+  },
+  "village_meadow": {
+    "measured_palette": [
+      {
+        "hex": "#69a256",
+        "share": 0.217
+      },
+      {
+        "hex": "#579143",
+        "share": 0.197
+      },
+      {
+        "hex": "#b2c0b9",
+        "share": 0.18
+      },
+      {
+        "hex": "#7db06a",
+        "share": 0.142
+      },
+      {
+        "hex": "#3a592b",
+        "share": 0.091
+      },
+      {
+        "hex": "#a89380",
         "share": 0.068
       },
       {
-        "hex": "#aa9682",
-        "share": 0.063
+        "hex": "#96bf87",
+        "share": 0.056
       },
       {
-        "hex": "#8a715b",
-        "share": 0.048
-      },
-      {
-        "hex": "#5b4430",
-        "share": 0.034
+        "hex": "#836a54",
+        "share": 0.049
       }
     ],
     "cuts": 1,
@@ -322,36 +1978,36 @@
   "field_fence": {
     "measured_palette": [
       {
-        "hex": "#2c632b",
-        "share": 0.306
+        "hex": "#2c632a",
+        "share": 0.305
       },
       {
         "hex": "#2a2622",
         "share": 0.258
       },
       {
-        "hex": "#bebead",
-        "share": 0.178
+        "hex": "#c8bca3",
+        "share": 0.105
       },
       {
-        "hex": "#e4dbc9",
-        "share": 0.095
+        "hex": "#b3bab6",
+        "share": 0.096
       },
       {
-        "hex": "#b19f85",
-        "share": 0.054
+        "hex": "#e5dbc9",
+        "share": 0.094
       },
       {
-        "hex": "#74726c",
-        "share": 0.047
+        "hex": "#a89287",
+        "share": 0.055
       },
       {
         "hex": "#64a14f",
         "share": 0.045
       },
       {
-        "hex": "#ab7db6",
-        "share": 0.016
+        "hex": "#70706a",
+        "share": 0.043
       }
     ],
     "cuts": 1,
@@ -398,35 +2054,35 @@
     "measured_palette": [
       {
         "hex": "#2c6529",
-        "share": 0.414
+        "share": 0.404
       },
       {
-        "hex": "#255521",
-        "share": 0.195
+        "hex": "#265622",
+        "share": 0.197
       },
       {
         "hex": "#3a7533",
-        "share": 0.108
+        "share": 0.109
       },
       {
-        "hex": "#d5cebb",
-        "share": 0.095
+        "hex": "#1c3e19",
+        "share": 0.082
       },
       {
-        "hex": "#1c3c19",
-        "share": 0.072
+        "hex": "#dad2bb",
+        "share": 0.075
       },
       {
-        "hex": "#b3a69d",
-        "share": 0.045
+        "hex": "#679d59",
+        "share": 0.054
       },
       {
-        "hex": "#5d9e54",
-        "share": 0.041
+        "hex": "#a69c8b",
+        "share": 0.044
       },
       {
-        "hex": "#8c9871",
-        "share": 0.03
+        "hex": "#bfb8b4",
+        "share": 0.037
       }
     ],
     "cuts": 1,
@@ -472,36 +2128,36 @@
   "mystical_nest": {
     "measured_palette": [
       {
-        "hex": "#3b5186",
-        "share": 0.353
+        "hex": "#3b5286",
+        "share": 0.351
       },
       {
-        "hex": "#2d3c69",
-        "share": 0.149
+        "hex": "#2d3d6c",
+        "share": 0.157
       },
       {
-        "hex": "#382f2a",
-        "share": 0.141
+        "hex": "#47759d",
+        "share": 0.108
       },
       {
-        "hex": "#44709c",
-        "share": 0.112
+        "hex": "#312827",
+        "share": 0.104
       },
       {
-        "hex": "#6c5c41",
-        "share": 0.111
+        "hex": "#554739",
+        "share": 0.094
       },
       {
-        "hex": "#c2fdd2",
+        "hex": "#befcd0",
+        "share": 0.078
+      },
+      {
+        "hex": "#7d6c47",
         "share": 0.074
       },
       {
-        "hex": "#a9925a",
-        "share": 0.046
-      },
-      {
-        "hex": "#77ba9c",
-        "share": 0.014
+        "hex": "#b09c62",
+        "share": 0.036
       }
     ],
     "cuts": 1,
@@ -547,12 +2203,12 @@
   "volcano_exterior": {
     "measured_palette": [
       {
-        "hex": "#1d1e2c",
+        "hex": "#1d1e2b",
         "share": 0.308
       },
       {
-        "hex": "#f5aa0c",
-        "share": 0.255
+        "hex": "#f5ab0c",
+        "share": 0.253
       },
       {
         "hex": "#adcef3",
@@ -564,19 +2220,19 @@
       },
       {
         "hex": "#fcfc36",
-        "share": 0.063
+        "share": 0.064
       },
       {
-        "hex": "#40424b",
-        "share": 0.059
+        "hex": "#3a4151",
+        "share": 0.052
       },
       {
-        "hex": "#b77025",
-        "share": 0.035
+        "hex": "#d88234",
+        "share": 0.039
       },
       {
-        "hex": "#e59151",
-        "share": 0.016
+        "hex": "#835927",
+        "share": 0.02
       }
     ],
     "cuts": 1,
@@ -634,139 +2290,34 @@
       "backgrounds/volcano_exterior/Dggw83iSs3M_4.jpg"
     ]
   },
-  "tundra_clearing": {
-    "measured_palette": [
-      {
-        "hex": "#395180",
-        "share": 0.249
-      },
-      {
-        "hex": "#2f95de",
-        "share": 0.182
-      },
-      {
-        "hex": "#37201c",
-        "share": 0.179
-      },
-      {
-        "hex": "#6189bb",
-        "share": 0.126
-      },
-      {
-        "hex": "#4fb0e5",
-        "share": 0.121
-      },
-      {
-        "hex": "#594338",
-        "share": 0.073
-      },
-      {
-        "hex": "#a57c5a",
-        "share": 0.038
-      },
-      {
-        "hex": "#b9f8cb",
-        "share": 0.032
-      }
-    ],
-    "cuts": 1,
-    "reels": [
-      "Dggw83iSs3M"
-    ],
-    "key_objects": [
-      {
-        "name": "glowing_green_egg",
-        "seen_in_cuts": 1,
-        "color_hex": "#69f88c",
-        "typical_center_xy": [
-          0.18,
-          0.77
-        ],
-        "typical_size_wh": [
-          0.26,
-          0.16
-        ],
-        "height_vs_character": null,
-        "scale_samples": 0
-      },
-      {
-        "name": "straw_nest",
-        "seen_in_cuts": 1,
-        "color_hex": "#5e4b37",
-        "typical_center_xy": [
-          0.26,
-          0.87
-        ],
-        "typical_size_wh": [
-          0.52,
-          0.17
-        ],
-        "height_vs_character": null,
-        "scale_samples": 0
-      },
-      {
-        "name": "blue_pine_trees",
-        "seen_in_cuts": 1,
-        "color_hex": "#5b8a9b",
-        "typical_center_xy": [
-          0.76,
-          0.53
-        ],
-        "typical_size_wh": [
-          0.47,
-          0.25
-        ],
-        "height_vs_character": null,
-        "scale_samples": 0
-      }
-    ],
-    "floor": "purple-blue frosted mossy ground",
-    "walls": "distant gray-blue mountain slopes",
-    "lighting": {
-      "bright_day": 1.0
-    },
-    "depth": {
-      "deep": 1.0
-    },
-    "sky_or_ceiling": "clear blue sky",
-    "layout_examples": [
-      "low-poly pine trees right and behind, distant mountain ridges under blue sky"
-    ],
-    "effects_seen": [
-      "none"
-    ],
-    "reference_frames": [
-      "backgrounds/tundra_clearing/Dggw83iSs3M_5.jpg"
-    ]
-  },
   "layered_valley_biome": {
     "measured_palette": [
       {
-        "hex": "#5b9848",
+        "hex": "#5a9848",
         "share": 0.228
       },
       {
-        "hex": "#a9a681",
-        "share": 0.183
+        "hex": "#aaa681",
+        "share": 0.185
       },
       {
         "hex": "#2f562f",
         "share": 0.172
       },
       {
-        "hex": "#93b8c0",
-        "share": 0.156
+        "hex": "#92b8c0",
+        "share": 0.153
       },
       {
-        "hex": "#c4bea7",
-        "share": 0.113
+        "hex": "#c4bea8",
+        "share": 0.114
       },
       {
-        "hex": "#75786f",
-        "share": 0.081
+        "hex": "#75796f",
+        "share": 0.082
       },
       {
-        "hex": "#e3d9c8",
+        "hex": "#e3d9c9",
         "share": 0.037
       },
       {
@@ -844,116 +2395,11 @@
       "backgrounds/layered_valley_biome/Dggw83iSs3M_6.jpg"
     ]
   },
-  "timbered_house_exterior": {
-    "measured_palette": [
-      {
-        "hex": "#161b2a",
-        "share": 0.224
-      },
-      {
-        "hex": "#30231c",
-        "share": 0.197
-      },
-      {
-        "hex": "#a1968e",
-        "share": 0.178
-      },
-      {
-        "hex": "#682f23",
-        "share": 0.11
-      },
-      {
-        "hex": "#846e54",
-        "share": 0.086
-      },
-      {
-        "hex": "#3a751f",
-        "share": 0.084
-      },
-      {
-        "hex": "#c09467",
-        "share": 0.083
-      },
-      {
-        "hex": "#dbcdb5",
-        "share": 0.038
-      }
-    ],
-    "cuts": 1,
-    "reels": [
-      "Dggw83iSs3M"
-    ],
-    "key_objects": [
-      {
-        "name": "timber_cottage",
-        "seen_in_cuts": 1,
-        "color_hex": "#f5e4bd",
-        "typical_center_xy": [
-          0.23,
-          0.36
-        ],
-        "typical_size_wh": [
-          0.45,
-          0.71
-        ],
-        "height_vs_character": null,
-        "scale_samples": 0
-      },
-      {
-        "name": "hedgerow_bush",
-        "seen_in_cuts": 1,
-        "color_hex": "#479326",
-        "typical_center_xy": [
-          0.69,
-          0.39
-        ],
-        "typical_size_wh": [
-          0.48,
-          0.28
-        ],
-        "height_vs_character": null,
-        "scale_samples": 0
-      },
-      {
-        "name": "wooden_fence",
-        "seen_in_cuts": 1,
-        "color_hex": "#6f462a",
-        "typical_center_xy": [
-          0.95,
-          0.59
-        ],
-        "typical_size_wh": [
-          0.1,
-          0.47
-        ],
-        "height_vs_character": null,
-        "scale_samples": 0
-      }
-    ],
-    "floor": "dark cobblestone pavement",
-    "walls": "stone foundation with plaster and dark wood beams",
-    "lighting": {
-      "bright_day": 1.0
-    },
-    "depth": {
-      "shallow": 1.0
-    },
-    "sky_or_ceiling": "pale cloudy sky",
-    "layout_examples": [
-      "timber-frame cottage facade on left, foliage and wooden fence on right"
-    ],
-    "effects_seen": [
-      "none"
-    ],
-    "reference_frames": [
-      "backgrounds/timbered_house_exterior/Dggw83iSs3M_7.jpg"
-    ]
-  },
   "grassy_hills": {
     "measured_palette": [
       {
-        "hex": "#301e14",
-        "share": 0.216
+        "hex": "#2f1d14",
+        "share": 0.212
       },
       {
         "hex": "#9b9591",
@@ -965,22 +2411,22 @@
       },
       {
         "hex": "#2e602b",
-        "share": 0.131
+        "share": 0.132
       },
       {
         "hex": "#5b994c",
-        "share": 0.114
+        "share": 0.111
       },
       {
-        "hex": "#76a454",
-        "share": 0.097
+        "hex": "#75a454",
+        "share": 0.1
       },
       {
-        "hex": "#523321",
-        "share": 0.065
+        "hex": "#513120",
+        "share": 0.068
       },
       {
-        "hex": "#966948",
+        "hex": "#956848",
         "share": 0.057
       }
     ],
@@ -1032,11 +2478,11 @@
       },
       {
         "hex": "#2e1b10",
-        "share": 0.196
+        "share": 0.193
       },
       {
         "hex": "#161a2a",
-        "share": 0.17
+        "share": 0.169
       },
       {
         "hex": "#956947",
@@ -1051,8 +2497,8 @@
         "share": 0.072
       },
       {
-        "hex": "#5a3c2b",
-        "share": 0.062
+        "hex": "#583b2a",
+        "share": 0.064
       },
       {
         "hex": "#e1d8c3",
@@ -1102,35 +2548,35 @@
   "path_near_hills": {
     "measured_palette": [
       {
-        "hex": "#acaa85",
-        "share": 0.203
+        "hex": "#aba883",
+        "share": 0.217
       },
       {
-        "hex": "#beba94",
-        "share": 0.194
+        "hex": "#beb993",
+        "share": 0.202
       },
       {
-        "hex": "#679f4d",
-        "share": 0.166
+        "hex": "#928c7c",
+        "share": 0.191
       },
       {
-        "hex": "#a19696",
-        "share": 0.152
+        "hex": "#a09596",
+        "share": 0.158
       },
       {
-        "hex": "#908684",
-        "share": 0.112
+        "hex": "#5d9a49",
+        "share": 0.107
       },
       {
-        "hex": "#979773",
-        "share": 0.112
+        "hex": "#74a352",
+        "share": 0.075
       },
       {
-        "hex": "#44803a",
-        "share": 0.043
+        "hex": "#3f7a37",
+        "share": 0.032
       },
       {
-        "hex": "#573926",
+        "hex": "#583927",
         "share": 0.017
       }
     ],
@@ -1177,35 +2623,35 @@
   "lawn": {
     "measured_palette": [
       {
-        "hex": "#2c6627",
-        "share": 0.304
+        "hex": "#275f21",
+        "share": 0.246
       },
       {
-        "hex": "#24571e",
-        "share": 0.262
+        "hex": "#2f682a",
+        "share": 0.215
       },
       {
-        "hex": "#37782d",
-        "share": 0.137
+        "hex": "#214e1c",
+        "share": 0.187
       },
       {
-        "hex": "#1a3f16",
-        "share": 0.129
+        "hex": "#387b2c",
+        "share": 0.122
       },
       {
-        "hex": "#d0c5b9",
-        "share": 0.07
+        "hex": "#cac2ba",
+        "share": 0.087
       },
       {
-        "hex": "#478c35",
-        "share": 0.059
+        "hex": "#173814",
+        "share": 0.071
       },
       {
-        "hex": "#758d6e",
-        "share": 0.02
+        "hex": "#4a8c38",
+        "share": 0.053
       },
       {
-        "hex": "#b0b4b7",
+        "hex": "#7b8e74",
         "share": 0.019
       }
     ],
@@ -1267,35 +2713,35 @@
   "cottage_window": {
     "measured_palette": [
       {
-        "hex": "#e1d9cc",
-        "share": 0.225
+        "hex": "#e1d9cb",
+        "share": 0.23
       },
       {
-        "hex": "#c6b7a9",
-        "share": 0.152
+        "hex": "#c4b5a8",
+        "share": 0.155
       },
       {
-        "hex": "#dba556",
-        "share": 0.148
+        "hex": "#dba456",
+        "share": 0.154
       },
       {
-        "hex": "#a49488",
-        "share": 0.132
+        "hex": "#a29287",
+        "share": 0.128
       },
       {
-        "hex": "#c88942",
-        "share": 0.112
+        "hex": "#914531",
+        "share": 0.109
       },
       {
-        "hex": "#914631",
-        "share": 0.11
+        "hex": "#c78842",
+        "share": 0.107
       },
       {
-        "hex": "#847168",
-        "share": 0.084
+        "hex": "#837066",
+        "share": 0.079
       },
       {
-        "hex": "#513325",
+        "hex": "#503324",
         "share": 0.037
       }
     ],
@@ -1369,144 +2815,39 @@
       "backgrounds/cottage_window/Dggw83iSs3M_12.jpg"
     ]
   },
-  "frozen_forest": {
-    "measured_palette": [
-      {
-        "hex": "#3b4e82",
-        "share": 0.274
-      },
-      {
-        "hex": "#2d3d6f",
-        "share": 0.205
-      },
-      {
-        "hex": "#2d1917",
-        "share": 0.162
-      },
-      {
-        "hex": "#563a32",
-        "share": 0.109
-      },
-      {
-        "hex": "#457099",
-        "share": 0.093
-      },
-      {
-        "hex": "#608abe",
-        "share": 0.082
-      },
-      {
-        "hex": "#84765a",
-        "share": 0.041
-      },
-      {
-        "hex": "#bef7cf",
-        "share": 0.034
-      }
-    ],
-    "cuts": 1,
-    "reels": [
-      "Dggw83iSs3M"
-    ],
-    "key_objects": [
-      {
-        "name": "glowing_egg",
-        "seen_in_cuts": 1,
-        "color_hex": "#87f892",
-        "typical_center_xy": [
-          0.5,
-          0.5
-        ],
-        "typical_size_wh": [
-          0.27,
-          0.15
-        ],
-        "height_vs_character": null,
-        "scale_samples": 0
-      },
-      {
-        "name": "twig_nest",
-        "seen_in_cuts": 1,
-        "color_hex": "#5e4b37",
-        "typical_center_xy": [
-          0.51,
-          0.6
-        ],
-        "typical_size_wh": [
-          0.73,
-          0.14
-        ],
-        "height_vs_character": null,
-        "scale_samples": 0
-      },
-      {
-        "name": "blue_pine_tree",
-        "seen_in_cuts": 1,
-        "color_hex": "#548cb5",
-        "typical_center_xy": [
-          0.81,
-          0.22
-        ],
-        "typical_size_wh": [
-          0.34,
-          0.37
-        ],
-        "height_vs_character": null,
-        "scale_samples": 0
-      }
-    ],
-    "floor": "blue frozen snow field",
-    "walls": "none",
-    "lighting": {
-      "overcast": 1.0
-    },
-    "depth": {
-      "deep": 1.0
-    },
-    "sky_or_ceiling": "light blue overcast sky",
-    "layout_examples": [
-      "nest on ground in center foreground, giant creature leg on left, pine trees in background"
-    ],
-    "effects_seen": [
-      "luminous green egg radiance"
-    ],
-    "reference_frames": [
-      "backgrounds/frozen_forest/Dggw83iSs3M_13.jpg"
-    ]
-  },
   "canal_valley": {
     "measured_palette": [
       {
-        "hex": "#3c2728",
-        "share": 0.24
+        "hex": "#3d292a",
+        "share": 0.269
       },
       {
         "hex": "#870473",
-        "share": 0.202
-      },
-      {
-        "hex": "#484234",
-        "share": 0.164
+        "share": 0.201
       },
       {
         "hex": "#365174",
-        "share": 0.155
+        "share": 0.154
       },
       {
-        "hex": "#5d5f43",
-        "share": 0.109
+        "hex": "#4b4735",
+        "share": 0.154
       },
       {
-        "hex": "#9c73ae",
-        "share": 0.084
+        "hex": "#606145",
+        "share": 0.09
+      },
+      {
+        "hex": "#9d74af",
+        "share": 0.089
       },
       {
         "hex": "#b6265e",
         "share": 0.034
       },
       {
-        "hex": "#b99fcf",
-        "share": 0.014
+        "hex": "#c1a9d4",
+        "share": 0.009
       }
     ],
     "cuts": 1,
@@ -1582,32 +2923,32 @@
   "ice_room": {
     "measured_palette": [
       {
-        "hex": "#39597f",
-        "share": 0.271
+        "hex": "#39597e",
+        "share": 0.258
       },
       {
-        "hex": "#4c6f94",
-        "share": 0.218
+        "hex": "#4b6e93",
+        "share": 0.227
       },
       {
         "hex": "#8d9cac",
-        "share": 0.164
+        "share": 0.163
       },
       {
-        "hex": "#9fb3ca",
-        "share": 0.131
+        "hex": "#9fb3c9",
+        "share": 0.13
       },
       {
-        "hex": "#6692be",
-        "share": 0.07
+        "hex": "#6591bd",
+        "share": 0.075
       },
       {
-        "hex": "#b6cade",
-        "share": 0.067
+        "hex": "#b5c9de",
+        "share": 0.068
       },
       {
         "hex": "#1d1818",
-        "share": 0.06
+        "share": 0.059
       },
       {
         "hex": "#c29777",
@@ -1669,144 +3010,39 @@
       "backgrounds/ice_room/Dggw83iSs3M_15.jpg"
     ]
   },
-  "cobblestone_street": {
-    "measured_palette": [
-      {
-        "hex": "#3487c8",
-        "share": 0.265
-      },
-      {
-        "hex": "#ab9b89",
-        "share": 0.199
-      },
-      {
-        "hex": "#786f6a",
-        "share": 0.18
-      },
-      {
-        "hex": "#5a4034",
-        "share": 0.084
-      },
-      {
-        "hex": "#76aec5",
-        "share": 0.084
-      },
-      {
-        "hex": "#d3cec5",
-        "share": 0.074
-      },
-      {
-        "hex": "#2c1d19",
-        "share": 0.073
-      },
-      {
-        "hex": "#b34d23",
-        "share": 0.039
-      }
-    ],
-    "cuts": 1,
-    "reels": [
-      "Dggw83iSs3M"
-    ],
-    "key_objects": [
-      {
-        "name": "half-timbered_house",
-        "seen_in_cuts": 1,
-        "color_hex": "#F4A460",
-        "typical_center_xy": [
-          0.31,
-          0.44
-        ],
-        "typical_size_wh": [
-          0.61,
-          0.53
-        ],
-        "height_vs_character": null,
-        "scale_samples": 0
-      },
-      {
-        "name": "clapboard_house",
-        "seen_in_cuts": 1,
-        "color_hex": "#8FA9BA",
-        "typical_center_xy": [
-          0.76,
-          0.53
-        ],
-        "typical_size_wh": [
-          0.47,
-          0.24
-        ],
-        "height_vs_character": null,
-        "scale_samples": 0
-      },
-      {
-        "name": "street_lantern_torch",
-        "seen_in_cuts": 1,
-        "color_hex": "#E5A823",
-        "typical_center_xy": [
-          0.4,
-          0.53
-        ],
-        "typical_size_wh": [
-          0.05,
-          0.06
-        ],
-        "height_vs_character": null,
-        "scale_samples": 0
-      }
-    ],
-    "floor": "cobblestone paving",
-    "walls": "plaster and wood timber framing",
-    "lighting": {
-      "bright_day": 1.0
-    },
-    "depth": {
-      "deep": 1.0
-    },
-    "sky_or_ceiling": "clear blue sky",
-    "layout_examples": [
-      "timber houses left and right, street center, blue beast midground right"
-    ],
-    "effects_seen": [
-      "none"
-    ],
-    "reference_frames": [
-      "backgrounds/cobblestone_street/Dggw83iSs3M_16.jpg"
-    ]
-  },
   "grassland_meadow": {
     "measured_palette": [
       {
-        "hex": "#3b7129",
-        "share": 0.331
+        "hex": "#356b25",
+        "share": 0.299
       },
       {
-        "hex": "#224716",
-        "share": 0.172
+        "hex": "#8d8177",
+        "share": 0.152
       },
       {
         "hex": "#69aac7",
         "share": 0.149
       },
       {
-        "hex": "#787665",
-        "share": 0.108
+        "hex": "#204314",
+        "share": 0.143
       },
       {
-        "hex": "#a19480",
-        "share": 0.081
+        "hex": "#58803d",
+        "share": 0.09
       },
       {
         "hex": "#d7651b",
         "share": 0.061
       },
       {
-        "hex": "#e0d9c5",
+        "hex": "#e0d9c6",
         "share": 0.055
       },
       {
-        "hex": "#e5cb65",
-        "share": 0.043
+        "hex": "#dfc869",
+        "share": 0.05
       }
     ],
     "cuts": 1,
@@ -1882,24 +3118,24 @@
   "outdoor_meadow": {
     "measured_palette": [
       {
-        "hex": "#2f6222",
-        "share": 0.337
+        "hex": "#2e6021",
+        "share": 0.35
       },
       {
-        "hex": "#193e0f",
-        "share": 0.193
+        "hex": "#18390e",
+        "share": 0.178
       },
       {
-        "hex": "#45281c",
-        "share": 0.15
+        "hex": "#47291d",
+        "share": 0.141
       },
       {
-        "hex": "#50982b",
-        "share": 0.103
+        "hex": "#4f952b",
+        "share": 0.115
       },
       {
-        "hex": "#7b6c5d",
-        "share": 0.084
+        "hex": "#7b6d5e",
+        "share": 0.083
       },
       {
         "hex": "#6eacc6",
@@ -1973,23 +3209,23 @@
     "measured_palette": [
       {
         "hex": "#0a1c10",
-        "share": 0.313
+        "share": 0.3
       },
       {
         "hex": "#4e0173",
-        "share": 0.216
+        "share": 0.219
       },
       {
         "hex": "#311e36",
         "share": 0.183
       },
       {
-        "hex": "#16321d",
-        "share": 0.13
+        "hex": "#16311c",
+        "share": 0.143
       },
       {
-        "hex": "#700174",
-        "share": 0.111
+        "hex": "#710174",
+        "share": 0.108
       },
       {
         "hex": "#9f7fa9",
@@ -2000,7 +3236,7 @@
         "share": 0.016
       },
       {
-        "hex": "#c9b7d4",
+        "hex": "#c9b8d4",
         "share": 0.006
       }
     ],
@@ -2063,34 +3299,34 @@
     "measured_palette": [
       {
         "hex": "#07110a",
-        "share": 0.436
+        "share": 0.421
       },
       {
-        "hex": "#0b1e10",
-        "share": 0.292
+        "hex": "#0a1d0f",
+        "share": 0.295
       },
       {
-        "hex": "#5b0174",
-        "share": 0.079
+        "hex": "#540174",
+        "share": 0.116
       },
       {
-        "hex": "#152d1b",
-        "share": 0.069
+        "hex": "#132b1a",
+        "share": 0.08
       },
       {
-        "hex": "#34223b",
-        "share": 0.047
+        "hex": "#332639",
+        "share": 0.042
       },
       {
-        "hex": "#44026f",
-        "share": 0.043
+        "hex": "#2d1219",
+        "share": 0.03
       },
       {
-        "hex": "#2d1118",
-        "share": 0.029
+        "hex": "#3c0b51",
+        "share": 0.012
       },
       {
-        "hex": "#b6af75",
+        "hex": "#b7b075",
         "share": 0.004
       }
     ],
@@ -2134,129 +3370,39 @@
       "backgrounds/dark_forest/Dggw83iSs3M_22.jpg"
     ]
   },
-  "farm_gate": {
-    "measured_palette": [
-      {
-        "hex": "#f0a83b",
-        "share": 0.34
-      },
-      {
-        "hex": "#e2a665",
-        "share": 0.211
-      },
-      {
-        "hex": "#f6db7d",
-        "share": 0.102
-      },
-      {
-        "hex": "#cd8638",
-        "share": 0.096
-      },
-      {
-        "hex": "#e8c556",
-        "share": 0.085
-      },
-      {
-        "hex": "#fcf9bf",
-        "share": 0.078
-      },
-      {
-        "hex": "#9b4f12",
-        "share": 0.054
-      },
-      {
-        "hex": "#501607",
-        "share": 0.035
-      }
-    ],
-    "cuts": 1,
-    "reels": [
-      "Dggw83iSs3M"
-    ],
-    "key_objects": [
-      {
-        "name": "wooden_gate",
-        "seen_in_cuts": 1,
-        "color_hex": "#844C27",
-        "typical_center_xy": [
-          0.16,
-          0.6
-        ],
-        "typical_size_wh": [
-          0.31,
-          0.25
-        ],
-        "height_vs_character": null,
-        "scale_samples": 0
-      },
-      {
-        "name": "glowing_sun",
-        "seen_in_cuts": 1,
-        "color_hex": "#FFFFA0",
-        "typical_center_xy": [
-          0.7,
-          0.39
-        ],
-        "typical_size_wh": [
-          0.57,
-          0.24
-        ],
-        "height_vs_character": null,
-        "scale_samples": 0
-      }
-    ],
-    "floor": "flagstone pavers foreground transitioning to grass",
-    "walls": "none",
-    "lighting": {
-      "sunset": 1.0
-    },
-    "depth": {
-      "deep": 1.0
-    },
-    "sky_or_ceiling": "golden orange haze",
-    "layout_examples": [
-      "Paved stone path in foreground leading to open wooden gate, sunny meadow beyond."
-    ],
-    "effects_seen": [
-      "bloom flare from bright sun"
-    ],
-    "reference_frames": [
-      "backgrounds/farm_gate/Dggw83iSs3M_23.jpg"
-    ]
-  },
   "dirt_farmland": {
     "measured_palette": [
       {
         "hex": "#2275e4",
-        "share": 0.284
+        "share": 0.283
       },
       {
-        "hex": "#564f4d",
-        "share": 0.198
+        "hex": "#5a5451",
+        "share": 0.204
       },
       {
-        "hex": "#666668",
-        "share": 0.135
+        "hex": "#3a3c43",
+        "share": 0.124
       },
       {
-        "hex": "#0d1423",
-        "share": 0.11
+        "hex": "#0e1524",
+        "share": 0.117
       },
       {
-        "hex": "#3a8fe4",
+        "hex": "#3a8fe5",
         "share": 0.104
       },
       {
-        "hex": "#323742",
-        "share": 0.097
+        "hex": "#686a6e",
+        "share": 0.098
       },
       {
-        "hex": "#9a9c8f",
-        "share": 0.037
-      },
-      {
-        "hex": "#d9cdb3",
+        "hex": "#9c9d8f",
         "share": 0.035
+      },
+      {
+        "hex": "#dacdb4",
+        "share": 0.034
       }
     ],
     "cuts": 1,
@@ -2317,36 +3463,36 @@
   "mine_shaft": {
     "measured_palette": [
       {
-        "hex": "#c47526",
-        "share": 0.242
+        "hex": "#c67626",
+        "share": 0.238
       },
       {
-        "hex": "#d08934",
-        "share": 0.177
+        "hex": "#d18b35",
+        "share": 0.169
       },
       {
-        "hex": "#ad621e",
-        "share": 0.152
+        "hex": "#af641f",
+        "share": 0.165
       },
       {
-        "hex": "#e7a646",
-        "share": 0.122
+        "hex": "#e8a847",
+        "share": 0.115
       },
       {
-        "hex": "#8a4b1a",
-        "share": 0.092
+        "hex": "#8c4c1a",
+        "share": 0.099
       },
       {
         "hex": "#56381c",
-        "share": 0.081
+        "share": 0.082
       },
       {
         "hex": "#1a140d",
         "share": 0.074
       },
       {
-        "hex": "#fbd86d",
-        "share": 0.061
+        "hex": "#fbd96e",
+        "share": 0.059
       }
     ],
     "cuts": 1,
@@ -2419,81 +3565,6 @@
       "backgrounds/mine_shaft/Dgh5dUMSUZN_3.jpg"
     ]
   },
-  "decayed_building": {
-    "measured_palette": [
-      {
-        "hex": "#767069",
-        "share": 0.244
-      },
-      {
-        "hex": "#67615a",
-        "share": 0.229
-      },
-      {
-        "hex": "#534f4a",
-        "share": 0.111
-      },
-      {
-        "hex": "#7f8386",
-        "share": 0.102
-      },
-      {
-        "hex": "#acb2b4",
-        "share": 0.096
-      },
-      {
-        "hex": "#929a9e",
-        "share": 0.096
-      },
-      {
-        "hex": "#111d2e",
-        "share": 0.062
-      },
-      {
-        "hex": "#2b3747",
-        "share": 0.062
-      }
-    ],
-    "cuts": 1,
-    "reels": [
-      "Dgh5dUMSUZN"
-    ],
-    "key_objects": [
-      {
-        "name": "window",
-        "seen_in_cuts": 1,
-        "color_hex": "#3b4d66",
-        "typical_center_xy": [
-          0.16,
-          0.14
-        ],
-        "typical_size_wh": [
-          0.32,
-          0.29
-        ],
-        "height_vs_character": null,
-        "scale_samples": 0
-      }
-    ],
-    "floor": "dirt ground",
-    "walls": "distressed white wooden planks",
-    "lighting": {
-      "overcast": 1.0
-    },
-    "depth": {
-      "shallow": 1.0
-    },
-    "sky_or_ceiling": "none",
-    "layout_examples": [
-      "weathered wooden wall left with window, dirt floor ground"
-    ],
-    "effects_seen": [
-      "none"
-    ],
-    "reference_frames": [
-      "backgrounds/decayed_building/Dgh5dUMSUZN_4.jpg"
-    ]
-  },
   "suburban_street": {
     "measured_palette": [
       {
@@ -2517,7 +3588,7 @@
         "share": 0.093
       },
       {
-        "hex": "#4672a4",
+        "hex": "#4671a4",
         "share": 0.088
       },
       {
@@ -2602,36 +3673,36 @@
   "mansion_exterior": {
     "measured_palette": [
       {
-        "hex": "#6a916e",
-        "share": 0.237
+        "hex": "#297ae1",
+        "share": 0.227
       },
       {
-        "hex": "#2576e1",
-        "share": 0.188
+        "hex": "#b3c0cf",
+        "share": 0.179
       },
       {
-        "hex": "#577fb2",
-        "share": 0.172
-      },
-      {
-        "hex": "#b6c1ce",
+        "hex": "#557db1",
         "share": 0.165
       },
       {
-        "hex": "#7eabd7",
-        "share": 0.087
+        "hex": "#618964",
+        "share": 0.125
       },
       {
-        "hex": "#3c5a83",
-        "share": 0.064
+        "hex": "#759a7a",
+        "share": 0.117
       },
       {
-        "hex": "#4592e1",
-        "share": 0.064
+        "hex": "#6fa3d8",
+        "share": 0.106
       },
       {
-        "hex": "#162b48",
-        "share": 0.023
+        "hex": "#3a5881",
+        "share": 0.059
+      },
+      {
+        "hex": "#152946",
+        "share": 0.022
       }
     ],
     "cuts": 1,
@@ -2677,36 +3748,36 @@
   "mansion_lawn": {
     "measured_palette": [
       {
-        "hex": "#739b76",
-        "share": 0.263
+        "hex": "#729b76",
+        "share": 0.274
       },
       {
-        "hex": "#608963",
-        "share": 0.185
+        "hex": "#3389e7",
+        "share": 0.177
       },
       {
-        "hex": "#3088e8",
-        "share": 0.164
+        "hex": "#5f8962",
+        "share": 0.172
       },
       {
-        "hex": "#84adda",
-        "share": 0.144
+        "hex": "#7ea9d9",
+        "share": 0.157
       },
       {
-        "hex": "#a9c2df",
-        "share": 0.067
+        "hex": "#a4c0df",
+        "share": 0.082
       },
       {
-        "hex": "#6398d0",
-        "share": 0.065
+        "hex": "#5f85b3",
+        "share": 0.05
       },
       {
-        "hex": "#4a6f9f",
-        "share": 0.064
+        "hex": "#1f3649",
+        "share": 0.045
       },
       {
-        "hex": "#21384b",
-        "share": 0.049
+        "hex": "#426595",
+        "share": 0.043
       }
     ],
     "cuts": 1,
@@ -2782,35 +3853,35 @@
   "forest_clearing": {
     "measured_palette": [
       {
-        "hex": "#825226",
-        "share": 0.297
+        "hex": "#825227",
+        "share": 0.304
       },
       {
-        "hex": "#141609",
-        "share": 0.256
+        "hex": "#6f431c",
+        "share": 0.239
       },
       {
-        "hex": "#70431c",
-        "share": 0.233
+        "hex": "#131205",
+        "share": 0.166
       },
       {
-        "hex": "#532a09",
-        "share": 0.092
+        "hex": "#192012",
+        "share": 0.12
       },
       {
-        "hex": "#2d2c1b",
-        "share": 0.085
+        "hex": "#502909",
+        "share": 0.094
       },
       {
-        "hex": "#59523b",
-        "share": 0.016
+        "hex": "#333622",
+        "share": 0.055
       },
       {
-        "hex": "#98845a",
+        "hex": "#958359",
         "share": 0.013
       },
       {
-        "hex": "#e3cc9e",
+        "hex": "#e3cc9d",
         "share": 0.009
       }
     ],
@@ -2876,28 +3947,28 @@
         "share": 0.232
       },
       {
-        "hex": "#686154",
-        "share": 0.214
+        "hex": "#686153",
+        "share": 0.204
       },
       {
-        "hex": "#767061",
-        "share": 0.157
+        "hex": "#756f60",
+        "share": 0.155
       },
       {
-        "hex": "#a3997c",
-        "share": 0.112
+        "hex": "#b2a588",
+        "share": 0.113
       },
       {
-        "hex": "#b5a88a",
-        "share": 0.102
+        "hex": "#a09679",
+        "share": 0.108
       },
       {
-        "hex": "#8e876d",
-        "share": 0.081
+        "hex": "#8a836a",
+        "share": 0.075
       },
       {
-        "hex": "#c3b99e",
-        "share": 0.057
+        "hex": "#c2b79b",
+        "share": 0.068
       },
       {
         "hex": "#f0d39f",
@@ -2966,15 +4037,15 @@
         "share": 0.993
       },
       {
-        "hex": "#323436",
-        "share": 0.001
-      },
-      {
         "hex": "#b2b3b3",
         "share": 0.001
       },
       {
-        "hex": "#4c4e4f",
+        "hex": "#353638",
+        "share": 0.001
+      },
+      {
+        "hex": "#4d4f4f",
         "share": 0.001
       },
       {
@@ -2986,7 +4057,7 @@
         "share": 0.001
       },
       {
-        "hex": "#17181a",
+        "hex": "#1d1f21",
         "share": 0.001
       },
       {
@@ -3022,11 +4093,11 @@
     "measured_palette": [
       {
         "hex": "#141c0f",
-        "share": 0.38
+        "share": 0.385
       },
       {
-        "hex": "#283827",
-        "share": 0.147
+        "hex": "#283927",
+        "share": 0.145
       },
       {
         "hex": "#1c9cc4",
@@ -3037,20 +4108,20 @@
         "share": 0.119
       },
       {
-        "hex": "#5a6540",
-        "share": 0.107
+        "hex": "#5c6640",
+        "share": 0.109
       },
       {
-        "hex": "#8d8b5d",
-        "share": 0.081
+        "hex": "#8e8c5e",
+        "share": 0.078
       },
       {
         "hex": "#76bbd4",
         "share": 0.024
       },
       {
-        "hex": "#e7d19f",
-        "share": 0.012
+        "hex": "#e8d29f",
+        "share": 0.011
       }
     ],
     "cuts": 1,

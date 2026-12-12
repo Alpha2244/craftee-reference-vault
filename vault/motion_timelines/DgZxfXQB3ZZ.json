@@ -246,6 +246,1157 @@
           "note": "Close-up on talking dark armor character."
         }
       ]
+    },
+    {
+      "cut_index": 10,
+      "t0": 12.467,
+      "dur": 1.233,
+      "camera_follows_subject": false,
+      "characters": [],
+      "model_used": "groq:qwen/qwen3.8-27b"
+    },
+    {
+      "cut_index": 11,
+      "t0": 13.7,
+      "dur": 0.933,
+      "camera_follows_subject": false,
+      "characters": [],
+      "model_used": "groq:qwen/qwen3.8-27b"
+    },
+    {
+      "cut_index": 12,
+      "t0": 14.633,
+      "dur": 0.967,
+      "camera_follows_subject": false,
+      "characters": [],
+      "model_used": "groq:qwen/qwen3.8-27b"
+    },
+    {
+      "cut_index": 13,
+      "t0": 15.6,
+      "dur": 1.0,
+      "camera_follows_subject": false,
+      "characters": [],
+      "model_used": "openrouter:nvidia/nemotron-3.5-super-vl:free"
+    },
+    {
+      "cut_index": 15,
+      "t0": 17.267,
+      "dur": 1.2,
+      "camera_follows_subject": false,
+      "characters": [],
+      "model_used": "openrouter:nvidia/nemotron-3.5-super-vl:free"
+    },
+    {
+      "cut_index": 16,
+      "t0": 18.467,
+      "dur": 1.533,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "BlackArmorGuy",
+          "start": {
+            "x": 0.25,
+            "y": 0.075,
+            "height": 0.305
+          },
+          "end": {
+            "x": 0.25,
+            "y": 0.075,
+            "height": 0.305
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "standing in crowd formation",
+          "pose_end": "standing in crowd formation",
+          "mouth_moving": null,
+          "note": "part of large student group"
+        },
+        {
+          "label": "RedArmorGuy",
+          "start": {
+            "x": 0.26,
+            "y": 0.37,
+            "height": 0.24
+          },
+          "end": {
+            "x": 0.26,
+            "y": 0.37,
+            "height": 0.24
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "standing behind front row",
+          "pose_end": "standing behind front row",
+          "mouth_moving": null,
+          "note": "visible in back row"
+        }
+      ],
+      "model_used": "openrouter:nvidia/nemotron-3.5-super-vl:free"
+    },
+    {
+      "cut_index": 17,
+      "t0": 20.0,
+      "dur": 1.1,
+      "camera_follows_subject": false,
+      "characters": [],
+      "model_used": "openrouter:meta/muse-ember-1.1:free"
+    },
+    {
+      "cut_index": 18,
+      "t0": 21.1,
+      "dur": 1.6,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "Principal",
+          "start": {
+            "x": 0.51,
+            "y": 0.5,
+            "height": 0.71
+          },
+          "end": {
+            "x": 0.51,
+            "y": 0.5,
+            "height": 0.71
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "behind podium, angry speaking",
+          "pose_end": "behind podium, mouth open speaking",
+          "mouth_moving": true,
+          "note": "slight arm gesture while speaking"
+        }
+      ],
+      "model_used": "openrouter:meta/muse-ember-1.1:free"
+    },
+    {
+      "cut_index": 19,
+      "t0": 22.7,
+      "dur": 0.767,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "RedArmorGuy",
+          "start": {
+            "x": 0.51,
+            "y": 0.5,
+            "height": 0.74
+          },
+          "end": {
+            "x": 0.51,
+            "y": 0.5,
+            "height": 0.78
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "standing in red armor, sad",
+          "pose_end": "standing in red armor, sad",
+          "mouth_moving": false,
+          "note": "expression unchanged, slight camera push-in"
+        }
+      ],
+      "model_used": "openrouter:meta/muse-ember-1.1:free"
+    },
+    {
+      "cut_index": 22,
+      "t0": 24.7,
+      "dur": 0.9,
+      "camera_follows_subject": true,
+      "characters": [
+        {
+          "label": "BlackArmorGuy",
+          "start": {
+            "x": 0.3,
+            "y": 0.3,
+            "height": 0.5
+          },
+          "end": {
+            "x": 0.5,
+            "y": 0.3,
+            "height": 0.5
+          },
+          "movement": "walk",
+          "direction": "toward_camera",
+          "speed": "normal",
+          "pose_start": "standing with arms out",
+          "pose_end": "close-up, arms still out",
+          "mouth_moving": true,
+          "note": "steps forward, camera zooms in"
+        }
+      ],
+      "model_used": "openrouter:openrouter/free"
+    },
+    {
+      "cut_index": 25,
+      "t0": 26.5,
+      "dur": 1.467,
+      "camera_follows_subject": true,
+      "characters": [
+        {
+          "label": "RedArmorGuy",
+          "start": {
+            "x": 0.3,
+            "y": 0.3,
+            "height": 0.5
+          },
+          "end": {
+            "x": 0.5,
+            "y": 0.3,
+            "height": 0.5
+          },
+          "movement": "walk",
+          "direction": "toward_camera",
+          "speed": "normal",
+          "pose_start": "standing with arms out",
+          "pose_end": "walking forward, arms still out",
+          "mouth_moving": false,
+          "note": "text changes, slight forward step"
+        }
+      ],
+      "model_used": "openrouter:openrouter/free"
+    },
+    {
+      "cut_index": 26,
+      "t0": 27.967,
+      "dur": 1.1,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "Principal",
+          "start": {
+            "x": 0.3,
+            "y": 0.2,
+            "height": 0.5
+          },
+          "end": {
+            "x": 0.3,
+            "y": 0.2,
+            "height": 0.5
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "standing with smile",
+          "pose_end": "standing, then out of view",
+          "mouth_moving": true,
+          "note": "speaking, camera pans to red figure"
+        },
+        {
+          "label": "SuitGuy",
+          "start": {
+            "x": 0.5,
+            "y": 0.2,
+            "height": 0.5
+          },
+          "end": {
+            "x": 0.5,
+            "y": 0.2,
+            "height": 0.5
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "standing with smile",
+          "pose_end": "standing, then out of view",
+          "mouth_moving": true,
+          "note": "speaking, camera pans to red figure"
+        }
+      ],
+      "model_used": "openrouter:openrouter/free"
+    },
+    {
+      "cut_index": 27,
+      "t0": 29.067,
+      "dur": 1.033,
+      "camera_follows_subject": true,
+      "characters": [
+        {
+          "label": "RedArmorGuy",
+          "start": {
+            "x": 0.48,
+            "y": 0.57,
+            "height": 0.53
+          },
+          "end": {
+            "x": 0.5,
+            "y": 0.5,
+            "height": 1.0
+          },
+          "movement": "other",
+          "direction": "toward_camera",
+          "speed": "fast",
+          "pose_start": "Standing upright, facing forward",
+          "pose_end": "Close-up, head and shoulders visible",
+          "mouth_moving": true,
+          "note": "Character rapidly approaches camera, filling the frame."
+        }
+      ],
+      "model_used": "groq:qwen/qwen3.8-27b"
+    },
+    {
+      "cut_index": 28,
+      "t0": 30.1,
+      "dur": 1.267,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "RedArmorGuy",
+          "start": {
+            "x": 0.5,
+            "y": 0.5,
+            "height": 1.0
+          },
+          "end": {
+            "x": 0.5,
+            "y": 0.5,
+            "height": 1.0
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "Close-up, facing forward",
+          "pose_end": "Close-up, facing forward",
+          "mouth_moving": true,
+          "note": "Character remains in close-up while camera pans right."
+        }
+      ],
+      "model_used": "groq:qwen/qwen3.8-27b"
+    },
+    {
+      "cut_index": 29,
+      "t0": 31.367,
+      "dur": 1.633,
+      "camera_follows_subject": false,
+      "characters": [],
+      "model_used": "groq:qwen/qwen3.8-27b"
+    },
+    {
+      "cut_index": 30,
+      "t0": 33.0,
+      "dur": 2.433,
+      "camera_follows_subject": false,
+      "characters": [],
+      "model_used": "openrouter:openrouter/free"
+    },
+    {
+      "cut_index": 31,
+      "t0": 35.433,
+      "dur": 1.834,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "RedArmorGuy",
+          "start": {
+            "x": 0.074,
+            "y": 0.114,
+            "height": 0.771
+          },
+          "end": {
+            "x": 0.074,
+            "y": 0.114,
+            "height": 0.771
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "sad face",
+          "pose_end": "angry face",
+          "mouth_moving": false,
+          "note": "facial expression changes from sad to angry"
+        }
+      ],
+      "model_used": "openrouter:openrouter/free"
+    },
+    {
+      "cut_index": 32,
+      "t0": 37.267,
+      "dur": 1.133,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "MechaPartner",
+          "start": {
+            "x": 0.297,
+            "y": 0.0,
+            "height": 0.429
+          },
+          "end": {
+            "x": 0.297,
+            "y": 0.0,
+            "height": 0.429
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "neutral",
+          "pose_end": "neutral",
+          "mouth_moving": false,
+          "note": "remain in place, no translation"
+        },
+        {
+          "label": "RedArmorGuy",
+          "start": {
+            "x": 0.321,
+            "y": 0.48,
+            "height": 0.442
+          },
+          "end": {
+            "x": 0.321,
+            "y": 0.48,
+            "height": 0.442
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "neutral",
+          "pose_end": "neutral",
+          "mouth_moving": false,
+          "note": "remain in place, no translation"
+        }
+      ],
+      "model_used": "openrouter:openrouter/free"
+    },
+    {
+      "cut_index": 33,
+      "t0": 38.4,
+      "dur": 1.233,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "MechaPartner",
+          "start": {
+            "x": 0.3,
+            "y": 0.2,
+            "height": 0.4
+          },
+          "end": {
+            "x": 0.3,
+            "y": 0.2,
+            "height": 0.4
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "Standing upright, facing forward",
+          "pose_end": "Standing upright, facing forward",
+          "mouth_moving": null,
+          "note": "Flame effect appears from shoulder area"
+        }
+      ],
+      "model_used": "groq:qwen/qwen3.8-27b"
+    },
+    {
+      "cut_index": 34,
+      "t0": 39.633,
+      "dur": 0.934,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "MechaPartner",
+          "start": {
+            "x": 0.3,
+            "y": 0.55,
+            "height": 0.55
+          },
+          "end": {
+            "x": 0.3,
+            "y": 0.55,
+            "height": 0.55
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "Standing upright, facing forward",
+          "pose_end": "Standing upright, facing forward",
+          "mouth_moving": null,
+          "note": "Camera zooms in on character"
+        }
+      ],
+      "model_used": "groq:qwen/qwen3.8-27b"
+    },
+    {
+      "cut_index": 35,
+      "t0": 40.567,
+      "dur": 1.533,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "MechaPartner",
+          "start": {
+            "x": 0.4,
+            "y": 0.5,
+            "height": 0.95
+          },
+          "end": {
+            "x": 0.4,
+            "y": 0.5,
+            "height": 0.95
+          },
+          "movement": "turn",
+          "direction": "away_from_camera",
+          "speed": "normal",
+          "pose_start": "Standing upright, facing forward",
+          "pose_end": "Standing upright, facing backward",
+          "mouth_moving": null,
+          "note": "Character turns around to face away"
+        }
+      ],
+      "model_used": "groq:qwen/qwen3.8-27b"
+    },
+    {
+      "cut_index": 36,
+      "t0": 42.1,
+      "dur": 1.467,
+      "camera_follows_subject": true,
+      "characters": [
+        {
+          "label": "RedArmorGuy",
+          "start": {
+            "x": 0.45,
+            "y": 0.45,
+            "height": 0.8
+          },
+          "end": {
+            "x": 0.45,
+            "y": 0.45,
+            "height": 0.8
+          },
+          "movement": "turn",
+          "direction": "none",
+          "speed": "normal",
+          "pose_start": "Back view, arms down",
+          "pose_end": "Front view, arms out",
+          "mouth_moving": null,
+          "note": "Rockets unfold and ignite at feet"
+        }
+      ],
+      "model_used": "openrouter:openrouter/free"
+    },
+    {
+      "cut_index": 37,
+      "t0": 43.567,
+      "dur": 1.433,
+      "camera_follows_subject": true,
+      "characters": [
+        {
+          "label": "RedArmorGuy",
+          "start": {
+            "x": 0.45,
+            "y": 0.45,
+            "height": 0.8
+          },
+          "end": {
+            "x": 0.45,
+            "y": 0.45,
+            "height": 0.8
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "Front view, idle stance",
+          "pose_end": "Front view, idle stance",
+          "mouth_moving": null,
+          "note": "Hand thrusters glow orange"
+        }
+      ],
+      "model_used": "openrouter:openrouter/free"
+    },
+    {
+      "cut_index": 38,
+      "t0": 45.0,
+      "dur": 1.9,
+      "camera_follows_subject": true,
+      "characters": [
+        {
+          "label": "RedArmorGuy",
+          "start": {
+            "x": 0.4,
+            "y": 0.4,
+            "height": 0.7
+          },
+          "end": {
+            "x": 0.4,
+            "y": 0.4,
+            "height": 0.7
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "Front view, idle stance",
+          "pose_end": "Front view, idle stance",
+          "mouth_moving": null,
+          "note": "None"
+        },
+        {
+          "label": "SuitGuy",
+          "start": {
+            "x": 0.8,
+            "y": 0.6,
+            "height": 0.3
+          },
+          "end": {
+            "x": 0.8,
+            "y": 0.6,
+            "height": 0.3
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "Standing in background",
+          "pose_end": "Standing in background",
+          "mouth_moving": null,
+          "note": "Watches from behind"
+        }
+      ],
+      "model_used": "openrouter:openrouter/free"
+    },
+    {
+      "cut_index": 39,
+      "t0": 46.9,
+      "dur": 1.833,
+      "camera_follows_subject": true,
+      "characters": [
+        {
+          "label": "RedArmorGuy",
+          "start": {
+            "x": 0.46,
+            "y": 0.59,
+            "height": 0.71
+          },
+          "end": {
+            "x": 0.5,
+            "y": 0.3,
+            "height": 0.71
+          },
+          "movement": "fly_float",
+          "direction": "up",
+          "speed": "normal",
+          "pose_start": "Standing upright, arms at sides",
+          "pose_end": "Floating high, arms slightly out",
+          "mouth_moving": true,
+          "note": "Rockets ignite on legs and arms, propelling upward."
+        }
+      ],
+      "model_used": "groq:qwen/qwen3.8-27b"
+    },
+    {
+      "cut_index": 40,
+      "t0": 48.733,
+      "dur": 1.434,
+      "camera_follows_subject": true,
+      "characters": [
+        {
+          "label": "RedArmorGuy",
+          "start": {
+            "x": 0.23,
+            "y": 0.47,
+            "height": 0.64
+          },
+          "end": {
+            "x": 0.5,
+            "y": 0.25,
+            "height": 0.64
+          },
+          "movement": "fly_float",
+          "direction": "up",
+          "speed": "normal",
+          "pose_start": "Hovering near ceiling, rockets active",
+          "pose_end": "Hovering near ceiling, rockets active",
+          "mouth_moving": true,
+          "note": "Hovers steadily near the ceiling tiles."
+        }
+      ],
+      "model_used": "groq:qwen/qwen3.8-27b"
+    },
+    {
+      "cut_index": 41,
+      "t0": 50.167,
+      "dur": 1.2,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "RedArmorGuy",
+          "start": {
+            "x": 0.31,
+            "y": 0.52,
+            "height": 0.95
+          },
+          "end": {
+            "x": 0.8,
+            "y": 0.5,
+            "height": 0.95
+          },
+          "movement": "other",
+          "direction": "right",
+          "speed": "fast",
+          "pose_start": "Standing, mouth open in surprise",
+          "pose_end": "Falling or tumbling off-screen right",
+          "mouth_moving": true,
+          "note": "Suddenly falls or is knocked off to the right."
+        }
+      ],
+      "model_used": "groq:qwen/qwen3.8-27b"
+    },
+    {
+      "cut_index": 42,
+      "t0": 51.367,
+      "dur": 1.066,
+      "camera_follows_subject": true,
+      "characters": [
+        {
+          "label": "RedArmorGuy",
+          "start": {
+            "x": 0.2,
+            "y": 0.6,
+            "height": 0.5
+          },
+          "end": {
+            "x": 0.2,
+            "y": 0.6,
+            "height": 0.5
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "standing back to camera",
+          "pose_end": "standing back to camera",
+          "mouth_moving": null,
+          "note": "watches flame"
+        }
+      ],
+      "model_used": "openrouter:openrouter/free"
+    },
+    {
+      "cut_index": 43,
+      "t0": 52.433,
+      "dur": 0.967,
+      "camera_follows_subject": false,
+      "characters": [],
+      "model_used": "openrouter:openrouter/free"
+    },
+    {
+      "cut_index": 44,
+      "t0": 53.4,
+      "dur": 1.5,
+      "camera_follows_subject": true,
+      "characters": [
+        {
+          "label": "RedArmorGuy",
+          "start": {
+            "x": 0.5,
+            "y": 0.5,
+            "height": 0.6
+          },
+          "end": {
+            "x": 0.5,
+            "y": 0.5,
+            "height": 0.6
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "standing facing camera surprised",
+          "pose_end": "standing facing camera neutral",
+          "mouth_moving": false,
+          "note": "expression changes"
+        }
+      ],
+      "model_used": "openrouter:openrouter/free"
+    },
+    {
+      "cut_index": 45,
+      "t0": 54.9,
+      "dur": 1.133,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "RedArmorGuy",
+          "start": {
+            "x": 0.45,
+            "y": 0.5,
+            "height": 0.8
+          },
+          "end": {
+            "x": 0.45,
+            "y": 0.5,
+            "height": 0.8
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "standing and talking",
+          "pose_end": "standing and talking",
+          "mouth_moving": true,
+          "note": "text bubbles appear sequentially"
+        }
+      ],
+      "model_used": "openrouter:openrouter/free"
+    },
+    {
+      "cut_index": 46,
+      "t0": 56.033,
+      "dur": 1.767,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "RedArmorGuy",
+          "start": {
+            "x": 0.1,
+            "y": 0.2,
+            "height": 0.2
+          },
+          "end": {
+            "x": 0.9,
+            "y": 0.3,
+            "height": 0.2
+          },
+          "movement": "fly_float",
+          "direction": "right",
+          "speed": "fast",
+          "pose_start": "flying with flames",
+          "pose_end": "landing near door",
+          "mouth_moving": null,
+          "note": "engulfed in fire effects"
+        },
+        {
+          "label": "BlackArmorGuy",
+          "start": {
+            "x": 0.9,
+            "y": 0.4,
+            "height": 0.2
+          },
+          "end": {
+            "x": 0.9,
+            "y": 0.4,
+            "height": 0.2
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "standing still",
+          "pose_end": "standing still",
+          "mouth_moving": null,
+          "note": "watching from the side"
+        }
+      ],
+      "model_used": "openrouter:openrouter/free"
+    },
+    {
+      "cut_index": 47,
+      "t0": 57.8,
+      "dur": 1.233,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "RedArmorGuy",
+          "start": {
+            "x": 0.2,
+            "y": 0.2,
+            "height": 0.3
+          },
+          "end": {
+            "x": 0.4,
+            "y": 0.5,
+            "height": 0.3
+          },
+          "movement": "dance",
+          "direction": "none",
+          "speed": "normal",
+          "pose_start": "landing from air",
+          "pose_end": "doing sprinkler dance",
+          "mouth_moving": null,
+          "note": "performs sprinkler emote"
+        },
+        {
+          "label": "BlackArmorGuy",
+          "start": {
+            "x": 0.8,
+            "y": 0.5,
+            "height": 0.5
+          },
+          "end": {
+            "x": 0.8,
+            "y": 0.5,
+            "height": 0.5
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "standing in foreground",
+          "pose_end": "standing in foreground",
+          "mouth_moving": null,
+          "note": "close up of armored character"
+        }
+      ],
+      "model_used": "openrouter:openrouter/free"
+    },
+    {
+      "cut_index": 48,
+      "t0": 59.033,
+      "dur": 1.2,
+      "camera_follows_subject": false,
+      "characters": [],
+      "model_used": "groq:qwen/qwen3.8-27b"
+    },
+    {
+      "cut_index": 49,
+      "t0": 60.233,
+      "dur": 3.0,
+      "camera_follows_subject": false,
+      "characters": [],
+      "model_used": "groq:qwen/qwen3.8-27b"
+    },
+    {
+      "cut_index": 50,
+      "t0": 63.233,
+      "dur": 1.367,
+      "camera_follows_subject": false,
+      "characters": [],
+      "model_used": "groq:qwen/qwen3.8-27b"
+    },
+    {
+      "cut_index": 51,
+      "t0": 64.6,
+      "dur": 1.367,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "blue_robot",
+          "start": {
+            "x": 0.2,
+            "y": 0.5,
+            "height": 0.5
+          },
+          "end": {
+            "x": 0.7,
+            "y": 0.5,
+            "height": 0.5
+          },
+          "movement": "walk",
+          "direction": "right",
+          "speed": "normal",
+          "pose_start": "standing",
+          "pose_end": "standing behind wave",
+          "mouth_moving": false,
+          "note": "wave expands covering robot"
+        },
+        {
+          "label": "red_robot",
+          "start": {
+            "x": 0.5,
+            "y": 0.5,
+            "height": 0.5
+          },
+          "end": {
+            "x": 0.5,
+            "y": 0.5,
+            "height": 0.5
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "standing",
+          "pose_end": "standing",
+          "mouth_moving": false,
+          "note": "remains still in background"
+        }
+      ],
+      "model_used": "openrouter:openrouter/free"
+    },
+    {
+      "cut_index": 52,
+      "t0": 65.967,
+      "dur": 1.466,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "red_robot",
+          "start": {
+            "x": 0.2,
+            "y": 0.5,
+            "height": 0.5
+          },
+          "end": {
+            "x": 0.8,
+            "y": 0.5,
+            "height": 0.5
+          },
+          "movement": "walk",
+          "direction": "right",
+          "speed": "normal",
+          "pose_start": "standing",
+          "pose_end": "walking",
+          "mouth_moving": false,
+          "note": "wave expands behind robot"
+        }
+      ],
+      "model_used": "openrouter:openrouter/free"
+    },
+    {
+      "cut_index": 53,
+      "t0": 67.433,
+      "dur": 1.267,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "black_robot",
+          "start": {
+            "x": 0.2,
+            "y": 0.5,
+            "height": 0.5
+          },
+          "end": {
+            "x": 0.7,
+            "y": 0.5,
+            "height": 0.5
+          },
+          "movement": "walk",
+          "direction": "right",
+          "speed": "normal",
+          "pose_start": "standing",
+          "pose_end": "walking",
+          "mouth_moving": false,
+          "note": "wave expands behind robot"
+        }
+      ],
+      "model_used": "openrouter:openrouter/free"
+    },
+    {
+      "cut_index": 54,
+      "t0": 68.7,
+      "dur": 1.333,
+      "camera_follows_subject": false,
+      "characters": [],
+      "model_used": "groq:qwen/qwen3.8-27b"
+    },
+    {
+      "cut_index": 55,
+      "t0": 70.033,
+      "dur": 0.834,
+      "camera_follows_subject": false,
+      "characters": [],
+      "model_used": "groq:qwen/qwen3.8-27b"
+    },
+    {
+      "cut_index": 56,
+      "t0": 70.867,
+      "dur": 1.3,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "RedArmorGuy",
+          "start": {
+            "x": 0.5,
+            "y": 0.5,
+            "height": 0.9
+          },
+          "end": {
+            "x": 0.5,
+            "y": 0.5,
+            "height": 0.9
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "Standing upright, facing forward",
+          "pose_end": "Standing upright, sad expression",
+          "mouth_moving": null,
+          "note": "Expression changes from neutral to sad"
+        }
+      ],
+      "model_used": "groq:qwen/qwen3.8-27b"
+    },
+    {
+      "cut_index": 57,
+      "t0": 72.167,
+      "dur": 1.333,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "RedArmorGuy",
+          "start": {
+            "x": 0.538,
+            "y": 0.479,
+            "height": 0.877
+          },
+          "end": {
+            "x": 0.52,
+            "y": 0.48,
+            "height": 0.88
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "right arm extended sideways, standing",
+          "pose_end": "right arm raised holding device",
+          "mouth_moving": false,
+          "note": "Raises right arm; water drips from device"
+        }
+      ],
+      "model_used": "openrouter:openrouter/free"
+    },
+    {
+      "cut_index": 58,
+      "t0": 73.5,
+      "dur": 0.967,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "BlueArmorGirl",
+          "start": {
+            "x": 0.566,
+            "y": 0.607,
+            "height": 0.662
+          },
+          "end": {
+            "x": 0.56,
+            "y": 0.61,
+            "height": 0.66
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "arms down, facing camera, standing",
+          "pose_end": "arms down, facing camera, standing",
+          "mouth_moving": false,
+          "note": "Idle stance; no body displacement visible"
+        }
+      ],
+      "model_used": "openrouter:openrouter/free"
+    },
+    {
+      "cut_index": 59,
+      "t0": 74.467,
+      "dur": 1.2,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "RedArmorGuy",
+          "start": {
+            "x": 0.477,
+            "y": 0.5,
+            "height": 1.0
+          },
+          "end": {
+            "x": 0.5,
+            "y": 0.5,
+            "height": 0.96
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "arms down, chest emblem orange",
+          "pose_end": "arms down, chest emblem glowing blue",
+          "mouth_moving": false,
+          "note": "Chest light changes color; blue orb appears"
+        }
+      ],
+      "model_used": "openrouter:openrouter/free"
     }
   ]
 }

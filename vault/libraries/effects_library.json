@@ -1,17 +1,17 @@
 {
   "glow": {
-    "count": 7,
-    "reels": 1,
-    "median_cut_duration_s": 1.5,
+    "count": 33,
+    "reels": 2,
+    "median_cut_duration_s": 1.0,
     "usual_shot_size": {
-      "ms": 0.429,
-      "ins": 0.143,
-      "cu": 0.143
+      "ms": 0.394,
+      "two": 0.121,
+      "ws": 0.091
     },
     "usual_action": {
-      "idle": 0.6,
-      "walk": 0.2,
-      "run": 0.2
+      "idle": 0.579,
+      "wave": 0.132,
+      "walk": 0.079
     },
     "notes": [
       "green glowing aura around egg",
@@ -30,20 +30,121 @@
     ]
   },
   "sparkles": {
-    "count": 1,
-    "reels": 1,
-    "median_cut_duration_s": 2.233,
+    "count": 9,
+    "reels": 2,
+    "median_cut_duration_s": 1.0,
     "usual_shot_size": {
-      "ms": 1.0
+      "ms": 0.444,
+      "two": 0.222,
+      "mcu": 0.222
     },
     "usual_action": {
-      "idle": 1.0
+      "idle": 0.538,
+      "hold_item": 0.231,
+      "recoil": 0.077
     },
     "notes": [
-      "floating green square leaf particles"
+      "yellow cross sparkle bursts",
+      "floating glowing white orbs",
+      "drifting white snow orbs",
+      "pink hearts floating between characters",
+      "plus sparkles near moon character",
+      "white plus sparkles around characters"
     ],
     "reference_crops": [
-      "effects_refs/sparkles/DgjxjgAyznY_1.jpg"
+      "effects_refs/sparkles/DghVkR2yGkj_13.jpg",
+      "effects_refs/sparkles/DghVkR2yGkj_14.jpg",
+      "effects_refs/sparkles/DghVkR2yGkj_15.jpg",
+      "effects_refs/sparkles/DghVkR2yGkj_20.jpg",
+      "effects_refs/sparkles/DghVkR2yGkj_23.jpg"
+    ]
+  },
+  "aura": {
+    "count": 3,
+    "reels": 1,
+    "median_cut_duration_s": 0.734,
+    "usual_shot_size": {
+      "ms": 0.333,
+      "ws": 0.333,
+      "mcu": 0.333
+    },
+    "usual_action": {
+      "idle": 0.667,
+      "hold_item": 0.333
+    },
+    "notes": [
+      "glowing head and hair",
+      "bright glowing violet-white aura",
+      "pink head glow"
+    ],
+    "reference_crops": [
+      "effects_refs/aura/DghVkR2yGkj_3.jpg",
+      "effects_refs/aura/DghVkR2yGkj_7.jpg",
+      "effects_refs/aura/DghVkR2yGkj_8.jpg"
+    ]
+  },
+  "smoke_dust": {
+    "count": 3,
+    "reels": 1,
+    "median_cut_duration_s": 0.133,
+    "usual_shot_size": {
+      "ws": 0.667,
+      "ms": 0.333
+    },
+    "usual_action": {
+      "recoil": 1.0
+    },
+    "notes": [
+      "vertical steam puffs flanking character",
+      "large cartoon puff cloud",
+      "residual steam bubbles on ground"
+    ],
+    "reference_crops": [
+      "effects_refs/smoke_dust/DghVkR2yGkj_12.jpg",
+      "effects_refs/smoke_dust/DghVkR2yGkj_13.jpg",
+      "effects_refs/smoke_dust/DghVkR2yGkj_13.jpg"
+    ]
+  },
+  "rain_snow": {
+    "count": 2,
+    "reels": 1,
+    "median_cut_duration_s": 0.9,
+    "usual_shot_size": {
+      "ms": 0.5,
+      "ws": 0.5
+    },
+    "usual_action": {
+      "hold_item": 0.5,
+      "idle": 0.5
+    },
+    "notes": [
+      "falling snowflakes",
+      "glowing snowflakes falling"
+    ],
+    "reference_crops": [
+      "effects_refs/rain_snow/DghVkR2yGkj_3.jpg",
+      "effects_refs/rain_snow/DghVkR2yGkj_7.jpg"
+    ]
+  },
+  "ice_freeze": {
+    "count": 2,
+    "reels": 1,
+    "median_cut_duration_s": 0.5,
+    "usual_shot_size": {
+      "ms": 0.5,
+      "ws": 0.5
+    },
+    "usual_action": {
+      "recoil": 0.5,
+      "idle": 0.5
+    },
+    "notes": [
+      "crystalline ice encasing body and floor",
+      "ice crystal armor spikes"
+    ],
+    "reference_crops": [
+      "effects_refs/ice_freeze/DghVkR2yGkj_15.jpg",
+      "effects_refs/ice_freeze/DghVkR2yGkj_19.jpg"
     ]
   }
 }

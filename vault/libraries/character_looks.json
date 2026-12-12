@@ -1,106 +1,6 @@
 {
   "looks": [
     {
-      "id": "look_004",
-      "key": "short_spiky_split_hair|blonde|multi|logo|multi",
-      "sightings": 54,
-      "reels": [
-        "DghVkR2yGkj"
-      ],
-      "rig_type": "classic_blocky",
-      "appearance": {
-        "hair_style": "short_spiky_split_hair",
-        "hair_color_name": "blonde",
-        "top_desc": "split sun and moon themed jacket",
-        "top_color_name": "multi",
-        "top_pattern": "logo",
-        "bottom_desc": "split dark pants",
-        "bottom_color_name": "multi",
-        "shoes": "other",
-        "face_style": "split design face",
-        "body_type": "classic_blocky",
-        "notable": "half sun half moon themed outfit",
-        "hair_hex": "#ffffaa",
-        "skin_hex": "#ffffff",
-        "top_hex": "#556688",
-        "bottom_hex": "#223355",
-        "accessories": []
-      },
-      "appearance_note": "hex values inside 'appearance' are model guesses; 'measured_palette' is read from real pixels (y_mean 0=top of body, 1=bottom).",
-      "measured_palette": [
-        {
-          "hex": "#fcde22",
-          "share": 0.229,
-          "y_mean": 0.38
-        },
-        {
-          "hex": "#2b1307",
-          "share": 0.185,
-          "y_mean": 0.63
-        },
-        {
-          "hex": "#7c3f1c",
-          "share": 0.169,
-          "y_mean": 0.56
-        },
-        {
-          "hex": "#ede1bb",
-          "share": 0.162,
-          "y_mean": 0.54
-        },
-        {
-          "hex": "#cf9a63",
-          "share": 0.133,
-          "y_mean": 0.49
-        },
-        {
-          "hex": "#d57b0d",
-          "share": 0.123,
-          "y_mean": 0.44
-        }
-      ],
-      "common_expressions": {
-        "neutral": 0.315,
-        "happy": 0.259,
-        "surprised": 0.093,
-        "sad": 0.074
-      },
-      "common_actions": {
-        "hold_item": 0.444,
-        "idle": 0.352,
-        "walk": 0.13,
-        "fly_float": 0.019
-      },
-      "reference_crops": [
-        "characters/look_004/three_quarter__DghVkR2yGkj_68.jpg",
-        "characters/look_004/front__DghVkR2yGkj_66.jpg",
-        "characters/look_004/back__DghVkR2yGkj_55.jpg",
-        "characters/look_004/side__DghVkR2yGkj_49.jpg"
-      ],
-      "reference_views": [
-        {
-          "view": "three_quarter",
-          "visible": "full_body",
-          "caption_fraction": 0.004
-        },
-        {
-          "view": "front",
-          "visible": "upper_body",
-          "caption_fraction": 0.008
-        },
-        {
-          "view": "back",
-          "visible": "partial",
-          "caption_fraction": 0.008
-        },
-        {
-          "view": "side",
-          "visible": "partial",
-          "caption_fraction": 0.001
-        }
-      ]
-    },
-    {
       "id": "look_011",
       "key": "messy_blonde|blonde|red|solid|red",
       "sightings": 45,
@@ -132,22 +32,22 @@
       "appearance_note": "hex values inside 'appearance' are model guesses; 'measured_palette' is read from real pixels (y_mean 0=top of body, 1=bottom).",
       "measured_palette": [
         {
-          "hex": "#45090a",
-          "share": 0.304,
-          "y_mean": 0.56
+          "hex": "#46090a",
+          "share": 0.295,
+          "y_mean": 0.55
         },
         {
-          "hex": "#1d0f0c",
-          "share": 0.264,
+          "hex": "#1e0f0c",
+          "share": 0.268,
           "y_mean": 0.59
         },
         {
-          "hex": "#373c3e",
-          "share": 0.172,
-          "y_mean": 0.38
+          "hex": "#373b3d",
+          "share": 0.177,
+          "y_mean": 0.39
         },
         {
-          "hex": "#8b8e7a",
+          "hex": "#8b8e79",
           "share": 0.106,
           "y_mean": 0.43
         },
@@ -159,7 +59,7 @@
         {
           "hex": "#c5c8ba",
           "share": 0.074,
-          "y_mean": 0.69
+          "y_mean": 0.68
         }
       ],
       "common_expressions": {
@@ -234,34 +134,34 @@
       "appearance_note": "hex values inside 'appearance' are model guesses; 'measured_palette' is read from real pixels (y_mean 0=top of body, 1=bottom).",
       "measured_palette": [
         {
-          "hex": "#9e856b",
-          "share": 0.29,
-          "y_mean": 0.55
-        },
-        {
-          "hex": "#9fa12c",
-          "share": 0.283,
+          "hex": "#9fa02b",
+          "share": 0.282,
           "y_mean": 0.61
         },
         {
-          "hex": "#727162",
-          "share": 0.145,
-          "y_mean": 0.33
+          "hex": "#837469",
+          "share": 0.239,
+          "y_mean": 0.46
         },
         {
-          "hex": "#0c0805",
-          "share": 0.126,
+          "hex": "#a58f68",
+          "share": 0.18,
           "y_mean": 0.52
         },
         {
-          "hex": "#a3ab9f",
-          "share": 0.097,
+          "hex": "#0d0806",
+          "share": 0.13,
+          "y_mean": 0.51
+        },
+        {
+          "hex": "#a3aba0",
+          "share": 0.096,
           "y_mean": 0.42
         },
         {
-          "hex": "#493c38",
-          "share": 0.058,
-          "y_mean": 0.3
+          "hex": "#4f4740",
+          "share": 0.073,
+          "y_mean": 0.29
         }
       ],
       "common_expressions": {
@@ -306,96 +206,6 @@
       ]
     },
     {
-      "id": "look_013",
-      "key": "short_fringe|orange|brown|other|dark_grey",
-      "sightings": 31,
-      "reels": [
-        "DghVkR2yGkj"
-      ],
-      "rig_type": "classic_blocky",
-      "appearance": {
-        "hair_style": "short_fringe",
-        "hair_color_name": "orange",
-        "top_desc": "knitted_sweater",
-        "top_color_name": "brown",
-        "top_pattern": "other",
-        "bottom_desc": "dark_trousers",
-        "bottom_color_name": "dark_grey",
-        "shoes": "none_visible",
-        "face_style": "classic",
-        "body_type": "classic_blocky",
-        "notable": "wearing_glasses",
-        "hair_hex": "#ff9933",
-        "skin_hex": "#ffcc66",
-        "top_hex": "#663300",
-        "bottom_hex": "#333333",
-        "accessories": [
-          "glasses"
-        ]
-      },
-      "appearance_note": "hex values inside 'appearance' are model guesses; 'measured_palette' is read from real pixels (y_mean 0=top of body, 1=bottom).",
-      "measured_palette": [
-        {
-          "hex": "#a46120",
-          "share": 0.194,
-          "y_mean": 0.51
-        },
-        {
-          "hex": "#703d12",
-          "share": 0.186,
-          "y_mean": 0.52
-        },
-        {
-          "hex": "#e2901f",
-          "share": 0.181,
-          "y_mean": 0.42
-        },
-        {
-          "hex": "#fcd723",
-          "share": 0.17,
-          "y_mean": 0.33
-        },
-        {
-          "hex": "#3a1f0d",
-          "share": 0.166,
-          "y_mean": 0.63
-        },
-        {
-          "hex": "#fbee90",
-          "share": 0.102,
-          "y_mean": 0.7
-        }
-      ],
-      "common_expressions": {
-        "annoyed": 0.29,
-        "happy": 0.226,
-        "angry": 0.161,
-        "worried": 0.097
-      },
-      "common_actions": {
-        "idle": 0.355,
-        "talk": 0.258,
-        "run": 0.161,
-        "walk": 0.129
-      },
-      "reference_crops": [
-        "characters/look_013/front__DghVkR2yGkj_95.jpg",
-        "characters/look_013/three_quarter__DghVkR2yGkj_97.jpg"
-      ],
-      "reference_views": [
-        {
-          "view": "front",
-          "visible": "full_body",
-          "caption_fraction": 0.005
-        },
-        {
-          "view": "three_quarter",
-          "visible": "upper_body",
-          "caption_fraction": 0.0
-        }
-      ]
-    },
-    {
       "id": "look_014",
       "key": "short_messy|blonde|yellow|striped|black",
       "sightings": 31,
@@ -429,28 +239,28 @@
           "y_mean": 0.63
         },
         {
-          "hex": "#856e2e",
-          "share": 0.191,
+          "hex": "#836d2d",
+          "share": 0.187,
           "y_mean": 0.46
         },
         {
           "hex": "#41301a",
-          "share": 0.155,
+          "share": 0.154,
           "y_mean": 0.44
         },
         {
-          "hex": "#dfb846",
-          "share": 0.105,
+          "hex": "#e0b946",
+          "share": 0.103,
           "y_mean": 0.33
         },
         {
-          "hex": "#af946a",
-          "share": 0.081,
-          "y_mean": 0.41
+          "hex": "#ae9265",
+          "share": 0.088,
+          "y_mean": 0.4
         },
         {
-          "hex": "#dcc8a4",
-          "share": 0.079,
+          "hex": "#dcc7a4",
+          "share": 0.08,
           "y_mean": 0.46
         }
       ],
@@ -548,7 +358,7 @@
           "y_mean": 0.61
         },
         {
-          "hex": "#553e30",
+          "hex": "#543d30",
           "share": 0.039,
           "y_mean": 0.37
         }
@@ -613,34 +423,34 @@
       "appearance_note": "hex values inside 'appearance' are model guesses; 'measured_palette' is read from real pixels (y_mean 0=top of body, 1=bottom).",
       "measured_palette": [
         {
-          "hex": "#0f0a16",
+          "hex": "#0e0918",
           "share": 0.316,
-          "y_mean": 0.52
+          "y_mean": 0.53
         },
         {
-          "hex": "#867c47",
-          "share": 0.304,
+          "hex": "#493131",
+          "share": 0.231,
           "y_mean": 0.51
         },
         {
-          "hex": "#513d2c",
-          "share": 0.239,
-          "y_mean": 0.51
-        },
-        {
-          "hex": "#908ba8",
-          "share": 0.065,
-          "y_mean": 0.31
-        },
-        {
-          "hex": "#391873",
-          "share": 0.054,
+          "hex": "#6b6c41",
+          "share": 0.189,
           "y_mean": 0.6
         },
         {
-          "hex": "#ebe099",
-          "share": 0.022,
-          "y_mean": 0.45
+          "hex": "#9c864f",
+          "share": 0.182,
+          "y_mean": 0.41
+        },
+        {
+          "hex": "#6a5db7",
+          "share": 0.043,
+          "y_mean": 0.43
+        },
+        {
+          "hex": "#cdc6a4",
+          "share": 0.038,
+          "y_mean": 0.39
         }
       ],
       "common_expressions": {
@@ -679,107 +489,6 @@
       ]
     },
     {
-      "id": "look_017",
-      "key": "spiky|gold|red|solid|brown",
-      "sightings": 20,
-      "reels": [
-        "DghVkR2yGkj"
-      ],
-      "rig_type": "classic_blocky",
-      "appearance": {
-        "hair_style": "spiky",
-        "hair_color_name": "gold",
-        "top_desc": "red and gold royal tunic",
-        "top_color_name": "red",
-        "top_pattern": "solid",
-        "bottom_desc": "brown trousers",
-        "bottom_color_name": "brown",
-        "shoes": "brown boots",
-        "face_style": "default",
-        "body_type": "classic_blocky",
-        "notable": "wears a large sun-shaped crown",
-        "hair_hex": "#ffd700",
-        "skin_hex": "#fffacd",
-        "top_hex": "#b22222",
-        "bottom_hex": "#8b4513",
-        "accessories": [
-          "sun crown"
-        ]
-      },
-      "appearance_note": "hex values inside 'appearance' are model guesses; 'measured_palette' is read from real pixels (y_mean 0=top of body, 1=bottom).",
-      "measured_palette": [
-        {
-          "hex": "#fde41f",
-          "share": 0.281,
-          "y_mean": 0.41
-        },
-        {
-          "hex": "#f09d13",
-          "share": 0.221,
-          "y_mean": 0.46
-        },
-        {
-          "hex": "#4d1306",
-          "share": 0.162,
-          "y_mean": 0.65
-        },
-        {
-          "hex": "#fcee96",
-          "share": 0.146,
-          "y_mean": 0.46
-        },
-        {
-          "hex": "#a85713",
-          "share": 0.114,
-          "y_mean": 0.6
-        },
-        {
-          "hex": "#e21404",
-          "share": 0.076,
-          "y_mean": 0.6
-        }
-      ],
-      "common_expressions": {
-        "happy": 0.2,
-        "other": 0.15,
-        "angry": 0.15,
-        "smug": 0.1
-      },
-      "common_actions": {
-        "idle": 0.65,
-        "hold_item": 0.25,
-        "talk": 0.1
-      },
-      "reference_crops": [
-        "characters/look_017/three_quarter__DghVkR2yGkj_50.jpg",
-        "characters/look_017/front__DghVkR2yGkj_40.jpg",
-        "characters/look_017/side__DghVkR2yGkj_49.jpg",
-        "characters/look_017/back__DghVkR2yGkj_54.jpg"
-      ],
-      "reference_views": [
-        {
-          "view": "three_quarter",
-          "visible": "full_body",
-          "caption_fraction": 0.001
-        },
-        {
-          "view": "front",
-          "visible": "upper_body",
-          "caption_fraction": 0.0
-        },
-        {
-          "view": "side",
-          "visible": "partial",
-          "caption_fraction": 0.001
-        },
-        {
-          "view": "back",
-          "visible": "partial",
-          "caption_fraction": 0.003
-        }
-      ]
-    },
-    {
       "id": "look_018",
       "key": "spiky|green|green_and_black|striped|black",
       "sightings": 18,
@@ -809,23 +518,23 @@
       "appearance_note": "hex values inside 'appearance' are model guesses; 'measured_palette' is read from real pixels (y_mean 0=top of body, 1=bottom).",
       "measured_palette": [
         {
-          "hex": "#020703",
-          "share": 0.341,
+          "hex": "#020602",
+          "share": 0.337,
           "y_mean": 0.64
         },
         {
-          "hex": "#213d14",
-          "share": 0.207,
+          "hex": "#203c13",
+          "share": 0.208,
           "y_mean": 0.34
         },
         {
-          "hex": "#8e7c64",
+          "hex": "#8d7c64",
           "share": 0.171,
           "y_mean": 0.46
         },
         {
-          "hex": "#467a34",
-          "share": 0.149,
+          "hex": "#457934",
+          "share": 0.15,
           "y_mean": 0.5
         },
         {
@@ -912,28 +621,28 @@
       "appearance_note": "hex values inside 'appearance' are model guesses; 'measured_palette' is read from real pixels (y_mean 0=top of body, 1=bottom).",
       "measured_palette": [
         {
-          "hex": "#1d2017",
-          "share": 0.379,
+          "hex": "#2b2d22",
+          "share": 0.291,
           "y_mean": 0.56
         },
         {
-          "hex": "#3d4340",
-          "share": 0.213,
+          "hex": "#51483c",
+          "share": 0.249,
           "y_mean": 0.49
         },
         {
-          "hex": "#676d68",
-          "share": 0.181,
+          "hex": "#686d67",
+          "share": 0.177,
           "y_mean": 0.55
         },
         {
-          "hex": "#64452b",
-          "share": 0.112,
-          "y_mean": 0.51
+          "hex": "#10130f",
+          "share": 0.165,
+          "y_mean": 0.56
         },
         {
-          "hex": "#9e9e94",
-          "share": 0.089,
+          "hex": "#9d9d93",
+          "share": 0.094,
           "y_mean": 0.32
         },
         {
@@ -1012,32 +721,32 @@
       "measured_palette": [
         {
           "hex": "#2a1208",
-          "share": 0.269,
+          "share": 0.267,
           "y_mean": 0.55
         },
         {
-          "hex": "#bd8f42",
+          "hex": "#bc8f41",
           "share": 0.183,
-          "y_mean": 0.34
+          "y_mean": 0.35
         },
         {
-          "hex": "#593623",
-          "share": 0.179,
+          "hex": "#593622",
+          "share": 0.178,
           "y_mean": 0.49
         },
         {
-          "hex": "#ccb8a0",
-          "share": 0.162,
-          "y_mean": 0.6
+          "hex": "#ccb89f",
+          "share": 0.164,
+          "y_mean": 0.59
         },
         {
-          "hex": "#837d74",
-          "share": 0.115,
+          "hex": "#837d73",
+          "share": 0.116,
           "y_mean": 0.61
         },
         {
-          "hex": "#a04c22",
-          "share": 0.093,
+          "hex": "#a04b21",
+          "share": 0.092,
           "y_mean": 0.42
         }
       ],
@@ -1100,31 +809,31 @@
       "measured_palette": [
         {
           "hex": "#020202",
-          "share": 0.358,
+          "share": 0.359,
           "y_mean": 0.63
         },
         {
-          "hex": "#938269",
-          "share": 0.216,
+          "hex": "#958369",
+          "share": 0.205,
           "y_mean": 0.48
         },
         {
+          "hex": "#736444",
+          "share": 0.155,
+          "y_mean": 0.3
+        },
+        {
           "hex": "#c0bdb0",
-          "share": 0.146,
+          "share": 0.145,
           "y_mean": 0.47
         },
         {
-          "hex": "#736241",
-          "share": 0.146,
-          "y_mean": 0.29
-        },
-        {
-          "hex": "#472a17",
-          "share": 0.09,
+          "hex": "#482b17",
+          "share": 0.093,
           "y_mean": 0.31
         },
         {
-          "hex": "#3b0e81",
+          "hex": "#3b0e82",
           "share": 0.044,
           "y_mean": 0.82
         }
@@ -1165,92 +874,6 @@
       ]
     },
     {
-      "id": "look_010",
-      "key": "short_messy|white|brown|solid|light_blue",
-      "sightings": 12,
-      "reels": [
-        "DghVkR2yGkj"
-      ],
-      "rig_type": "classic_blocky",
-      "appearance": {
-        "hair_style": "short_messy",
-        "hair_color_name": "white",
-        "top_desc": "brown_shirt",
-        "top_color_name": "brown",
-        "top_pattern": "solid",
-        "bottom_desc": "ice_covered_pants",
-        "bottom_color_name": "light_blue",
-        "shoes": "none_visible",
-        "face_style": "simple_eyes_mouth",
-        "body_type": "classic_blocky",
-        "notable": "frozen_ice_effect",
-        "hair_hex": "#eeeeee",
-        "skin_hex": "#f5d0b0",
-        "top_hex": "#664422",
-        "bottom_hex": "#aaddff",
-        "accessories": []
-      },
-      "appearance_note": "hex values inside 'appearance' are model guesses; 'measured_palette' is read from real pixels (y_mean 0=top of body, 1=bottom).",
-      "measured_palette": [
-        {
-          "hex": "#deeafe",
-          "share": 0.607,
-          "y_mean": 0.38
-        },
-        {
-          "hex": "#88aff1",
-          "share": 0.117,
-          "y_mean": 0.59
-        },
-        {
-          "hex": "#6a93e3",
-          "share": 0.099,
-          "y_mean": 0.68
-        },
-        {
-          "hex": "#28356f",
-          "share": 0.061,
-          "y_mean": 0.89
-        },
-        {
-          "hex": "#4f5ca2",
-          "share": 0.058,
-          "y_mean": 0.89
-        },
-        {
-          "hex": "#b7d2f8",
-          "share": 0.058,
-          "y_mean": 0.6
-        }
-      ],
-      "common_expressions": {
-        "neutral": 0.833,
-        "surprised": 0.083,
-        "scared": 0.083
-      },
-      "common_actions": {
-        "idle": 0.833,
-        "walk": 0.083,
-        "other": 0.083
-      },
-      "reference_crops": [
-        "characters/look_010/three_quarter__DghVkR2yGkj_117.jpg",
-        "characters/look_010/front__DghVkR2yGkj_19.jpg"
-      ],
-      "reference_views": [
-        {
-          "view": "three_quarter",
-          "visible": "upper_body",
-          "caption_fraction": 0.36
-        },
-        {
-          "view": "front",
-          "visible": "full_body",
-          "caption_fraction": 0.138
-        }
-      ]
-    },
-    {
       "id": "look_023",
       "key": "grey_medium_hair_tied_back|grey|beige|solid|brown",
       "sightings": 11,
@@ -1281,34 +904,34 @@
       "appearance_note": "hex values inside 'appearance' are model guesses; 'measured_palette' is read from real pixels (y_mean 0=top of body, 1=bottom).",
       "measured_palette": [
         {
-          "hex": "#937661",
-          "share": 0.234,
-          "y_mean": 0.44
+          "hex": "#827364",
+          "share": 0.3,
+          "y_mean": 0.39
         },
         {
-          "hex": "#9e978e",
-          "share": 0.212,
-          "y_mean": 0.41
+          "hex": "#594634",
+          "share": 0.225,
+          "y_mean": 0.64
         },
         {
-          "hex": "#533c26",
-          "share": 0.168,
-          "y_mean": 0.69
+          "hex": "#9f988e",
+          "share": 0.206,
+          "y_mean": 0.42
         },
         {
-          "hex": "#685e56",
-          "share": 0.162,
-          "y_mean": 0.43
-        },
-        {
-          "hex": "#12101b",
-          "share": 0.122,
+          "hex": "#17131a",
+          "share": 0.14,
           "y_mean": 0.73
         },
         {
-          "hex": "#e0d4be",
-          "share": 0.103,
+          "hex": "#e0d4bf",
+          "share": 0.102,
           "y_mean": 0.36
+        },
+        {
+          "hex": "#d76444",
+          "share": 0.027,
+          "y_mean": 0.58
         }
       ],
       "common_expressions": {
@@ -1375,33 +998,33 @@
       "appearance_note": "hex values inside 'appearance' are model guesses; 'measured_palette' is read from real pixels (y_mean 0=top of body, 1=bottom).",
       "measured_palette": [
         {
-          "hex": "#101416",
-          "share": 0.371,
+          "hex": "#0e1316",
+          "share": 0.351,
           "y_mean": 0.56
         },
         {
-          "hex": "#606768",
-          "share": 0.196,
-          "y_mean": 0.57
+          "hex": "#7a8690",
+          "share": 0.194,
+          "y_mean": 0.41
         },
         {
-          "hex": "#453f2f",
-          "share": 0.181,
+          "hex": "#5c605e",
+          "share": 0.178,
+          "y_mean": 0.54
+        },
+        {
+          "hex": "#3f3a2a",
+          "share": 0.176,
           "y_mean": 0.58
         },
         {
-          "hex": "#7e8c96",
-          "share": 0.154,
-          "y_mean": 0.32
-        },
-        {
-          "hex": "#ae8552",
-          "share": 0.068,
+          "hex": "#af8553",
+          "share": 0.067,
           "y_mean": 0.37
         },
         {
-          "hex": "#c1c7ca",
-          "share": 0.03,
+          "hex": "#bdc3c8",
+          "share": 0.034,
           "y_mean": 0.27
         }
       ],
@@ -1470,27 +1093,27 @@
       "measured_palette": [
         {
           "hex": "#11090d",
-          "share": 0.277,
+          "share": 0.276,
           "y_mean": 0.47
         },
         {
-          "hex": "#4e3a2a",
-          "share": 0.203,
-          "y_mean": 0.68
+          "hex": "#4d3929",
+          "share": 0.199,
+          "y_mean": 0.69
         },
         {
           "hex": "#04124b",
-          "share": 0.195,
+          "share": 0.194,
           "y_mean": 0.49
         },
         {
-          "hex": "#88654c",
-          "share": 0.154,
+          "hex": "#86644b",
+          "share": 0.156,
           "y_mean": 0.52
         },
         {
-          "hex": "#b29d8a",
-          "share": 0.086,
+          "hex": "#b29c89",
+          "share": 0.089,
           "y_mean": 0.36
         },
         {
@@ -1574,32 +1197,32 @@
       "measured_palette": [
         {
           "hex": "#090d14",
-          "share": 0.472,
+          "share": 0.466,
           "y_mean": 0.58
         },
         {
-          "hex": "#432c1e",
-          "share": 0.136,
-          "y_mean": 0.65
+          "hex": "#626d55",
+          "share": 0.161,
+          "y_mean": 0.35
         },
         {
-          "hex": "#707150",
-          "share": 0.133,
-          "y_mean": 0.34
+          "hex": "#372c23",
+          "share": 0.129,
+          "y_mean": 0.67
         },
         {
-          "hex": "#c3c0b5",
-          "share": 0.108,
+          "hex": "#c2bfb5",
+          "share": 0.111,
           "y_mean": 0.41
         },
         {
-          "hex": "#999387",
-          "share": 0.085,
-          "y_mean": 0.34
+          "hex": "#989083",
+          "share": 0.09,
+          "y_mean": 0.33
         },
         {
-          "hex": "#4a5554",
-          "share": 0.065,
+          "hex": "#753e29",
+          "share": 0.043,
           "y_mean": 0.38
         }
       ],
@@ -1659,29 +1282,29 @@
           "y_mean": 0.7
         },
         {
-          "hex": "#cca446",
-          "share": 0.218,
+          "hex": "#cda546",
+          "share": 0.216,
           "y_mean": 0.36
         },
         {
-          "hex": "#ae936d",
-          "share": 0.169,
+          "hex": "#ad926c",
+          "share": 0.172,
           "y_mean": 0.54
         },
         {
-          "hex": "#50371e",
+          "hex": "#51381e",
           "share": 0.126,
           "y_mean": 0.42
         },
         {
-          "hex": "#67645b",
-          "share": 0.124,
+          "hex": "#66635b",
+          "share": 0.122,
           "y_mean": 0.41
         },
         {
-          "hex": "#d8bf94",
+          "hex": "#d6be95",
           "share": 0.07,
-          "y_mean": 0.37
+          "y_mean": 0.38
         }
       ],
       "common_expressions": {
@@ -1768,7 +1391,7 @@
           "y_mean": 0.39
         },
         {
-          "hex": "#ded8a4",
+          "hex": "#ded7a4",
           "share": 0.054,
           "y_mean": 0.67
         },
@@ -1805,105 +1428,6 @@
       ]
     },
     {
-      "id": "look_029",
-      "key": "helmet|silver|dark_grey|solid|dark_grey",
-      "sightings": 9,
-      "reels": [
-        "DghVkR2yGkj"
-      ],
-      "rig_type": "classic_blocky",
-      "appearance": {
-        "hair_style": "helmet",
-        "hair_color_name": "silver",
-        "top_desc": "dark jacket",
-        "top_color_name": "dark_grey",
-        "top_pattern": "solid",
-        "bottom_desc": "pants",
-        "bottom_color_name": "dark_grey",
-        "shoes": "none",
-        "face_style": "classic",
-        "body_type": "classic_blocky",
-        "notable": "roman guard",
-        "hair_hex": "#c0c0c0",
-        "skin_hex": "#e5c158",
-        "top_hex": "#333333",
-        "bottom_hex": "#222222",
-        "accessories": [
-          "roman helmet"
-        ]
-      },
-      "appearance_note": "hex values inside 'appearance' are model guesses; 'measured_palette' is read from real pixels (y_mean 0=top of body, 1=bottom).",
-      "measured_palette": [
-        {
-          "hex": "#4c2602",
-          "share": 0.331,
-          "y_mean": 0.65
-        },
-        {
-          "hex": "#d98614",
-          "share": 0.184,
-          "y_mean": 0.39
-        },
-        {
-          "hex": "#fcd21d",
-          "share": 0.179,
-          "y_mean": 0.58
-        },
-        {
-          "hex": "#8c4a0b",
-          "share": 0.155,
-          "y_mean": 0.48
-        },
-        {
-          "hex": "#edb74e",
-          "share": 0.1,
-          "y_mean": 0.28
-        },
-        {
-          "hex": "#070101",
-          "share": 0.052,
-          "y_mean": 0.23
-        }
-      ],
-      "common_expressions": {
-        "neutral": 0.444,
-        "other": 0.333,
-        "sad": 0.111,
-        "surprised": 0.111
-      },
-      "common_actions": {
-        "idle": 1.0
-      },
-      "reference_crops": [
-        "characters/look_029/back__DghVkR2yGkj_80.jpg",
-        "characters/look_029/three_quarter__DghVkR2yGkj_118.jpg",
-        "characters/look_029/front__DghVkR2yGkj_77.jpg",
-        "characters/look_029/side__DghVkR2yGkj_81.jpg"
-      ],
-      "reference_views": [
-        {
-          "view": "back",
-          "visible": "partial",
-          "caption_fraction": 0.0
-        },
-        {
-          "view": "three_quarter",
-          "visible": "upper_body",
-          "caption_fraction": 0.0
-        },
-        {
-          "view": "front",
-          "visible": "upper_body",
-          "caption_fraction": 0.0
-        },
-        {
-          "view": "side",
-          "visible": "upper_body",
-          "caption_fraction": 0.0
-        }
-      ]
-    },
-    {
       "id": "look_030",
       "key": "short_neat|brown|green|solid|black",
       "sightings": 9,
@@ -1932,28 +1456,28 @@
       "appearance_note": "hex values inside 'appearance' are model guesses; 'measured_palette' is read from real pixels (y_mean 0=top of body, 1=bottom).",
       "measured_palette": [
         {
-          "hex": "#140e06",
-          "share": 0.352,
-          "y_mean": 0.54
-        },
-        {
-          "hex": "#2f2011",
-          "share": 0.239,
+          "hex": "#1c1309",
+          "share": 0.544,
           "y_mean": 0.52
         },
         {
-          "hex": "#cbb190",
-          "share": 0.206,
-          "y_mean": 0.32
+          "hex": "#5a321d",
+          "share": 0.148,
+          "y_mean": 0.62
         },
         {
-          "hex": "#68361c",
-          "share": 0.107,
-          "y_mean": 0.59
+          "hex": "#cda978",
+          "share": 0.111,
+          "y_mean": 0.33
         },
         {
-          "hex": "#7f7468",
-          "share": 0.055,
+          "hex": "#c9b9aa",
+          "share": 0.098,
+          "y_mean": 0.31
+        },
+        {
+          "hex": "#7e7162",
+          "share": 0.058,
           "y_mean": 0.52
         },
         {
@@ -2024,13 +1548,13 @@
       "measured_palette": [
         {
           "hex": "#06050a",
-          "share": 0.578,
-          "y_mean": 0.49
+          "share": 0.577,
+          "y_mean": 0.5
         },
         {
           "hex": "#040840",
           "share": 0.099,
-          "y_mean": 0.22
+          "y_mean": 0.23
         },
         {
           "hex": "#a19785",
@@ -2039,7 +1563,7 @@
         },
         {
           "hex": "#3e3737",
-          "share": 0.078,
+          "share": 0.079,
           "y_mean": 0.56
         },
         {
@@ -2099,13 +1623,13 @@
       "appearance_note": "hex values inside 'appearance' are model guesses; 'measured_palette' is read from real pixels (y_mean 0=top of body, 1=bottom).",
       "measured_palette": [
         {
-          "hex": "#977e65",
-          "share": 0.242,
+          "hex": "#977f66",
+          "share": 0.241,
           "y_mean": 0.5
         },
         {
-          "hex": "#160b08",
-          "share": 0.203,
+          "hex": "#170c09",
+          "share": 0.207,
           "y_mean": 0.25
         },
         {
@@ -2119,9 +1643,9 @@
           "y_mean": 0.68
         },
         {
-          "hex": "#633a26",
-          "share": 0.116,
-          "y_mean": 0.46
+          "hex": "#653b27",
+          "share": 0.113,
+          "y_mean": 0.47
         },
         {
           "hex": "#c5beb4",
@@ -2145,6 +1669,179 @@
           "view": "three_quarter",
           "visible": "upper_body",
           "caption_fraction": 0.0
+        }
+      ]
+    },
+    {
+      "id": "look_089",
+      "key": "spiky_split_hair|white_and_yellow|blue_and_orange|graphic_text|blue_and_orange",
+      "sightings": 7,
+      "reels": [
+        "DghVkR2yGkj"
+      ],
+      "rig_type": "classic_blocky",
+      "appearance": {
+        "hair_style": "spiky_split_hair",
+        "hair_color_name": "white_and_yellow",
+        "top_desc": "half blue moon half orange sun shirt",
+        "top_color_name": "blue_and_orange",
+        "top_pattern": "graphic_text",
+        "bottom_desc": "half dark blue half orange pants",
+        "bottom_color_name": "blue_and_orange",
+        "shoes": "none",
+        "face_style": "minimal dark features",
+        "body_type": "classic_blocky",
+        "notable": "split celestial design",
+        "hair_hex": "#ffffff",
+        "skin_hex": "#fffbe6",
+        "top_hex": "#4a5578",
+        "bottom_hex": "#1b2447",
+        "accessories": []
+      },
+      "appearance_note": "hex values inside 'appearance' are model guesses; 'measured_palette' is read from real pixels (y_mean 0=top of body, 1=bottom).",
+      "measured_palette": [
+        {
+          "hex": "#f1c263",
+          "share": 0.293,
+          "y_mean": 0.53
+        },
+        {
+          "hex": "#fcd70b",
+          "share": 0.216,
+          "y_mean": 0.19
+        },
+        {
+          "hex": "#c3893f",
+          "share": 0.161,
+          "y_mean": 0.56
+        },
+        {
+          "hex": "#2e1305",
+          "share": 0.142,
+          "y_mean": 0.77
+        },
+        {
+          "hex": "#f7e5be",
+          "share": 0.118,
+          "y_mean": 0.49
+        },
+        {
+          "hex": "#684822",
+          "share": 0.07,
+          "y_mean": 0.64
+        }
+      ],
+      "common_expressions": {
+        "happy": 0.571,
+        "neutral": 0.286,
+        "big_smile": 0.143
+      },
+      "common_actions": {
+        "idle": 0.857,
+        "wave": 0.143
+      },
+      "reference_crops": [
+        "characters/look_089/front__DghVkR2yGkj_4.jpg",
+        "characters/look_089/three_quarter__DghVkR2yGkj_25.jpg"
+      ],
+      "reference_views": [
+        {
+          "view": "front",
+          "visible": "full_body",
+          "caption_fraction": 0.098
+        },
+        {
+          "view": "three_quarter",
+          "visible": "full_body",
+          "caption_fraction": 0.078
+        }
+      ]
+    },
+    {
+      "id": "look_090",
+      "key": "short_wavy_bob|glowing_pink|dark_grey|logo|dark_blue",
+      "sightings": 7,
+      "reels": [
+        "DghVkR2yGkj"
+      ],
+      "rig_type": "classic_blocky",
+      "appearance": {
+        "hair_style": "short_wavy_bob",
+        "hair_color_name": "glowing_pink",
+        "top_desc": "dark shirt with white crescent moon logo",
+        "top_color_name": "dark_grey",
+        "top_pattern": "logo",
+        "bottom_desc": "straight pants",
+        "bottom_color_name": "dark_blue",
+        "shoes": "none",
+        "face_style": "simple blocky face",
+        "body_type": "classic_blocky",
+        "notable": "glowing pink hair aura with moon chest emblem",
+        "hair_hex": "#ffb6e6",
+        "skin_hex": "#f5e1da",
+        "top_hex": "#3d3945",
+        "bottom_hex": "#1f2233",
+        "accessories": []
+      },
+      "appearance_note": "hex values inside 'appearance' are model guesses; 'measured_palette' is read from real pixels (y_mean 0=top of body, 1=bottom).",
+      "measured_palette": [
+        {
+          "hex": "#29181c",
+          "share": 0.275,
+          "y_mean": 0.6
+        },
+        {
+          "hex": "#f9dccc",
+          "share": 0.208,
+          "y_mean": 0.33
+        },
+        {
+          "hex": "#523a3c",
+          "share": 0.207,
+          "y_mean": 0.56
+        },
+        {
+          "hex": "#c6aa99",
+          "share": 0.12,
+          "y_mean": 0.42
+        },
+        {
+          "hex": "#816765",
+          "share": 0.107,
+          "y_mean": 0.48
+        },
+        {
+          "hex": "#bd6e3e",
+          "share": 0.083,
+          "y_mean": 0.65
+        }
+      ],
+      "common_expressions": {
+        "other": 0.286,
+        "happy": 0.286,
+        "annoyed": 0.143,
+        "neutral": 0.143
+      },
+      "common_actions": {
+        "idle": 0.286,
+        "hold_item": 0.286,
+        "talk": 0.143,
+        "recoil": 0.143
+      },
+      "reference_crops": [
+        "characters/look_090/front__DghVkR2yGkj_21.jpg",
+        "characters/look_090/back__DghVkR2yGkj_20.jpg"
+      ],
+      "reference_views": [
+        {
+          "view": "front",
+          "visible": "partial",
+          "caption_fraction": 0.006
+        },
+        {
+          "view": "back",
+          "visible": "full_body",
+          "caption_fraction": 0.005
         }
       ]
     },
@@ -2180,31 +1877,31 @@
       "measured_palette": [
         {
           "hex": "#121112",
-          "share": 0.348,
+          "share": 0.349,
           "y_mean": 0.65
         },
         {
-          "hex": "#7c6f62",
-          "share": 0.205,
+          "hex": "#7d7267",
+          "share": 0.235,
           "y_mean": 0.46
         },
         {
-          "hex": "#958b7e",
-          "share": 0.188,
+          "hex": "#9a8e7f",
+          "share": 0.155,
           "y_mean": 0.43
         },
         {
-          "hex": "#4e3121",
-          "share": 0.11,
-          "y_mean": 0.52
+          "hex": "#4f3323",
+          "share": 0.115,
+          "y_mean": 0.51
         },
         {
-          "hex": "#c2bcb6",
-          "share": 0.108,
+          "hex": "#c2bdb7",
+          "share": 0.106,
           "y_mean": 0.27
         },
         {
-          "hex": "#1d3e88",
+          "hex": "#1d3e89",
           "share": 0.041,
           "y_mean": 0.47
         }
@@ -2266,33 +1963,33 @@
       "measured_palette": [
         {
           "hex": "#110e10",
-          "share": 0.518,
+          "share": 0.515,
           "y_mean": 0.56
         },
         {
-          "hex": "#6b7673",
-          "share": 0.12,
-          "y_mean": 0.52
+          "hex": "#333a33",
+          "share": 0.115,
+          "y_mean": 0.4
         },
         {
-          "hex": "#343b34",
-          "share": 0.113,
-          "y_mean": 0.39
+          "hex": "#6b7776",
+          "share": 0.112,
+          "y_mean": 0.5
         },
         {
-          "hex": "#670b0c",
-          "share": 0.103,
+          "hex": "#680b0d",
+          "share": 0.104,
           "y_mean": 0.46
         },
         {
           "hex": "#c6c2b3",
-          "share": 0.088,
+          "share": 0.087,
           "y_mean": 0.54
         },
         {
-          "hex": "#995d37",
-          "share": 0.059,
-          "y_mean": 0.29
+          "hex": "#93603a",
+          "share": 0.067,
+          "y_mean": 0.35
         }
       ],
       "common_expressions": {
@@ -2331,147 +2028,6 @@
           "view": "back",
           "visible": "full_body",
           "caption_fraction": 0.02
-        }
-      ]
-    },
-    {
-      "id": "look_036",
-      "key": "long_wavy_glowing_hair|pale_pink|black|logo|grey",
-      "sightings": 6,
-      "reels": [
-        "DghVkR2yGkj"
-      ],
-      "rig_type": "classic_blocky",
-      "appearance": {
-        "hair_style": "long_wavy_glowing_hair",
-        "hair_color_name": "pale_pink",
-        "top_desc": "black long-sleeve shirt with glowing crescent moon print",
-        "top_color_name": "black",
-        "top_pattern": "logo",
-        "bottom_desc": "dark grey plaid trousers",
-        "bottom_color_name": "grey",
-        "shoes": "matching plaid trouser cuffs",
-        "face_style": "minimalistic happy eyes and smile",
-        "body_type": "classic_blocky",
-        "notable": "emits glowing soft light and pink/white aura",
-        "hair_hex": "#fce4ec",
-        "skin_hex": "#ffebee",
-        "top_hex": "#2b2b36",
-        "bottom_hex": "#4a4a55",
-        "accessories": []
-      },
-      "appearance_note": "hex values inside 'appearance' are model guesses; 'measured_palette' is read from real pixels (y_mean 0=top of body, 1=bottom).",
-      "measured_palette": [
-        {
-          "hex": "#f9dfc3",
-          "share": 0.323,
-          "y_mean": 0.41
-        },
-        {
-          "hex": "#42373d",
-          "share": 0.223,
-          "y_mean": 0.61
-        },
-        {
-          "hex": "#675756",
-          "share": 0.14,
-          "y_mean": 0.57
-        },
-        {
-          "hex": "#c7b39e",
-          "share": 0.117,
-          "y_mean": 0.44
-        },
-        {
-          "hex": "#211c22",
-          "share": 0.113,
-          "y_mean": 0.58
-        },
-        {
-          "hex": "#968277",
-          "share": 0.083,
-          "y_mean": 0.48
-        }
-      ],
-      "common_expressions": {
-        "happy": 0.833,
-        "neutral": 0.167
-      },
-      "common_actions": {
-        "idle": 0.333,
-        "carry": 0.333,
-        "talk": 0.167,
-        "look_around": 0.167
-      },
-      "reference_crops": [
-        "characters/look_036/front__DghVkR2yGkj_21.jpg",
-        "characters/look_036/three_quarter__DghVkR2yGkj_20.jpg",
-        "characters/look_036/side__DghVkR2yGkj_22.jpg"
-      ],
-      "reference_views": [
-        {
-          "view": "front",
-          "visible": "upper_body",
-          "caption_fraction": 0.006
-        },
-        {
-          "view": "three_quarter",
-          "visible": "full_body",
-          "caption_fraction": 0.001
-        },
-        {
-          "view": "side",
-          "visible": "partial",
-          "caption_fraction": 0.0
-        }
-      ]
-    },
-    {
-      "id": "look_037",
-      "key": "messy_short_hair|yellow|yellow|solid|orange",
-      "sightings": 6,
-      "reels": [
-        "DghVkR2yGkj"
-      ],
-      "rig_type": "classic_blocky",
-      "appearance": {
-        "hair_style": "messy_short_hair",
-        "hair_color_name": "yellow",
-        "top_desc": "yellow patterned top with glowing elements",
-        "top_color_name": "yellow",
-        "top_pattern": "solid",
-        "bottom_desc": "matching trousers",
-        "bottom_color_name": "orange",
-        "shoes": "other",
-        "face_style": "standard smile",
-        "body_type": "classic_blocky",
-        "notable": "carries glowing lantern",
-        "hair_hex": "#f5d13d",
-        "skin_hex": "#f2f2f2",
-        "top_hex": "#f5cb2f",
-        "bottom_hex": "#cf6d17",
-        "accessories": [
-          "glowing lantern"
-        ]
-      },
-      "appearance_note": "hex values inside 'appearance' are model guesses; 'measured_palette' is read from real pixels (y_mean 0=top of body, 1=bottom).",
-      "measured_palette": [],
-      "common_expressions": {
-        "neutral": 0.833,
-        "happy": 0.167
-      },
-      "common_actions": {
-        "hold_item": 0.5,
-        "walk": 0.5
-      },
-      "reference_crops": [
-        "characters/look_037/three_quarter__DghVkR2yGkj_109.jpg"
-      ],
-      "reference_views": [
-        {
-          "view": "three_quarter",
-          "visible": "full_body",
-          "caption_fraction": 0.17
         }
       ]
     },
@@ -2515,22 +2071,22 @@
         },
         {
           "hex": "#d1c5b5",
-          "share": 0.166,
+          "share": 0.163,
           "y_mean": 0.45
         },
         {
-          "hex": "#cbad58",
-          "share": 0.106,
+          "hex": "#c9ac5a",
+          "share": 0.111,
           "y_mean": 0.42
         },
         {
-          "hex": "#79684d",
-          "share": 0.083,
+          "hex": "#79674c",
+          "share": 0.081,
           "y_mean": 0.5
         },
         {
-          "hex": "#5990da",
-          "share": 0.05,
+          "hex": "#5990d9",
+          "share": 0.051,
           "y_mean": 0.14
         }
       ],
@@ -2592,27 +2148,27 @@
       "measured_palette": [
         {
           "hex": "#0c090e",
-          "share": 0.374,
+          "share": 0.376,
           "y_mean": 0.47
         },
         {
-          "hex": "#684526",
-          "share": 0.205,
+          "hex": "#694527",
+          "share": 0.206,
           "y_mean": 0.58
         },
         {
-          "hex": "#9c8e7e",
-          "share": 0.189,
+          "hex": "#9d8e7e",
+          "share": 0.19,
           "y_mean": 0.43
         },
         {
-          "hex": "#dacaad",
-          "share": 0.129,
+          "hex": "#dbcbae",
+          "share": 0.126,
           "y_mean": 0.54
         },
         {
-          "hex": "#dd451f",
-          "share": 0.076,
+          "hex": "#df441f",
+          "share": 0.074,
           "y_mean": 0.52
         },
         {
@@ -2791,13 +2347,13 @@
           "y_mean": 0.62
         },
         {
-          "hex": "#27435e",
+          "hex": "#26435e",
           "share": 0.065,
           "y_mean": 0.72
         },
         {
           "hex": "#b65824",
-          "share": 0.059,
+          "share": 0.058,
           "y_mean": 0.51
         }
       ],
@@ -2861,34 +2417,34 @@
       "appearance_note": "hex values inside 'appearance' are model guesses; 'measured_palette' is read from real pixels (y_mean 0=top of body, 1=bottom).",
       "measured_palette": [
         {
-          "hex": "#1b202e",
-          "share": 0.275,
+          "hex": "#22150f",
+          "share": 0.272,
+          "y_mean": 0.39
+        },
+        {
+          "hex": "#1b202f",
+          "share": 0.271,
           "y_mean": 0.69
         },
         {
-          "hex": "#22150e",
-          "share": 0.266,
-          "y_mean": 0.38
-        },
-        {
-          "hex": "#967850",
-          "share": 0.191,
-          "y_mean": 0.45
-        },
-        {
-          "hex": "#2f6529",
-          "share": 0.127,
+          "hex": "#8c734c",
+          "share": 0.162,
           "y_mean": 0.47
         },
         {
-          "hex": "#593d2d",
-          "share": 0.097,
+          "hex": "#2f6529",
+          "share": 0.126,
+          "y_mean": 0.47
+        },
+        {
+          "hex": "#583c2c",
+          "share": 0.092,
           "y_mean": 0.5
         },
         {
-          "hex": "#ccb89d",
-          "share": 0.044,
-          "y_mean": 0.41
+          "hex": "#c8a382",
+          "share": 0.078,
+          "y_mean": 0.38
         }
       ],
       "common_expressions": {
@@ -2954,34 +2510,34 @@
       "appearance_note": "hex values inside 'appearance' are model guesses; 'measured_palette' is read from real pixels (y_mean 0=top of body, 1=bottom).",
       "measured_palette": [
         {
-          "hex": "#191e28",
-          "share": 0.328,
-          "y_mean": 0.59
+          "hex": "#1b202a",
+          "share": 0.354,
+          "y_mean": 0.58
         },
         {
-          "hex": "#535860",
-          "share": 0.197,
-          "y_mean": 0.49
+          "hex": "#aeb8c0",
+          "share": 0.208,
+          "y_mean": 0.51
         },
         {
-          "hex": "#b5bfc9",
-          "share": 0.166,
-          "y_mean": 0.52
+          "hex": "#5e636a",
+          "share": 0.205,
+          "y_mean": 0.47
         },
         {
-          "hex": "#b36822",
-          "share": 0.112,
+          "hex": "#b26722",
+          "share": 0.114,
           "y_mean": 0.5
         },
         {
-          "hex": "#728da9",
-          "share": 0.108,
+          "hex": "#f0b657",
+          "share": 0.09,
           "y_mean": 0.37
         },
         {
-          "hex": "#f0b658",
-          "share": 0.089,
-          "y_mean": 0.37
+          "hex": "#3688e2",
+          "share": 0.029,
+          "y_mean": 0.13
         }
       ],
       "common_expressions": {
@@ -3039,34 +2595,34 @@
       "appearance_note": "hex values inside 'appearance' are model guesses; 'measured_palette' is read from real pixels (y_mean 0=top of body, 1=bottom).",
       "measured_palette": [
         {
-          "hex": "#5f8c2d",
-          "share": 0.405,
-          "y_mean": 0.55
+          "hex": "#578427",
+          "share": 0.27,
+          "y_mean": 0.58
         },
         {
-          "hex": "#89b551",
-          "share": 0.202,
+          "hex": "#719c3c",
+          "share": 0.211,
+          "y_mean": 0.49
+        },
+        {
+          "hex": "#281e0e",
+          "share": 0.188,
+          "y_mean": 0.39
+        },
+        {
+          "hex": "#90bb58",
+          "share": 0.142,
           "y_mean": 0.48
         },
         {
-          "hex": "#1f1608",
-          "share": 0.133,
-          "y_mean": 0.29
+          "hex": "#704a37",
+          "share": 0.101,
+          "y_mean": 0.73
         },
         {
-          "hex": "#463e28",
-          "share": 0.118,
-          "y_mean": 0.71
-        },
-        {
-          "hex": "#e8c593",
-          "share": 0.089,
-          "y_mean": 0.34
-        },
-        {
-          "hex": "#94553b",
-          "share": 0.053,
-          "y_mean": 0.67
+          "hex": "#e8c693",
+          "share": 0.087,
+          "y_mean": 0.33
         }
       ],
       "common_expressions": {
@@ -3117,18 +2673,18 @@
       "appearance_note": "hex values inside 'appearance' are model guesses; 'measured_palette' is read from real pixels (y_mean 0=top of body, 1=bottom).",
       "measured_palette": [
         {
-          "hex": "#63472a",
+          "hex": "#62472a",
           "share": 0.229,
           "y_mean": 0.5
         },
         {
-          "hex": "#826f63",
-          "share": 0.228,
+          "hex": "#826f62",
+          "share": 0.229,
           "y_mean": 0.66
         },
         {
           "hex": "#0b0302",
-          "share": 0.176,
+          "share": 0.175,
           "y_mean": 0.39
         },
         {
@@ -3204,17 +2760,17 @@
       "measured_palette": [
         {
           "hex": "#090604",
-          "share": 0.267,
+          "share": 0.27,
           "y_mean": 0.34
         },
         {
           "hex": "#784620",
-          "share": 0.21,
+          "share": 0.209,
           "y_mean": 0.62
         },
         {
-          "hex": "#231c19",
-          "share": 0.165,
+          "hex": "#231d19",
+          "share": 0.162,
           "y_mean": 0.45
         },
         {
@@ -3228,8 +2784,8 @@
           "y_mean": 0.54
         },
         {
-          "hex": "#ded7ca",
-          "share": 0.061,
+          "hex": "#ddd6ca",
+          "share": 0.062,
           "y_mean": 0.59
         }
       ],
@@ -3280,22 +2836,22 @@
       "appearance_note": "hex values inside 'appearance' are model guesses; 'measured_palette' is read from real pixels (y_mean 0=top of body, 1=bottom).",
       "measured_palette": [
         {
-          "hex": "#03030b",
-          "share": 0.695,
-          "y_mean": 0.53
+          "hex": "#020108",
+          "share": 0.602,
+          "y_mean": 0.54
         },
         {
-          "hex": "#77421e",
-          "share": 0.131,
-          "y_mean": 0.64
+          "hex": "#19141f",
+          "share": 0.149,
+          "y_mean": 0.35
         },
         {
-          "hex": "#341d15",
-          "share": 0.063,
-          "y_mean": 0.21
+          "hex": "#75401e",
+          "share": 0.139,
+          "y_mean": 0.63
         },
         {
-          "hex": "#8e7e67",
+          "hex": "#8e7d67",
           "share": 0.052,
           "y_mean": 0.65
         },
@@ -3363,34 +2919,34 @@
       "appearance_note": "hex values inside 'appearance' are model guesses; 'measured_palette' is read from real pixels (y_mean 0=top of body, 1=bottom).",
       "measured_palette": [
         {
-          "hex": "#191626",
-          "share": 0.243,
+          "hex": "#191526",
+          "share": 0.239,
           "y_mean": 0.72
         },
         {
           "hex": "#897f6b",
-          "share": 0.184,
+          "share": 0.186,
           "y_mean": 0.71
         },
         {
-          "hex": "#8d4f8b",
-          "share": 0.181,
+          "hex": "#ad72ad",
+          "share": 0.182,
+          "y_mean": 0.37
+        },
+        {
+          "hex": "#884a85",
+          "share": 0.171,
           "y_mean": 0.32
         },
         {
-          "hex": "#b076b0",
-          "share": 0.158,
-          "y_mean": 0.38
-        },
-        {
-          "hex": "#9da79f",
-          "share": 0.122,
+          "hex": "#9ea7a0",
+          "share": 0.124,
           "y_mean": 0.27
         },
         {
-          "hex": "#56454c",
-          "share": 0.111,
-          "y_mean": 0.44
+          "hex": "#504646",
+          "share": 0.098,
+          "y_mean": 0.47
         }
       ],
       "common_expressions": {
@@ -3450,13 +3006,13 @@
       "appearance_note": "hex values inside 'appearance' are model guesses; 'measured_palette' is read from real pixels (y_mean 0=top of body, 1=bottom).",
       "measured_palette": [
         {
-          "hex": "#392414",
-          "share": 0.331,
-          "y_mean": 0.63
+          "hex": "#382414",
+          "share": 0.329,
+          "y_mean": 0.64
         },
         {
-          "hex": "#afaa96",
-          "share": 0.223,
+          "hex": "#afa995",
+          "share": 0.224,
           "y_mean": 0.61
         },
         {
@@ -3465,18 +3021,18 @@
           "y_mean": 0.27
         },
         {
-          "hex": "#6c482c",
-          "share": 0.128,
+          "hex": "#6b472b",
+          "share": 0.13,
           "y_mean": 0.4
         },
         {
           "hex": "#170b04",
-          "share": 0.112,
+          "share": 0.11,
           "y_mean": 0.48
         },
         {
-          "hex": "#7f7867",
-          "share": 0.073,
+          "hex": "#7f7766",
+          "share": 0.074,
           "y_mean": 0.24
         }
       ],
@@ -3504,175 +3060,221 @@
       ]
     },
     {
-      "id": "look_005",
-      "key": "short_blonde_hair_with_stubble|blonde|black|solid|black",
+      "id": "look_091",
+      "key": "wavy_short|yellow|black|solid|black",
       "sightings": 3,
       "reels": [
         "DghVkR2yGkj"
       ],
       "rig_type": "classic_blocky",
       "appearance": {
-        "hair_style": "short_blonde_hair_with_stubble",
-        "hair_color_name": "blonde",
-        "top_desc": "dark jacket with open collar",
+        "hair_style": "wavy_short",
+        "hair_color_name": "yellow",
+        "top_desc": "black jacket over collared shirt",
         "top_color_name": "black",
         "top_pattern": "solid",
-        "bottom_desc": "dark trousers",
+        "bottom_desc": "black trousers",
         "bottom_color_name": "black",
-        "shoes": "other",
-        "face_style": "detailed expression face",
+        "shoes": "none",
+        "face_style": "stubble chin wide mouth",
         "body_type": "classic_blocky",
-        "notable": "facial stubble and dropped jaw",
-        "hair_hex": "#ffee33",
-        "skin_hex": "#e0bc85",
-        "top_hex": "#222222",
-        "bottom_hex": "#222222",
+        "notable": "facial stubble",
+        "hair_hex": "#ffea3d",
+        "skin_hex": "#ffe3a3",
+        "top_hex": "#2b2b2b",
+        "bottom_hex": "#1f1f1f",
         "accessories": []
       },
       "appearance_note": "hex values inside 'appearance' are model guesses; 'measured_palette' is read from real pixels (y_mean 0=top of body, 1=bottom).",
       "measured_palette": [
         {
-          "hex": "#29161b",
-          "share": 0.299,
-          "y_mean": 0.45
+          "hex": "#342004",
+          "share": 0.288,
+          "y_mean": 0.6
         },
         {
-          "hex": "#be7743",
-          "share": 0.263,
-          "y_mean": 0.7
+          "hex": "#98581e",
+          "share": 0.246,
+          "y_mean": 0.49
         },
         {
-          "hex": "#a15328",
-          "share": 0.17,
-          "y_mean": 0.74
+          "hex": "#fee30a",
+          "share": 0.146,
+          "y_mean": 0.17
         },
         {
-          "hex": "#643d3e",
-          "share": 0.142,
-          "y_mean": 0.32
+          "hex": "#f0b64a",
+          "share": 0.132,
+          "y_mean": 0.75
         },
         {
-          "hex": "#fbd9e9",
-          "share": 0.069,
-          "y_mean": 0.1
+          "hex": "#ef9915",
+          "share": 0.121,
+          "y_mean": 0.43
         },
         {
-          "hex": "#d6a79d",
-          "share": 0.057,
-          "y_mean": 0.21
+          "hex": "#ece290",
+          "share": 0.068,
+          "y_mean": 0.56
         }
       ],
       "common_expressions": {
-        "annoyed": 0.333,
         "surprised": 0.333,
-        "neutral": 0.333
+        "neutral": 0.333,
+        "worried": 0.333
       },
       "common_actions": {
-        "idle": 0.333,
-        "recoil": 0.333,
-        "jump": 0.333
+        "point": 0.333,
+        "walk": 0.333,
+        "idle": 0.333
       },
       "reference_crops": [
-        "characters/look_005/other__DghVkR2yGkj_17.jpg",
-        "characters/look_005/front__DghVkR2yGkj_12.jpg"
+        "characters/look_091/front__DghVkR2yGkj_6.jpg",
+        "characters/look_091/back__DghVkR2yGkj_10.jpg"
       ],
       "reference_views": [
         {
-          "view": "other",
-          "visible": "partial",
-          "caption_fraction": 0.007
-        },
-        {
           "view": "front",
           "visible": "upper_body",
-          "caption_fraction": 0.013
+          "caption_fraction": 0.004
+        },
+        {
+          "view": "back",
+          "visible": "upper_body",
+          "caption_fraction": 0.001
         }
       ]
     },
     {
-      "id": "look_051",
-      "key": "short_parted_glowing_hair|yellow|tan|striped|olive_grey",
+      "id": "look_092",
+      "key": "medium_wavy|glowing_white_pink|white|graphic_text|grey",
+      "sightings": 3,
+      "reels": [
+        "DghVkR2yGkj"
+      ],
+      "rig_type": "glow_entity",
+      "appearance": {
+        "hair_style": "medium_wavy",
+        "hair_color_name": "glowing_white_pink",
+        "top_desc": "white top with crescent moon icon",
+        "top_color_name": "white",
+        "top_pattern": "graphic_text",
+        "bottom_desc": "dark trousers",
+        "bottom_color_name": "grey",
+        "shoes": "none",
+        "face_style": "minimalist simple face",
+        "body_type": "glow_entity",
+        "notable": "glowing head and moon chest emblem",
+        "hair_hex": "#fce8ff",
+        "skin_hex": "#ffffff",
+        "top_hex": "#f0f0ff",
+        "bottom_hex": "#404050",
+        "accessories": []
+      },
+      "appearance_note": "hex values inside 'appearance' are model guesses; 'measured_palette' is read from real pixels (y_mean 0=top of body, 1=bottom).",
+      "measured_palette": [],
+      "common_expressions": {
+        "surprised": 0.667,
+        "happy": 0.333
+      },
+      "common_actions": {
+        "idle": 1.0
+      },
+      "reference_crops": [
+        "characters/look_092/front__DghVkR2yGkj_8.jpg"
+      ],
+      "reference_views": [
+        {
+          "view": "front",
+          "visible": "upper_body",
+          "caption_fraction": 0.151
+        }
+      ]
+    },
+    {
+      "id": "look_093",
+      "key": "short_combed|bright_yellow_glowing|brown|plaid|dark_brown",
       "sightings": 3,
       "reels": [
         "DghVkR2yGkj"
       ],
       "rig_type": "classic_blocky",
       "appearance": {
-        "hair_style": "short_parted_glowing_hair",
-        "hair_color_name": "yellow",
-        "top_desc": "knit patterned sweater with horizontal stripes",
-        "top_color_name": "tan",
-        "top_pattern": "striped",
-        "bottom_desc": "greenish-grey casual trousers",
-        "bottom_color_name": "olive_grey",
-        "shoes": "matching trouser cuffs",
-        "face_style": "square glasses with heart eyes",
+        "hair_style": "short_combed",
+        "hair_color_name": "bright_yellow_glowing",
+        "top_desc": "brown plaid collared button-down shirt",
+        "top_color_name": "brown",
+        "top_pattern": "plaid",
+        "bottom_desc": "dark brown blocky trousers",
+        "bottom_color_name": "dark_brown",
+        "shoes": "none",
+        "face_style": "roblox simple cartoon face",
         "body_type": "classic_blocky",
-        "notable": "emits yellow sunlight glow",
-        "hair_hex": "#e6ca65",
-        "skin_hex": "#fae59a",
-        "top_hex": "#8c7e5a",
-        "bottom_hex": "#5e5f52",
+        "notable": "hair emits intense bright yellow light",
+        "hair_hex": "#ffee11",
+        "skin_hex": "#ffca55",
+        "top_hex": "#5a4d3f",
+        "bottom_hex": "#343028",
         "accessories": [
-          "glasses"
+          "hair glow"
         ]
       },
       "appearance_note": "hex values inside 'appearance' are model guesses; 'measured_palette' is read from real pixels (y_mean 0=top of body, 1=bottom).",
       "measured_palette": [
         {
-          "hex": "#5d4524",
-          "share": 0.238,
-          "y_mean": 0.64
-        },
-        {
-          "hex": "#86653a",
-          "share": 0.211,
+          "hex": "#6f5639",
+          "share": 0.243,
           "y_mean": 0.53
         },
         {
-          "hex": "#fcde92",
-          "share": 0.18,
-          "y_mean": 0.62
+          "hex": "#322511",
+          "share": 0.209,
+          "y_mean": 0.66
         },
         {
-          "hex": "#b08b55",
-          "share": 0.178,
+          "hex": "#f1cd79",
+          "share": 0.207,
+          "y_mean": 0.43
+        },
+        {
+          "hex": "#a4875f",
+          "share": 0.161,
           "y_mean": 0.45
         },
         {
-          "hex": "#e2ba69",
-          "share": 0.154,
-          "y_mean": 0.24
+          "hex": "#cec9d1",
+          "share": 0.14,
+          "y_mean": 0.52
         },
         {
-          "hex": "#110907",
-          "share": 0.038,
-          "y_mean": 0.28
+          "hex": "#fbf00f",
+          "share": 0.039,
+          "y_mean": 0.12
         }
       ],
       "common_expressions": {
-        "love": 0.667,
-        "happy": 0.333
+        "worried": 0.333,
+        "scared": 0.333,
+        "neutral": 0.333
       },
       "common_actions": {
-        "idle": 0.333,
-        "talk": 0.333,
-        "cheer": 0.333
+        "idle": 0.667,
+        "recoil": 0.333
       },
       "reference_crops": [
-        "characters/look_051/three_quarter__DghVkR2yGkj_20.jpg",
-        "characters/look_051/front__DghVkR2yGkj_23.jpg"
+        "characters/look_093/side__DghVkR2yGkj_20.jpg",
+        "characters/look_093/front__DghVkR2yGkj_14.jpg"
       ],
       "reference_views": [
         {
-          "view": "three_quarter",
+          "view": "side",
           "visible": "full_body",
           "caption_fraction": 0.0
         },
         {
           "view": "front",
           "visible": "full_body",
-          "caption_fraction": 0.006
+          "caption_fraction": 0.01
         }
       ]
     },
@@ -3710,29 +3312,29 @@
           "y_mean": 0.52
         },
         {
-          "hex": "#a1988b",
-          "share": 0.255,
-          "y_mean": 0.66
+          "hex": "#a0978a",
+          "share": 0.264,
+          "y_mean": 0.65
         },
         {
-          "hex": "#6c230d",
-          "share": 0.134,
+          "hex": "#6d230c",
+          "share": 0.133,
           "y_mean": 0.41
         },
         {
-          "hex": "#8e5c33",
-          "share": 0.116,
-          "y_mean": 0.21
+          "hex": "#6d5852",
+          "share": 0.079,
+          "y_mean": 0.37
+        },
+        {
+          "hex": "#a35b2e",
+          "share": 0.072,
+          "y_mean": 0.14
         },
         {
           "hex": "#e5d4b8",
           "share": 0.055,
           "y_mean": 0.59
-        },
-        {
-          "hex": "#735a71",
-          "share": 0.043,
-          "y_mean": 0.43
         }
       ],
       "common_expressions": {
@@ -3787,34 +3389,34 @@
       "appearance_note": "hex values inside 'appearance' are model guesses; 'measured_palette' is read from real pixels (y_mean 0=top of body, 1=bottom).",
       "measured_palette": [
         {
-          "hex": "#100603",
-          "share": 0.42,
+          "hex": "#0f0603",
+          "share": 0.415,
           "y_mean": 0.46
         },
         {
-          "hex": "#47180a",
-          "share": 0.181,
+          "hex": "#44170a",
+          "share": 0.175,
           "y_mean": 0.58
         },
         {
-          "hex": "#722611",
-          "share": 0.132,
+          "hex": "#702510",
+          "share": 0.144,
           "y_mean": 0.56
         },
         {
-          "hex": "#a38872",
-          "share": 0.113,
-          "y_mean": 0.59
+          "hex": "#a48973",
+          "share": 0.111,
+          "y_mean": 0.58
         },
         {
-          "hex": "#ccbdb1",
-          "share": 0.1,
+          "hex": "#ccbdb2",
+          "share": 0.099,
           "y_mean": 0.33
         },
         {
-          "hex": "#745b4c",
-          "share": 0.054,
-          "y_mean": 0.57
+          "hex": "#765d4d",
+          "share": 0.056,
+          "y_mean": 0.58
         }
       ],
       "common_expressions": {
@@ -3864,18 +3466,18 @@
       "appearance_note": "hex values inside 'appearance' are model guesses; 'measured_palette' is read from real pixels (y_mean 0=top of body, 1=bottom).",
       "measured_palette": [
         {
-          "hex": "#151007",
-          "share": 0.464,
+          "hex": "#150f07",
+          "share": 0.462,
           "y_mean": 0.45
         },
         {
-          "hex": "#593e26",
-          "share": 0.151,
+          "hex": "#583e26",
+          "share": 0.153,
           "y_mean": 0.76
         },
         {
           "hex": "#352318",
-          "share": 0.145,
+          "share": 0.146,
           "y_mean": 0.6
         },
         {
@@ -3884,13 +3486,13 @@
           "y_mean": 0.28
         },
         {
-          "hex": "#b79670",
-          "share": 0.078,
+          "hex": "#b89670",
+          "share": 0.077,
           "y_mean": 0.39
         },
         {
-          "hex": "#7d7069",
-          "share": 0.046,
+          "hex": "#7d7169",
+          "share": 0.047,
           "y_mean": 0.69
         }
       ],
@@ -3972,7 +3574,7 @@
           "y_mean": 0.31
         },
         {
-          "hex": "#b8a77d",
+          "hex": "#b8a77e",
           "share": 0.074,
           "y_mean": 0.58
         }
@@ -4033,33 +3635,33 @@
       "measured_palette": [
         {
           "hex": "#040405",
-          "share": 0.355,
+          "share": 0.35,
           "y_mean": 0.65
         },
         {
           "hex": "#7f0102",
-          "share": 0.209,
+          "share": 0.208,
           "y_mean": 0.16
         },
         {
-          "hex": "#6c563f",
-          "share": 0.171,
-          "y_mean": 0.5
+          "hex": "#695239",
+          "share": 0.156,
+          "y_mean": 0.51
         },
         {
-          "hex": "#523215",
-          "share": 0.135,
-          "y_mean": 0.48
+          "hex": "#4e2e12",
+          "share": 0.123,
+          "y_mean": 0.47
         },
         {
-          "hex": "#757474",
-          "share": 0.073,
-          "y_mean": 0.73
+          "hex": "#766f6a",
+          "share": 0.102,
+          "y_mean": 0.66
         },
         {
-          "hex": "#707411",
-          "share": 0.058,
-          "y_mean": 0.65
+          "hex": "#707311",
+          "share": 0.06,
+          "y_mean": 0.64
         }
       ],
       "common_expressions": {
@@ -4109,9 +3711,9 @@
       "appearance_note": "hex values inside 'appearance' are model guesses; 'measured_palette' is read from real pixels (y_mean 0=top of body, 1=bottom).",
       "measured_palette": [
         {
-          "hex": "#52170a",
-          "share": 0.364,
-          "y_mean": 0.39
+          "hex": "#511609",
+          "share": 0.373,
+          "y_mean": 0.4
         },
         {
           "hex": "#a5804f",
@@ -4124,9 +3726,9 @@
           "y_mean": 0.68
         },
         {
-          "hex": "#0e0301",
-          "share": 0.116,
-          "y_mean": 0.6
+          "hex": "#0b0201",
+          "share": 0.107,
+          "y_mean": 0.61
         },
         {
           "hex": "#c4b696",
@@ -4136,7 +3738,7 @@
         {
           "hex": "#b54b23",
           "share": 0.092,
-          "y_mean": 0.45
+          "y_mean": 0.46
         }
       ],
       "common_expressions": {
@@ -4191,34 +3793,34 @@
       "appearance_note": "hex values inside 'appearance' are model guesses; 'measured_palette' is read from real pixels (y_mean 0=top of body, 1=bottom).",
       "measured_palette": [
         {
-          "hex": "#6c4417",
-          "share": 0.286,
-          "y_mean": 0.62
-        },
-        {
           "hex": "#3d260e",
-          "share": 0.278,
+          "share": 0.279,
           "y_mean": 0.6
         },
         {
-          "hex": "#847352",
-          "share": 0.222,
-          "y_mean": 0.53
+          "hex": "#6d4114",
+          "share": 0.255,
+          "y_mean": 0.66
         },
         {
-          "hex": "#99a598",
-          "share": 0.095,
+          "hex": "#6b6847",
+          "share": 0.195,
+          "y_mean": 0.31
+        },
+        {
+          "hex": "#8f8067",
+          "share": 0.102,
+          "y_mean": 0.78
+        },
+        {
+          "hex": "#9aa79a",
+          "share": 0.087,
           "y_mean": 0.13
         },
         {
           "hex": "#040201",
-          "share": 0.083,
-          "y_mean": 0.26
-        },
-        {
-          "hex": "#346e60",
-          "share": 0.036,
-          "y_mean": 0.35
+          "share": 0.084,
+          "y_mean": 0.27
         }
       ],
       "common_expressions": {
@@ -4286,8 +3888,8 @@
         },
         {
           "hex": "#727f88",
-          "share": 0.209,
-          "y_mean": 0.57
+          "share": 0.207,
+          "y_mean": 0.56
         },
         {
           "hex": "#070505",
@@ -4295,14 +3897,14 @@
           "y_mean": 0.46
         },
         {
-          "hex": "#11274b",
-          "share": 0.086,
+          "hex": "#11284b",
+          "share": 0.087,
           "y_mean": 0.22
         },
         {
-          "hex": "#454f56",
+          "hex": "#475056",
           "share": 0.054,
-          "y_mean": 0.53
+          "y_mean": 0.54
         }
       ],
       "common_expressions": {
@@ -4355,34 +3957,34 @@
       "appearance_note": "hex values inside 'appearance' are model guesses; 'measured_palette' is read from real pixels (y_mean 0=top of body, 1=bottom).",
       "measured_palette": [
         {
-          "hex": "#251523",
-          "share": 0.27,
-          "y_mean": 0.5
+          "hex": "#2a131a",
+          "share": 0.226,
+          "y_mean": 0.47
         },
         {
-          "hex": "#1f5b7d",
-          "share": 0.177,
-          "y_mean": 0.5
+          "hex": "#4eadb0",
+          "share": 0.2,
+          "y_mean": 0.63
         },
         {
-          "hex": "#39a7b3",
-          "share": 0.177,
-          "y_mean": 0.57
+          "hex": "#abbcbe",
+          "share": 0.161,
+          "y_mean": 0.51
         },
         {
-          "hex": "#7d9e97",
-          "share": 0.132,
-          "y_mean": 0.58
+          "hex": "#2a7b8a",
+          "share": 0.152,
+          "y_mean": 0.6
         },
         {
-          "hex": "#b1c4c6",
-          "share": 0.128,
-          "y_mean": 0.52
+          "hex": "#6b7862",
+          "share": 0.144,
+          "y_mean": 0.34
         },
         {
-          "hex": "#647258",
-          "share": 0.116,
-          "y_mean": 0.33
+          "hex": "#102d64",
+          "share": 0.117,
+          "y_mean": 0.45
         }
       ],
       "common_expressions": {
@@ -4440,34 +4042,34 @@
       "appearance_note": "hex values inside 'appearance' are model guesses; 'measured_palette' is read from real pixels (y_mean 0=top of body, 1=bottom).",
       "measured_palette": [
         {
-          "hex": "#322a21",
-          "share": 0.28,
-          "y_mean": 0.58
+          "hex": "#3b2c24",
+          "share": 0.295,
+          "y_mean": 0.54
         },
         {
-          "hex": "#141610",
-          "share": 0.229,
-          "y_mean": 0.53
+          "hex": "#171911",
+          "share": 0.278,
+          "y_mean": 0.55
         },
         {
-          "hex": "#5b3b2f",
-          "share": 0.227,
-          "y_mean": 0.45
+          "hex": "#684837",
+          "share": 0.272,
+          "y_mean": 0.49
         },
         {
-          "hex": "#76593e",
-          "share": 0.114,
-          "y_mean": 0.53
-        },
-        {
-          "hex": "#aaaa9d",
-          "share": 0.086,
+          "hex": "#a3a4a5",
+          "share": 0.081,
           "y_mean": 0.58
         },
         {
           "hex": "#58a3cc",
           "share": 0.064,
           "y_mean": 0.13
+        },
+        {
+          "hex": "#e5cd30",
+          "share": 0.01,
+          "y_mean": 0.62
         }
       ],
       "common_expressions": {
@@ -4516,34 +4118,34 @@
       "appearance_note": "hex values inside 'appearance' are model guesses; 'measured_palette' is read from real pixels (y_mean 0=top of body, 1=bottom).",
       "measured_palette": [
         {
-          "hex": "#0a0a0d",
-          "share": 0.369,
+          "hex": "#0b0b0f",
+          "share": 0.404,
           "y_mean": 0.49
         },
         {
-          "hex": "#28292d",
-          "share": 0.175,
+          "hex": "#a78169",
+          "share": 0.155,
+          "y_mean": 0.51
+        },
+        {
+          "hex": "#2d2e32",
+          "share": 0.15,
           "y_mean": 0.39
         },
         {
-          "hex": "#a48068",
-          "share": 0.168,
-          "y_mean": 0.5
+          "hex": "#cbc8c9",
+          "share": 0.105,
+          "y_mean": 0.68
         },
         {
-          "hex": "#ccc9ca",
-          "share": 0.1,
-          "y_mean": 0.69
+          "hex": "#6f5c4f",
+          "share": 0.101,
+          "y_mean": 0.39
         },
         {
-          "hex": "#68574d",
-          "share": 0.098,
-          "y_mean": 0.4
-        },
-        {
-          "hex": "#adabac",
-          "share": 0.09,
-          "y_mean": 0.71
+          "hex": "#adaaab",
+          "share": 0.086,
+          "y_mean": 0.72
         }
       ],
       "common_expressions": {
@@ -4599,12 +4201,12 @@
       "measured_palette": [
         {
           "hex": "#492922",
-          "share": 0.41,
+          "share": 0.409,
           "y_mean": 0.48
         },
         {
           "hex": "#2a1613",
-          "share": 0.299,
+          "share": 0.3,
           "y_mean": 0.54
         },
         {
@@ -4682,17 +4284,17 @@
       "measured_palette": [
         {
           "hex": "#181414",
-          "share": 0.349,
+          "share": 0.348,
           "y_mean": 0.48
         },
         {
-          "hex": "#6598d2",
-          "share": 0.2,
+          "hex": "#6498d2",
+          "share": 0.201,
           "y_mean": 0.63
         },
         {
           "hex": "#3d5e8a",
-          "share": 0.176,
+          "share": 0.175,
           "y_mean": 0.24
         },
         {
@@ -4701,13 +4303,13 @@
           "y_mean": 0.78
         },
         {
-          "hex": "#d1a480",
+          "hex": "#d1a481",
           "share": 0.102,
           "y_mean": 0.43
         },
         {
-          "hex": "#705d55",
-          "share": 0.057,
+          "hex": "#705c54",
+          "share": 0.056,
           "y_mean": 0.47
         }
       ],
@@ -4727,6 +4329,162 @@
           "view": "front",
           "visible": "full_body",
           "caption_fraction": 0.012
+        }
+      ]
+    },
+    {
+      "id": "look_094",
+      "key": "short|brown|brown|solid|blue",
+      "sightings": 2,
+      "reels": [
+        "Dggw83iSs3M"
+      ],
+      "rig_type": "classic_blocky",
+      "appearance": {
+        "hair_style": "short",
+        "hair_color_name": "brown",
+        "top_desc": "brown jacket",
+        "top_color_name": "brown",
+        "top_pattern": "solid",
+        "bottom_desc": "blue jeans",
+        "bottom_color_name": "blue",
+        "shoes": "not_visible",
+        "face_style": "blocky_roblox",
+        "body_type": "classic_blocky",
+        "notable": "back to camera looking at scoreboard",
+        "hair_hex": "#5D4037",
+        "skin_hex": "#FFDBAC",
+        "top_hex": "#795548",
+        "bottom_hex": "#1E3A8A",
+        "accessories": []
+      },
+      "appearance_note": "hex values inside 'appearance' are model guesses; 'measured_palette' is read from real pixels (y_mean 0=top of body, 1=bottom).",
+      "measured_palette": [
+        {
+          "hex": "#d9cec2",
+          "share": 0.278,
+          "y_mean": 0.63
+        },
+        {
+          "hex": "#56a7d5",
+          "share": 0.213,
+          "y_mean": 0.23
+        },
+        {
+          "hex": "#5a3b31",
+          "share": 0.174,
+          "y_mean": 0.32
+        },
+        {
+          "hex": "#91ab71",
+          "share": 0.135,
+          "y_mean": 0.78
+        },
+        {
+          "hex": "#242020",
+          "share": 0.133,
+          "y_mean": 0.55
+        },
+        {
+          "hex": "#376134",
+          "share": 0.068,
+          "y_mean": 0.75
+        }
+      ],
+      "common_expressions": {
+        "neutral": 0.5,
+        "other": 0.5
+      },
+      "common_actions": {
+        "look_around": 0.5,
+        "idle": 0.5
+      },
+      "reference_crops": [
+        "characters/look_094/back__Dggw83iSs3M_25.jpg"
+      ],
+      "reference_views": [
+        {
+          "view": "back",
+          "visible": "upper_body",
+          "caption_fraction": 0.001
+        }
+      ]
+    },
+    {
+      "id": "look_095",
+      "key": "short|black|red|plaid|blue",
+      "sightings": 2,
+      "reels": [
+        "Dggw83iSs3M"
+      ],
+      "rig_type": "classic_blocky",
+      "appearance": {
+        "hair_style": "short",
+        "hair_color_name": "black",
+        "top_desc": "red plaid shirt",
+        "top_color_name": "red",
+        "top_pattern": "plaid",
+        "bottom_desc": "blue jeans",
+        "bottom_color_name": "blue",
+        "shoes": "brown_boots",
+        "face_style": "blocky_roblox",
+        "body_type": "classic_blocky",
+        "notable": "sitting on crate facing wall",
+        "hair_hex": "#000000",
+        "skin_hex": "#FFDBAC",
+        "top_hex": "#B71C1C",
+        "bottom_hex": "#1E3A8A",
+        "accessories": []
+      },
+      "appearance_note": "hex values inside 'appearance' are model guesses; 'measured_palette' is read from real pixels (y_mean 0=top of body, 1=bottom).",
+      "measured_palette": [
+        {
+          "hex": "#242025",
+          "share": 0.346,
+          "y_mean": 0.61
+        },
+        {
+          "hex": "#dad1c3",
+          "share": 0.253,
+          "y_mean": 0.22
+        },
+        {
+          "hex": "#4f2228",
+          "share": 0.152,
+          "y_mean": 0.55
+        },
+        {
+          "hex": "#ba9667",
+          "share": 0.115,
+          "y_mean": 0.81
+        },
+        {
+          "hex": "#85122d",
+          "share": 0.091,
+          "y_mean": 0.5
+        },
+        {
+          "hex": "#68845d",
+          "share": 0.044,
+          "y_mean": 0.27
+        }
+      ],
+      "common_expressions": {
+        "neutral": 0.5,
+        "other": 0.5
+      },
+      "common_actions": {
+        "sit": 0.5,
+        "idle": 0.5
+      },
+      "reference_crops": [
+        "characters/look_095/back__Dggw83iSs3M_25.jpg"
+      ],
+      "reference_views": [
+        {
+          "view": "back",
+          "visible": "upper_body",
+          "caption_fraction": 0.0
         }
       ]
     },
@@ -4760,27 +4518,27 @@
       "measured_palette": [
         {
           "hex": "#050e21",
-          "share": 0.536,
+          "share": 0.539,
           "y_mean": 0.59
         },
         {
-          "hex": "#232d43",
-          "share": 0.175,
+          "hex": "#232d44",
+          "share": 0.173,
           "y_mean": 0.53
         },
         {
-          "hex": "#605f69",
+          "hex": "#616069",
           "share": 0.108,
           "y_mean": 0.38
         },
         {
-          "hex": "#728eb4",
+          "hex": "#738fb5",
           "share": 0.087,
           "y_mean": 0.37
         },
         {
           "hex": "#a1bbd7",
-          "share": 0.065,
+          "share": 0.064,
           "y_mean": 0.28
         },
         {
@@ -4862,125 +4620,243 @@
       ]
     },
     {
-      "id": "look_009",
-      "key": "glowing_wavy_hair|white|grey|logo|black",
+      "id": "look_096",
+      "key": "medium_shoulder-length|yellow|red|solid|dark_gray",
       "sightings": 2,
       "reels": [
         "DghVkR2yGkj"
       ],
       "rig_type": "classic_blocky",
       "appearance": {
-        "hair_style": "glowing_wavy_hair",
-        "hair_color_name": "white",
-        "top_desc": "grey jacket with crescent logo",
-        "top_color_name": "grey",
-        "top_pattern": "logo",
-        "bottom_desc": "dark pants",
-        "bottom_color_name": "black",
-        "shoes": "other",
-        "face_style": "simple smiley face",
-        "body_type": "classic_blocky",
-        "notable": "glowing aura in snowy environment",
-        "hair_hex": "#ffffff",
-        "skin_hex": "#ffffff",
-        "top_hex": "#666666",
-        "bottom_hex": "#333333",
-        "accessories": []
-      },
-      "appearance_note": "hex values inside 'appearance' are model guesses; 'measured_palette' is read from real pixels (y_mean 0=top of body, 1=bottom).",
-      "measured_palette": [],
-      "common_expressions": {
-        "neutral": 0.5,
-        "surprised": 0.5
-      },
-      "common_actions": {
-        "idle": 0.5,
-        "recoil": 0.5
-      },
-      "reference_crops": [
-        "characters/look_009/front__DghVkR2yGkj_8.jpg"
-      ],
-      "reference_views": [
-        {
-          "view": "front",
-          "visible": "upper_body",
-          "caption_fraction": 0.261
-        }
-      ]
-    },
-    {
-      "id": "look_065",
-      "key": "bald|none|light_blue|solid|light_blue",
-      "sightings": 2,
-      "reels": [
-        "DghVkR2yGkj"
-      ],
-      "rig_type": "classic_blocky",
-      "appearance": {
-        "hair_style": "bald",
-        "hair_color_name": "none",
-        "top_desc": "pale blue baby onesie",
-        "top_color_name": "light_blue",
+        "hair_style": "medium_shoulder-length",
+        "hair_color_name": "yellow",
+        "top_desc": "red long-sleeve top",
+        "top_color_name": "red",
         "top_pattern": "solid",
-        "bottom_desc": "matching onesie legs",
-        "bottom_color_name": "light_blue",
+        "bottom_desc": "dark gray pants",
+        "bottom_color_name": "dark_gray",
         "shoes": "none",
-        "face_style": "classic smile face",
+        "face_style": "classic simple smile",
         "body_type": "classic_blocky",
-        "notable": "miniature classic Roblox noob-style baby",
-        "hair_hex": null,
-        "skin_hex": "#fae082",
-        "top_hex": "#98b1b5",
-        "bottom_hex": "#98b1b5",
+        "notable": "Holding a small yellow blocky baby figure",
+        "hair_hex": "#FFEE00",
+        "skin_hex": "#FFDF6D",
+        "top_hex": "#C82B2B",
+        "bottom_hex": "#383838",
         "accessories": []
       },
       "appearance_note": "hex values inside 'appearance' are model guesses; 'measured_palette' is read from real pixels (y_mean 0=top of body, 1=bottom).",
       "measured_palette": [
         {
-          "hex": "#fadfb2",
-          "share": 0.245,
-          "y_mean": 0.2
+          "hex": "#d6924e",
+          "share": 0.295,
+          "y_mean": 0.62
         },
         {
-          "hex": "#b5ac94",
-          "share": 0.211,
-          "y_mean": 0.59
+          "hex": "#fde30d",
+          "share": 0.193,
+          "y_mean": 0.23
         },
         {
-          "hex": "#ccbea2",
-          "share": 0.198,
-          "y_mean": 0.5
+          "hex": "#fde763",
+          "share": 0.157,
+          "y_mean": 0.44
         },
         {
-          "hex": "#3d3533",
-          "share": 0.141,
-          "y_mean": 0.79
-        },
-        {
-          "hex": "#9a907f",
-          "share": 0.133,
+          "hex": "#a04c14",
+          "share": 0.131,
           "y_mean": 0.64
         },
         {
-          "hex": "#76675b",
-          "share": 0.072,
-          "y_mean": 0.58
+          "hex": "#e9600b",
+          "share": 0.116,
+          "y_mean": 0.39
+        },
+        {
+          "hex": "#462204",
+          "share": 0.109,
+          "y_mean": 0.74
+        }
+      ],
+      "common_expressions": {
+        "happy": 0.5,
+        "neutral": 0.5
+      },
+      "common_actions": {
+        "hold_item": 0.5,
+        "walk": 0.5
+      },
+      "reference_crops": [
+        "characters/look_096/front__DghVkR2yGkj_2.jpg",
+        "characters/look_096/back__DghVkR2yGkj_10.jpg"
+      ],
+      "reference_views": [
+        {
+          "view": "front",
+          "visible": "full_body",
+          "caption_fraction": 0.009
+        },
+        {
+          "view": "back",
+          "visible": "upper_body",
+          "caption_fraction": 0.007
+        }
+      ]
+    },
+    {
+      "id": "look_097",
+      "key": "glowing_medium_length|glowing_pinkish_white|brown|solid|dark_gray",
+      "sightings": 2,
+      "reels": [
+        "DghVkR2yGkj"
+      ],
+      "rig_type": "classic_blocky",
+      "appearance": {
+        "hair_style": "glowing_medium_length",
+        "hair_color_name": "glowing_pinkish_white",
+        "top_desc": "brown sweater jacket",
+        "top_color_name": "brown",
+        "top_pattern": "solid",
+        "bottom_desc": "dark charcoal pants",
+        "bottom_color_name": "dark_gray",
+        "shoes": "none",
+        "face_style": "classic simple smile",
+        "body_type": "classic_blocky",
+        "notable": "Glowing pink hair, holding a small white blocky figure",
+        "hair_hex": "#F7D6FF",
+        "skin_hex": "#FFFFFF",
+        "top_hex": "#4E453C",
+        "bottom_hex": "#3D393B",
+        "accessories": []
+      },
+      "appearance_note": "hex values inside 'appearance' are model guesses; 'measured_palette' is read from real pixels (y_mean 0=top of body, 1=bottom).",
+      "measured_palette": [
+        {
+          "hex": "#4c2d07",
+          "share": 0.273,
+          "y_mean": 0.79
+        },
+        {
+          "hex": "#8a4308",
+          "share": 0.232,
+          "y_mean": 0.56
+        },
+        {
+          "hex": "#fee20c",
+          "share": 0.177,
+          "y_mean": 0.19
+        },
+        {
+          "hex": "#c05d0d",
+          "share": 0.173,
+          "y_mean": 0.37
+        },
+        {
+          "hex": "#eda015",
+          "share": 0.124,
+          "y_mean": 0.46
+        },
+        {
+          "hex": "#f5d260",
+          "share": 0.021,
+          "y_mean": 0.32
         }
       ],
       "common_expressions": {
         "happy": 1.0
       },
       "common_actions": {
-        "idle": 1.0
+        "hold_item": 0.5,
+        "walk": 0.5
       },
       "reference_crops": [
-        "characters/look_065/front__DghVkR2yGkj_23.jpg"
+        "characters/look_097/front__DghVkR2yGkj_5.jpg"
       ],
       "reference_views": [
         {
           "view": "front",
           "visible": "full_body",
           "caption_fraction": 0.0
+        }
+      ]
+    },
+    {
+      "id": "look_098",
+      "key": "short_bowl|blonde|brown|striped|olive",
+      "sightings": 2,
+      "reels": [
+        "DghVkR2yGkj"
+      ],
+      "rig_type": "classic_blocky",
+      "appearance": {
+        "hair_style": "short_bowl",
+        "hair_color_name": "blonde",
+        "top_desc": "long-sleeve sweater with horizontal stripes and patterned yoke",
+        "top_color_name": "brown",
+        "top_pattern": "striped",
+        "bottom_desc": "dark olive trousers",
+        "bottom_color_name": "olive",
+        "shoes": "none_visible",
+        "face_style": "rectangular glasses, heart eye, small mustache-like mouth",
+        "body_type": "classic_blocky",
+        "notable": "Glowing yellow dad figure with glasses and striped sweater",
+        "hair_hex": "#e6c87a",
+        "skin_hex": "#f5d98b",
+        "top_hex": "#9a8563",
+        "bottom_hex": "#66684f",
+        "accessories": [
+          "glasses"
+        ]
+      },
+      "appearance_note": "hex values inside 'appearance' are model guesses; 'measured_palette' is read from real pixels (y_mean 0=top of body, 1=bottom).",
+      "measured_palette": [
+        {
+          "hex": "#5c4425",
+          "share": 0.254,
+          "y_mean": 0.65
+        },
+        {
+          "hex": "#85653a",
+          "share": 0.243,
+          "y_mean": 0.55
+        },
+        {
+          "hex": "#af8a53",
+          "share": 0.171,
+          "y_mean": 0.45
+        },
+        {
+          "hex": "#fddf94",
+          "share": 0.14,
+          "y_mean": 0.61
+        },
+        {
+          "hex": "#e5be6c",
+          "share": 0.13,
+          "y_mean": 0.21
+        },
+        {
+          "hex": "#080405",
+          "share": 0.061,
+          "y_mean": 0.24
+        }
+      ],
+      "common_expressions": {
+        "happy": 0.5,
+        "neutral": 0.5
+      },
+      "common_actions": {
+        "idle": 0.5,
+        "other": 0.5
+      },
+      "reference_crops": [
+        "characters/look_098/front__DghVkR2yGkj_22.jpg"
+      ],
+      "reference_views": [
+        {
+          "view": "front",
+          "visible": "full_body",
+          "caption_fraction": 0.011
         }
       ]
     },
@@ -5065,34 +4941,34 @@
       "appearance_note": "hex values inside 'appearance' are model guesses; 'measured_palette' is read from real pixels (y_mean 0=top of body, 1=bottom).",
       "measured_palette": [
         {
-          "hex": "#410f05",
-          "share": 0.3,
-          "y_mean": 0.46
+          "hex": "#360c04",
+          "share": 0.243,
+          "y_mean": 0.56
         },
         {
-          "hex": "#130705",
-          "share": 0.213,
-          "y_mean": 0.75
+          "hex": "#581c09",
+          "share": 0.207,
+          "y_mean": 0.3
         },
         {
-          "hex": "#927862",
-          "share": 0.141,
-          "y_mean": 0.43
+          "hex": "#0d0604",
+          "share": 0.162,
+          "y_mean": 0.77
         },
         {
-          "hex": "#672810",
+          "hex": "#917861",
+          "share": 0.144,
+          "y_mean": 0.44
+        },
+        {
+          "hex": "#69442d",
           "share": 0.131,
-          "y_mean": 0.28
+          "y_mean": 0.63
         },
         {
           "hex": "#bca690",
           "share": 0.113,
           "y_mean": 0.27
-        },
-        {
-          "hex": "#664935",
-          "share": 0.102,
-          "y_mean": 0.73
         }
       ],
       "common_expressions": {
@@ -5144,27 +5020,27 @@
       "measured_palette": [
         {
           "hex": "#050304",
-          "share": 0.572,
+          "share": 0.57,
           "y_mean": 0.65
         },
         {
-          "hex": "#6c564d",
-          "share": 0.116,
-          "y_mean": 0.24
+          "hex": "#6c554b",
+          "share": 0.112,
+          "y_mean": 0.25
         },
         {
-          "hex": "#987258",
-          "share": 0.103,
-          "y_mean": 0.39
-        },
-        {
-          "hex": "#481c12",
-          "share": 0.092,
+          "hex": "#977258",
+          "share": 0.105,
           "y_mean": 0.38
         },
         {
-          "hex": "#3a4d63",
-          "share": 0.086,
+          "hex": "#471b11",
+          "share": 0.092,
+          "y_mean": 0.37
+        },
+        {
+          "hex": "#3b4d63",
+          "share": 0.089,
           "y_mean": 0.15
         },
         {
@@ -5245,7 +5121,7 @@
         },
         {
           "hex": "#62666e",
-          "share": 0.045,
+          "share": 0.046,
           "y_mean": 0.52
         }
       ],
@@ -5312,18 +5188,18 @@
           "y_mean": 0.25
         },
         {
-          "hex": "#b79a6f",
-          "share": 0.108,
-          "y_mean": 0.16
-        },
-        {
-          "hex": "#f1be60",
-          "share": 0.108,
+          "hex": "#f0be61",
+          "share": 0.111,
           "y_mean": 0.88
         },
         {
-          "hex": "#c97234",
-          "share": 0.081,
+          "hex": "#b6986d",
+          "share": 0.107,
+          "y_mean": 0.15
+        },
+        {
+          "hex": "#cb7233",
+          "share": 0.078,
           "y_mean": 0.57
         }
       ],
@@ -5376,12 +5252,12 @@
       "measured_palette": [
         {
           "hex": "#070b09",
-          "share": 0.277,
+          "share": 0.275,
           "y_mean": 0.75
         },
         {
           "hex": "#2f2816",
-          "share": 0.194,
+          "share": 0.196,
           "y_mean": 0.21
         },
         {
@@ -5390,18 +5266,18 @@
           "y_mean": 0.62
         },
         {
-          "hex": "#985e5d",
+          "hex": "#975f5d",
           "share": 0.147,
           "y_mean": 0.35
         },
         {
           "hex": "#753033",
-          "share": 0.126,
+          "share": 0.125,
           "y_mean": 0.36
         },
         {
-          "hex": "#508542",
-          "share": 0.083,
+          "hex": "#4f8442",
+          "share": 0.084,
           "y_mean": 0.63
         }
       ],
@@ -5451,34 +5327,34 @@
       "appearance_note": "hex values inside 'appearance' are model guesses; 'measured_palette' is read from real pixels (y_mean 0=top of body, 1=bottom).",
       "measured_palette": [
         {
-          "hex": "#040304",
-          "share": 0.263,
-          "y_mean": 0.73
+          "hex": "#050304",
+          "share": 0.268,
+          "y_mean": 0.72
         },
         {
-          "hex": "#99816f",
-          "share": 0.241,
-          "y_mean": 0.35
+          "hex": "#9e8371",
+          "share": 0.22,
+          "y_mean": 0.36
         },
         {
-          "hex": "#4d211a",
-          "share": 0.146,
+          "hex": "#56201c",
+          "share": 0.147,
           "y_mean": 0.67
         },
         {
-          "hex": "#395250",
-          "share": 0.143,
-          "y_mean": 0.31
+          "hex": "#354d4d",
+          "share": 0.136,
+          "y_mean": 0.32
         },
         {
-          "hex": "#a4aaaa",
-          "share": 0.118,
+          "hex": "#785d54",
+          "share": 0.117,
+          "y_mean": 0.38
+        },
+        {
+          "hex": "#a3abac",
+          "share": 0.112,
           "y_mean": 0.41
-        },
-        {
-          "hex": "#804949",
-          "share": 0.089,
-          "y_mean": 0.45
         }
       ],
       "common_expressions": {
@@ -5528,12 +5404,12 @@
       "measured_palette": [
         {
           "hex": "#3b0506",
-          "share": 0.395,
+          "share": 0.397,
           "y_mean": 0.71
         },
         {
           "hex": "#0b0503",
-          "share": 0.181,
+          "share": 0.18,
           "y_mean": 0.28
         },
         {
@@ -5604,12 +5480,12 @@
       "measured_palette": [
         {
           "hex": "#050303",
-          "share": 0.349,
+          "share": 0.348,
           "y_mean": 0.73
         },
         {
           "hex": "#99816a",
-          "share": 0.268,
+          "share": 0.267,
           "y_mean": 0.33
         },
         {
@@ -5618,12 +5494,12 @@
           "y_mean": 0.37
         },
         {
-          "hex": "#77604f",
-          "share": 0.105,
+          "hex": "#77604e",
+          "share": 0.106,
           "y_mean": 0.45
         },
         {
-          "hex": "#2b4b5e",
+          "hex": "#2c4b5e",
           "share": 0.076,
           "y_mean": 0.46
         },
@@ -5681,28 +5557,28 @@
       "appearance_note": "hex values inside 'appearance' are model guesses; 'measured_palette' is read from real pixels (y_mean 0=top of body, 1=bottom).",
       "measured_palette": [
         {
-          "hex": "#385474",
-          "share": 0.294,
+          "hex": "#395474",
+          "share": 0.287,
           "y_mean": 0.58
         },
         {
-          "hex": "#1e353a",
-          "share": 0.249,
+          "hex": "#142223",
+          "share": 0.243,
+          "y_mean": 0.52
+        },
+        {
+          "hex": "#20373d",
+          "share": 0.23,
           "y_mean": 0.56
         },
         {
-          "hex": "#142022",
-          "share": 0.217,
-          "y_mean": 0.53
-        },
-        {
-          "hex": "#b4838a",
+          "hex": "#b48389",
           "share": 0.11,
           "y_mean": 0.5
         },
         {
-          "hex": "#542828",
-          "share": 0.105,
+          "hex": "#532727",
+          "share": 0.104,
           "y_mean": 0.11
         },
         {
@@ -5727,6 +5603,283 @@
           "caption_fraction": 0.0
         }
       ]
+    },
+    {
+      "id": "look_099",
+      "key": "short_messy|grey|brown|solid|brown",
+      "sightings": 1,
+      "reels": [
+        "Dggw83iSs3M"
+      ],
+      "rig_type": "classic_blocky",
+      "appearance": {
+        "hair_style": "short_messy",
+        "hair_color_name": "grey",
+        "top_desc": "brown top with suspenders and necklace",
+        "top_color_name": "brown",
+        "top_pattern": "solid",
+        "bottom_desc": "brown skirt or pants",
+        "bottom_color_name": "brown",
+        "shoes": "not_visible",
+        "face_style": "blocky_roblox",
+        "body_type": "classic_blocky",
+        "notable": "worried expression behind wooden fence",
+        "hair_hex": "#A9A9A9",
+        "skin_hex": "#FFDBAC",
+        "top_hex": "#8B4513",
+        "bottom_hex": "#5D4037",
+        "accessories": [
+          "necklace"
+        ]
+      },
+      "appearance_note": "hex values inside 'appearance' are model guesses; 'measured_palette' is read from real pixels (y_mean 0=top of body, 1=bottom).",
+      "measured_palette": [
+        {
+          "hex": "#d4bcb2",
+          "share": 0.252,
+          "y_mean": 0.52
+        },
+        {
+          "hex": "#71564c",
+          "share": 0.241,
+          "y_mean": 0.66
+        },
+        {
+          "hex": "#847173",
+          "share": 0.194,
+          "y_mean": 0.33
+        },
+        {
+          "hex": "#2d1413",
+          "share": 0.12,
+          "y_mean": 0.46
+        },
+        {
+          "hex": "#af9896",
+          "share": 0.103,
+          "y_mean": 0.45
+        },
+        {
+          "hex": "#533333",
+          "share": 0.09,
+          "y_mean": 0.56
+        }
+      ],
+      "common_expressions": {
+        "worried": 1.0
+      },
+      "common_actions": {
+        "idle": 1.0
+      },
+      "reference_crops": [
+        "characters/look_099/front__Dggw83iSs3M_24.jpg"
+      ],
+      "reference_views": [
+        {
+          "view": "front",
+          "visible": "upper_body",
+          "caption_fraction": 0.009
+        }
+      ]
+    },
+    {
+      "id": "look_100",
+      "key": "short|orange|grey|solid|black",
+      "sightings": 1,
+      "reels": [
+        "Dggw83iSs3M"
+      ],
+      "rig_type": "classic_blocky",
+      "appearance": {
+        "hair_style": "short",
+        "hair_color_name": "orange",
+        "top_desc": "grey suit jacket",
+        "top_color_name": "grey",
+        "top_pattern": "solid",
+        "bottom_desc": "black pants",
+        "bottom_color_name": "black",
+        "shoes": "black_shoes",
+        "face_style": "blocky_roblox",
+        "body_type": "classic_blocky",
+        "notable": "winking while walking with red ball",
+        "hair_hex": "#FF8F00",
+        "skin_hex": "#FFDBAC",
+        "top_hex": "#757575",
+        "bottom_hex": "#000000",
+        "accessories": []
+      },
+      "appearance_note": "hex values inside 'appearance' are model guesses; 'measured_palette' is read from real pixels (y_mean 0=top of body, 1=bottom).",
+      "measured_palette": [
+        {
+          "hex": "#736151",
+          "share": 0.272,
+          "y_mean": 0.58
+        },
+        {
+          "hex": "#a58768",
+          "share": 0.233,
+          "y_mean": 0.31
+        },
+        {
+          "hex": "#625245",
+          "share": 0.207,
+          "y_mean": 0.62
+        },
+        {
+          "hex": "#88715c",
+          "share": 0.184,
+          "y_mean": 0.65
+        },
+        {
+          "hex": "#bca288",
+          "share": 0.069,
+          "y_mean": 0.36
+        },
+        {
+          "hex": "#8b8e9c",
+          "share": 0.036,
+          "y_mean": 0.02
+        }
+      ],
+      "common_expressions": {
+        "wink": 1.0
+      },
+      "common_actions": {
+        "walk": 1.0
+      },
+      "reference_crops": [
+        "characters/look_100/side__Dggw83iSs3M_26.jpg"
+      ],
+      "reference_views": [
+        {
+          "view": "side",
+          "visible": "full_body",
+          "caption_fraction": 0.0
+        }
+      ]
+    },
+    {
+      "id": "look_101",
+      "key": "medium_shaggy|reddish_brown|grey_and_dark_brown|solid|brown",
+      "sightings": 1,
+      "reels": [
+        "Dggw83iSs3M"
+      ],
+      "rig_type": "classic_blocky",
+      "appearance": {
+        "hair_style": "medium_shaggy",
+        "hair_color_name": "reddish_brown",
+        "top_desc": "grey torso with dark brown blocky sleeves",
+        "top_color_name": "grey_and_dark_brown",
+        "top_pattern": "solid",
+        "bottom_desc": "brown pants with light tan wooden front panels",
+        "bottom_color_name": "brown",
+        "shoes": "dark shoes mostly obscured on stump",
+        "face_style": "angry Roblox face with white eyes and straight mouth",
+        "body_type": "classic_blocky",
+        "notable": "red hair, angry expression, arms crossed, standing on tree stump",
+        "hair_hex": "#9c2f1d",
+        "skin_hex": "#dd8f52",
+        "top_hex": "#6e6259",
+        "bottom_hex": "#5d4030",
+        "accessories": [
+          "axe_on_back"
+        ]
+      },
+      "appearance_note": "hex values inside 'appearance' are model guesses; 'measured_palette' is read from real pixels (y_mean 0=top of body, 1=bottom).",
+      "measured_palette": [
+        {
+          "hex": "#271d12",
+          "share": 0.354,
+          "y_mean": 0.61
+        },
+        {
+          "hex": "#b1a090",
+          "share": 0.195,
+          "y_mean": 0.29
+        },
+        {
+          "hex": "#4f3f34",
+          "share": 0.133,
+          "y_mean": 0.56
+        },
+        {
+          "hex": "#a87c51",
+          "share": 0.131,
+          "y_mean": 0.63
+        },
+        {
+          "hex": "#745b4c",
+          "share": 0.115,
+          "y_mean": 0.52
+        },
+        {
+          "hex": "#651f12",
+          "share": 0.072,
+          "y_mean": 0.16
+        }
+      ],
+      "common_expressions": {
+        "angry": 1.0
+      },
+      "common_actions": {
+        "idle": 1.0
+      },
+      "reference_crops": [
+        "characters/look_101/front__Dggw83iSs3M_27.jpg"
+      ],
+      "reference_views": [
+        {
+          "view": "front",
+          "visible": "full_body",
+          "caption_fraction": 0.004
+        }
+      ]
+    },
+    {
+      "id": "look_102",
+      "key": "long_straight|black|white|solid|dark_brown",
+      "sightings": 1,
+      "reels": [
+        "Dggw83iSs3M"
+      ],
+      "rig_type": "classic_blocky",
+      "appearance": {
+        "hair_style": "long_straight",
+        "hair_color_name": "black",
+        "top_desc": "white hoodie with white blocky sleeves",
+        "top_color_name": "white",
+        "top_pattern": "solid",
+        "bottom_desc": "dark brown pants",
+        "bottom_color_name": "dark_brown",
+        "shoes": "dark shoes",
+        "face_style": "none_visible_back_view",
+        "body_type": "classic_blocky",
+        "notable": "long black hair down back, white hoodie, seen from behind on stump",
+        "hair_hex": "#111111",
+        "skin_hex": "#e8b88a",
+        "top_hex": "#f4f4f4",
+        "bottom_hex": "#3a2a20",
+        "accessories": []
+      },
+      "appearance_note": "hex values inside 'appearance' are model guesses; 'measured_palette' is read from real pixels (y_mean 0=top of body, 1=bottom).",
+      "measured_palette": [],
+      "common_expressions": {
+        "other": 1.0
+      },
+      "common_actions": {
+        "sit": 1.0
+      },
+      "reference_crops": [
+        "characters/look_102/back__Dggw83iSs3M_28.jpg"
+      ],
+      "reference_views": [
+        {
+          "view": "back",
+          "visible": "partial",
+          "caption_fraction": 0.007
+        }
+      ]
     }
   ],
   "possibly_same_character_in_different_outfits": [
@@ -5743,9 +5896,12 @@
       "look_038"
     ],
     [
+      "look_024",
+      "look_095"
+    ],
+    [
       "look_026",
-      "look_028",
-      "look_065"
+      "look_028"
     ],
     [
       "look_030",
@@ -5761,6 +5917,10 @@
       "look_053",
       "look_069",
       "look_073"
+    ],
+    [
+      "look_094",
+      "look_070"
     ]
   ],
   "note": "A look is one outfit+hair combination. Merging looks into characters needs a review of the crops."

@@ -2557,7 +2557,411 @@
         "bottom_y": 1.0
       },
       "model_used": "openrouter:openrouter/free"
+    },
+    {
+      "cut_index": 25,
+      "t0": 24.533,
+      "dur": 1.134,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "space platform with sun disc floor under starry sky",
+      "focus_object": "SunMoon_split character",
+      "background": {
+        "place_type": "space_sun_disc",
+        "layout": "Yellow sun floor foreground, white platform and stone pillars behind character, railings left and right under starry sky",
+        "key_objects": [
+          {
+            "name": "glowing_ring",
+            "box": [
+              135.0,
+              0.0,
+              230.0,
+              1000.0
+            ],
+            "color_hex": "#ffffff"
+          },
+          {
+            "name": "glowing_orb",
+            "box": [
+              350.0,
+              265.0,
+              485.0,
+              370.0
+            ],
+            "color_hex": "#ffffff"
+          },
+          {
+            "name": "stone_pillars",
+            "box": [
+              605.0,
+              330.0,
+              800.0,
+              695.0
+            ],
+            "color_hex": "#b8c4d6"
+          },
+          {
+            "name": "railing",
+            "box": [
+              0.0,
+              585.0,
+              185.0,
+              705.0
+            ],
+            "color_hex": "#dfe8f2"
+          },
+          {
+            "name": "sun_floor_disc",
+            "box": [
+              735.0,
+              0.0,
+              1000.0,
+              1000.0
+            ],
+            "color_hex": "#ffcc00"
+          }
+        ],
+        "floor": "white platform with large yellow sun disc section",
+        "walls": "none, open space with stone pillars and railings",
+        "lighting": "night",
+        "sky_or_ceiling": "black starry space sky with white glowing ring",
+        "depth": "medium",
+        "effects": "glowing ring, orbs, sun and moon emblems glow"
+      },
+      "effects": [
+        {
+          "type": "glow",
+          "box": [
+            385.0,
+            175.0,
+            905.0,
+            730.0
+          ],
+          "note": "sun moon emblems and split line glow"
+        },
+        {
+          "type": "glow",
+          "box": [
+            135.0,
+            0.0,
+            230.0,
+            1000.0
+          ],
+          "note": "white glowing ring overhead"
+        },
+        {
+          "type": "sparkles",
+          "box": [
+            0.0,
+            200.0,
+            600.0,
+            1000.0
+          ],
+          "note": "stars in dark space sky"
+        }
+      ],
+      "characters": [
+        {
+          "label": "SunMoon_split",
+          "box": [
+            385.0,
+            175.0,
+            905.0,
+            730.0
+          ],
+          "face_box": [
+            445.0,
+            320.0,
+            540.0,
+            480.0
+          ],
+          "pose": "standing front facing, head turned slightly left",
+          "holding": "none",
+          "emotion_note": "cheerful smiling expression",
+          "visible": "full_body",
+          "facing": "three_quarter_left",
+          "expression": "happy",
+          "mouth": "smile",
+          "eyes": "open",
+          "brows": "none_visible",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "SunMoon_split",
+        "height_ratio": 0.52,
+        "center_x": 0.453,
+        "center_y": 0.645,
+        "bottom_y": 0.905
+      },
+      "model_used": "openrouter:openrouter/free"
+    },
+    {
+      "cut_index": 26,
+      "t0": 25.667,
+      "dur": 1.0,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "night space platform with glowing pillars",
+      "focus_object": "SunMoon_split character",
+      "background": {
+        "place_type": "space_sun_disc",
+        "layout": "Yellow sun floor foreground, glowing pillars behind character, lamp and distant lit buildings right under dark sky",
+        "key_objects": [
+          {
+            "name": "yellow_glowing_ring",
+            "box": [
+              0.0,
+              125.0,
+              1000.0,
+              235.0
+            ],
+            "color_hex": "#ffea00"
+          },
+          {
+            "name": "glowing_pillar_left",
+            "box": [
+              120.0,
+              260.0,
+              335.0,
+              685.0
+            ],
+            "color_hex": "#e8a33d"
+          },
+          {
+            "name": "glowing_pillar_center",
+            "box": [
+              440.0,
+              260.0,
+              605.0,
+              435.0
+            ],
+            "color_hex": "#d98e2b"
+          },
+          {
+            "name": "lamp_post",
+            "box": [
+              745.0,
+              335.0,
+              870.0,
+              605.0
+            ],
+            "color_hex": "#ffbf2e"
+          },
+          {
+            "name": "distant_buildings",
+            "box": [
+              715.0,
+              385.0,
+              1000.0,
+              485.0
+            ],
+            "color_hex": "#554466"
+          }
+        ],
+        "floor": "yellow sun-patterned platform with white and blue section fo",
+        "walls": "none, open platform with pillars and railing",
+        "lighting": "night",
+        "sky_or_ceiling": "black night sky with yellow glowing ring",
+        "depth": "medium",
+        "effects": "yellow glow from pillars, ring, lamps and emblems"
+      },
+      "effects": [
+        {
+          "type": "glow",
+          "box": [
+            395.0,
+            225.0,
+            915.0,
+            785.0
+          ],
+          "note": "sun moon emblems and body edges glow"
+        },
+        {
+          "type": "glow",
+          "box": [
+            0.0,
+            125.0,
+            1000.0,
+            235.0
+          ],
+          "note": "yellow glowing ring overhead"
+        },
+        {
+          "type": "glow",
+          "box": [
+            120.0,
+            260.0,
+            335.0,
+            685.0
+          ],
+          "note": "glowing yellow stone pillars"
+        }
+      ],
+      "characters": [
+        {
+          "label": "SunMoon_split",
+          "box": [
+            395.0,
+            225.0,
+            915.0,
+            785.0
+          ],
+          "face_box": [
+            455.0,
+            435.0,
+            550.0,
+            640.0
+          ],
+          "pose": "standing front, one arm raised forward",
+          "holding": "none",
+          "emotion_note": "joyful laughing expression",
+          "visible": "full_body",
+          "facing": "front",
+          "expression": "happy",
+          "mouth": "open_small",
+          "eyes": "closed",
+          "brows": "none_visible",
+          "action": "wave"
+        }
+      ],
+      "main_subject": {
+        "label": "SunMoon_split",
+        "height_ratio": 0.52,
+        "center_x": 0.505,
+        "center_y": 0.655,
+        "bottom_y": 0.915
+      },
+      "model_used": "openrouter:openrouter/free"
+    },
+    {
+      "cut_index": 27,
+      "t0": 26.667,
+      "dur": 1.6,
+      "shot_size": "crowd",
+      "camera_angle": "eye",
+      "setting": "cobblestone street in yellow-lit town",
+      "focus_object": "SunMoon_split character",
+      "background": {
+        "place_type": "cobblestone_street",
+        "layout": "Cobblestone street foreground, tall yellow-lit building right, crowd of blocky figures around central character, bright yellow sky behind",
+        "key_objects": [
+          {
+            "name": "tall_building_right",
+            "box": [
+              595.0,
+              0.0,
+              1000.0,
+              595.0
+            ],
+            "color_hex": "#d9a441"
+          },
+          {
+            "name": "cobblestone_street",
+            "box": [
+              0.0,
+              565.0,
+              1000.0,
+              1000.0
+            ],
+            "color_hex": "#e6b93d"
+          },
+          {
+            "name": "crowd_figures",
+            "box": [
+              515.0,
+              440.0,
+              785.0,
+              625.0
+            ],
+            "color_hex": "#8a5a2b"
+          },
+          {
+            "name": "hanging_pennant_wires",
+            "box": [
+              0.0,
+              50.0,
+              610.0,
+              270.0
+            ],
+            "color_hex": "#8a6d1f"
+          },
+          {
+            "name": "street_lamp",
+            "box": [
+              440.0,
+              325.0,
+              480.0,
+              475.0
+            ],
+            "color_hex": "#fff2a0"
+          }
+        ],
+        "floor": "yellow-lit cobblestone pavement",
+        "walls": "tall stone building facade right with arched glowing windows",
+        "lighting": "sunset",
+        "sky_or_ceiling": "bright solid yellow sky",
+        "depth": "medium",
+        "effects": "strong yellow glow washing entire street"
+      },
+      "effects": [
+        {
+          "type": "glow",
+          "box": [
+            395.0,
+            125.0,
+            720.0,
+            475.0
+          ],
+          "note": "sun moon emblems glow on torso"
+        },
+        {
+          "type": "glow",
+          "box": [
+            0.0,
+            0.0,
+            1000.0,
+            1000.0
+          ],
+          "note": "intense yellow light wash over street"
+        }
+      ],
+      "characters": [
+        {
+          "label": "SunMoon_split",
+          "box": [
+            395.0,
+            125.0,
+            720.0,
+            475.0
+          ],
+          "face_box": [
+            435.0,
+            260.0,
+            505.0,
+            405.0
+          ],
+          "pose": "standing in street among crowd facing camera",
+          "holding": "none",
+          "emotion_note": "happy smiling in crowd",
+          "visible": "full_body",
+          "facing": "front",
+          "expression": "happy",
+          "mouth": "open_small",
+          "eyes": "closed",
+          "brows": "none_visible",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "SunMoon_split",
+        "height_ratio": 0.325,
+        "center_x": 0.3,
+        "center_y": 0.557,
+        "bottom_y": 0.72
+      },
+      "model_used": "openrouter:openrouter/free"
     }
   ],
-  "model_calls": 7
+  "model_calls": 8
 }

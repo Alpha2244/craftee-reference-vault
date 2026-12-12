@@ -1,17 +1,17 @@
 {
   "idle": {
-    "count": 353,
-    "median_shot_duration_s": 1.246,
+    "count": 303,
+    "median_shot_duration_s": 1.233,
     "facing": {
       "front": 0.521,
-      "three_quarter_right": 0.164,
-      "three_quarter_left": 0.144,
-      "back": 0.079
+      "three_quarter_right": 0.165,
+      "three_quarter_left": 0.145,
+      "back": 0.083
     },
     "usually_filmed_as": {
-      "ms": 0.567,
-      "mcu": 0.187,
-      "ws": 0.176
+      "ms": 0.558,
+      "ws": 0.198,
+      "mcu": 0.162
     },
     "camera_motion_during": {
       "subject_dominant": 0.516,
@@ -32,9 +32,9 @@
     "holding_examples": [
       "none",
       "null",
-      "book",
       "cane",
-      "other"
+      "other",
+      "book"
     ],
     "reference_crops": [
       "motion_refs/idle/DgZxfXQB3ZZ_24.jpg",
@@ -45,64 +45,18 @@
       "motion_refs/idle/DgZxfXQB3ZZ_63.jpg"
     ]
   },
-  "hold_item": {
-    "count": 46,
-    "median_shot_duration_s": 1.1505,
-    "facing": {
-      "front": 0.435,
-      "three_quarter_left": 0.283,
-      "three_quarter_right": 0.174,
-      "side_right": 0.043
-    },
-    "usually_filmed_as": {
-      "ms": 0.652,
-      "mcu": 0.217,
-      "cu": 0.087
-    },
-    "camera_motion_during": {
-      "subject_dominant": 0.5,
-      "slow_push_in": 0.3,
-      "slow_pull_out": 0.1
-    },
-    "measured_subject_motion_median": 0.2204,
-    "pose_examples": [
-      "holding whistle to mouth in gym",
-      "standing in doorway holding a plate",
-      "holding basketball near face ready to shoot.",
-      "standing in front of a bench, holding an orange and blue backpack.",
-      "standing by the bench holding the backpack.",
-      "holding up glowing fists in armor",
-      "standing with arms raised showing glowing fists",
-      "holding laser welding tool at stove."
-    ],
-    "holding_examples": [
-      "sun lantern",
-      "lantern",
-      "gold lantern",
-      "glowing lantern",
-      "orange and blue backpack"
-    ],
-    "reference_crops": [
-      "motion_refs/hold_item/DghVkR2yGkj_84.jpg",
-      "motion_refs/hold_item/DgZxfXQB3ZZ_93.jpg",
-      "motion_refs/hold_item/DgZxfXQB3ZZ_94.jpg",
-      "motion_refs/hold_item/DghVkR2yGkj_65.jpg",
-      "motion_refs/hold_item/DghVkR2yGkj_50.jpg",
-      "motion_refs/hold_item/DghVkR2yGkj_53.jpg"
-    ]
-  },
   "talk": {
-    "count": 39,
-    "median_shot_duration_s": 1.067,
+    "count": 28,
+    "median_shot_duration_s": 1.1165,
     "facing": {
-      "front": 0.718,
-      "three_quarter_left": 0.179,
-      "three_quarter_right": 0.103
+      "front": 0.75,
+      "three_quarter_left": 0.143,
+      "three_quarter_right": 0.107
     },
     "usually_filmed_as": {
-      "ms": 0.538,
-      "mcu": 0.256,
-      "cu": 0.205
+      "ms": 0.464,
+      "cu": 0.286,
+      "mcu": 0.25
     },
     "camera_motion_during": {
       "subject_dominant": 0.481,
@@ -122,31 +76,30 @@
     ],
     "holding_examples": [
       "none",
-      "folder",
-      "scepter"
+      "folder"
     ],
     "reference_crops": [
       "motion_refs/talk/DgYgoR4PZif_3.jpg",
       "motion_refs/talk/DgYgoR4PZif_85.jpg",
-      "motion_refs/talk/DghVkR2yGkj_21.jpg",
-      "motion_refs/talk/DghVkR2yGkj_107.jpg",
       "motion_refs/talk/DgZxfXQB3ZZ_67.jpg",
-      "motion_refs/talk/DghVkR2yGkj_123.jpg"
+      "motion_refs/talk/DgYgoR4PZif_5.jpg",
+      "motion_refs/talk/DgYgoR4PZif_6.jpg",
+      "motion_refs/talk/DgZxfXQB3ZZ_71.jpg"
     ]
   },
   "walk": {
-    "count": 39,
+    "count": 28,
     "median_shot_duration_s": 1.367,
     "facing": {
-      "front": 0.41,
-      "three_quarter_right": 0.231,
-      "three_quarter_left": 0.231,
-      "back": 0.051
+      "three_quarter_left": 0.286,
+      "front": 0.25,
+      "three_quarter_right": 0.179,
+      "back": 0.143
     },
     "usually_filmed_as": {
-      "ms": 0.59,
-      "ws": 0.385,
-      "ews": 0.026
+      "ms": 0.571,
+      "ws": 0.321,
+      "ots": 0.071
     },
     "camera_motion_during": {
       "drift_or_parallax": 0.75,
@@ -154,41 +107,41 @@
     },
     "measured_subject_motion_median": 0.40395,
     "pose_examples": [
-      "walking forward along bridge",
       "walking forward towards camera in classroom",
       "walking away from camera with heavy mechanical armor",
       "walking past a fallen character on the ground",
       "walking on sidewalk",
       "standing distant at the village wooden gateway",
       "four-legged wading stance facing upriver",
+      "walking right holding red ball",
       "walking off frame to right"
     ],
     "holding_examples": [
       "none",
-      "lantern"
+      "red_ball"
     ],
     "reference_crops": [
-      "motion_refs/walk/DghVkR2yGkj_85.jpg",
-      "motion_refs/walk/DghVkR2yGkj_80.jpg",
-      "motion_refs/walk/DghVkR2yGkj_26.jpg",
-      "motion_refs/walk/DghVkR2yGkj_126.jpg",
       "motion_refs/walk/DgjDSsjSTP5_0.jpg",
-      "motion_refs/walk/DghVkR2yGkj_109.jpg"
+      "motion_refs/walk/DghVkR2yGkj_10.jpg",
+      "motion_refs/walk/DgjDSsjSTP5_1.jpg",
+      "motion_refs/walk/DgjDSsjSTP5_46.jpg",
+      "motion_refs/walk/DgjDSsjSTP5_49.jpg",
+      "motion_refs/walk/DgjDSsjSTP5_47.jpg"
     ]
   },
   "sit": {
-    "count": 25,
+    "count": 27,
     "median_shot_duration_s": 1.4,
     "facing": {
-      "three_quarter_right": 0.64,
-      "three_quarter_left": 0.2,
-      "side_left": 0.12,
-      "front": 0.04
+      "three_quarter_right": 0.593,
+      "three_quarter_left": 0.185,
+      "side_left": 0.111,
+      "back": 0.074
     },
     "usually_filmed_as": {
-      "ws": 0.4,
-      "ms": 0.32,
-      "mcu": 0.28
+      "ws": 0.37,
+      "ms": 0.333,
+      "mcu": 0.259
     },
     "camera_motion_during": {
       "subject_dominant": 1.0
@@ -207,7 +160,8 @@
     "holding_examples": [
       "none",
       "juice box",
-      "book"
+      "book",
+      "null"
     ],
     "reference_crops": [
       "motion_refs/sit/DgYgoR4PZif_30.jpg",
@@ -218,19 +172,65 @@
       "motion_refs/sit/DgYgoR4PZif_29.jpg"
     ]
   },
-  "fly_float": {
-    "count": 11,
-    "median_shot_duration_s": 1.233,
+  "hold_item": {
+    "count": 16,
+    "median_shot_duration_s": 1.2335,
     "facing": {
-      "front": 0.545,
-      "side_right": 0.182,
-      "back": 0.091,
-      "three_quarter_left": 0.091
+      "front": 0.688,
+      "three_quarter_right": 0.125,
+      "three_quarter_left": 0.062,
+      "side_right": 0.062
     },
     "usually_filmed_as": {
-      "ms": 0.545,
-      "ws": 0.273,
-      "mcu": 0.091
+      "ms": 0.688,
+      "mcu": 0.25,
+      "two": 0.062
+    },
+    "camera_motion_during": {
+      "subject_dominant": 0.5,
+      "slow_push_in": 0.3,
+      "slow_pull_out": 0.1
+    },
+    "measured_subject_motion_median": 0.2204,
+    "pose_examples": [
+      "holding whistle to mouth in gym",
+      "standing in doorway holding a plate",
+      "holding basketball near face ready to shoot.",
+      "standing in front of a bench, holding an orange and blue backpack.",
+      "standing by the bench holding the backpack.",
+      "holding up glowing fists in armor",
+      "standing with arms raised showing glowing fists",
+      "holding laser welding tool at stove."
+    ],
+    "holding_examples": [
+      "orange and blue backpack",
+      "glowing fists",
+      "laser tool",
+      "sunmoon_split small figure",
+      "whistle"
+    ],
+    "reference_crops": [
+      "motion_refs/hold_item/DgZxfXQB3ZZ_93.jpg",
+      "motion_refs/hold_item/DgZxfXQB3ZZ_94.jpg",
+      "motion_refs/hold_item/DgYgoR4PZif_44.jpg",
+      "motion_refs/hold_item/DgZxfXQB3ZZ_113.jpg",
+      "motion_refs/hold_item/DgYgoR4PZif_66.jpg",
+      "motion_refs/hold_item/DgZxfXQB3ZZ_126.jpg"
+    ]
+  },
+  "fly_float": {
+    "count": 10,
+    "median_shot_duration_s": 1.2165,
+    "facing": {
+      "front": 0.5,
+      "side_right": 0.2,
+      "back": 0.1,
+      "three_quarter_left": 0.1
+    },
+    "usually_filmed_as": {
+      "ms": 0.6,
+      "ws": 0.2,
+      "mcu": 0.1
     },
     "camera_motion_during": {
       "subject_dominant": 0.571,
@@ -245,12 +245,12 @@
       "floating near ceiling, flying forward.",
       "floating in air",
       "floating in deep space with planets.",
-      "floating in the center of the celestial circle"
+      "shark floating in air near porch"
     ],
     "holding_examples": [
-      "none",
       "other",
-      "flaming thrusters"
+      "flaming thrusters",
+      "none"
     ],
     "reference_crops": [
       "motion_refs/fly_float/DgZxfXQB3ZZ_41.jpg",
@@ -261,54 +261,17 @@
       "motion_refs/fly_float/DgZxfXQB3ZZ_87.jpg"
     ]
   },
-  "run": {
-    "count": 10,
-    "median_shot_duration_s": 1.4,
-    "facing": {
-      "front": 0.8,
-      "three_quarter_right": 0.1,
-      "three_quarter_left": 0.1
-    },
-    "usually_filmed_as": {
-      "ms": 0.9,
-      "mcu": 0.1
-    },
-    "camera_motion_during": {
-      "slow_pan_left": 1.0
-    },
-    "measured_subject_motion_median": 0.3618,
-    "pose_examples": [
-      "running through playground",
-      "running forward through gate holding large egg to chest",
-      "running forward along tracks with pickaxe over shoulder",
-      "running forward with tear on face",
-      "striding forward aggressively toward camera",
-      "jogging forward under glowing golden arches",
-      "running along bridge beside railing",
-      "running down center of golden pathway"
-    ],
-    "holding_examples": [
-      "none",
-      "large white egg"
-    ],
-    "reference_crops": [
-      "motion_refs/run/Dgh5dUMSUZN_3.jpg",
-      "motion_refs/run/DghVkR2yGkj_95.jpg",
-      "motion_refs/run/DghVkR2yGkj_82.jpg",
-      "motion_refs/run/DghVkR2yGkj_83.jpg",
-      "motion_refs/run/DghVkR2yGkj_87.jpg",
-      "motion_refs/run/DghVkR2yGkj_86.jpg"
-    ]
-  },
   "wave": {
-    "count": 5,
-    "median_shot_duration_s": 3.633,
+    "count": 7,
+    "median_shot_duration_s": 2.167,
     "facing": {
-      "three_quarter_left": 0.6,
-      "front": 0.4
+      "front": 0.429,
+      "three_quarter_left": 0.429,
+      "three_quarter_back": 0.143
     },
     "usually_filmed_as": {
-      "ms": 1.0
+      "ms": 0.857,
+      "two": 0.143
     },
     "camera_motion_during": {
       "slow_push_in": 0.8,
@@ -320,17 +283,54 @@
       "standing outside doorway waving hand up",
       "leaning through doorway with arm raised",
       "standing in doorway waving hand",
-      "waving hand"
+      "waving hand",
+      "standing facing partner, one arm raised",
+      "standing front, one arm raised forward"
     ],
     "holding_examples": [
       "none"
     ],
     "reference_crops": [
+      "motion_refs/wave/DghVkR2yGkj_26.jpg",
       "motion_refs/wave/DgYgoR4PZif_1.jpg",
       "motion_refs/wave/DgUhT6NtUcg_2.jpg",
       "motion_refs/wave/DgUhT6NtUcg_23.jpg",
-      "motion_refs/wave/DgUhT6NtUcg_1.jpg",
-      "motion_refs/wave/DgUhT6NtUcg_0.jpg"
+      "motion_refs/wave/DghVkR2yGkj_20.jpg",
+      "motion_refs/wave/DgUhT6NtUcg_1.jpg"
+    ]
+  },
+  "run": {
+    "count": 5,
+    "median_shot_duration_s": 2.0,
+    "facing": {
+      "front": 0.6,
+      "three_quarter_right": 0.2,
+      "three_quarter_left": 0.2
+    },
+    "usually_filmed_as": {
+      "ms": 1.0
+    },
+    "camera_motion_during": {
+      "slow_pan_left": 1.0
+    },
+    "measured_subject_motion_median": 0.3618,
+    "pose_examples": [
+      "running through playground",
+      "running forward through gate holding large egg to chest",
+      "running forward along tracks with pickaxe over shoulder",
+      "running forward with tear on face",
+      "running past store shelves"
+    ],
+    "holding_examples": [
+      "none",
+      "large white egg"
+    ],
+    "reference_crops": [
+      "motion_refs/run/Dgh5dUMSUZN_3.jpg",
+      "motion_refs/run/Dgh5dUMSUZN_4.jpg",
+      "motion_refs/run/DgjDSsjSTP5_14.jpg",
+      "motion_refs/run/DgUhT6NtUcg_20.jpg",
+      "motion_refs/run/Dggw83iSs3M_23.jpg"
     ]
   },
   "lie_down": {
@@ -359,64 +359,6 @@
     "reference_crops": [
       "motion_refs/lie_down/DgjDSsjSTP5_64.jpg",
       "motion_refs/lie_down/DgjDSsjSTP5_65.jpg"
-    ]
-  },
-  "recoil": {
-    "count": 4,
-    "median_shot_duration_s": 1.05,
-    "facing": {
-      "front": 0.75,
-      "three_quarter_right": 0.25
-    },
-    "usually_filmed_as": {
-      "ms": 0.5,
-      "mcu": 0.25,
-      "ws": 0.25
-    },
-    "camera_motion_during": {},
-    "measured_subject_motion_median": null,
-    "pose_examples": [
-      "arms raised in shock",
-      "standing still with ice crystal shards encircling feet",
-      "recoiling back with arms bent",
-      "standing on porch stepping back in shock with arms out."
-    ],
-    "holding_examples": [
-      "none"
-    ],
-    "reference_crops": [
-      "motion_refs/recoil/DghVkR2yGkj_12.jpg",
-      "motion_refs/recoil/DghVkR2yGkj_48.jpg",
-      "motion_refs/recoil/DghVkR2yGkj_18.jpg",
-      "motion_refs/recoil/DgjDSsjSTP5_79.jpg"
-    ]
-  },
-  "look_around": {
-    "count": 3,
-    "median_shot_duration_s": 1.466,
-    "facing": {
-      "three_quarter_left": 0.667,
-      "side_right": 0.333
-    },
-    "usually_filmed_as": {
-      "ms": 1.0
-    },
-    "camera_motion_during": {
-      "drift_or_parallax": 1.0
-    },
-    "measured_subject_motion_median": 0.3738,
-    "pose_examples": [
-      "standing, looking to the right",
-      "standing behind balcony observing letter on rail",
-      "turned around looking uncertain"
-    ],
-    "holding_examples": [
-      "none"
-    ],
-    "reference_crops": [
-      "motion_refs/look_around/DgYc0sdv4kf_5.jpg",
-      "motion_refs/look_around/DghVkR2yGkj_54.jpg",
-      "motion_refs/look_around/DghVkR2yGkj_31.jpg"
     ]
   },
   "fall": {
@@ -450,32 +392,30 @@
       "motion_refs/fall/DgZxfXQB3ZZ_84.jpg"
     ]
   },
-  "carry": {
+  "recoil": {
     "count": 3,
-    "median_shot_duration_s": 1.0,
+    "median_shot_duration_s": 0.767,
     "facing": {
       "front": 1.0
     },
     "usually_filmed_as": {
-      "mcu": 0.333,
-      "ms": 0.333,
-      "two": 0.333
+      "ms": 0.667,
+      "ws": 0.333
     },
     "camera_motion_during": {},
     "measured_subject_motion_median": null,
     "pose_examples": [
-      "standing while clutching heavy blue egg against chest",
-      "standing cradling small baby in both arms",
-      "holding baby upright in front of chest"
+      "arms held up forward, head thrown back",
+      "frozen rigid with arms angled forward",
+      "standing on porch stepping back in shock with arms out."
     ],
     "holding_examples": [
-      "robloxbaby",
-      "large light blue egg"
+      "none"
     ],
     "reference_crops": [
-      "motion_refs/carry/DghVkR2yGkj_24.jpg",
-      "motion_refs/carry/Dggw83iSs3M_15.jpg",
-      "motion_refs/carry/DghVkR2yGkj_23.jpg"
+      "motion_refs/recoil/DghVkR2yGkj_15.jpg",
+      "motion_refs/recoil/DghVkR2yGkj_12.jpg",
+      "motion_refs/recoil/DgjDSsjSTP5_79.jpg"
     ]
   },
   "hug": {
@@ -502,79 +442,85 @@
       "motion_refs/hug/DgUhT6NtUcg_3.jpg"
     ]
   },
-  "dance": {
+  "look_around": {
     "count": 2,
-    "median_shot_duration_s": 1.3665,
+    "median_shot_duration_s": 2.2005,
     "facing": {
-      "three_quarter_left": 0.5,
-      "front": 0.5
+      "side_right": 0.5,
+      "back": 0.5
     },
     "usually_filmed_as": {
       "ms": 1.0
     },
-    "camera_motion_during": {},
-    "measured_subject_motion_median": null,
+    "camera_motion_during": {
+      "drift_or_parallax": 1.0
+    },
+    "measured_subject_motion_median": 0.3738,
     "pose_examples": [
-      "dancing on sidewalk",
-      "laughing together"
+      "standing, looking to the right",
+      "standing with back to camera facing wall"
     ],
     "holding_examples": [
-      "none"
+      "none",
+      "null"
     ],
     "reference_crops": [
-      "motion_refs/dance/DghVkR2yGkj_34.jpg",
-      "motion_refs/dance/Dgh5dUMSUZN_5.jpg"
+      "motion_refs/look_around/DgYc0sdv4kf_5.jpg",
+      "motion_refs/look_around/Dggw83iSs3M_25.jpg"
     ]
   },
   "point": {
-    "count": 1,
+    "count": 2,
     "median_shot_duration_s": 0.733,
     "facing": {
       "front": 1.0
     },
     "usually_filmed_as": {
-      "ws": 1.0
+      "ws": 0.5,
+      "ms": 0.5
     },
     "camera_motion_during": {
       "slow_push_in": 1.0
     },
     "measured_subject_motion_median": 0.4058,
     "pose_examples": [
-      "pointing forward with right hand"
+      "pointing forward with right hand",
+      "right arm extending toward viewer"
     ],
     "holding_examples": [
       "none"
     ],
     "reference_crops": [
+      "motion_refs/point/DghVkR2yGkj_6.jpg",
       "motion_refs/point/DgZxfXQB3ZZ_122.jpg"
     ]
   },
-  "jump": {
+  "carry": {
     "count": 1,
-    "median_shot_duration_s": 2.033,
+    "median_shot_duration_s": 2.0,
     "facing": {
-      "other": 1.0
+      "front": 1.0
     },
     "usually_filmed_as": {
-      "ecu": 1.0
+      "mcu": 1.0
     },
     "camera_motion_during": {},
     "measured_subject_motion_median": null,
     "pose_examples": [
-      "leaping forward over glowing pathway"
+      "standing while clutching heavy blue egg against chest"
     ],
     "holding_examples": [
-      "none"
+      "large light blue egg"
     ],
     "reference_crops": [
-      "motion_refs/jump/DghVkR2yGkj_17.jpg"
+      "motion_refs/carry/Dggw83iSs3M_15.jpg"
     ]
   },
-  "cheer": {
+  "dance": {
     "count": 1,
-    "median_shot_duration_s": 1.0,
+    "median_shot_duration_s": 1.5,
     "facing": {
-      "front": 1.0
+      "three_quarter_left": 1.0
     },
     "usually_filmed_as": {
       "ms": 1.0
@@ -582,32 +528,13 @@
     "camera_motion_during": {},
     "measured_subject_motion_median": null,
     "pose_examples": [
-      "standing alongside family with arm raised slightly"
+      "dancing on sidewalk"
     ],
     "holding_examples": [
       "none"
     ],
     "reference_crops": [
-      "motion_refs/cheer/DghVkR2yGkj_23.jpg"
-    ]
-  },
-  "shrug": {
-    "count": 1,
-    "median_shot_duration_s": 1.266,
-    "facing": {
-      "front": 1.0
-    },
-    "usually_filmed_as": {
-      "ms": 1.0
-    },
-    "camera_motion_during": {},
-    "measured_subject_motion_median": null,
-    "pose_examples": [
-      "arms extended outward in exasperated pose"
-    ],
-    "holding_examples": [],
-    "reference_crops": [
-      "motion_refs/shrug/DghVkR2yGkj_94.jpg"
+      "motion_refs/dance/Dgh5dUMSUZN_5.jpg"
     ]
   },
   "crouch": {
