@@ -169,6 +169,7 @@ def analyze_reel(api_key: str, reel: str, per_call: int, cooldown: float) -> str
                 e = (data.get("cuts") or [])[pos_i]
             if e is not None:
                 state["cuts"].append(clean_entry(e, c))
+                state["cuts"][-1]["model_used"] = C.last_model()
         state["cuts"].sort(key=lambda c: c["cut_index"])
         C.write_json(out_path, state)
         time.sleep(cooldown)
@@ -208,8 +209,8 @@ def pick_reels(limit: int, total_cap: int) -> list[str]:
 
 def main():
     api_key = os.environ.get("GEMINI_API_KEY", "").strip()
-    if not api_key:
-        print("[Motion] GEMINI_API_KEY missing; nothing analysed.", flush=True)
+    if not C.any_key():
+        print("[Motion] neither GEMINI_API_KEY nor OPENROUTER_API_KEY is set; nothing analysed.", flush=True)
         return 0
     limit = int(os.environ.get("MOTION_REELS_PER_RUN", "4"))
     total = int(os.environ.get("MOTION_TOTAL_REELS", "25"))
