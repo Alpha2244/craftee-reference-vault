@@ -48,13 +48,16 @@ APPEARANCE_FIELDS = ["hair_style", "hair_color_name", "hair_hex", "skin_hex", "t
                      "accessories", "face_style", "body_type", "notable"]
 
 
-def build_prompt(batch: list[dict], roster: dict, reel_hint: str) -> str:
+def build_prompt(batch: list[dict], roster: dict, reel_hint: str, known_places: list | None = None) -> str:
     lines = "\n".join(f"  Image {i + 1} = cut_index {c['cut_index']} (starts {c['t0']:.1f}s, lasts {c['dur']:.1f}s)"
                       for i, c in enumerate(batch))
     known = "\n".join(f"  - {label}: {a.get('hair_style', '?')} hair ({a.get('hair_color_name', '?')}), "
                       f"{a.get('top_color_name', '?')} {a.get('top_pattern', '')} top, {a.get('bottom_color_name', '?')} bottom"
                       for label, a in roster.items()) or "  (none yet)"
     vocab = "\n".join(f"  {k}: {' | '.join(v)}" for k, v in VOCAB.items())
+    places = ("\nPlace names already used in this project (REUSE the exact name when the location is the same place, "
+              "even from a different angle; only invent a new snake_case name for a genuinely new place):\n  "
+              + ", ".join(known_places[:40]) + "\n") if known_places else ""
     return f"""You are cataloguing frames from a vertical (9:16) Roblox animation reel so a 3D pipeline can later reproduce its look.
 {reel_hint}
 You get {len(batch)} frames, one per camera cut, in this order:
@@ -63,6 +66,7 @@ You get {len(batch)} frames, one per camera cut, in this order:
 Characters already identified in THIS reel (reuse the exact label when it is the same character wearing the same outfit):
 {known}
 
+{places}
 Rules:
 - A character with a different outfit or avatar look gets a NEW label (e.g. "Leo_hoodie"). Labels are short, no spaces.
 - Boxes are [ymin, xmin, ymax, xmax] on a 0-1000 scale of THAT image, tight around the visible part of the character.
@@ -198,7 +202,7 @@ def reel_hint(reel: str) -> str:
     return ""
 
 
-def analyze_reel(api_key: str, reel: str, per_call: int, cooldown: float) -> str:
+def analyze_reel(api_key: str, reel: str, per_call: int, cooldown: float, known_places: list | None = None) -> str:
     """Returns 'complete', 'partial' (API trouble) or 'skipped'."""
     cuts = C.read_json(os.path.join(C.FRAMES_DIR, reel, "cuts.json"), []) or []
     if not cuts:
@@ -215,7 +219,7 @@ def analyze_reel(api_key: str, reel: str, per_call: int, cooldown: float) -> str
         batch = todo[i:i + per_call]
         paths = [os.path.join(C.FRAMES_DIR, reel, c["frame"]) for c in batch]
         try:
-            data = C.call_gemini(api_key, build_prompt(batch, state["roster"], hint), paths)
+            data = C.call_gemini(api_key, build_prompt(batch, state["roster"], hint, known_places), paths)
         except RuntimeError as e:
             print(f"[Cuts] {reel}: stopping early, {e}", flush=True)
             C.write_json(out_path, state)
@@ -242,6 +246,9 @@ def analyze_reel(api_key: str, reel: str, per_call: int, cooldown: float) -> str
             if entry is None:
                 continue  # leave it for the next run rather than writing a blank
             state["cuts"].append(clean_cut(entry, cut))
+            pt = (state["cuts"][-1].get("background") or {}).get("place_type")
+            if known_places is not None and pt and pt not in known_places:
+                known_places.append(pt)
             for ch in state["cuts"][-1]["characters"]:   # label used but never introduced: keep a stub so it is not lost
                 state["roster"].setdefault(ch["label"], {"first_cut": cut["cut_index"], "appearance": {}})
         state["cuts"].sort(key=lambda c: c["cut_index"])
@@ -262,8 +269,8 @@ def pick_reels(limit: int) -> list[str]:
     pending = []
     for reel in C.reel_ids():
         st = C.read_json(os.path.join(C.CUTS_DIR, f"{reel}.json"), None)
-        if st and st.get("complete"):
-            continue
+        if st and st.get("complete") and st.get("schema") == SCHEMA:
+            continue   # finished with the current schema; older-schema files are redone (git history keeps the old copy)
         meta = C.read_json(os.path.join(C.VAULT, "raw_meta", f"{reel}.json"), {}) or {}
         fabricated = 0 if C.blueprint_is_vision(reel) else 1
         redo_first = os.environ.get("REDO_FALLBACK_FIRST", "1") == "1"
@@ -281,8 +288,17 @@ def main():
     per_call = int(os.environ.get("CUTS_PER_CALL", "4"))
     cooldown = float(os.environ.get("CALL_COOLDOWN_SEC", "12"))
     failures = 0
+    counts: dict = {}
+    for p in os.listdir(C.CUTS_DIR) if os.path.isdir(C.CUTS_DIR) else []:
+        st = C.read_json(os.path.join(C.CUTS_DIR, p), None) or {}
+        if st.get("schema") == SCHEMA:
+            for c in st.get("cuts", []):
+                pt = (c.get("background") or {}).get("place_type")
+                if pt:
+                    counts[pt] = counts.get(pt, 0) + 1
+    known_places = [k for k, _ in sorted(counts.items(), key=lambda kv: -kv[1])]
     for reel in pick_reels(limit):
-        status = analyze_reel(api_key, reel, per_call, cooldown)
+        status = analyze_reel(api_key, reel, per_call, cooldown, known_places)
         print(f"[Cuts] {reel}: {status}", flush=True)
         failures = failures + 1 if status == "partial" else 0
         if failures >= 3:
