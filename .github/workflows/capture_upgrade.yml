@@ -18,7 +18,7 @@ on:
       cuts_per_call:
         description: "Frames sent to Gemini per request (smaller = fewer rate-limit errors)"
         required: false
-        default: "4"
+        default: "3"
       cooldown_sec:
         description: "Seconds to wait between Gemini requests"
         required: false
@@ -83,6 +83,9 @@ jobs:
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           MAX_REELS_PER_RUN: ${{ inputs.max_reels }}
           CUTS_PER_CALL: ${{ inputs.cuts_per_call }}
           CALL_COOLDOWN_SEC: ${{ inputs.cooldown_sec }}
@@ -93,6 +96,9 @@ jobs:
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           MOTION_REELS_PER_RUN: ${{ inputs.motion_reels }}
           CALL_COOLDOWN_SEC: ${{ inputs.cooldown_sec }}
         run: python scripts/capture/analyze_motion.py
