@@ -210,7 +210,7 @@ def _http_fail(provider: str, model: str, e: urllib.error.HTTPError) -> _Fail:
     msg = f"{provider}:{model} HTTP {e.code}: {err[:200]}"
     print(f"[Vision] {msg[:240]}", flush=True)
     daily = e.code == 429 and re.search(r"PerDay|per day|per-day|daily|free-models-per-day", err, re.IGNORECASE)
-    if daily or e.code in (400, 401, 403, 404):
+    if daily or e.code in (400, 401, 403, 404, 413):   # 413 = request can never fit this model's token limit
         return _Fail(msg, dead=True)
     m = re.search(r'"retryDelay"\s*:\s*"(\d+(?:\.\d+)?)s"', err)
     retry = float(m.group(1)) + 1.0 if m else (15.0 if e.code == 429 else 8.0)
@@ -294,8 +294,8 @@ def call_gemini(api_key: str, prompt: str, image_paths: list[str], temperature: 
                     return out
                 except urllib.error.HTTPError as e:
                     f = _http_fail(provider, model, e)
-                except _Fail as f:
-                    pass
+                except _Fail as fail:
+                    f = fail          # Python deletes the 'as' name after the block, so keep our own copy
                 except Exception as e:  # noqa: BLE001 - any odd reply from one model must only skip that model
                     f = _Fail(f"{provider}:{model} {type(e).__name__}: {e}", retry=3.0)
                 last_err = str(f)
