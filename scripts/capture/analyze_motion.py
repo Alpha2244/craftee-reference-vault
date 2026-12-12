@@ -214,7 +214,7 @@ def main():
         return 0
     limit = int(os.environ.get("MOTION_REELS_PER_RUN", "4"))
     total = int(os.environ.get("MOTION_TOTAL_REELS", "25"))
-    per_call = int(os.environ.get("MOTION_CUTS_PER_CALL", "4"))
+    per_call = int(os.environ.get("MOTION_CUTS_PER_CALL", "3"))
     cooldown = float(os.environ.get("CALL_COOLDOWN_SEC", "12"))
     reels = pick_reels(limit, total)
     if not reels:
