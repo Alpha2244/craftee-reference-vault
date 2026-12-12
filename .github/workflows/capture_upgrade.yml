@@ -4,13 +4,25 @@ on:
   workflow_dispatch:
     inputs:
       stages:
-        description: "Comma list of stages: audit,camera,cuts,libraries"
+        description: "Comma list of stages: audit,camera,cuts,motion,libraries"
         required: false
-        default: "audit,camera,cuts,libraries"
+        default: "audit,camera,cuts,motion,libraries"
       max_reels:
         description: "Reels to vision-analyse in this run (Gemini quota friendly)"
         required: false
         default: "6"
+      motion_reels:
+        description: "Reels to run the (costly) motion-timeline stage on per run"
+        required: false
+        default: "3"
+      cuts_per_call:
+        description: "Frames sent to Gemini per request (smaller = fewer rate-limit errors)"
+        required: false
+        default: "4"
+      cooldown_sec:
+        description: "Seconds to wait between Gemini requests"
+        required: false
+        default: "12"
       with_video:
         description: "true = re-download reels (Bright Data) for 12 fps camera measurement"
         required: false
@@ -27,7 +39,7 @@ concurrency:
 jobs:
   capture:
     runs-on: ubuntu-latest
-    timeout-minutes: 300
+    timeout-minutes: 240
 
     steps:
       - name: Checkout
@@ -71,7 +83,17 @@ jobs:
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           MAX_REELS_PER_RUN: ${{ inputs.max_reels }}
+          CUTS_PER_CALL: ${{ inputs.cuts_per_call }}
+          CALL_COOLDOWN_SEC: ${{ inputs.cooldown_sec }}
         run: python scripts/capture/analyze_cuts.py
+
+      - name: Motion timelines (how characters move, from filmstrips)
+        if: ${{ contains(inputs.stages, 'motion') }}
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          MOTION_REELS_PER_RUN: ${{ inputs.motion_reels }}
+          CALL_COOLDOWN_SEC: ${{ inputs.cooldown_sec }}
+        run: python scripts/capture/analyze_motion.py
 
       - name: Build libraries
         if: ${{ contains(inputs.stages, 'libraries') }}
@@ -82,7 +104,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          for d in vault/camera vault/cuts_analysis vault/characters vault/expressions vault/motion_refs vault/libraries; do
+          for d in vault/camera vault/cuts_analysis vault/characters vault/expressions vault/motion_refs vault/backgrounds vault/effects_refs vault/motion_timelines vault/libraries; do
             [ -d "$d" ] && git add "$d"
           done
           if git diff --cached --quiet; then
