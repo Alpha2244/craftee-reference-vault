@@ -246,6 +246,7 @@ def analyze_reel(api_key: str, reel: str, per_call: int, cooldown: float, known_
             if entry is None:
                 continue  # leave it for the next run rather than writing a blank
             state["cuts"].append(clean_cut(entry, cut))
+            state["cuts"][-1]["model_used"] = C.last_model()
             pt = (state["cuts"][-1].get("background") or {}).get("place_type")
             if known_places is not None and pt and pt not in known_places:
                 known_places.append(pt)
@@ -281,8 +282,8 @@ def pick_reels(limit: int) -> list[str]:
 
 def main():
     api_key = os.environ.get("GEMINI_API_KEY", "").strip()
-    if not api_key:
-        print("[Cuts] GEMINI_API_KEY missing; nothing analysed (no fake data written).", flush=True)
+    if not C.any_key():
+        print("[Cuts] neither GEMINI_API_KEY nor OPENROUTER_API_KEY is set; nothing analysed (no fake data written).", flush=True)
         return 0
     limit = int(os.environ.get("MAX_REELS_PER_RUN", "6"))
     per_call = int(os.environ.get("CUTS_PER_CALL", "4"))
