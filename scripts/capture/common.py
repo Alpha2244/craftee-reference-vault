@@ -27,6 +27,9 @@ CUTS_DIR = os.path.join(VAULT, "cuts_analysis")         # per-cut vision analysi
 CHAR_DIR = os.path.join(VAULT, "characters")            # cropped character references
 EXPR_DIR = os.path.join(VAULT, "expressions")           # cropped face references
 MOTION_DIR = os.path.join(VAULT, "motion_refs")         # cropped action references
+BG_DIR = os.path.join(VAULT, "backgrounds")             # clean background reference frames
+MOTION_TL_DIR = os.path.join(VAULT, "motion_timelines")  # per-cut movement paths (Gemini, filmstrips)
+FX_DIR = os.path.join(VAULT, "effects_refs")            # cropped visual-effect references
 LIB_DIR = os.path.join(VAULT, "libraries")              # aggregated libraries (the skill reads these)
 
 # Same model list the existing analyzer uses; override with GEMINI_MODELS="a,b,c".
@@ -112,9 +115,13 @@ def call_gemini(api_key: str, prompt: str, image_paths: list[str], temperature: 
     }).encode("utf-8")
 
     last_err = "no model tried"
+    budget = float(os.environ.get("GEMINI_CALL_BUDGET_SEC", "150"))   # never spend longer than this on one batch
+    started = time.time()
     for model in models():
         url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={api_key}"
-        for attempt in range(3):
+        for attempt in range(2):
+            if time.time() - started > budget:
+                raise RuntimeError(f"Gemini busy/limited for over {int(budget)}s. Last error: {last_err}")
             req = urllib.request.Request(url, data=body, headers={"Content-Type": "application/json"}, method="POST")
             try:
                 with urllib.request.urlopen(req, timeout=120) as resp:
@@ -122,17 +129,21 @@ def call_gemini(api_key: str, prompt: str, image_paths: list[str], temperature: 
                 text = data["candidates"][0]["content"]["parts"][0]["text"]
                 return extract_json_safely(text)
             except urllib.error.HTTPError as e:
-                err = e.read().decode("utf-8", errors="ignore")[:300]
-                last_err = f"{model} HTTP {e.code}: {err}"
-                if e.code in (429, 500, 503) and attempt < 2:
-                    wait = 20 * (attempt + 1)
-                    print(f"[Gemini] {model} HTTP {e.code}; waiting {wait}s", flush=True)
+                err = e.read().decode("utf-8", errors="ignore")
+                last_err = f"{model} HTTP {e.code}: {err[:200]}"
+                print(f"[Gemini] {last_err[:230]}", flush=True)
+                if e.code == 429 and re.search(r"PerDay|per day|daily", err, re.IGNORECASE):
+                    break                      # this model's DAILY quota is gone: waiting is useless, try the next model
+                if e.code in (429, 503) and attempt == 0:
+                    m = re.search(r'"retryDelay"\s*:\s*"(\d+(?:\.\d+)?)s"', err)
+                    wait = min(65.0, float(m.group(1)) + 1.0) if m else (15.0 if e.code == 429 else 8.0)
+                    print(f"[Gemini] waiting {wait:.0f}s then retrying {model} once", flush=True)
                     time.sleep(wait)
                     continue
-                break  # 400/403/404 or retries used up: try the next model
+                break  # 400/403/404 or second failure: next model
             except (KeyError, IndexError, json.JSONDecodeError, urllib.error.URLError, TimeoutError) as e:
                 last_err = f"{model} {type(e).__name__}: {e}"
-                if attempt < 1:
+                if attempt == 0:
                     time.sleep(5)
                     continue
                 break
