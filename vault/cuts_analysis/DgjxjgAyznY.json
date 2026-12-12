@@ -1,0 +1,282 @@
+{
+  "reel_id": "DgjxjgAyznY",
+  "schema": 3,
+  "complete": false,
+  "roster": {
+    "Buff_Bacon": {
+      "first_cut": 0,
+      "appearance": {
+        "hair_style": "bacon_hair",
+        "hair_color_name": "brown",
+        "hair_hex": "#73331b",
+        "skin_hex": "#e3d3bd",
+        "top_desc": "brown sleeveless muscular top",
+        "top_color_name": "brown",
+        "top_hex": "#6a3522",
+        "top_pattern": "solid",
+        "bottom_desc": "dark blue pants",
+        "bottom_color_name": "dark_blue",
+        "bottom_hex": "#202a3a",
+        "shoes": "dark shoes",
+        "accessories": [],
+        "face_style": "classic blocky",
+        "body_type": "bulky",
+        "notable": "exaggerated muscular white/pale arms"
+      }
+    }
+  },
+  "cuts": [
+    {
+      "cut_index": 0,
+      "t0": 0.1,
+      "dur": 8.3,
+      "shot_size": "ms",
+      "camera_angle": "high",
+      "setting": "dirt pit clearing",
+      "focus_object": "character poking ground",
+      "background": {
+        "place_type": "forest_clearing",
+        "layout": "dirt trench floor in foreground, wooden ledge and pine trees behind",
+        "key_objects": [
+          {
+            "name": "dirt_wall",
+            "box": [
+              287.0,
+              0.0,
+              429.0,
+              617.0
+            ],
+            "color_hex": "#7d3e14"
+          },
+          {
+            "name": "pine_trees",
+            "box": [
+              0.0,
+              0.0,
+              290.0,
+              991.0
+            ],
+            "color_hex": "#2a4928"
+          }
+        ],
+        "floor": "brown dirt ground",
+        "walls": "raised brown earth rim",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "day sky partially visible",
+        "depth": "medium",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "Buff_Bacon",
+          "box": [
+            291.0,
+            312.0,
+            602.0,
+            574.0
+          ],
+          "face_box": [
+            326.0,
+            442.0,
+            362.0,
+            526.0
+          ],
+          "pose": "leaning forward holding small syringe tool into dirt",
+          "holding": "syringe needle tool",
+          "emotion_note": "focused on tiny hole",
+          "visible": "full_body",
+          "facing": "three_quarter_right",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "other",
+          "brows": "none_visible",
+          "action": "crouch"
+        }
+      ],
+      "main_subject": {
+        "label": "Buff_Bacon",
+        "height_ratio": 0.311,
+        "center_x": 0.443,
+        "center_y": 0.447,
+        "bottom_y": 0.602
+      }
+    },
+    {
+      "cut_index": 1,
+      "t0": 8.4,
+      "dur": 2.233,
+      "shot_size": "ms",
+      "camera_angle": "high",
+      "setting": "pit edge",
+      "focus_object": "dark cavern entrance",
+      "background": {
+        "place_type": "deep_dark_pit",
+        "layout": "stone ground in foreground, deep black square pit opening ahead",
+        "key_objects": [
+          {
+            "name": "pit_opening",
+            "box": [
+              326.0,
+              281.0,
+              602.0,
+              991.0
+            ],
+            "color_hex": "#1a1614"
+          },
+          {
+            "name": "stone_ledge",
+            "box": [
+              542.0,
+              0.0,
+              998.0,
+              989.0
+            ],
+            "color_hex": "#ab9f7d"
+          }
+        ],
+        "floor": "stone rocky ledge",
+        "walls": "stone pit rim",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "outdoor sky overhead",
+        "depth": "deep",
+        "effects": "floating square particles"
+      },
+      "effects": [
+        {
+          "type": "sparkles",
+          "box": [
+            232.0,
+            381.0,
+            641.0,
+            989.0
+          ],
+          "note": "floating green square leaf particles"
+        }
+      ],
+      "characters": [
+        {
+          "label": "Buff_Bacon",
+          "box": [
+            409.0,
+            168.0,
+            638.0,
+            484.0
+          ],
+          "face_box": null,
+          "pose": "standing at edge of pit looking downward",
+          "holding": "nothing",
+          "emotion_note": "cautious",
+          "visible": "full_body",
+          "facing": "three_quarter_back",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "other",
+          "brows": "none_visible",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "Buff_Bacon",
+        "height_ratio": 0.229,
+        "center_x": 0.326,
+        "center_y": 0.523,
+        "bottom_y": 0.638
+      }
+    },
+    {
+      "cut_index": 2,
+      "t0": 10.633,
+      "dur": 0.1,
+      "shot_size": "other",
+      "camera_angle": "eye",
+      "setting": "black screen",
+      "focus_object": "none",
+      "background": {
+        "place_type": "black_screen",
+        "layout": "completely black frame",
+        "key_objects": [],
+        "floor": "none",
+        "walls": "none",
+        "lighting": "other",
+        "sky_or_ceiling": "none",
+        "depth": "shallow",
+        "effects": "blackout"
+      },
+      "effects": [],
+      "characters": []
+    },
+    {
+      "cut_index": 3,
+      "t0": 10.733,
+      "dur": 2.167,
+      "shot_size": "ms",
+      "camera_angle": "low",
+      "setting": "forest edge ledge",
+      "focus_object": "Buff_Bacon back view facing forest",
+      "background": {
+        "place_type": "pine_forest",
+        "layout": "stone ledge bottom, brown trench wall middle, dense tall pine trees background",
+        "key_objects": [
+          {
+            "name": "pine_trees",
+            "box": [
+              0.0,
+              0.0,
+              642.0,
+              995.0
+            ],
+            "color_hex": "#253b26"
+          },
+          {
+            "name": "wood_trench_wall",
+            "box": [
+              688.0,
+              0.0,
+              792.0,
+              995.0
+            ],
+            "color_hex": "#6a3311"
+          }
+        ],
+        "floor": "textured stone blocks",
+        "walls": "brown earthen trench",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "blue sky with light clouds",
+        "depth": "deep",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "Buff_Bacon",
+          "box": [
+            743.0,
+            307.0,
+            997.0,
+            680.0
+          ],
+          "face_box": null,
+          "pose": "standing back to camera looking at forest",
+          "holding": "nothing",
+          "emotion_note": "anticipating",
+          "visible": "upper_body",
+          "facing": "back",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "other",
+          "brows": "none_visible",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "Buff_Bacon",
+        "height_ratio": 0.254,
+        "center_x": 0.493,
+        "center_y": 0.87,
+        "bottom_y": 0.997
+      }
+    }
+  ],
+  "model_calls": 1
+}

@@ -1,0 +1,97 @@
+{
+  "reel_id": "DgYc0sdv4kf",
+  "schema": 1,
+  "complete": false,
+  "cuts": [
+    {
+      "cut_index": 0,
+      "t0": 0.033,
+      "dur": 1.634,
+      "camera_follows_subject": false,
+      "characters": []
+    },
+    {
+      "cut_index": 1,
+      "t0": 1.667,
+      "dur": 1.7,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "GreenHairBoy",
+          "start": {
+            "x": 0.35,
+            "y": 0.6,
+            "height": 0.4
+          },
+          "end": {
+            "x": 0.35,
+            "y": 0.6,
+            "height": 0.4
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "leaning back with arms behind head",
+          "pose_end": "leaning back with arms behind head",
+          "mouth_moving": false,
+          "note": "sitting at classroom desk leaning back"
+        },
+        {
+          "label": "BlackHairGirl",
+          "start": {
+            "x": 0.78,
+            "y": 0.64,
+            "height": 0.42
+          },
+          "end": {
+            "x": 0.78,
+            "y": 0.64,
+            "height": 0.42
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "sitting at desk looking forward",
+          "pose_end": "sitting at desk looking forward",
+          "mouth_moving": false,
+          "note": "sitting at desk in classroom"
+        }
+      ]
+    },
+    {
+      "cut_index": 2,
+      "t0": 3.367,
+      "dur": 1.133,
+      "camera_follows_subject": false,
+      "characters": []
+    },
+    {
+      "cut_index": 4,
+      "t0": 5.233,
+      "dur": 0.867,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "BlackHairGirl",
+          "start": {
+            "x": 0.5,
+            "y": 0.58,
+            "height": 0.55
+          },
+          "end": {
+            "x": 0.75,
+            "y": 0.55,
+            "height": 0.45
+          },
+          "movement": "other",
+          "direction": "right",
+          "speed": "normal",
+          "pose_start": "standing and shrugging",
+          "pose_end": "sitting at kitchen counter",
+          "mouth_moving": false,
+          "note": "shrugs before moving to counter desk"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,228 @@
+{
+  "stationary": {
+    "count": 17,
+    "speed_screen_widths_per_s_median": 0.0,
+    "speed_words": {
+      "none": 0.765,
+      "normal": 0.176,
+      "slow": 0.059
+    },
+    "direction": {
+      "none": 0.824,
+      "left": 0.176
+    },
+    "height_change_median": 0.0,
+    "mouth_moving_share": 0.5,
+    "camera_follows_share": 0.12,
+    "pose_start_examples": [
+      "standing with arm raised outdoor door",
+      "standing inside doorway raising arm",
+      "hugging girl in doorway",
+      "embracing firefighter in doorway",
+      "standing looking at wall"
+    ],
+    "pose_end_examples": [
+      "panned off screen left",
+      "standing with arm raised outdoor door",
+      "standing in foreground right",
+      "standing looking down thoughtfully",
+      "sitting looking down close up"
+    ],
+    "special_notes": [
+      "holds raised arm pose",
+      "camera pans away from character",
+      "camera pans past character down hallway",
+      "camera pans away into school hallway",
+      "camera zooms into medium shot before quick pan transition",
+      "camera zooms in on character"
+    ]
+  },
+  "other": {
+    "count": 9,
+    "speed_screen_widths_per_s_median": 0.05,
+    "speed_words": {
+      "normal": 0.778,
+      "fast": 0.222
+    },
+    "direction": {
+      "none": 0.333,
+      "up": 0.222,
+      "toward_camera": 0.222,
+      "right": 0.111
+    },
+    "height_change_median": 0.26,
+    "mouth_moving_share": 0.8,
+    "camera_follows_share": 0.33,
+    "pose_start_examples": [
+      "standing in room background",
+      "standing inside doorway",
+      "standing beside teacher inside doorway",
+      "standing outside school",
+      "inside doorway"
+    ],
+    "pose_end_examples": [
+      "raising arm pinning paper to wall",
+      "striking freeze pose arm raised",
+      "striking matching dramatic pose near camera",
+      "extreme close-up smiling face",
+      "waving inside doorway"
+    ],
+    "special_notes": [
+      "camera zooms in as she raises arm to pin paper",
+      "dynamic zoom as characters pose together",
+      "matches teacher pose during zoom accent",
+      "quick cuts showing progression from playground to close-up",
+      "stays in doorway background",
+      "shrugs before moving to counter desk"
+    ]
+  },
+  "walk": {
+    "count": 7,
+    "speed_screen_widths_per_s_median": 0.093,
+    "speed_words": {
+      "normal": 0.857,
+      "slow": 0.143
+    },
+    "direction": {
+      "away_from_camera": 0.429,
+      "toward_camera": 0.429,
+      "right": 0.143
+    },
+    "height_change_median": -0.09,
+    "mouth_moving_share": 0.86,
+    "camera_follows_share": 0.14,
+    "pose_start_examples": [
+      "standing in foreground wearing whistle",
+      "standing smiling in doorway",
+      "standing examining paper on wall",
+      "standing by doorway looking sad",
+      "standing by doorway"
+    ],
+    "pose_end_examples": [
+      "walking away down hallway",
+      "sitting in classroom",
+      "standing in doorway looking out",
+      "walking away down outside path",
+      "swinging on a playground swing"
+    ],
+    "special_notes": [
+      "whip pan transitions from interior to exterior doorway view",
+      "turns and walks down path",
+      "transition from doorway interaction to swing",
+      "holding a rolled-up blanket",
+      "dark armor character approaches red character."
+    ]
+  },
+  "run": {
+    "count": 2,
+    "speed_screen_widths_per_s_median": 0.024,
+    "speed_words": {
+      "fast": 0.5,
+      "normal": 0.5
+    },
+    "direction": {
+      "left": 0.5,
+      "toward_camera": 0.5
+    },
+    "height_change_median": 0.04,
+    "mouth_moving_share": 0.0,
+    "camera_follows_share": 0.0,
+    "pose_start_examples": [
+      "sitting outdoors near doorway",
+      "running forward inside classroom"
+    ],
+    "pose_end_examples": [
+      "running out of frame",
+      "standing near doorway looking down"
+    ],
+    "special_notes": [
+      "exits scene quickly"
+    ]
+  },
+  "stand_up": {
+    "count": 1,
+    "speed_screen_widths_per_s_median": 0.029,
+    "speed_words": {
+      "normal": 1.0
+    },
+    "direction": {
+      "toward_camera": 1.0
+    },
+    "height_change_median": 0.39,
+    "mouth_moving_share": 1.0,
+    "camera_follows_share": 0.0,
+    "pose_start_examples": [
+      "seated in classroom background"
+    ],
+    "pose_end_examples": [
+      "standing up with arms raised cheering"
+    ],
+    "special_notes": []
+  },
+  "fly_float": {
+    "count": 1,
+    "speed_screen_widths_per_s_median": 0.0,
+    "speed_words": {
+      "fast": 1.0
+    },
+    "direction": {
+      "up": 1.0
+    },
+    "height_change_median": 0.04,
+    "mouth_moving_share": 1.0,
+    "camera_follows_share": 0.0,
+    "pose_start_examples": [
+      "swinging back"
+    ],
+    "pose_end_examples": [
+      "swinging high up, hat flying off"
+    ],
+    "special_notes": [
+      "swinging high with hat flying off"
+    ]
+  },
+  "shake_tremble": {
+    "count": 1,
+    "speed_screen_widths_per_s_median": 0.0,
+    "speed_words": {
+      "fast": 1.0
+    },
+    "direction": {
+      "none": 1.0
+    },
+    "height_change_median": 0.0,
+    "mouth_moving_share": 1.0,
+    "camera_follows_share": 0.0,
+    "pose_start_examples": [
+      "hands on head cowering"
+    ],
+    "pose_end_examples": [
+      "scared expression with wide open mouth"
+    ],
+    "special_notes": [
+      "excitedly reacting to fireworks"
+    ]
+  },
+  "dance": {
+    "count": 1,
+    "speed_screen_widths_per_s_median": 0.0,
+    "speed_words": {
+      "normal": 1.0
+    },
+    "direction": {
+      "none": 1.0
+    },
+    "height_change_median": 0.0,
+    "mouth_moving_share": 1.0,
+    "camera_follows_share": 0.0,
+    "pose_start_examples": [
+      "arm raised in doorway"
+    ],
+    "pose_end_examples": [
+      "standing in doorway cheering"
+    ],
+    "special_notes": [
+      "joyful pose inside doorway"
+    ]
+  }
+}

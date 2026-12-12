@@ -1,0 +1,251 @@
+{
+  "reel_id": "DgZxfXQB3ZZ",
+  "schema": 1,
+  "complete": false,
+  "cuts": [
+    {
+      "cut_index": 0,
+      "t0": 0.067,
+      "dur": 1.9,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "character",
+          "start": {
+            "x": 0.5,
+            "y": 0.45,
+            "height": 0.6
+          },
+          "end": {
+            "x": 0.5,
+            "y": 0.45,
+            "height": 0.7
+          },
+          "movement": "other",
+          "direction": "none",
+          "speed": "normal",
+          "pose_start": "Standing straight with armor parts assembling",
+          "pose_end": "Fully armored character standing firmly",
+          "mouth_moving": null,
+          "note": "Armor pieces assemble onto character sequentially"
+        }
+      ]
+    },
+    {
+      "cut_index": 1,
+      "t0": 1.967,
+      "dur": 2.3,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "character",
+          "start": {
+            "x": 0.5,
+            "y": 0.45,
+            "height": 0.8
+          },
+          "end": {
+            "x": 0.5,
+            "y": 0.8,
+            "height": 0.4
+          },
+          "movement": "other",
+          "direction": "down",
+          "speed": "fast",
+          "pose_start": "Looking forward in red armor suit",
+          "pose_end": "Extreme close up on Mark 0 label",
+          "mouth_moving": null,
+          "note": "Camera zooms rapidly down to label"
+        }
+      ]
+    },
+    {
+      "cut_index": 2,
+      "t0": 4.267,
+      "dur": 0.833,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "character",
+          "start": {
+            "x": 0.5,
+            "y": 0.8,
+            "height": 0.2
+          },
+          "end": {
+            "x": 0.5,
+            "y": 0.65,
+            "height": 0.6
+          },
+          "movement": "other",
+          "direction": "up",
+          "speed": "fast",
+          "pose_start": "Extreme close up on Mark 0 label",
+          "pose_end": "Standing outside school building with flying drones",
+          "mouth_moving": null,
+          "note": "Camera zooms out quickly revealing environment"
+        }
+      ]
+    },
+    {
+      "cut_index": 3,
+      "t0": 5.1,
+      "dur": 1.3,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "character",
+          "start": {
+            "x": 0.5,
+            "y": 0.65,
+            "height": 0.6
+          },
+          "end": {
+            "x": 0.5,
+            "y": 0.65,
+            "height": 0.6
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "Standing outside school with hovering drones above",
+          "pose_end": "Standing outside school with hovering drones above",
+          "mouth_moving": null,
+          "note": "Drones hover and move slightly above character"
+        }
+      ]
+    },
+    {
+      "cut_index": 4,
+      "t0": 6.4,
+      "dur": 1.3,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "red_armor_character",
+          "start": {
+            "x": 0.44,
+            "y": 0.38,
+            "height": 0.77
+          },
+          "end": {
+            "x": 0.45,
+            "y": 0.39,
+            "height": 0.77
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "Standing sideways in heavy armor.",
+          "pose_end": "Standing sideways in heavy armor.",
+          "mouth_moving": null,
+          "note": "Static shot of red armored character."
+        }
+      ]
+    },
+    {
+      "cut_index": 5,
+      "t0": 7.7,
+      "dur": 1.067,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "red_armor_character",
+          "start": {
+            "x": 0.45,
+            "y": 0.35,
+            "height": 0.81
+          },
+          "end": {
+            "x": 0.44,
+            "y": 0.42,
+            "height": 0.76
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "Facing front in heavy red armor.",
+          "pose_end": "Turning sideways standing near a tree.",
+          "mouth_moving": null,
+          "note": "Character shifts slightly towards tree."
+        }
+      ]
+    },
+    {
+      "cut_index": 6,
+      "t0": 8.767,
+      "dur": 1.0,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "red_armor_character",
+          "start": {
+            "x": 0.42,
+            "y": 0.42,
+            "height": 0.76
+          },
+          "end": {
+            "x": 0.42,
+            "y": 0.42,
+            "height": 0.76
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "Standing sideways beside a tree.",
+          "pose_end": "Standing sideways beside a tree.",
+          "mouth_moving": null,
+          "note": "Red character observes incoming dark armor character."
+        },
+        {
+          "label": "dark_armor_character",
+          "start": {
+            "x": 0.62,
+            "y": 0.32,
+            "height": 0.84
+          },
+          "end": {
+            "x": 0.66,
+            "y": 0.32,
+            "height": 0.84
+          },
+          "movement": "walk",
+          "direction": "toward_camera",
+          "speed": "normal",
+          "pose_start": "Walking into frame from right side.",
+          "pose_end": "Standing close to camera talking.",
+          "mouth_moving": true,
+          "note": "Dark armor character approaches red character."
+        }
+      ]
+    },
+    {
+      "cut_index": 7,
+      "t0": 9.767,
+      "dur": 1.633,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "dark_armor_character",
+          "start": {
+            "x": 0.66,
+            "y": 0.32,
+            "height": 0.84
+          },
+          "end": {
+            "x": 0.66,
+            "y": 0.32,
+            "height": 0.84
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "Close-up talking with glowing hand.",
+          "pose_end": "Talking with glowing fist clenched.",
+          "mouth_moving": true,
+          "note": "Close-up on talking dark armor character."
+        }
+      ]
+    }
+  ]
+}

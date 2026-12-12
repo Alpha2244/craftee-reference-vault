@@ -1,0 +1,3111 @@
+{
+  "grassland": {
+    "measured_palette": [
+      {
+        "hex": "#3d642e",
+        "share": 0.358
+      },
+      {
+        "hex": "#224415",
+        "share": 0.235
+      },
+      {
+        "hex": "#94856a",
+        "share": 0.108
+      },
+      {
+        "hex": "#3285c6",
+        "share": 0.084
+      },
+      {
+        "hex": "#61a52b",
+        "share": 0.08
+      },
+      {
+        "hex": "#e6d392",
+        "share": 0.054
+      },
+      {
+        "hex": "#8fb5bd",
+        "share": 0.041
+      },
+      {
+        "hex": "#b9561d",
+        "share": 0.04
+      }
+    ],
+    "cuts": 2,
+    "reels": [
+      "Dggw83iSs3M"
+    ],
+    "key_objects": [
+      {
+        "name": "egg",
+        "seen_in_cuts": 2,
+        "color_hex": "#F1EBE1",
+        "typical_center_xy": [
+          0.48,
+          0.7
+        ],
+        "typical_size_wh": [
+          0.17,
+          0.11
+        ],
+        "height_vs_character": null,
+        "scale_samples": 1
+      },
+      {
+        "name": "wooden_palisade",
+        "seen_in_cuts": 1,
+        "color_hex": "#DEC65B",
+        "typical_center_xy": [
+          0.44,
+          0.49
+        ],
+        "typical_size_wh": [
+          0.88,
+          0.28
+        ],
+        "height_vs_character": null,
+        "scale_samples": 1
+      },
+      {
+        "name": "blocky_tree",
+        "seen_in_cuts": 1,
+        "color_hex": "#5CA42A",
+        "typical_center_xy": [
+          0.4,
+          0.4
+        ],
+        "typical_size_wh": [
+          0.8,
+          0.6
+        ],
+        "height_vs_character": null,
+        "scale_samples": 1
+      }
+    ],
+    "floor": "green grass block texture",
+    "walls": "distant gray lowpoly mountains",
+    "lighting": {
+      "bright_day": 1.0
+    },
+    "depth": {
+      "deep": 1.0
+    },
+    "sky_or_ceiling": "clear blue sky",
+    "layout_examples": [
+      "Low-poly mountains in distant background, pine trees along midground ridge, grass field with egg foreground.",
+      "Blocky tree behind the boar with white egg on grass, mountains behind."
+    ],
+    "effects_seen": [
+      "none"
+    ],
+    "reference_frames": [
+      "backgrounds/grassland/Dggw83iSs3M_21.jpg",
+      "backgrounds/grassland/Dggw83iSs3M_20.jpg"
+    ]
+  },
+  "school_courtyard": {
+    "measured_palette": [
+      {
+        "hex": "#8b99ac",
+        "share": 0.26
+      },
+      {
+        "hex": "#4c94dd",
+        "share": 0.161
+      },
+      {
+        "hex": "#2c3a52",
+        "share": 0.144
+      },
+      {
+        "hex": "#2370dc",
+        "share": 0.133
+      },
+      {
+        "hex": "#57637e",
+        "share": 0.133
+      },
+      {
+        "hex": "#071122",
+        "share": 0.08
+      },
+      {
+        "hex": "#9cbad9",
+        "share": 0.075
+      },
+      {
+        "hex": "#d86f54",
+        "share": 0.013
+      }
+    ],
+    "cuts": 2,
+    "reels": [
+      "Dgh5dUMSUZN"
+    ],
+    "key_objects": [
+      {
+        "name": "school_building",
+        "seen_in_cuts": 1,
+        "color_hex": "#9e694b",
+        "typical_center_xy": [
+          0.5,
+          0.32
+        ],
+        "typical_size_wh": [
+          1.0,
+          0.29
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      },
+      {
+        "name": "red_zone_pad",
+        "seen_in_cuts": 1,
+        "color_hex": "#cf4d30",
+        "typical_center_xy": [
+          0.79,
+          0.53
+        ],
+        "typical_size_wh": [
+          0.41,
+          0.11
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      },
+      {
+        "name": "black_zone_pad",
+        "seen_in_cuts": 1,
+        "color_hex": "#25272e",
+        "typical_center_xy": [
+          0.53,
+          0.58
+        ],
+        "typical_size_wh": [
+          0.4,
+          0.15
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      },
+      {
+        "name": "school_facade",
+        "seen_in_cuts": 1,
+        "color_hex": "#a57962",
+        "typical_center_xy": [
+          0.5,
+          0.53
+        ],
+        "typical_size_wh": [
+          1.0,
+          0.29
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      }
+    ],
+    "floor": "grey concrete courtyard",
+    "walls": "brick school facade with white window frames",
+    "lighting": {
+      "bright_day": 1.0
+    },
+    "depth": {
+      "deep": 0.5,
+      "medium": 0.5
+    },
+    "sky_or_ceiling": "clear blue sky with mountain peaks",
+    "layout_examples": [
+      "large brick school building behind, four colored floor pads in center, playground swing at left",
+      "low angle looking up at character with school building entrance in background"
+    ],
+    "effects_seen": [
+      "none"
+    ],
+    "reference_frames": [
+      "backgrounds/school_courtyard/Dgh5dUMSUZN_0.jpg",
+      "backgrounds/school_courtyard/Dgh5dUMSUZN_1.jpg"
+    ]
+  },
+  "village_meadow": {
+    "measured_palette": [
+      {
+        "hex": "#5a9446",
+        "share": 0.259
+      },
+      {
+        "hex": "#71a85d",
+        "share": 0.243
+      },
+      {
+        "hex": "#b2c0b8",
+        "share": 0.185
+      },
+      {
+        "hex": "#8cb97b",
+        "share": 0.1
+      },
+      {
+        "hex": "#30652b",
+        "share": 0.068
+      },
+      {
+        "hex": "#aa9682",
+        "share": 0.063
+      },
+      {
+        "hex": "#8a715b",
+        "share": 0.048
+      },
+      {
+        "hex": "#5b4430",
+        "share": 0.034
+      }
+    ],
+    "cuts": 1,
+    "reels": [
+      "Dggw83iSs3M"
+    ],
+    "key_objects": [
+      {
+        "name": "houses",
+        "seen_in_cuts": 1,
+        "color_hex": "#D4A373",
+        "typical_center_xy": [
+          0.48,
+          0.22
+        ],
+        "typical_size_wh": [
+          0.27,
+          0.19
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      },
+      {
+        "name": "bell_tower",
+        "seen_in_cuts": 1,
+        "color_hex": "#E2ECE9",
+        "typical_center_xy": [
+          0.63,
+          0.18
+        ],
+        "typical_size_wh": [
+          0.14,
+          0.26
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      }
+    ],
+    "floor": "green grass",
+    "walls": "stone buildings",
+    "lighting": {
+      "bright_day": 1.0
+    },
+    "depth": {
+      "deep": 1.0
+    },
+    "sky_or_ceiling": "clear daytime sky",
+    "layout_examples": [
+      "green grass foreground, medieval houses background"
+    ],
+    "effects_seen": [
+      "none"
+    ],
+    "reference_frames": [
+      "backgrounds/village_meadow/Dggw83iSs3M_0.jpg"
+    ]
+  },
+  "field_fence": {
+    "measured_palette": [
+      {
+        "hex": "#2c632b",
+        "share": 0.306
+      },
+      {
+        "hex": "#2a2622",
+        "share": 0.258
+      },
+      {
+        "hex": "#bebead",
+        "share": 0.178
+      },
+      {
+        "hex": "#e4dbc9",
+        "share": 0.095
+      },
+      {
+        "hex": "#b19f85",
+        "share": 0.054
+      },
+      {
+        "hex": "#74726c",
+        "share": 0.047
+      },
+      {
+        "hex": "#64a14f",
+        "share": 0.045
+      },
+      {
+        "hex": "#ab7db6",
+        "share": 0.016
+      }
+    ],
+    "cuts": 1,
+    "reels": [
+      "Dggw83iSs3M"
+    ],
+    "key_objects": [
+      {
+        "name": "wooden_fence",
+        "seen_in_cuts": 1,
+        "color_hex": "#653518",
+        "typical_center_xy": [
+          0.11,
+          0.53
+        ],
+        "typical_size_wh": [
+          0.22,
+          0.3
+        ],
+        "height_vs_character": null,
+        "scale_samples": 1
+      }
+    ],
+    "floor": "green grass",
+    "walls": "distant cliffs",
+    "lighting": {
+      "bright_day": 1.0
+    },
+    "depth": {
+      "medium": 1.0
+    },
+    "sky_or_ceiling": "clear sky",
+    "layout_examples": [
+      "wooden fence left, lawn center, mountains back"
+    ],
+    "effects_seen": [
+      "none"
+    ],
+    "reference_frames": [
+      "backgrounds/field_fence/Dggw83iSs3M_1.jpg"
+    ]
+  },
+  "grassy_ground": {
+    "measured_palette": [
+      {
+        "hex": "#2c6529",
+        "share": 0.414
+      },
+      {
+        "hex": "#255521",
+        "share": 0.195
+      },
+      {
+        "hex": "#3a7533",
+        "share": 0.108
+      },
+      {
+        "hex": "#d5cebb",
+        "share": 0.095
+      },
+      {
+        "hex": "#1c3c19",
+        "share": 0.072
+      },
+      {
+        "hex": "#b3a69d",
+        "share": 0.045
+      },
+      {
+        "hex": "#5d9e54",
+        "share": 0.041
+      },
+      {
+        "hex": "#8c9871",
+        "share": 0.03
+      }
+    ],
+    "cuts": 1,
+    "reels": [
+      "Dggw83iSs3M"
+    ],
+    "key_objects": [
+      {
+        "name": "white_egg",
+        "seen_in_cuts": 1,
+        "color_hex": "#EDE6DA",
+        "typical_center_xy": [
+          0.5,
+          0.55
+        ],
+        "typical_size_wh": [
+          0.36,
+          0.24
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      }
+    ],
+    "floor": "green grass",
+    "walls": "none",
+    "lighting": {
+      "bright_day": 1.0
+    },
+    "depth": {
+      "shallow": 1.0
+    },
+    "sky_or_ceiling": "open sky",
+    "layout_examples": [
+      "white egg on green grass foreground"
+    ],
+    "effects_seen": [
+      "none"
+    ],
+    "reference_frames": [
+      "backgrounds/grassy_ground/Dggw83iSs3M_2.jpg"
+    ]
+  },
+  "mystical_nest": {
+    "measured_palette": [
+      {
+        "hex": "#3b5186",
+        "share": 0.353
+      },
+      {
+        "hex": "#2d3c69",
+        "share": 0.149
+      },
+      {
+        "hex": "#382f2a",
+        "share": 0.141
+      },
+      {
+        "hex": "#44709c",
+        "share": 0.112
+      },
+      {
+        "hex": "#6c5c41",
+        "share": 0.111
+      },
+      {
+        "hex": "#c2fdd2",
+        "share": 0.074
+      },
+      {
+        "hex": "#a9925a",
+        "share": 0.046
+      },
+      {
+        "hex": "#77ba9c",
+        "share": 0.014
+      }
+    ],
+    "cuts": 1,
+    "reels": [
+      "Dggw83iSs3M"
+    ],
+    "key_objects": [
+      {
+        "name": "stick_nest",
+        "seen_in_cuts": 1,
+        "color_hex": "#73522E",
+        "typical_center_xy": [
+          0.5,
+          0.69
+        ],
+        "typical_size_wh": [
+          1.0,
+          0.34
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      }
+    ],
+    "floor": "blue soil",
+    "walls": "blue blocky trees",
+    "lighting": {
+      "neon": 1.0
+    },
+    "depth": {
+      "shallow": 1.0
+    },
+    "sky_or_ceiling": "dark mystical sky",
+    "layout_examples": [
+      "nest center on blue ground, blue trees background"
+    ],
+    "effects_seen": [
+      "glowing egg"
+    ],
+    "reference_frames": [
+      "backgrounds/mystical_nest/Dggw83iSs3M_3.jpg"
+    ]
+  },
+  "volcano_exterior": {
+    "measured_palette": [
+      {
+        "hex": "#1d1e2c",
+        "share": 0.308
+      },
+      {
+        "hex": "#f5aa0c",
+        "share": 0.255
+      },
+      {
+        "hex": "#adcef3",
+        "share": 0.137
+      },
+      {
+        "hex": "#92a4cc",
+        "share": 0.127
+      },
+      {
+        "hex": "#fcfc36",
+        "share": 0.063
+      },
+      {
+        "hex": "#40424b",
+        "share": 0.059
+      },
+      {
+        "hex": "#b77025",
+        "share": 0.035
+      },
+      {
+        "hex": "#e59151",
+        "share": 0.016
+      }
+    ],
+    "cuts": 1,
+    "reels": [
+      "Dggw83iSs3M"
+    ],
+    "key_objects": [
+      {
+        "name": "glowing_egg",
+        "seen_in_cuts": 1,
+        "color_hex": "#ff8b22",
+        "typical_center_xy": [
+          0.51,
+          0.59
+        ],
+        "typical_size_wh": [
+          0.46,
+          0.26
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      },
+      {
+        "name": "rock_formation",
+        "seen_in_cuts": 1,
+        "color_hex": "#4e5257",
+        "typical_center_xy": [
+          0.47,
+          0.43
+        ],
+        "typical_size_wh": [
+          0.61,
+          0.13
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      }
+    ],
+    "floor": "bright orange lava with black cracked rock plates",
+    "walls": "distant light gray mountain cliffs",
+    "lighting": {
+      "dim_indoor": 1.0
+    },
+    "depth": {
+      "medium": 1.0
+    },
+    "sky_or_ceiling": "light blue foggy sky",
+    "layout_examples": [
+      "orange lava lake with floating dark crust tiles, gray rocks with green crystals behind"
+    ],
+    "effects_seen": [
+      "floating glowing sparks and embers"
+    ],
+    "reference_frames": [
+      "backgrounds/volcano_exterior/Dggw83iSs3M_4.jpg"
+    ]
+  },
+  "tundra_clearing": {
+    "measured_palette": [
+      {
+        "hex": "#395180",
+        "share": 0.249
+      },
+      {
+        "hex": "#2f95de",
+        "share": 0.182
+      },
+      {
+        "hex": "#37201c",
+        "share": 0.179
+      },
+      {
+        "hex": "#6189bb",
+        "share": 0.126
+      },
+      {
+        "hex": "#4fb0e5",
+        "share": 0.121
+      },
+      {
+        "hex": "#594338",
+        "share": 0.073
+      },
+      {
+        "hex": "#a57c5a",
+        "share": 0.038
+      },
+      {
+        "hex": "#b9f8cb",
+        "share": 0.032
+      }
+    ],
+    "cuts": 1,
+    "reels": [
+      "Dggw83iSs3M"
+    ],
+    "key_objects": [
+      {
+        "name": "glowing_green_egg",
+        "seen_in_cuts": 1,
+        "color_hex": "#69f88c",
+        "typical_center_xy": [
+          0.18,
+          0.77
+        ],
+        "typical_size_wh": [
+          0.26,
+          0.16
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      },
+      {
+        "name": "straw_nest",
+        "seen_in_cuts": 1,
+        "color_hex": "#5e4b37",
+        "typical_center_xy": [
+          0.26,
+          0.87
+        ],
+        "typical_size_wh": [
+          0.52,
+          0.17
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      },
+      {
+        "name": "blue_pine_trees",
+        "seen_in_cuts": 1,
+        "color_hex": "#5b8a9b",
+        "typical_center_xy": [
+          0.76,
+          0.53
+        ],
+        "typical_size_wh": [
+          0.47,
+          0.25
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      }
+    ],
+    "floor": "purple-blue frosted mossy ground",
+    "walls": "distant gray-blue mountain slopes",
+    "lighting": {
+      "bright_day": 1.0
+    },
+    "depth": {
+      "deep": 1.0
+    },
+    "sky_or_ceiling": "clear blue sky",
+    "layout_examples": [
+      "low-poly pine trees right and behind, distant mountain ridges under blue sky"
+    ],
+    "effects_seen": [
+      "none"
+    ],
+    "reference_frames": [
+      "backgrounds/tundra_clearing/Dggw83iSs3M_5.jpg"
+    ]
+  },
+  "layered_valley_biome": {
+    "measured_palette": [
+      {
+        "hex": "#5b9848",
+        "share": 0.228
+      },
+      {
+        "hex": "#a9a681",
+        "share": 0.183
+      },
+      {
+        "hex": "#2f562f",
+        "share": 0.172
+      },
+      {
+        "hex": "#93b8c0",
+        "share": 0.156
+      },
+      {
+        "hex": "#c4bea7",
+        "share": 0.113
+      },
+      {
+        "hex": "#75786f",
+        "share": 0.081
+      },
+      {
+        "hex": "#e3d9c8",
+        "share": 0.037
+      },
+      {
+        "hex": "#742c1f",
+        "share": 0.03
+      }
+    ],
+    "cuts": 1,
+    "reels": [
+      "Dggw83iSs3M"
+    ],
+    "key_objects": [
+      {
+        "name": "left_house",
+        "seen_in_cuts": 1,
+        "color_hex": "#3d424b",
+        "typical_center_xy": [
+          0.24,
+          0.88
+        ],
+        "typical_size_wh": [
+          0.25,
+          0.25
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      },
+      {
+        "name": "right_house",
+        "seen_in_cuts": 1,
+        "color_hex": "#8c2824",
+        "typical_center_xy": [
+          0.77,
+          0.88
+        ],
+        "typical_size_wh": [
+          0.27,
+          0.25
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      },
+      {
+        "name": "distant_white_cliff",
+        "seen_in_cuts": 1,
+        "color_hex": "#dedede",
+        "typical_center_xy": [
+          0.5,
+          0.3
+        ],
+        "typical_size_wh": [
+          0.47,
+          0.06
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      }
+    ],
+    "floor": "green grass with cobblestone path transitioning to striped f",
+    "walls": "steep polygonal mountains on both sides",
+    "lighting": {
+      "bright_day": 1.0
+    },
+    "depth": {
+      "deep": 1.0
+    },
+    "sky_or_ceiling": "pale morning haze sky",
+    "layout_examples": [
+      "village gate foreground, stepping into multi-colored biome bands toward distant canyon cliffs"
+    ],
+    "effects_seen": [
+      "long building shadows cast onto lawn"
+    ],
+    "reference_frames": [
+      "backgrounds/layered_valley_biome/Dggw83iSs3M_6.jpg"
+    ]
+  },
+  "timbered_house_exterior": {
+    "measured_palette": [
+      {
+        "hex": "#161b2a",
+        "share": 0.224
+      },
+      {
+        "hex": "#30231c",
+        "share": 0.197
+      },
+      {
+        "hex": "#a1968e",
+        "share": 0.178
+      },
+      {
+        "hex": "#682f23",
+        "share": 0.11
+      },
+      {
+        "hex": "#846e54",
+        "share": 0.086
+      },
+      {
+        "hex": "#3a751f",
+        "share": 0.084
+      },
+      {
+        "hex": "#c09467",
+        "share": 0.083
+      },
+      {
+        "hex": "#dbcdb5",
+        "share": 0.038
+      }
+    ],
+    "cuts": 1,
+    "reels": [
+      "Dggw83iSs3M"
+    ],
+    "key_objects": [
+      {
+        "name": "timber_cottage",
+        "seen_in_cuts": 1,
+        "color_hex": "#f5e4bd",
+        "typical_center_xy": [
+          0.23,
+          0.36
+        ],
+        "typical_size_wh": [
+          0.45,
+          0.71
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      },
+      {
+        "name": "hedgerow_bush",
+        "seen_in_cuts": 1,
+        "color_hex": "#479326",
+        "typical_center_xy": [
+          0.69,
+          0.39
+        ],
+        "typical_size_wh": [
+          0.48,
+          0.28
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      },
+      {
+        "name": "wooden_fence",
+        "seen_in_cuts": 1,
+        "color_hex": "#6f462a",
+        "typical_center_xy": [
+          0.95,
+          0.59
+        ],
+        "typical_size_wh": [
+          0.1,
+          0.47
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      }
+    ],
+    "floor": "dark cobblestone pavement",
+    "walls": "stone foundation with plaster and dark wood beams",
+    "lighting": {
+      "bright_day": 1.0
+    },
+    "depth": {
+      "shallow": 1.0
+    },
+    "sky_or_ceiling": "pale cloudy sky",
+    "layout_examples": [
+      "timber-frame cottage facade on left, foliage and wooden fence on right"
+    ],
+    "effects_seen": [
+      "none"
+    ],
+    "reference_frames": [
+      "backgrounds/timbered_house_exterior/Dggw83iSs3M_7.jpg"
+    ]
+  },
+  "grassy_hills": {
+    "measured_palette": [
+      {
+        "hex": "#301e14",
+        "share": 0.216
+      },
+      {
+        "hex": "#9b9591",
+        "share": 0.165
+      },
+      {
+        "hex": "#161a2c",
+        "share": 0.155
+      },
+      {
+        "hex": "#2e602b",
+        "share": 0.131
+      },
+      {
+        "hex": "#5b994c",
+        "share": 0.114
+      },
+      {
+        "hex": "#76a454",
+        "share": 0.097
+      },
+      {
+        "hex": "#523321",
+        "share": 0.065
+      },
+      {
+        "hex": "#966948",
+        "share": 0.057
+      }
+    ],
+    "cuts": 1,
+    "reels": [
+      "Dggw83iSs3M"
+    ],
+    "key_objects": [
+      {
+        "name": "wooden_fence",
+        "seen_in_cuts": 1,
+        "color_hex": "#5c3317",
+        "typical_center_xy": [
+          0.5,
+          0.57
+        ],
+        "typical_size_wh": [
+          1.0,
+          0.53
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      }
+    ],
+    "floor": "grass",
+    "walls": "hills",
+    "lighting": {
+      "bright_day": 1.0
+    },
+    "depth": {
+      "deep": 1.0
+    },
+    "sky_or_ceiling": "clear_sky",
+    "layout_examples": [
+      "Wooden fence in foreground, grassy hills with pine trees in background."
+    ],
+    "effects_seen": [
+      "none"
+    ],
+    "reference_frames": [
+      "backgrounds/grassy_hills/Dggw83iSs3M_8.jpg"
+    ]
+  },
+  "grassy_field": {
+    "measured_palette": [
+      {
+        "hex": "#b0b2a9",
+        "share": 0.205
+      },
+      {
+        "hex": "#2e1b10",
+        "share": 0.196
+      },
+      {
+        "hex": "#161a2a",
+        "share": 0.17
+      },
+      {
+        "hex": "#956947",
+        "share": 0.139
+      },
+      {
+        "hex": "#2c6028",
+        "share": 0.105
+      },
+      {
+        "hex": "#689d58",
+        "share": 0.072
+      },
+      {
+        "hex": "#5a3c2b",
+        "share": 0.062
+      },
+      {
+        "hex": "#e1d8c3",
+        "share": 0.052
+      }
+    ],
+    "cuts": 1,
+    "reels": [
+      "Dggw83iSs3M"
+    ],
+    "key_objects": [
+      {
+        "name": "wooden_fence",
+        "seen_in_cuts": 1,
+        "color_hex": "#5c3317",
+        "typical_center_xy": [
+          0.5,
+          0.62
+        ],
+        "typical_size_wh": [
+          1.0,
+          0.53
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      }
+    ],
+    "floor": "grass",
+    "walls": "mountains",
+    "lighting": {
+      "bright_day": 1.0
+    },
+    "depth": {
+      "deep": 1.0
+    },
+    "sky_or_ceiling": "sky",
+    "layout_examples": [
+      "Wooden fence foreground, green lawn and distant rocky wall background."
+    ],
+    "effects_seen": [
+      "none"
+    ],
+    "reference_frames": [
+      "backgrounds/grassy_field/Dggw83iSs3M_9.jpg"
+    ]
+  },
+  "path_near_hills": {
+    "measured_palette": [
+      {
+        "hex": "#acaa85",
+        "share": 0.203
+      },
+      {
+        "hex": "#beba94",
+        "share": 0.194
+      },
+      {
+        "hex": "#679f4d",
+        "share": 0.166
+      },
+      {
+        "hex": "#a19696",
+        "share": 0.152
+      },
+      {
+        "hex": "#908684",
+        "share": 0.112
+      },
+      {
+        "hex": "#979773",
+        "share": 0.112
+      },
+      {
+        "hex": "#44803a",
+        "share": 0.043
+      },
+      {
+        "hex": "#573926",
+        "share": 0.017
+      }
+    ],
+    "cuts": 1,
+    "reels": [
+      "Dggw83iSs3M"
+    ],
+    "key_objects": [
+      {
+        "name": "wooden_post",
+        "seen_in_cuts": 1,
+        "color_hex": "#6e462d",
+        "typical_center_xy": [
+          0.88,
+          0.51
+        ],
+        "typical_size_wh": [
+          0.24,
+          0.15
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      }
+    ],
+    "floor": "sand_and_grass",
+    "walls": "hills",
+    "lighting": {
+      "bright_day": 1.0
+    },
+    "depth": {
+      "deep": 1.0
+    },
+    "sky_or_ceiling": "clear_sky",
+    "layout_examples": [
+      "Sandy path foreground, grass field and purple bushes middleground, pine trees background."
+    ],
+    "effects_seen": [
+      "none"
+    ],
+    "reference_frames": [
+      "backgrounds/path_near_hills/Dggw83iSs3M_10.jpg"
+    ]
+  },
+  "lawn": {
+    "measured_palette": [
+      {
+        "hex": "#2c6627",
+        "share": 0.304
+      },
+      {
+        "hex": "#24571e",
+        "share": 0.262
+      },
+      {
+        "hex": "#37782d",
+        "share": 0.137
+      },
+      {
+        "hex": "#1a3f16",
+        "share": 0.129
+      },
+      {
+        "hex": "#d0c5b9",
+        "share": 0.07
+      },
+      {
+        "hex": "#478c35",
+        "share": 0.059
+      },
+      {
+        "hex": "#758d6e",
+        "share": 0.02
+      },
+      {
+        "hex": "#b0b4b7",
+        "share": 0.019
+      }
+    ],
+    "cuts": 1,
+    "reels": [
+      "Dggw83iSs3M"
+    ],
+    "key_objects": [
+      {
+        "name": "egg_front",
+        "seen_in_cuts": 1,
+        "color_hex": "#e8e5de",
+        "typical_center_xy": [
+          0.29,
+          0.3
+        ],
+        "typical_size_wh": [
+          0.33,
+          0.21
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      },
+      {
+        "name": "egg_back_right",
+        "seen_in_cuts": 1,
+        "color_hex": "#e8e5de",
+        "typical_center_xy": [
+          0.52,
+          0.18
+        ],
+        "typical_size_wh": [
+          0.22,
+          0.15
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      }
+    ],
+    "floor": "grass",
+    "walls": "none",
+    "lighting": {
+      "bright_day": 1.0
+    },
+    "depth": {
+      "shallow": 1.0
+    },
+    "sky_or_ceiling": "open",
+    "layout_examples": [
+      "Grassy ground with several smooth white eggs resting on top."
+    ],
+    "effects_seen": [
+      "none"
+    ],
+    "reference_frames": [
+      "backgrounds/lawn/Dggw83iSs3M_11.jpg"
+    ]
+  },
+  "cottage_window": {
+    "measured_palette": [
+      {
+        "hex": "#e1d9cc",
+        "share": 0.225
+      },
+      {
+        "hex": "#c6b7a9",
+        "share": 0.152
+      },
+      {
+        "hex": "#dba556",
+        "share": 0.148
+      },
+      {
+        "hex": "#a49488",
+        "share": 0.132
+      },
+      {
+        "hex": "#c88942",
+        "share": 0.112
+      },
+      {
+        "hex": "#914631",
+        "share": 0.11
+      },
+      {
+        "hex": "#847168",
+        "share": 0.084
+      },
+      {
+        "hex": "#513325",
+        "share": 0.037
+      }
+    ],
+    "cuts": 1,
+    "reels": [
+      "Dggw83iSs3M"
+    ],
+    "key_objects": [
+      {
+        "name": "segmented_object",
+        "seen_in_cuts": 1,
+        "color_hex": "#eae7df",
+        "typical_center_xy": [
+          0.44,
+          0.57
+        ],
+        "typical_size_wh": [
+          0.34,
+          0.22
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      },
+      {
+        "name": "window_sill",
+        "seen_in_cuts": 1,
+        "color_hex": "#8c4d28",
+        "typical_center_xy": [
+          0.49,
+          0.7
+        ],
+        "typical_size_wh": [
+          0.99,
+          0.14
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      },
+      {
+        "name": "red_shutter",
+        "seen_in_cuts": 1,
+        "color_hex": "#9c2630",
+        "typical_center_xy": [
+          0.94,
+          0.4
+        ],
+        "typical_size_wh": [
+          0.12,
+          0.48
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      }
+    ],
+    "floor": "none",
+    "walls": "textured cobblestone wall",
+    "lighting": {
+      "bright_day": 1.0
+    },
+    "depth": {
+      "shallow": 1.0
+    },
+    "sky_or_ceiling": "none",
+    "layout_examples": [
+      "window with white frame and orange pane set in stone wall; red shutter to the right"
+    ],
+    "effects_seen": [
+      "none"
+    ],
+    "reference_frames": [
+      "backgrounds/cottage_window/Dggw83iSs3M_12.jpg"
+    ]
+  },
+  "frozen_forest": {
+    "measured_palette": [
+      {
+        "hex": "#3b4e82",
+        "share": 0.274
+      },
+      {
+        "hex": "#2d3d6f",
+        "share": 0.205
+      },
+      {
+        "hex": "#2d1917",
+        "share": 0.162
+      },
+      {
+        "hex": "#563a32",
+        "share": 0.109
+      },
+      {
+        "hex": "#457099",
+        "share": 0.093
+      },
+      {
+        "hex": "#608abe",
+        "share": 0.082
+      },
+      {
+        "hex": "#84765a",
+        "share": 0.041
+      },
+      {
+        "hex": "#bef7cf",
+        "share": 0.034
+      }
+    ],
+    "cuts": 1,
+    "reels": [
+      "Dggw83iSs3M"
+    ],
+    "key_objects": [
+      {
+        "name": "glowing_egg",
+        "seen_in_cuts": 1,
+        "color_hex": "#87f892",
+        "typical_center_xy": [
+          0.5,
+          0.5
+        ],
+        "typical_size_wh": [
+          0.27,
+          0.15
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      },
+      {
+        "name": "twig_nest",
+        "seen_in_cuts": 1,
+        "color_hex": "#5e4b37",
+        "typical_center_xy": [
+          0.51,
+          0.6
+        ],
+        "typical_size_wh": [
+          0.73,
+          0.14
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      },
+      {
+        "name": "blue_pine_tree",
+        "seen_in_cuts": 1,
+        "color_hex": "#548cb5",
+        "typical_center_xy": [
+          0.81,
+          0.22
+        ],
+        "typical_size_wh": [
+          0.34,
+          0.37
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      }
+    ],
+    "floor": "blue frozen snow field",
+    "walls": "none",
+    "lighting": {
+      "overcast": 1.0
+    },
+    "depth": {
+      "deep": 1.0
+    },
+    "sky_or_ceiling": "light blue overcast sky",
+    "layout_examples": [
+      "nest on ground in center foreground, giant creature leg on left, pine trees in background"
+    ],
+    "effects_seen": [
+      "luminous green egg radiance"
+    ],
+    "reference_frames": [
+      "backgrounds/frozen_forest/Dggw83iSs3M_13.jpg"
+    ]
+  },
+  "canal_valley": {
+    "measured_palette": [
+      {
+        "hex": "#3c2728",
+        "share": 0.24
+      },
+      {
+        "hex": "#870473",
+        "share": 0.202
+      },
+      {
+        "hex": "#484234",
+        "share": 0.164
+      },
+      {
+        "hex": "#365174",
+        "share": 0.155
+      },
+      {
+        "hex": "#5d5f43",
+        "share": 0.109
+      },
+      {
+        "hex": "#9c73ae",
+        "share": 0.084
+      },
+      {
+        "hex": "#b6265e",
+        "share": 0.034
+      },
+      {
+        "hex": "#b99fcf",
+        "share": 0.014
+      }
+    ],
+    "cuts": 1,
+    "reels": [
+      "Dggw83iSs3M"
+    ],
+    "key_objects": [
+      {
+        "name": "wooden_bridge",
+        "seen_in_cuts": 1,
+        "color_hex": "#7c281e",
+        "typical_center_xy": [
+          0.5,
+          0.39
+        ],
+        "typical_size_wh": [
+          0.99,
+          0.17
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      },
+      {
+        "name": "dirt_bank",
+        "seen_in_cuts": 1,
+        "color_hex": "#523a35",
+        "typical_center_xy": [
+          0.62,
+          0.69
+        ],
+        "typical_size_wh": [
+          0.64,
+          0.61
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      },
+      {
+        "name": "distant_mountains",
+        "seen_in_cuts": 1,
+        "color_hex": "#ad8fb2",
+        "typical_center_xy": [
+          0.37,
+          0.28
+        ],
+        "typical_size_wh": [
+          0.75,
+          0.17
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      }
+    ],
+    "floor": "blue water canal and brown earth",
+    "walls": "none",
+    "lighting": {
+      "sunset": 1.0
+    },
+    "depth": {
+      "deep": 1.0
+    },
+    "sky_or_ceiling": "vibrant magenta to orange gradient sunset",
+    "layout_examples": [
+      "river flows diagonally, wooden bridge spans across center, dirt bank and mountains behind"
+    ],
+    "effects_seen": [
+      "none"
+    ],
+    "reference_frames": [
+      "backgrounds/canal_valley/Dggw83iSs3M_14.jpg"
+    ]
+  },
+  "ice_room": {
+    "measured_palette": [
+      {
+        "hex": "#39597f",
+        "share": 0.271
+      },
+      {
+        "hex": "#4c6f94",
+        "share": 0.218
+      },
+      {
+        "hex": "#8d9cac",
+        "share": 0.164
+      },
+      {
+        "hex": "#9fb3ca",
+        "share": 0.131
+      },
+      {
+        "hex": "#6692be",
+        "share": 0.07
+      },
+      {
+        "hex": "#b6cade",
+        "share": 0.067
+      },
+      {
+        "hex": "#1d1818",
+        "share": 0.06
+      },
+      {
+        "hex": "#c29777",
+        "share": 0.02
+      }
+    ],
+    "cuts": 1,
+    "reels": [
+      "Dggw83iSs3M"
+    ],
+    "key_objects": [
+      {
+        "name": "ice_wall",
+        "seen_in_cuts": 1,
+        "color_hex": "#4e82a6",
+        "typical_center_xy": [
+          0.5,
+          0.26
+        ],
+        "typical_size_wh": [
+          1.0,
+          0.52
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      },
+      {
+        "name": "ice_floor",
+        "seen_in_cuts": 1,
+        "color_hex": "#bcd6e7",
+        "typical_center_xy": [
+          0.5,
+          0.75
+        ],
+        "typical_size_wh": [
+          1.0,
+          0.5
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      }
+    ],
+    "floor": "light blue frosty ice",
+    "walls": "textured pale blue ice blocks",
+    "lighting": {
+      "overcast": 1.0
+    },
+    "depth": {
+      "shallow": 1.0
+    },
+    "sky_or_ceiling": "blue icy ceiling",
+    "layout_examples": [
+      "enclosed light blue icy chamber with mottled ice walls and floor"
+    ],
+    "effects_seen": [
+      "none"
+    ],
+    "reference_frames": [
+      "backgrounds/ice_room/Dggw83iSs3M_15.jpg"
+    ]
+  },
+  "cobblestone_street": {
+    "measured_palette": [
+      {
+        "hex": "#3487c8",
+        "share": 0.265
+      },
+      {
+        "hex": "#ab9b89",
+        "share": 0.199
+      },
+      {
+        "hex": "#786f6a",
+        "share": 0.18
+      },
+      {
+        "hex": "#5a4034",
+        "share": 0.084
+      },
+      {
+        "hex": "#76aec5",
+        "share": 0.084
+      },
+      {
+        "hex": "#d3cec5",
+        "share": 0.074
+      },
+      {
+        "hex": "#2c1d19",
+        "share": 0.073
+      },
+      {
+        "hex": "#b34d23",
+        "share": 0.039
+      }
+    ],
+    "cuts": 1,
+    "reels": [
+      "Dggw83iSs3M"
+    ],
+    "key_objects": [
+      {
+        "name": "half-timbered_house",
+        "seen_in_cuts": 1,
+        "color_hex": "#F4A460",
+        "typical_center_xy": [
+          0.31,
+          0.44
+        ],
+        "typical_size_wh": [
+          0.61,
+          0.53
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      },
+      {
+        "name": "clapboard_house",
+        "seen_in_cuts": 1,
+        "color_hex": "#8FA9BA",
+        "typical_center_xy": [
+          0.76,
+          0.53
+        ],
+        "typical_size_wh": [
+          0.47,
+          0.24
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      },
+      {
+        "name": "street_lantern_torch",
+        "seen_in_cuts": 1,
+        "color_hex": "#E5A823",
+        "typical_center_xy": [
+          0.4,
+          0.53
+        ],
+        "typical_size_wh": [
+          0.05,
+          0.06
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      }
+    ],
+    "floor": "cobblestone paving",
+    "walls": "plaster and wood timber framing",
+    "lighting": {
+      "bright_day": 1.0
+    },
+    "depth": {
+      "deep": 1.0
+    },
+    "sky_or_ceiling": "clear blue sky",
+    "layout_examples": [
+      "timber houses left and right, street center, blue beast midground right"
+    ],
+    "effects_seen": [
+      "none"
+    ],
+    "reference_frames": [
+      "backgrounds/cobblestone_street/Dggw83iSs3M_16.jpg"
+    ]
+  },
+  "grassland_meadow": {
+    "measured_palette": [
+      {
+        "hex": "#3b7129",
+        "share": 0.331
+      },
+      {
+        "hex": "#224716",
+        "share": 0.172
+      },
+      {
+        "hex": "#69aac7",
+        "share": 0.149
+      },
+      {
+        "hex": "#787665",
+        "share": 0.108
+      },
+      {
+        "hex": "#a19480",
+        "share": 0.081
+      },
+      {
+        "hex": "#d7651b",
+        "share": 0.061
+      },
+      {
+        "hex": "#e0d9c5",
+        "share": 0.055
+      },
+      {
+        "hex": "#e5cb65",
+        "share": 0.043
+      }
+    ],
+    "cuts": 1,
+    "reels": [
+      "Dggw83iSs3M"
+    ],
+    "key_objects": [
+      {
+        "name": "white_egg",
+        "seen_in_cuts": 1,
+        "color_hex": "#F2EFE9",
+        "typical_center_xy": [
+          0.42,
+          0.72
+        ],
+        "typical_size_wh": [
+          0.19,
+          0.13
+        ],
+        "height_vs_character": null,
+        "scale_samples": 1
+      },
+      {
+        "name": "wheat_bundle",
+        "seen_in_cuts": 1,
+        "color_hex": "#E3C565",
+        "typical_center_xy": [
+          0.83,
+          0.52
+        ],
+        "typical_size_wh": [
+          0.34,
+          0.23
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      },
+      {
+        "name": "distant_mountain",
+        "seen_in_cuts": 1,
+        "color_hex": "#7A736E",
+        "typical_center_xy": [
+          0.49,
+          0.2
+        ],
+        "typical_size_wh": [
+          0.98,
+          0.32
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      }
+    ],
+    "floor": "green grass field",
+    "walls": "none",
+    "lighting": {
+      "bright_day": 1.0
+    },
+    "depth": {
+      "deep": 1.0
+    },
+    "sky_or_ceiling": "pale blue sky",
+    "layout_examples": [
+      "low-poly mountains behind, flower fields horizon, wheat sheaves right"
+    ],
+    "effects_seen": [
+      "none"
+    ],
+    "reference_frames": [
+      "backgrounds/grassland_meadow/Dggw83iSs3M_17.jpg"
+    ]
+  },
+  "outdoor_meadow": {
+    "measured_palette": [
+      {
+        "hex": "#2f6222",
+        "share": 0.337
+      },
+      {
+        "hex": "#193e0f",
+        "share": 0.193
+      },
+      {
+        "hex": "#45281c",
+        "share": 0.15
+      },
+      {
+        "hex": "#50982b",
+        "share": 0.103
+      },
+      {
+        "hex": "#7b6c5d",
+        "share": 0.084
+      },
+      {
+        "hex": "#6eacc6",
+        "share": 0.058
+      },
+      {
+        "hex": "#f3edd9",
+        "share": 0.043
+      },
+      {
+        "hex": "#bf9d85",
+        "share": 0.033
+      }
+    ],
+    "cuts": 1,
+    "reels": [
+      "Dggw83iSs3M"
+    ],
+    "key_objects": [
+      {
+        "name": "cracked_egg",
+        "seen_in_cuts": 1,
+        "color_hex": "#F4EFEA",
+        "typical_center_xy": [
+          0.46,
+          0.77
+        ],
+        "typical_size_wh": [
+          0.27,
+          0.18
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      },
+      {
+        "name": "blocky_tree",
+        "seen_in_cuts": 1,
+        "color_hex": "#3A8022",
+        "typical_center_xy": [
+          0.47,
+          0.28
+        ],
+        "typical_size_wh": [
+          0.94,
+          0.56
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      }
+    ],
+    "floor": "textured green grass",
+    "walls": "none",
+    "lighting": {
+      "bright_day": 1.0
+    },
+    "depth": {
+      "medium": 1.0
+    },
+    "sky_or_ceiling": "light blue sky",
+    "layout_examples": [
+      "blocky tree left, hills and pine trees background, boar right"
+    ],
+    "effects_seen": [
+      "none"
+    ],
+    "reference_frames": [
+      "backgrounds/outdoor_meadow/Dggw83iSs3M_18.jpg"
+    ]
+  },
+  "mountain_forest": {
+    "measured_palette": [
+      {
+        "hex": "#0a1c10",
+        "share": 0.313
+      },
+      {
+        "hex": "#4e0173",
+        "share": 0.216
+      },
+      {
+        "hex": "#311e36",
+        "share": 0.183
+      },
+      {
+        "hex": "#16321d",
+        "share": 0.13
+      },
+      {
+        "hex": "#700174",
+        "share": 0.111
+      },
+      {
+        "hex": "#9f7fa9",
+        "share": 0.025
+      },
+      {
+        "hex": "#67576e",
+        "share": 0.016
+      },
+      {
+        "hex": "#c9b7d4",
+        "share": 0.006
+      }
+    ],
+    "cuts": 1,
+    "reels": [
+      "Dggw83iSs3M"
+    ],
+    "key_objects": [
+      {
+        "name": "pine_trees",
+        "seen_in_cuts": 1,
+        "color_hex": "#274E23",
+        "typical_center_xy": [
+          0.5,
+          0.72
+        ],
+        "typical_size_wh": [
+          0.99,
+          0.55
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      },
+      {
+        "name": "mountain_peaks",
+        "seen_in_cuts": 1,
+        "color_hex": "#C4BFBA",
+        "typical_center_xy": [
+          0.5,
+          0.43
+        ],
+        "typical_size_wh": [
+          1.0,
+          0.25
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      }
+    ],
+    "floor": "dense pine foliage",
+    "walls": "none",
+    "lighting": {
+      "sunset": 1.0
+    },
+    "depth": {
+      "deep": 1.0
+    },
+    "sky_or_ceiling": "vibrant purple and magenta sky",
+    "layout_examples": [
+      "dense pine trees foreground, giant titan center, mountains behind"
+    ],
+    "effects_seen": [
+      "none"
+    ],
+    "reference_frames": [
+      "backgrounds/mountain_forest/Dggw83iSs3M_19.jpg"
+    ]
+  },
+  "dark_forest": {
+    "measured_palette": [
+      {
+        "hex": "#07110a",
+        "share": 0.436
+      },
+      {
+        "hex": "#0b1e10",
+        "share": 0.292
+      },
+      {
+        "hex": "#5b0174",
+        "share": 0.079
+      },
+      {
+        "hex": "#152d1b",
+        "share": 0.069
+      },
+      {
+        "hex": "#34223b",
+        "share": 0.047
+      },
+      {
+        "hex": "#44026f",
+        "share": 0.043
+      },
+      {
+        "hex": "#2d1118",
+        "share": 0.029
+      },
+      {
+        "hex": "#b6af75",
+        "share": 0.004
+      }
+    ],
+    "cuts": 1,
+    "reels": [
+      "Dggw83iSs3M"
+    ],
+    "key_objects": [
+      {
+        "name": "pine_trees",
+        "seen_in_cuts": 1,
+        "color_hex": "#1F4225",
+        "typical_center_xy": [
+          0.66,
+          0.48
+        ],
+        "typical_size_wh": [
+          0.44,
+          0.52
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      }
+    ],
+    "floor": "dark murky ground",
+    "walls": "obscured by dense dark foliage",
+    "lighting": {
+      "night": 1.0
+    },
+    "depth": {
+      "deep": 1.0
+    },
+    "sky_or_ceiling": "vivid purple night sky",
+    "layout_examples": [
+      "Dark stylized pine trees in foreground and midground, purple sky behind huge looming figure."
+    ],
+    "effects_seen": [
+      "darkness and low fog"
+    ],
+    "reference_frames": [
+      "backgrounds/dark_forest/Dggw83iSs3M_22.jpg"
+    ]
+  },
+  "farm_gate": {
+    "measured_palette": [
+      {
+        "hex": "#f0a83b",
+        "share": 0.34
+      },
+      {
+        "hex": "#e2a665",
+        "share": 0.211
+      },
+      {
+        "hex": "#f6db7d",
+        "share": 0.102
+      },
+      {
+        "hex": "#cd8638",
+        "share": 0.096
+      },
+      {
+        "hex": "#e8c556",
+        "share": 0.085
+      },
+      {
+        "hex": "#fcf9bf",
+        "share": 0.078
+      },
+      {
+        "hex": "#9b4f12",
+        "share": 0.054
+      },
+      {
+        "hex": "#501607",
+        "share": 0.035
+      }
+    ],
+    "cuts": 1,
+    "reels": [
+      "Dggw83iSs3M"
+    ],
+    "key_objects": [
+      {
+        "name": "wooden_gate",
+        "seen_in_cuts": 1,
+        "color_hex": "#844C27",
+        "typical_center_xy": [
+          0.16,
+          0.6
+        ],
+        "typical_size_wh": [
+          0.31,
+          0.25
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      },
+      {
+        "name": "glowing_sun",
+        "seen_in_cuts": 1,
+        "color_hex": "#FFFFA0",
+        "typical_center_xy": [
+          0.7,
+          0.39
+        ],
+        "typical_size_wh": [
+          0.57,
+          0.24
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      }
+    ],
+    "floor": "flagstone pavers foreground transitioning to grass",
+    "walls": "none",
+    "lighting": {
+      "sunset": 1.0
+    },
+    "depth": {
+      "deep": 1.0
+    },
+    "sky_or_ceiling": "golden orange haze",
+    "layout_examples": [
+      "Paved stone path in foreground leading to open wooden gate, sunny meadow beyond."
+    ],
+    "effects_seen": [
+      "bloom flare from bright sun"
+    ],
+    "reference_frames": [
+      "backgrounds/farm_gate/Dggw83iSs3M_23.jpg"
+    ]
+  },
+  "dirt_farmland": {
+    "measured_palette": [
+      {
+        "hex": "#2275e4",
+        "share": 0.284
+      },
+      {
+        "hex": "#564f4d",
+        "share": 0.198
+      },
+      {
+        "hex": "#666668",
+        "share": 0.135
+      },
+      {
+        "hex": "#0d1423",
+        "share": 0.11
+      },
+      {
+        "hex": "#3a8fe4",
+        "share": 0.104
+      },
+      {
+        "hex": "#323742",
+        "share": 0.097
+      },
+      {
+        "hex": "#9a9c8f",
+        "share": 0.037
+      },
+      {
+        "hex": "#d9cdb3",
+        "share": 0.035
+      }
+    ],
+    "cuts": 1,
+    "reels": [
+      "Dgh5dUMSUZN"
+    ],
+    "key_objects": [
+      {
+        "name": "tilled_soil",
+        "seen_in_cuts": 1,
+        "color_hex": "#54463d",
+        "typical_center_xy": [
+          0.5,
+          0.78
+        ],
+        "typical_size_wh": [
+          0.99,
+          0.44
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      },
+      {
+        "name": "farmhouse",
+        "seen_in_cuts": 1,
+        "color_hex": "#d4d7db",
+        "typical_center_xy": [
+          0.88,
+          0.51
+        ],
+        "typical_size_wh": [
+          0.13,
+          0.07
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      }
+    ],
+    "floor": "furrowed tilled dark soil",
+    "walls": "distant tree line and suburban house",
+    "lighting": {
+      "bright_day": 1.0
+    },
+    "depth": {
+      "deep": 1.0
+    },
+    "sky_or_ceiling": "clear blue sky",
+    "layout_examples": [
+      "plowed soil furrows receding into distance with farmhouse and trees in background"
+    ],
+    "effects_seen": [
+      "none"
+    ],
+    "reference_frames": [
+      "backgrounds/dirt_farmland/Dgh5dUMSUZN_2.jpg"
+    ]
+  },
+  "mine_shaft": {
+    "measured_palette": [
+      {
+        "hex": "#c47526",
+        "share": 0.242
+      },
+      {
+        "hex": "#d08934",
+        "share": 0.177
+      },
+      {
+        "hex": "#ad621e",
+        "share": 0.152
+      },
+      {
+        "hex": "#e7a646",
+        "share": 0.122
+      },
+      {
+        "hex": "#8a4b1a",
+        "share": 0.092
+      },
+      {
+        "hex": "#56381c",
+        "share": 0.081
+      },
+      {
+        "hex": "#1a140d",
+        "share": 0.074
+      },
+      {
+        "hex": "#fbd86d",
+        "share": 0.061
+      }
+    ],
+    "cuts": 1,
+    "reels": [
+      "Dgh5dUMSUZN"
+    ],
+    "key_objects": [
+      {
+        "name": "hanging_lantern",
+        "seen_in_cuts": 1,
+        "color_hex": "#fad536",
+        "typical_center_xy": [
+          0.87,
+          0.21
+        ],
+        "typical_size_wh": [
+          0.18,
+          0.18
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      },
+      {
+        "name": "minecart",
+        "seen_in_cuts": 1,
+        "color_hex": "#4b6c69",
+        "typical_center_xy": [
+          0.22,
+          0.62
+        ],
+        "typical_size_wh": [
+          0.25,
+          0.2
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      },
+      {
+        "name": "mine_tracks",
+        "seen_in_cuts": 1,
+        "color_hex": "#5a6873",
+        "typical_center_xy": [
+          0.5,
+          0.78
+        ],
+        "typical_size_wh": [
+          0.98,
+          0.43
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      }
+    ],
+    "floor": "dirt cavern floor with wooden rails",
+    "walls": "sandstone rock walls and timber beams",
+    "lighting": {
+      "warm_indoor": 1.0
+    },
+    "depth": {
+      "medium": 1.0
+    },
+    "sky_or_ceiling": "rough rock ceiling supported by timber rafters",
+    "layout_examples": [
+      "rocky tunnel lined with wooden support beams and tracks, lantern overhead"
+    ],
+    "effects_seen": [
+      "none"
+    ],
+    "reference_frames": [
+      "backgrounds/mine_shaft/Dgh5dUMSUZN_3.jpg"
+    ]
+  },
+  "decayed_building": {
+    "measured_palette": [
+      {
+        "hex": "#767069",
+        "share": 0.244
+      },
+      {
+        "hex": "#67615a",
+        "share": 0.229
+      },
+      {
+        "hex": "#534f4a",
+        "share": 0.111
+      },
+      {
+        "hex": "#7f8386",
+        "share": 0.102
+      },
+      {
+        "hex": "#acb2b4",
+        "share": 0.096
+      },
+      {
+        "hex": "#929a9e",
+        "share": 0.096
+      },
+      {
+        "hex": "#111d2e",
+        "share": 0.062
+      },
+      {
+        "hex": "#2b3747",
+        "share": 0.062
+      }
+    ],
+    "cuts": 1,
+    "reels": [
+      "Dgh5dUMSUZN"
+    ],
+    "key_objects": [
+      {
+        "name": "window",
+        "seen_in_cuts": 1,
+        "color_hex": "#3b4d66",
+        "typical_center_xy": [
+          0.16,
+          0.14
+        ],
+        "typical_size_wh": [
+          0.32,
+          0.29
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      }
+    ],
+    "floor": "dirt ground",
+    "walls": "distressed white wooden planks",
+    "lighting": {
+      "overcast": 1.0
+    },
+    "depth": {
+      "shallow": 1.0
+    },
+    "sky_or_ceiling": "none",
+    "layout_examples": [
+      "weathered wooden wall left with window, dirt floor ground"
+    ],
+    "effects_seen": [
+      "none"
+    ],
+    "reference_frames": [
+      "backgrounds/decayed_building/Dgh5dUMSUZN_4.jpg"
+    ]
+  },
+  "suburban_street": {
+    "measured_palette": [
+      {
+        "hex": "#c4cdd0",
+        "share": 0.235
+      },
+      {
+        "hex": "#2d82e6",
+        "share": 0.183
+      },
+      {
+        "hex": "#8799ab",
+        "share": 0.173
+      },
+      {
+        "hex": "#142939",
+        "share": 0.093
+      },
+      {
+        "hex": "#305071",
+        "share": 0.093
+      },
+      {
+        "hex": "#4672a4",
+        "share": 0.088
+      },
+      {
+        "hex": "#87b0dc",
+        "share": 0.083
+      },
+      {
+        "hex": "#748d7f",
+        "share": 0.053
+      }
+    ],
+    "cuts": 1,
+    "reels": [
+      "Dgh5dUMSUZN"
+    ],
+    "key_objects": [
+      {
+        "name": "white_house",
+        "seen_in_cuts": 1,
+        "color_hex": "#e6ecf5",
+        "typical_center_xy": [
+          0.15,
+          0.33
+        ],
+        "typical_size_wh": [
+          0.3,
+          0.3
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      },
+      {
+        "name": "fence",
+        "seen_in_cuts": 1,
+        "color_hex": "#e0edf7",
+        "typical_center_xy": [
+          0.53,
+          0.54
+        ],
+        "typical_size_wh": [
+          0.95,
+          0.14
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      },
+      {
+        "name": "tree",
+        "seen_in_cuts": 1,
+        "color_hex": "#385435",
+        "typical_center_xy": [
+          0.47,
+          0.2
+        ],
+        "typical_size_wh": [
+          0.55,
+          0.4
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      }
+    ],
+    "floor": "concrete sidewalk",
+    "walls": "none",
+    "lighting": {
+      "bright_day": 1.0
+    },
+    "depth": {
+      "deep": 1.0
+    },
+    "sky_or_ceiling": "blue sky",
+    "layout_examples": [
+      "sidewalk in front, white fence and house in back, tree overhead"
+    ],
+    "effects_seen": [
+      "none"
+    ],
+    "reference_frames": [
+      "backgrounds/suburban_street/Dgh5dUMSUZN_5.jpg"
+    ]
+  },
+  "mansion_exterior": {
+    "measured_palette": [
+      {
+        "hex": "#6a916e",
+        "share": 0.237
+      },
+      {
+        "hex": "#2576e1",
+        "share": 0.188
+      },
+      {
+        "hex": "#577fb2",
+        "share": 0.172
+      },
+      {
+        "hex": "#b6c1ce",
+        "share": 0.165
+      },
+      {
+        "hex": "#7eabd7",
+        "share": 0.087
+      },
+      {
+        "hex": "#3c5a83",
+        "share": 0.064
+      },
+      {
+        "hex": "#4592e1",
+        "share": 0.064
+      },
+      {
+        "hex": "#162b48",
+        "share": 0.023
+      }
+    ],
+    "cuts": 1,
+    "reels": [
+      "Dgh5dUMSUZN"
+    ],
+    "key_objects": [
+      {
+        "name": "mansion",
+        "seen_in_cuts": 1,
+        "color_hex": "#b0c0d1",
+        "typical_center_xy": [
+          0.52,
+          0.44
+        ],
+        "typical_size_wh": [
+          0.95,
+          0.33
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      }
+    ],
+    "floor": "grass lawn and stone path",
+    "walls": "stone facade",
+    "lighting": {
+      "bright_day": 1.0
+    },
+    "depth": {
+      "deep": 1.0
+    },
+    "sky_or_ceiling": "blue sky with clouds",
+    "layout_examples": [
+      "large mansion centered, paved driveway leading up, lawn foreground"
+    ],
+    "effects_seen": [
+      "none"
+    ],
+    "reference_frames": [
+      "backgrounds/mansion_exterior/Dgh5dUMSUZN_6.jpg"
+    ]
+  },
+  "mansion_lawn": {
+    "measured_palette": [
+      {
+        "hex": "#739b76",
+        "share": 0.263
+      },
+      {
+        "hex": "#608963",
+        "share": 0.185
+      },
+      {
+        "hex": "#3088e8",
+        "share": 0.164
+      },
+      {
+        "hex": "#84adda",
+        "share": 0.144
+      },
+      {
+        "hex": "#a9c2df",
+        "share": 0.067
+      },
+      {
+        "hex": "#6398d0",
+        "share": 0.065
+      },
+      {
+        "hex": "#4a6f9f",
+        "share": 0.064
+      },
+      {
+        "hex": "#21384b",
+        "share": 0.049
+      }
+    ],
+    "cuts": 1,
+    "reels": [
+      "Dgh5dUMSUZN"
+    ],
+    "key_objects": [
+      {
+        "name": "pet_dish",
+        "seen_in_cuts": 1,
+        "color_hex": "#3b5c9b",
+        "typical_center_xy": [
+          0.45,
+          0.64
+        ],
+        "typical_size_wh": [
+          0.3,
+          0.09
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      },
+      {
+        "name": "fence",
+        "seen_in_cuts": 1,
+        "color_hex": "#e0edf7",
+        "typical_center_xy": [
+          0.5,
+          0.46
+        ],
+        "typical_size_wh": [
+          1.0,
+          0.16
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      },
+      {
+        "name": "mansion",
+        "seen_in_cuts": 1,
+        "color_hex": "#c8d4e3",
+        "typical_center_xy": [
+          0.64,
+          0.33
+        ],
+        "typical_size_wh": [
+          0.62,
+          0.29
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      }
+    ],
+    "floor": "green grass",
+    "walls": "white fence",
+    "lighting": {
+      "bright_day": 1.0
+    },
+    "depth": {
+      "deep": 1.0
+    },
+    "sky_or_ceiling": "blue sky",
+    "layout_examples": [
+      "pet bowl on grass center, white fence behind, mansion far back"
+    ],
+    "effects_seen": [
+      "none"
+    ],
+    "reference_frames": [
+      "backgrounds/mansion_lawn/Dgh5dUMSUZN_7.jpg"
+    ]
+  },
+  "forest_clearing": {
+    "measured_palette": [
+      {
+        "hex": "#825226",
+        "share": 0.297
+      },
+      {
+        "hex": "#141609",
+        "share": 0.256
+      },
+      {
+        "hex": "#70431c",
+        "share": 0.233
+      },
+      {
+        "hex": "#532a09",
+        "share": 0.092
+      },
+      {
+        "hex": "#2d2c1b",
+        "share": 0.085
+      },
+      {
+        "hex": "#59523b",
+        "share": 0.016
+      },
+      {
+        "hex": "#98845a",
+        "share": 0.013
+      },
+      {
+        "hex": "#e3cc9e",
+        "share": 0.009
+      }
+    ],
+    "cuts": 1,
+    "reels": [
+      "DgjxjgAyznY"
+    ],
+    "key_objects": [
+      {
+        "name": "dirt_wall",
+        "seen_in_cuts": 1,
+        "color_hex": "#7d3e14",
+        "typical_center_xy": [
+          0.31,
+          0.36
+        ],
+        "typical_size_wh": [
+          0.62,
+          0.14
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      },
+      {
+        "name": "pine_trees",
+        "seen_in_cuts": 1,
+        "color_hex": "#2a4928",
+        "typical_center_xy": [
+          0.5,
+          0.14
+        ],
+        "typical_size_wh": [
+          0.99,
+          0.29
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      }
+    ],
+    "floor": "brown dirt ground",
+    "walls": "raised brown earth rim",
+    "lighting": {
+      "bright_day": 1.0
+    },
+    "depth": {
+      "medium": 1.0
+    },
+    "sky_or_ceiling": "day sky partially visible",
+    "layout_examples": [
+      "dirt trench floor in foreground, wooden ledge and pine trees behind"
+    ],
+    "effects_seen": [
+      "none"
+    ],
+    "reference_frames": [
+      "backgrounds/forest_clearing/DgjxjgAyznY_0.jpg"
+    ]
+  },
+  "deep_dark_pit": {
+    "measured_palette": [
+      {
+        "hex": "#555148",
+        "share": 0.232
+      },
+      {
+        "hex": "#686154",
+        "share": 0.214
+      },
+      {
+        "hex": "#767061",
+        "share": 0.157
+      },
+      {
+        "hex": "#a3997c",
+        "share": 0.112
+      },
+      {
+        "hex": "#b5a88a",
+        "share": 0.102
+      },
+      {
+        "hex": "#8e876d",
+        "share": 0.081
+      },
+      {
+        "hex": "#c3b99e",
+        "share": 0.057
+      },
+      {
+        "hex": "#f0d39f",
+        "share": 0.046
+      }
+    ],
+    "cuts": 1,
+    "reels": [
+      "DgjxjgAyznY"
+    ],
+    "key_objects": [
+      {
+        "name": "pit_opening",
+        "seen_in_cuts": 1,
+        "color_hex": "#1a1614",
+        "typical_center_xy": [
+          0.64,
+          0.46
+        ],
+        "typical_size_wh": [
+          0.71,
+          0.28
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      },
+      {
+        "name": "stone_ledge",
+        "seen_in_cuts": 1,
+        "color_hex": "#ab9f7d",
+        "typical_center_xy": [
+          0.49,
+          0.77
+        ],
+        "typical_size_wh": [
+          0.99,
+          0.46
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      }
+    ],
+    "floor": "stone rocky ledge",
+    "walls": "stone pit rim",
+    "lighting": {
+      "bright_day": 1.0
+    },
+    "depth": {
+      "deep": 1.0
+    },
+    "sky_or_ceiling": "outdoor sky overhead",
+    "layout_examples": [
+      "stone ground in foreground, deep black square pit opening ahead"
+    ],
+    "effects_seen": [
+      "floating square particles"
+    ],
+    "reference_frames": [
+      "backgrounds/deep_dark_pit/DgjxjgAyznY_1.jpg"
+    ]
+  },
+  "black_screen": {
+    "measured_palette": [
+      {
+        "hex": "#070a0f",
+        "share": 0.993
+      },
+      {
+        "hex": "#323436",
+        "share": 0.001
+      },
+      {
+        "hex": "#b2b3b3",
+        "share": 0.001
+      },
+      {
+        "hex": "#4c4e4f",
+        "share": 0.001
+      },
+      {
+        "hex": "#6e6f6f",
+        "share": 0.001
+      },
+      {
+        "hex": "#919292",
+        "share": 0.001
+      },
+      {
+        "hex": "#17181a",
+        "share": 0.001
+      },
+      {
+        "hex": "#d0d1d0",
+        "share": 0.0
+      }
+    ],
+    "cuts": 1,
+    "reels": [
+      "DgjxjgAyznY"
+    ],
+    "key_objects": [],
+    "floor": "none",
+    "walls": "none",
+    "lighting": {
+      "other": 1.0
+    },
+    "depth": {
+      "shallow": 1.0
+    },
+    "sky_or_ceiling": "none",
+    "layout_examples": [
+      "completely black frame"
+    ],
+    "effects_seen": [
+      "blackout"
+    ],
+    "reference_frames": [
+      "backgrounds/black_screen/DgjxjgAyznY_2.jpg"
+    ]
+  },
+  "pine_forest": {
+    "measured_palette": [
+      {
+        "hex": "#141c0f",
+        "share": 0.38
+      },
+      {
+        "hex": "#283827",
+        "share": 0.147
+      },
+      {
+        "hex": "#1c9cc4",
+        "share": 0.129
+      },
+      {
+        "hex": "#532707",
+        "share": 0.119
+      },
+      {
+        "hex": "#5a6540",
+        "share": 0.107
+      },
+      {
+        "hex": "#8d8b5d",
+        "share": 0.081
+      },
+      {
+        "hex": "#76bbd4",
+        "share": 0.024
+      },
+      {
+        "hex": "#e7d19f",
+        "share": 0.012
+      }
+    ],
+    "cuts": 1,
+    "reels": [
+      "DgjxjgAyznY"
+    ],
+    "key_objects": [
+      {
+        "name": "pine_trees",
+        "seen_in_cuts": 1,
+        "color_hex": "#253b26",
+        "typical_center_xy": [
+          0.5,
+          0.32
+        ],
+        "typical_size_wh": [
+          0.99,
+          0.64
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      },
+      {
+        "name": "wood_trench_wall",
+        "seen_in_cuts": 1,
+        "color_hex": "#6a3311",
+        "typical_center_xy": [
+          0.5,
+          0.74
+        ],
+        "typical_size_wh": [
+          0.99,
+          0.1
+        ],
+        "height_vs_character": null,
+        "scale_samples": 0
+      }
+    ],
+    "floor": "textured stone blocks",
+    "walls": "brown earthen trench",
+    "lighting": {
+      "bright_day": 1.0
+    },
+    "depth": {
+      "deep": 1.0
+    },
+    "sky_or_ceiling": "blue sky with light clouds",
+    "layout_examples": [
+      "stone ledge bottom, brown trench wall middle, dense tall pine trees background"
+    ],
+    "effects_seen": [
+      "none"
+    ],
+    "reference_frames": [
+      "backgrounds/pine_forest/DgjxjgAyznY_3.jpg"
+    ]
+  }
+}

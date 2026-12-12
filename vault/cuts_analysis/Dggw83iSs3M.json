@@ -1,93 +1,180 @@
 {
   "reel_id": "Dggw83iSs3M",
+  "schema": 3,
   "complete": false,
   "roster": {
-    "Explorer_Guy": {
+    "Roblox_Boy_Navy": {
       "first_cut": 0,
       "appearance": {
-        "hair_style": "short_parted",
+        "hair_style": "short_cropped",
         "hair_color_name": "brown",
-        "hair_hex": "#4d3319",
-        "skin_hex": "#c4926b",
-        "top_desc": "dark blue jacket with tan utility vest over dark green shirt",
-        "top_color_name": "blue",
-        "top_hex": "#1b2d4f",
+        "hair_hex": "#4A2A18",
+        "skin_hex": "#E2AB86",
+        "top_desc": "navy blue shirt with brown straps",
+        "top_color_name": "navy_blue",
+        "top_hex": "#1D2C4D",
         "top_pattern": "solid",
-        "bottom_desc": "dark blue pants",
-        "bottom_color_name": "blue",
-        "bottom_hex": "#233352",
-        "shoes": "tan boots",
-        "accessories": [
-          "vest badges"
-        ],
-        "face_style": "blocky simple",
-        "body_type": "classic_blocky",
-        "notable": "has badges on utility vest"
-      }
-    },
-    "Giant_Bear": {
-      "first_cut": 0,
-      "appearance": {
-        "hair_style": "none",
-        "hair_color_name": "brown",
-        "hair_hex": "#5c3a21",
-        "skin_hex": "#5c3a21",
-        "top_desc": "brown fur texture",
-        "top_color_name": "brown",
-        "top_hex": "#5c3a21",
-        "top_pattern": "solid",
-        "bottom_desc": "none",
-        "bottom_color_name": "other",
-        "bottom_hex": "#5c3a21",
-        "shoes": "none",
-        "accessories": [
-          "multiple glowing eyes"
-        ],
-        "face_style": "blocky bear head",
-        "body_type": "classic_blocky",
-        "notable": "giant brown bear with multiple glowing eyes"
-      }
-    },
-    "River_Guy": {
-      "first_cut": 8,
-      "appearance": {
-        "hair_style": "messy_short_hair",
-        "hair_color_name": "black",
-        "hair_hex": "#1a1a1a",
-        "skin_hex": "#d9a073",
-        "top_desc": "brown winter jacket with fur trim",
-        "top_color_name": "brown",
-        "top_hex": "#3d2817",
-        "top_pattern": "solid",
-        "bottom_desc": "dark pants",
-        "bottom_color_name": "black",
-        "bottom_hex": "#1a1a1a",
-        "shoes": "none visible",
+        "bottom_desc": "navy blue pants",
+        "bottom_color_name": "navy_blue",
+        "bottom_hex": "#1D2C4D",
+        "shoes": "brown boots",
         "accessories": [],
-        "face_style": "closed x eyes and stitched mouth",
+        "face_style": "drawn line face",
         "body_type": "classic_blocky",
-        "notable": "carrying a blue egg"
+        "notable": "carrying a large white egg prop"
       }
     },
-    "Glow_Otter": {
-      "first_cut": 8,
+    "Multi_Eyed_Bear": {
+      "first_cut": 4,
       "appearance": {
         "hair_style": "none",
-        "hair_color_name": "other",
-        "hair_hex": "#000000",
-        "skin_hex": "#1e382b",
-        "top_desc": "glowing green markings",
-        "top_color_name": "green",
-        "top_hex": "#2ecc71",
+        "hair_color_name": "brown",
+        "hair_hex": "#4a2d1d",
+        "skin_hex": "#5c3a27",
+        "top_desc": "none",
+        "top_color_name": "none",
+        "top_hex": "#000000",
         "top_pattern": "solid",
         "bottom_desc": "none",
-        "bottom_color_name": "other",
+        "bottom_color_name": "none",
         "bottom_hex": "#000000",
         "shoes": "none",
         "accessories": [],
-        "face_style": "animal",
-        "body_type": "other",
-        "notable": "glowing otter creature"
+        "face_style": "six glowing orange slit eyes on faceted head",
+        "body_type": "creature",
+        "notable": "large low-poly brown bear with multiple yellow-orange slit eyes"
+      }
+    },
+    "Glow_Otter": {
+      "first_cut": 12,
+      "appearance": {
+        "hair_style": "none",
+        "hair_color_name": "none",
+        "hair_hex": "#000000",
+        "skin_hex": "#1d2b27",
+        "top_desc": "none",
+        "top_color_name": "none",
+        "top_hex": "#000000",
+        "top_pattern": "other",
+        "bottom_desc": "none",
+        "bottom_color_name": "none",
+        "bottom_hex": "#000000",
+        "shoes": "none",
+        "accessories": [
+          "yellow bell collar"
+        ],
+        "face_style": "minimalist otter face",
+        "body_type": "creature",
+        "notable": "green glowing dorsal arrow marks and pinkish underbelly"
+      }
+    },
+    "Roblox_Boy_Coat": {
+      "first_cut": 12,
+      "appearance": {
+        "hair_style": "shaggy_parted",
+        "hair_color_name": "black",
+        "hair_hex": "#201c1c",
+        "skin_hex": "#f5c9a0",
+        "top_desc": "brown winter parka with white fur trim",
+        "top_color_name": "dark_brown",
+        "top_hex": "#342621",
+        "top_pattern": "solid",
+        "bottom_desc": "dark trousers",
+        "bottom_color_name": "black",
+        "bottom_hex": "#181717",
+        "shoes": "black blocky shoes",
+        "accessories": [],
+        "face_style": "squinting closed eyes with stitched mouth",
+        "body_type": "classic_blocky",
+        "notable": "fur collar coat and squinting facial expression"
+      }
+    },
+    "Blue_Horned_Beast": {
+      "first_cut": 16,
+      "appearance": {
+        "hair_style": "shaggy_fur",
+        "hair_color_name": "slate_blue",
+        "hair_hex": "#3A5576",
+        "skin_hex": "#2B3C53",
+        "top_desc": null,
+        "top_color_name": null,
+        "top_hex": null,
+        "top_pattern": "solid",
+        "bottom_desc": null,
+        "bottom_color_name": null,
+        "bottom_hex": null,
+        "shoes": null,
+        "accessories": [
+          "curved white horns"
+        ],
+        "face_style": "beast snout with glowing dark eyes",
+        "body_type": "creature",
+        "notable": "Large quadrupedal shaggy blue horned creature"
+      }
+    },
+    "Lowpoly_Fox": {
+      "first_cut": 16,
+      "appearance": {
+        "hair_style": "geometric_fur",
+        "hair_color_name": "orange",
+        "hair_hex": "#E05A18",
+        "skin_hex": "#FFFFFF",
+        "top_desc": null,
+        "top_color_name": null,
+        "top_hex": null,
+        "top_pattern": "solid",
+        "bottom_desc": null,
+        "bottom_color_name": null,
+        "bottom_hex": null,
+        "shoes": null,
+        "accessories": [],
+        "face_style": "wide yellow eyes and pointed snout",
+        "body_type": "creature",
+        "notable": "Low-poly faceted orange and white fox"
+      }
+    },
+    "Lowpoly_Boar": {
+      "first_cut": 16,
+      "appearance": {
+        "hair_style": "spiky_dark_mane",
+        "hair_color_name": "dark_brown",
+        "hair_hex": "#2B1A12",
+        "skin_hex": "#5A3825",
+        "top_desc": null,
+        "top_color_name": null,
+        "top_hex": null,
+        "top_pattern": "solid",
+        "bottom_desc": null,
+        "bottom_color_name": null,
+        "bottom_hex": null,
+        "shoes": null,
+        "accessories": [
+          "long curved white tusks"
+        ],
+        "face_style": "flat pink snout with small dark bead eyes",
+        "body_type": "creature",
+        "notable": "Bulky low-poly faceted brown warthog with large tusks"
+      }
+    },
+    "Blocky_Shadow_Titan": {
+      "first_cut": 16,
+      "appearance": {
+        "hair_style": "spiked_crown",
+        "hair_color_name": "dark_purple-black",
+        "hair_hex": "#231B2A",
+        "skin_hex": "#30253B",
+        "top_desc": null,
+        "top_color_name": null,
+        "top_hex": null,
+        "top_pattern": "solid",
+        "bottom_desc": null,
+        "bottom_color_name": null,
+        "bottom_hex": null,
+        "shoes": null,
+        "accessories": [],
+        "face_style": "narrow slit eyes and jagged white triangular teeth",
+        "body_type": "bulky",
+        "notable": "Colossal dark blocky silhouette titan with horns and jagged teeth"
       }
     }
   },
@@ -96,10 +183,43 @@
       "cut_index": 0,
       "t0": 0.1,
       "dur": 2.5,
-      "shot_size": "ws",
-      "camera_angle": "low",
-      "setting": "outdoor village field",
-      "focus_object": "village scenery",
+      "shot_size": "ews",
+      "camera_angle": "high",
+      "setting": "village meadow",
+      "focus_object": "medieval village",
+      "background": {
+        "place_type": "village_meadow",
+        "layout": "green grass foreground, medieval houses background",
+        "key_objects": [
+          {
+            "name": "houses",
+            "box": [
+              128.0,
+              349.0,
+              319.0,
+              619.0
+            ],
+            "color_hex": "#D4A373"
+          },
+          {
+            "name": "bell_tower",
+            "box": [
+              48.0,
+              565.0,
+              312.0,
+              704.0
+            ],
+            "color_hex": "#E2ECE9"
+          }
+        ],
+        "floor": "green grass",
+        "walls": "stone buildings",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "clear daytime sky",
+        "depth": "deep",
+        "effects": "none"
+      },
+      "effects": [],
       "characters": []
     },
     {
@@ -108,28 +228,141 @@
       "dur": 1.1,
       "shot_size": "ms",
       "camera_angle": "eye",
-      "setting": "outdoor village field",
+      "setting": "grassy field",
       "focus_object": "character holding egg",
-      "characters": []
+      "background": {
+        "place_type": "field_fence",
+        "layout": "wooden fence left, lawn center, mountains back",
+        "key_objects": [
+          {
+            "name": "wooden_fence",
+            "box": [
+              376.0,
+              0.0,
+              676.0,
+              219.0
+            ],
+            "color_hex": "#653518"
+          }
+        ],
+        "floor": "green grass",
+        "walls": "distant cliffs",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "clear sky",
+        "depth": "medium",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "Roblox_Boy_Navy",
+          "box": [
+            363.0,
+            346.0,
+            660.0,
+            769.0
+          ],
+          "face_box": [
+            402.0,
+            488.0,
+            446.0,
+            616.0
+          ],
+          "pose": "standing holding egg with both hands",
+          "holding": "large white egg",
+          "emotion_note": "happy",
+          "visible": "full_body",
+          "facing": "front",
+          "expression": "happy",
+          "mouth": "smile",
+          "eyes": "squint",
+          "brows": "neutral",
+          "action": "hold_item"
+        }
+      ],
+      "main_subject": {
+        "label": "Roblox_Boy_Navy",
+        "height_ratio": 0.297,
+        "center_x": 0.557,
+        "center_y": 0.511,
+        "bottom_y": 0.66
+      }
     },
     {
       "cut_index": 2,
       "t0": 3.7,
       "dur": 0.533,
-      "shot_size": "cu",
-      "camera_angle": "low",
-      "setting": "outdoor grass field",
-      "focus_object": "white egg on grass",
+      "shot_size": "ins",
+      "camera_angle": "high",
+      "setting": "grass ground",
+      "focus_object": "white egg",
+      "background": {
+        "place_type": "grassy_ground",
+        "layout": "white egg on green grass foreground",
+        "key_objects": [
+          {
+            "name": "white_egg",
+            "box": [
+              429.0,
+              321.0,
+              669.0,
+              677.0
+            ],
+            "color_hex": "#EDE6DA"
+          }
+        ],
+        "floor": "green grass",
+        "walls": "none",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "open sky",
+        "depth": "shallow",
+        "effects": "none"
+      },
+      "effects": [],
       "characters": []
     },
     {
       "cut_index": 3,
       "t0": 4.233,
       "dur": 0.5,
-      "shot_size": "cu",
-      "camera_angle": "low",
-      "setting": "magical forest nest",
-      "focus_object": "glowing green egg in nest",
+      "shot_size": "ins",
+      "camera_angle": "high",
+      "setting": "blue crystal forest nest",
+      "focus_object": "glowing green egg",
+      "background": {
+        "place_type": "mystical_nest",
+        "layout": "nest center on blue ground, blue trees background",
+        "key_objects": [
+          {
+            "name": "stick_nest",
+            "box": [
+              516.0,
+              0.0,
+              861.0,
+              1000.0
+            ],
+            "color_hex": "#73522E"
+          }
+        ],
+        "floor": "blue soil",
+        "walls": "blue blocky trees",
+        "lighting": "neon",
+        "sky_or_ceiling": "dark mystical sky",
+        "depth": "shallow",
+        "effects": "glowing egg"
+      },
+      "effects": [
+        {
+          "type": "glow",
+          "box": [
+            399.0,
+            310.0,
+            666.0,
+            730.0
+          ],
+          "note": "green glowing aura around egg"
+        }
+      ],
       "characters": []
     },
     {
@@ -137,9 +370,53 @@
       "t0": 4.733,
       "dur": 0.5,
       "shot_size": "cu",
-      "camera_angle": "low",
-      "setting": "volcanic lava landscape",
-      "focus_object": "glowing orange egg in lava",
+      "camera_angle": "high",
+      "setting": "volcanic_field",
+      "focus_object": "orange_egg",
+      "background": {
+        "place_type": "volcano_exterior",
+        "layout": "orange lava lake with floating dark crust tiles, gray rocks with green crystals behind",
+        "key_objects": [
+          {
+            "name": "glowing_egg",
+            "box": [
+              458.0,
+              280.0,
+              720.0,
+              742.0
+            ],
+            "color_hex": "#ff8b22"
+          },
+          {
+            "name": "rock_formation",
+            "box": [
+              362.0,
+              163.0,
+              490.0,
+              769.0
+            ],
+            "color_hex": "#4e5257"
+          }
+        ],
+        "floor": "bright orange lava with black cracked rock plates",
+        "walls": "distant light gray mountain cliffs",
+        "lighting": "dim_indoor",
+        "sky_or_ceiling": "light blue foggy sky",
+        "depth": "medium",
+        "effects": "floating glowing sparks and embers"
+      },
+      "effects": [
+        {
+          "type": "glow",
+          "box": [
+            454.0,
+            203.0,
+            747.0,
+            814.0
+          ],
+          "note": "bright yellow glow around egg base"
+        }
+      ],
       "characters": []
     },
     {
@@ -148,49 +425,385 @@
       "dur": 1.5,
       "shot_size": "ms",
       "camera_angle": "low",
-      "setting": "magical forest nest",
-      "focus_object": "giant bear behind nest",
-      "characters": []
+      "setting": "pine_forest_tundra",
+      "focus_object": "Multi_Eyed_Bear",
+      "background": {
+        "place_type": "tundra_clearing",
+        "layout": "low-poly pine trees right and behind, distant mountain ridges under blue sky",
+        "key_objects": [
+          {
+            "name": "glowing_green_egg",
+            "box": [
+              693.0,
+              48.0,
+              852.0,
+              311.0
+            ],
+            "color_hex": "#69f88c"
+          },
+          {
+            "name": "straw_nest",
+            "box": [
+              785.0,
+              0.0,
+              959.0,
+              521.0
+            ],
+            "color_hex": "#5e4b37"
+          },
+          {
+            "name": "blue_pine_trees",
+            "box": [
+              409.0,
+              529.0,
+              660.0,
+              994.0
+            ],
+            "color_hex": "#5b8a9b"
+          }
+        ],
+        "floor": "purple-blue frosted mossy ground",
+        "walls": "distant gray-blue mountain slopes",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "clear blue sky",
+        "depth": "deep",
+        "effects": "none"
+      },
+      "effects": [
+        {
+          "type": "glow",
+          "box": [
+            693.0,
+            48.0,
+            853.0,
+            313.0
+          ],
+          "note": "soft green radiance from egg"
+        }
+      ],
+      "characters": [
+        {
+          "label": "Multi_Eyed_Bear",
+          "box": [
+            267.0,
+            0.0,
+            762.0,
+            595.0
+          ],
+          "face_box": [
+            304.0,
+            0.0,
+            584.0,
+            436.0
+          ],
+          "pose": "standing heavily behind the nest facing camera",
+          "holding": "none",
+          "emotion_note": "imposing mysterious guardian stance",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "none_visible",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "Multi_Eyed_Bear",
+        "height_ratio": 0.495,
+        "center_x": 0.297,
+        "center_y": 0.514,
+        "bottom_y": 0.762
+      }
     },
     {
       "cut_index": 6,
       "t0": 6.733,
       "dur": 2.434,
       "shot_size": "ews",
-      "camera_angle": "top_down",
-      "setting": "aerial view of multi-biome world",
-      "focus_object": "landscape view",
-      "characters": []
+      "camera_angle": "high",
+      "setting": "valley_overview",
+      "focus_object": "striped_valley_terrain",
+      "background": {
+        "place_type": "layered_valley_biome",
+        "layout": "village gate foreground, stepping into multi-colored biome bands toward distant canyon cliffs",
+        "key_objects": [
+          {
+            "name": "left_house",
+            "box": [
+              752.0,
+              117.0,
+              1000.0,
+              368.0
+            ],
+            "color_hex": "#3d424b"
+          },
+          {
+            "name": "right_house",
+            "box": [
+              752.0,
+              634.0,
+              1000.0,
+              903.0
+            ],
+            "color_hex": "#8c2824"
+          },
+          {
+            "name": "distant_white_cliff",
+            "box": [
+              269.0,
+              262.0,
+              331.0,
+              735.0
+            ],
+            "color_hex": "#dedede"
+          }
+        ],
+        "floor": "green grass with cobblestone path transitioning to striped f",
+        "walls": "steep polygonal mountains on both sides",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "pale morning haze sky",
+        "depth": "deep",
+        "effects": "long building shadows cast onto lawn"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "Roblox_Boy_Navy",
+          "box": [
+            842.0,
+            483.0,
+            872.0,
+            542.0
+          ],
+          "face_box": null,
+          "pose": "standing distant at the village wooden gateway",
+          "holding": "none",
+          "emotion_note": "distant tiny figure embarking outward",
+          "visible": "full_body",
+          "facing": "back",
+          "expression": "other",
+          "mouth": "other",
+          "eyes": "other",
+          "brows": "none_visible",
+          "action": "walk"
+        }
+      ],
+      "main_subject": {
+        "label": "Roblox_Boy_Navy",
+        "height_ratio": 0.03,
+        "center_x": 0.512,
+        "center_y": 0.857,
+        "bottom_y": 0.872
+      }
     },
     {
       "cut_index": 7,
       "t0": 9.167,
       "dur": 1.433,
       "shot_size": "mcu",
-      "camera_angle": "eye",
-      "setting": "village gate entrance",
-      "focus_object": "character upper body",
-      "characters": []
+      "camera_angle": "low",
+      "setting": "medieval_village_street",
+      "focus_object": "Roblox_Boy_Navy",
+      "background": {
+        "place_type": "timbered_house_exterior",
+        "layout": "timber-frame cottage facade on left, foliage and wooden fence on right",
+        "key_objects": [
+          {
+            "name": "timber_cottage",
+            "box": [
+              0.0,
+              0.0,
+              715.0,
+              452.0
+            ],
+            "color_hex": "#f5e4bd"
+          },
+          {
+            "name": "hedgerow_bush",
+            "box": [
+              253.0,
+              452.0,
+              532.0,
+              928.0
+            ],
+            "color_hex": "#479326"
+          },
+          {
+            "name": "wooden_fence",
+            "box": [
+              353.0,
+              901.0,
+              818.0,
+              998.0
+            ],
+            "color_hex": "#6f462a"
+          }
+        ],
+        "floor": "dark cobblestone pavement",
+        "walls": "stone foundation with plaster and dark wood beams",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "pale cloudy sky",
+        "depth": "shallow",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "Roblox_Boy_Navy",
+          "box": [
+            313.0,
+            0.0,
+            1000.0,
+            874.0
+          ],
+          "face_box": [
+            383.0,
+            396.0,
+            492.0,
+            626.0
+          ],
+          "pose": "standing upright facing slightly right with arms at sides",
+          "holding": "none",
+          "emotion_note": "calm matter-of-fact deadpan demeanor",
+          "visible": "upper_body",
+          "facing": "three_quarter_right",
+          "expression": "deadpan",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "Roblox_Boy_Navy",
+        "height_ratio": 0.687,
+        "center_x": 0.437,
+        "center_y": 0.656,
+        "bottom_y": 1.0
+      }
     },
     {
       "cut_index": 8,
       "t0": 10.6,
       "dur": 2.9,
-      "shot_size": "ms",
+      "shot_size": "mcu",
       "camera_angle": "eye",
-      "setting": "outdoor grassy field by wooden fence",
-      "focus_object": "Explorer_Guy",
-      "characters": []
+      "setting": "outdoor_grassy_field",
+      "focus_object": "character_and_fence",
+      "background": {
+        "place_type": "grassy_hills",
+        "layout": "Wooden fence in foreground, grassy hills with pine trees in background.",
+        "key_objects": [
+          {
+            "name": "wooden_fence",
+            "box": [
+              304.0,
+              0.0,
+              836.0,
+              1000.0
+            ],
+            "color_hex": "#5c3317"
+          }
+        ],
+        "floor": "grass",
+        "walls": "hills",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "clear_sky",
+        "depth": "deep",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "Roblox_Boy_Navy",
+          "box": [
+            400.0,
+            39.0,
+            998.0,
+            950.0
+          ],
+          "face_box": null,
+          "pose": "Leaning on wooden fence facing away",
+          "holding": "",
+          "emotion_note": "neutral",
+          "visible": "upper_body",
+          "facing": "three_quarter_back",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "Roblox_Boy_Navy",
+        "height_ratio": 0.598,
+        "center_x": 0.494,
+        "center_y": 0.699,
+        "bottom_y": 0.998
+      }
     },
     {
       "cut_index": 9,
       "t0": 13.5,
       "dur": 2.733,
-      "shot_size": "ms",
+      "shot_size": "mcu",
       "camera_angle": "eye",
-      "setting": "outdoor grassy landscape with mountains",
-      "focus_object": "Explorer_Guy",
-      "characters": []
+      "setting": "outdoor_grassy_field",
+      "focus_object": "character_back",
+      "background": {
+        "place_type": "grassy_field",
+        "layout": "Wooden fence foreground, green lawn and distant rocky wall background.",
+        "key_objects": [
+          {
+            "name": "wooden_fence",
+            "box": [
+              357.0,
+              0.0,
+              882.0,
+              1000.0
+            ],
+            "color_hex": "#5c3317"
+          }
+        ],
+        "floor": "grass",
+        "walls": "mountains",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "sky",
+        "depth": "deep",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "Roblox_Boy_Navy",
+          "box": [
+            301.0,
+            0.0,
+            998.0,
+            998.0
+          ],
+          "face_box": null,
+          "pose": "Standing directly behind wooden fence looking forward",
+          "holding": "",
+          "emotion_note": "neutral",
+          "visible": "upper_body",
+          "facing": "back",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "Roblox_Boy_Navy",
+        "height_ratio": 0.697,
+        "center_x": 0.499,
+        "center_y": 0.649,
+        "bottom_y": 0.998
+      }
     },
     {
       "cut_index": 10,
@@ -198,8 +811,31 @@
       "dur": 2.1,
       "shot_size": "ws",
       "camera_angle": "high",
-      "setting": "path near field and trees",
-      "focus_object": "path",
+      "setting": "outdoor_path",
+      "focus_object": "sandy_path",
+      "background": {
+        "place_type": "path_near_hills",
+        "layout": "Sandy path foreground, grass field and purple bushes middleground, pine trees background.",
+        "key_objects": [
+          {
+            "name": "wooden_post",
+            "box": [
+              438.0,
+              760.0,
+              586.0,
+              1000.0
+            ],
+            "color_hex": "#6e462d"
+          }
+        ],
+        "floor": "sand_and_grass",
+        "walls": "hills",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "clear_sky",
+        "depth": "deep",
+        "effects": "none"
+      },
+      "effects": [],
       "characters": []
     },
     {
@@ -208,8 +844,41 @@
       "dur": 1.767,
       "shot_size": "cu",
       "camera_angle": "high",
-      "setting": "grassy field",
+      "setting": "grassy_lawn",
       "focus_object": "eggs",
+      "background": {
+        "place_type": "lawn",
+        "layout": "Grassy ground with several smooth white eggs resting on top.",
+        "key_objects": [
+          {
+            "name": "egg_front",
+            "box": [
+              191.0,
+              126.0,
+              404.0,
+              452.0
+            ],
+            "color_hex": "#e8e5de"
+          },
+          {
+            "name": "egg_back_right",
+            "box": [
+              103.0,
+              412.0,
+              252.0,
+              634.0
+            ],
+            "color_hex": "#e8e5de"
+          }
+        ],
+        "floor": "grass",
+        "walls": "none",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "open",
+        "depth": "shallow",
+        "effects": "none"
+      },
+      "effects": [],
       "characters": []
     },
     {
@@ -218,40 +887,960 @@
       "dur": 1.367,
       "shot_size": "cu",
       "camera_angle": "eye",
-      "setting": "house window sill with stone wall",
-      "focus_object": "white egg",
+      "setting": "stone cottage exterior",
+      "focus_object": "white segmented shell",
+      "background": {
+        "place_type": "cottage_window",
+        "layout": "window with white frame and orange pane set in stone wall; red shutter to the right",
+        "key_objects": [
+          {
+            "name": "segmented_object",
+            "box": [
+              458.0,
+              269.0,
+              676.0,
+              608.0
+            ],
+            "color_hex": "#eae7df"
+          },
+          {
+            "name": "window_sill",
+            "box": [
+              629.0,
+              0.0,
+              768.0,
+              987.0
+            ],
+            "color_hex": "#8c4d28"
+          },
+          {
+            "name": "red_shutter",
+            "box": [
+              158.0,
+              882.0,
+              638.0,
+              998.0
+            ],
+            "color_hex": "#9c2630"
+          }
+        ],
+        "floor": "none",
+        "walls": "textured cobblestone wall",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "none",
+        "depth": "shallow",
+        "effects": "none"
+      },
+      "effects": [],
       "characters": []
     },
     {
       "cut_index": 13,
       "t0": 21.467,
       "dur": 1.2,
-      "shot_size": "ws",
+      "shot_size": "ms",
       "camera_angle": "low",
-      "setting": "snowy forest with glowing green egg",
-      "focus_object": "green egg in nest",
-      "characters": []
+      "setting": "blue winter pine forest",
+      "focus_object": "glowing green egg",
+      "background": {
+        "place_type": "frozen_forest",
+        "layout": "nest on ground in center foreground, giant creature leg on left, pine trees in background",
+        "key_objects": [
+          {
+            "name": "glowing_egg",
+            "box": [
+              422.0,
+              363.0,
+              576.0,
+              634.0
+            ],
+            "color_hex": "#87f892"
+          },
+          {
+            "name": "twig_nest",
+            "box": [
+              528.0,
+              142.0,
+              666.0,
+              868.0
+            ],
+            "color_hex": "#5e4b37"
+          },
+          {
+            "name": "blue_pine_tree",
+            "box": [
+              32.0,
+              637.0,
+              403.0,
+              982.0
+            ],
+            "color_hex": "#548cb5"
+          }
+        ],
+        "floor": "blue frozen snow field",
+        "walls": "none",
+        "lighting": "overcast",
+        "sky_or_ceiling": "light blue overcast sky",
+        "depth": "deep",
+        "effects": "luminous green egg radiance"
+      },
+      "effects": [
+        {
+          "type": "glow",
+          "box": [
+            421.0,
+            362.0,
+            577.0,
+            634.0
+          ],
+          "note": "bright neon green egg glow"
+        }
+      ],
+      "characters": [
+        {
+          "label": "Multi_Eyed_Bear",
+          "box": [
+            0.0,
+            0.0,
+            471.0,
+            532.0
+          ],
+          "face_box": null,
+          "pose": "large polygonal brown leg standing near the egg",
+          "holding": "none",
+          "emotion_note": "looming and neutral",
+          "visible": "partial",
+          "facing": "side_right",
+          "expression": "other",
+          "mouth": "other",
+          "eyes": "other",
+          "brows": "none_visible",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "Multi_Eyed_Bear",
+        "height_ratio": 0.471,
+        "center_x": 0.266,
+        "center_y": 0.235,
+        "bottom_y": 0.471
+      }
     },
     {
       "cut_index": 14,
       "t0": 22.667,
       "dur": 2.0,
-      "shot_size": "ms",
-      "camera_angle": "eye",
-      "setting": "riverbank with wooden bridge",
-      "focus_object": "Glow_Otter",
-      "characters": []
+      "shot_size": "ws",
+      "camera_angle": "high",
+      "setting": "mountain river canal",
+      "focus_object": "swimming otter",
+      "background": {
+        "place_type": "canal_valley",
+        "layout": "river flows diagonally, wooden bridge spans across center, dirt bank and mountains behind",
+        "key_objects": [
+          {
+            "name": "wooden_bridge",
+            "box": [
+              310.0,
+              0.0,
+              475.0,
+              994.0
+            ],
+            "color_hex": "#7c281e"
+          },
+          {
+            "name": "dirt_bank",
+            "box": [
+              386.0,
+              298.0,
+              1000.0,
+              939.0
+            ],
+            "color_hex": "#523a35"
+          },
+          {
+            "name": "distant_mountains",
+            "box": [
+              194.0,
+              0.0,
+              361.0,
+              747.0
+            ],
+            "color_hex": "#ad8fb2"
+          }
+        ],
+        "floor": "blue water canal and brown earth",
+        "walls": "none",
+        "lighting": "sunset",
+        "sky_or_ceiling": "vibrant magenta to orange gradient sunset",
+        "depth": "deep",
+        "effects": "none"
+      },
+      "effects": [
+        {
+          "type": "glow",
+          "box": [
+            450.0,
+            187.0,
+            501.0,
+            303.0
+          ],
+          "note": "glowing neon green markings"
+        }
+      ],
+      "characters": [
+        {
+          "label": "Glow_Otter",
+          "box": [
+            404.0,
+            155.0,
+            544.0,
+            417.0
+          ],
+          "face_box": [
+            404.0,
+            305.0,
+            452.0,
+            401.0
+          ],
+          "pose": "four-legged wading stance facing upriver",
+          "holding": "none",
+          "emotion_note": "alert and observant",
+          "visible": "full_body",
+          "facing": "three_quarter_right",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "none_visible",
+          "action": "walk"
+        }
+      ],
+      "main_subject": {
+        "label": "Glow_Otter",
+        "height_ratio": 0.14,
+        "center_x": 0.286,
+        "center_y": 0.474,
+        "bottom_y": 0.544
+      }
     },
     {
       "cut_index": 15,
       "t0": 24.667,
       "dur": 2.0,
+      "shot_size": "mcu",
+      "camera_angle": "high",
+      "setting": "ice cavern room",
+      "focus_object": "boy holding egg",
+      "background": {
+        "place_type": "ice_room",
+        "layout": "enclosed light blue icy chamber with mottled ice walls and floor",
+        "key_objects": [
+          {
+            "name": "ice_wall",
+            "box": [
+              0.0,
+              0.0,
+              521.0,
+              1000.0
+            ],
+            "color_hex": "#4e82a6"
+          },
+          {
+            "name": "ice_floor",
+            "box": [
+              500.0,
+              0.0,
+              1000.0,
+              1000.0
+            ],
+            "color_hex": "#bcd6e7"
+          }
+        ],
+        "floor": "light blue frosty ice",
+        "walls": "textured pale blue ice blocks",
+        "lighting": "overcast",
+        "sky_or_ceiling": "blue icy ceiling",
+        "depth": "shallow",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "Roblox_Boy_Coat",
+          "box": [
+            299.0,
+            331.0,
+            642.0,
+            835.0
+          ],
+          "face_box": [
+            298.0,
+            465.0,
+            410.0,
+            668.0
+          ],
+          "pose": "standing while clutching heavy blue egg against chest",
+          "holding": "large light blue egg",
+          "emotion_note": "strained from lifting",
+          "visible": "full_body",
+          "facing": "front",
+          "expression": "annoyed",
+          "mouth": "teeth",
+          "eyes": "squint",
+          "brows": "furrowed",
+          "action": "carry"
+        }
+      ],
+      "main_subject": {
+        "label": "Roblox_Boy_Coat",
+        "height_ratio": 0.343,
+        "center_x": 0.583,
+        "center_y": 0.47,
+        "bottom_y": 0.642
+      }
+    },
+    {
+      "cut_index": 16,
+      "t0": 26.667,
+      "dur": 2.0,
+      "shot_size": "ws",
+      "camera_angle": "eye",
+      "setting": "medieval town square",
+      "focus_object": "blue horned beast facing townspeople",
+      "background": {
+        "place_type": "cobblestone_street",
+        "layout": "timber houses left and right, street center, blue beast midground right",
+        "key_objects": [
+          {
+            "name": "half-timbered_house",
+            "box": [
+              174.0,
+              0.0,
+              706.0,
+              615.0
+            ],
+            "color_hex": "#F4A460"
+          },
+          {
+            "name": "clapboard_house",
+            "box": [
+              404.0,
+              521.0,
+              646.0,
+              995.0
+            ],
+            "color_hex": "#8FA9BA"
+          },
+          {
+            "name": "street_lantern_torch",
+            "box": [
+              504.0,
+              370.0,
+              563.0,
+              422.0
+            ],
+            "color_hex": "#E5A823"
+          }
+        ],
+        "floor": "cobblestone paving",
+        "walls": "plaster and wood timber framing",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "clear blue sky",
+        "depth": "deep",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "Blue_Horned_Beast",
+          "box": [
+            516.0,
+            545.0,
+            689.0,
+            876.0
+          ],
+          "face_box": [
+            577.0,
+            574.0,
+            646.0,
+            701.0
+          ],
+          "pose": "standing between buildings confronting villagers",
+          "holding": "",
+          "emotion_note": "calm and imposing",
+          "visible": "full_body",
+          "facing": "three_quarter_left",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "Blue_Horned_Beast",
+        "height_ratio": 0.173,
+        "center_x": 0.711,
+        "center_y": 0.603,
+        "bottom_y": 0.689
+      }
+    },
+    {
+      "cut_index": 17,
+      "t0": 28.667,
+      "dur": 1.066,
+      "shot_size": "ms",
+      "camera_angle": "high",
+      "setting": "grassy field with distant mountains",
+      "focus_object": "white egg on grass",
+      "background": {
+        "place_type": "grassland_meadow",
+        "layout": "low-poly mountains behind, flower fields horizon, wheat sheaves right",
+        "key_objects": [
+          {
+            "name": "white_egg",
+            "box": [
+              655.0,
+              329.0,
+              781.0,
+              517.0
+            ],
+            "color_hex": "#F2EFE9"
+          },
+          {
+            "name": "wheat_bundle",
+            "box": [
+              407.0,
+              659.0,
+              638.0,
+              997.0
+            ],
+            "color_hex": "#E3C565"
+          },
+          {
+            "name": "distant_mountain",
+            "box": [
+              40.0,
+              0.0,
+              360.0,
+              977.0
+            ],
+            "color_hex": "#7A736E"
+          }
+        ],
+        "floor": "green grass field",
+        "walls": "none",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "pale blue sky",
+        "depth": "deep",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "Lowpoly_Fox",
+          "box": [
+            280.0,
+            364.0,
+            747.0,
+            829.0
+          ],
+          "face_box": [
+            346.0,
+            375.0,
+            477.0,
+            627.0
+          ],
+          "pose": "standing four-legged looking down at egg",
+          "holding": "",
+          "emotion_note": "alert and curious",
+          "visible": "full_body",
+          "facing": "three_quarter_left",
+          "expression": "surprised",
+          "mouth": "closed",
+          "eyes": "wide",
+          "brows": "raised",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "Lowpoly_Fox",
+        "height_ratio": 0.467,
+        "center_x": 0.597,
+        "center_y": 0.513,
+        "bottom_y": 0.747
+      }
+    },
+    {
+      "cut_index": 18,
+      "t0": 29.733,
+      "dur": 0.767,
+      "shot_size": "cu",
+      "camera_angle": "eye",
+      "setting": "grassy meadow under tree",
+      "focus_object": "cracked egg in foreground",
+      "background": {
+        "place_type": "outdoor_meadow",
+        "layout": "blocky tree left, hills and pine trees background, boar right",
+        "key_objects": [
+          {
+            "name": "cracked_egg",
+            "box": [
+              679.0,
+              323.0,
+              864.0,
+              594.0
+            ],
+            "color_hex": "#F4EFEA"
+          },
+          {
+            "name": "blocky_tree",
+            "box": [
+              0.0,
+              0.0,
+              560.0,
+              936.0
+            ],
+            "color_hex": "#3A8022"
+          }
+        ],
+        "floor": "textured green grass",
+        "walls": "none",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "light blue sky",
+        "depth": "medium",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "Lowpoly_Boar",
+          "box": [
+            211.0,
+            350.0,
+            725.0,
+            994.0
+          ],
+          "face_box": [
+            321.0,
+            395.0,
+            538.0,
+            762.0
+          ],
+          "pose": "standing tall over the egg on ground",
+          "holding": "",
+          "emotion_note": "observant",
+          "visible": "upper_body",
+          "facing": "three_quarter_left",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "Lowpoly_Boar",
+        "height_ratio": 0.514,
+        "center_x": 0.672,
+        "center_y": 0.468,
+        "bottom_y": 0.725
+      }
+    },
+    {
+      "cut_index": 19,
+      "t0": 30.5,
+      "dur": 1.0,
+      "shot_size": "cu",
+      "camera_angle": "low",
+      "setting": "pine forest beneath mountain ridge",
+      "focus_object": "giant dark silhouette titan",
+      "background": {
+        "place_type": "mountain_forest",
+        "layout": "dense pine trees foreground, giant titan center, mountains behind",
+        "key_objects": [
+          {
+            "name": "pine_trees",
+            "box": [
+              448.0,
+              0.0,
+              1000.0,
+              992.0
+            ],
+            "color_hex": "#274E23"
+          },
+          {
+            "name": "mountain_peaks",
+            "box": [
+              304.0,
+              0.0,
+              558.0,
+              997.0
+            ],
+            "color_hex": "#C4BFBA"
+          }
+        ],
+        "floor": "dense pine foliage",
+        "walls": "none",
+        "lighting": "sunset",
+        "sky_or_ceiling": "vibrant purple and magenta sky",
+        "depth": "deep",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "Blocky_Shadow_Titan",
+          "box": [
+            173.0,
+            76.0,
+            674.0,
+            977.0
+          ],
+          "face_box": [
+            228.0,
+            282.0,
+            399.0,
+            620.0
+          ],
+          "pose": "towering behind treetops glaring downward",
+          "holding": "",
+          "emotion_note": "menacing and hostile",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "angry",
+          "mouth": "teeth",
+          "eyes": "squint",
+          "brows": "furrowed",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "Blocky_Shadow_Titan",
+        "height_ratio": 0.501,
+        "center_x": 0.526,
+        "center_y": 0.423,
+        "bottom_y": 0.674
+      }
+    },
+    {
+      "cut_index": 20,
+      "t0": 31.5,
+      "dur": 1.333,
       "shot_size": "ms",
       "camera_angle": "eye",
-      "setting": "icy blue interior room",
-      "focus_object": "River_Guy",
-      "characters": []
+      "setting": "grassy field with distant mountains",
+      "focus_object": "Lowpoly_Fox",
+      "background": {
+        "place_type": "grassland",
+        "layout": "Low-poly mountains in distant background, pine trees along midground ridge, grass field with egg foreground.",
+        "key_objects": [
+          {
+            "name": "egg",
+            "box": [
+              616.0,
+              424.0,
+              737.0,
+              617.0
+            ],
+            "color_hex": "#F1EBE1"
+          },
+          {
+            "name": "wooden_palisade",
+            "box": [
+              352.0,
+              0.0,
+              630.0,
+              878.0
+            ],
+            "color_hex": "#DEC65B"
+          }
+        ],
+        "floor": "green grass block texture",
+        "walls": "distant gray lowpoly mountains",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "clear blue sky",
+        "depth": "deep",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "Lowpoly_Fox",
+          "box": [
+            181.0,
+            219.0,
+            642.0,
+            686.0
+          ],
+          "face_box": [
+            181.0,
+            401.0,
+            375.0,
+            684.0
+          ],
+          "pose": "standing four-legged behind wooden stakes guardedly watching",
+          "holding": "none",
+          "emotion_note": "alert and watchful",
+          "visible": "full_body",
+          "facing": "three_quarter_right",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "wide",
+          "brows": "neutral",
+          "action": "other",
+          "action_raw": "stand"
+        }
+      ],
+      "main_subject": {
+        "label": "Lowpoly_Fox",
+        "height_ratio": 0.461,
+        "center_x": 0.453,
+        "center_y": 0.411,
+        "bottom_y": 0.642
+      }
+    },
+    {
+      "cut_index": 21,
+      "t0": 32.833,
+      "dur": 1.1,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "grassy field near tree",
+      "focus_object": "Lowpoly_Boar",
+      "background": {
+        "place_type": "grassland",
+        "layout": "Blocky tree behind the boar with white egg on grass, mountains behind.",
+        "key_objects": [
+          {
+            "name": "egg",
+            "box": [
+              688.0,
+              368.0,
+              778.0,
+              513.0
+            ],
+            "color_hex": "#EDE6D7"
+          },
+          {
+            "name": "blocky_tree",
+            "box": [
+              98.0,
+              0.0,
+              703.0,
+              804.0
+            ],
+            "color_hex": "#5CA42A"
+          }
+        ],
+        "floor": "textured green grass",
+        "walls": "distant mountain silhouettes",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "clear blue sky",
+        "depth": "deep",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "Lowpoly_Boar",
+          "box": [
+            445.0,
+            417.0,
+            755.0,
+            847.0
+          ],
+          "face_box": [
+            454.0,
+            417.0,
+            571.0,
+            626.0
+          ],
+          "pose": "standing four-legged facing left beside an egg",
+          "holding": "none",
+          "emotion_note": "calm guardian stance",
+          "visible": "full_body",
+          "facing": "side_left",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "none_visible",
+          "action": "other",
+          "action_raw": "stand"
+        }
+      ],
+      "main_subject": {
+        "label": "Lowpoly_Boar",
+        "height_ratio": 0.31,
+        "center_x": 0.632,
+        "center_y": 0.6,
+        "bottom_y": 0.755
+      }
+    },
+    {
+      "cut_index": 22,
+      "t0": 33.933,
+      "dur": 2.4,
+      "shot_size": "mcu",
+      "camera_angle": "low",
+      "setting": "dark pine forest under purple sky",
+      "focus_object": "Blocky_Shadow_Titan",
+      "background": {
+        "place_type": "dark_forest",
+        "layout": "Dark stylized pine trees in foreground and midground, purple sky behind huge looming figure.",
+        "key_objects": [
+          {
+            "name": "pine_trees",
+            "box": [
+              217.0,
+              439.0,
+              737.0,
+              881.0
+            ],
+            "color_hex": "#1F4225"
+          }
+        ],
+        "floor": "dark murky ground",
+        "walls": "obscured by dense dark foliage",
+        "lighting": "night",
+        "sky_or_ceiling": "vivid purple night sky",
+        "depth": "deep",
+        "effects": "darkness and low fog"
+      },
+      "effects": [
+        {
+          "type": "glow",
+          "box": [
+            260.0,
+            442.0,
+            305.0,
+            634.0
+          ],
+          "note": "yellow glowing creature eyes"
+        }
+      ],
+      "characters": [
+        {
+          "label": "Blocky_Shadow_Titan",
+          "box": [
+            181.0,
+            244.0,
+            467.0,
+            866.0
+          ],
+          "face_box": [
+            187.0,
+            390.0,
+            344.0,
+            699.0
+          ],
+          "pose": "towering behind trees glaring directly forward",
+          "holding": "none",
+          "emotion_note": "menacing and aggressive",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "angry",
+          "mouth": "teeth",
+          "eyes": "wide",
+          "brows": "furrowed",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "Blocky_Shadow_Titan",
+        "height_ratio": 0.286,
+        "center_x": 0.555,
+        "center_y": 0.324,
+        "bottom_y": 0.467
+      }
+    },
+    {
+      "cut_index": 23,
+      "t0": 36.333,
+      "dur": 2.1,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "open field gate at sunset",
+      "focus_object": "Roblox_Boy_Coat",
+      "background": {
+        "place_type": "farm_gate",
+        "layout": "Paved stone path in foreground leading to open wooden gate, sunny meadow beyond.",
+        "key_objects": [
+          {
+            "name": "wooden_gate",
+            "box": [
+              478.0,
+              2.0,
+              725.0,
+              313.0
+            ],
+            "color_hex": "#844C27"
+          },
+          {
+            "name": "glowing_sun",
+            "box": [
+              272.0,
+              417.0,
+              508.0,
+              988.0
+            ],
+            "color_hex": "#FFFFA0"
+          }
+        ],
+        "floor": "flagstone pavers foreground transitioning to grass",
+        "walls": "none",
+        "lighting": "sunset",
+        "sky_or_ceiling": "golden orange haze",
+        "depth": "deep",
+        "effects": "bloom flare from bright sun"
+      },
+      "effects": [
+        {
+          "type": "glow",
+          "box": [
+            267.0,
+            413.0,
+            508.0,
+            988.0
+          ],
+          "note": "giant radiant setting sun glow"
+        }
+      ],
+      "characters": [
+        {
+          "label": "Roblox_Boy_Coat",
+          "box": [
+            484.0,
+            350.0,
+            700.0,
+            668.0
+          ],
+          "face_box": [
+            486.0,
+            452.0,
+            555.0,
+            572.0
+          ],
+          "pose": "running forward through gate holding large egg to chest",
+          "holding": "large white egg",
+          "emotion_note": "focused and hurried",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "determined",
+          "mouth": "closed",
+          "eyes": "squint",
+          "brows": "furrowed",
+          "action": "run"
+        }
+      ],
+      "main_subject": {
+        "label": "Roblox_Boy_Coat",
+        "height_ratio": 0.216,
+        "center_x": 0.509,
+        "center_y": 0.592,
+        "bottom_y": 0.7
+      }
     }
   ],
-  "model_calls": 2
+  "model_calls": 6
 }

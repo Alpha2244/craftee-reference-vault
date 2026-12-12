@@ -7,6 +7,7 @@
       "reels": [
         "DghVkR2yGkj"
       ],
+      "rig_type": "classic_blocky",
       "appearance": {
         "hair_style": "short_spiky_split_hair",
         "hair_color_name": "blonde",
@@ -25,6 +26,39 @@
         "bottom_hex": "#223355",
         "accessories": []
       },
+      "appearance_note": "hex values inside 'appearance' are model guesses; 'measured_palette' is read from real pixels (y_mean 0=top of body, 1=bottom).",
+      "measured_palette": [
+        {
+          "hex": "#fcde22",
+          "share": 0.229,
+          "y_mean": 0.38
+        },
+        {
+          "hex": "#2b1307",
+          "share": 0.185,
+          "y_mean": 0.63
+        },
+        {
+          "hex": "#7c3f1c",
+          "share": 0.169,
+          "y_mean": 0.56
+        },
+        {
+          "hex": "#ede1bb",
+          "share": 0.162,
+          "y_mean": 0.54
+        },
+        {
+          "hex": "#cf9a63",
+          "share": 0.133,
+          "y_mean": 0.49
+        },
+        {
+          "hex": "#d57b0d",
+          "share": 0.123,
+          "y_mean": 0.44
+        }
+      ],
       "common_expressions": {
         "neutral": 0.315,
         "happy": 0.259,
@@ -38,10 +72,32 @@
         "fly_float": 0.019
       },
       "reference_crops": [
-        "characters/look_004/DghVkR2yGkj_68.jpg",
-        "characters/look_004/DghVkR2yGkj_84.jpg",
-        "characters/look_004/DghVkR2yGkj_66.jpg",
-        "characters/look_004/DghVkR2yGkj_91.jpg"
+        "characters/look_004/three_quarter__DghVkR2yGkj_68.jpg",
+        "characters/look_004/front__DghVkR2yGkj_66.jpg",
+        "characters/look_004/back__DghVkR2yGkj_55.jpg",
+        "characters/look_004/side__DghVkR2yGkj_49.jpg"
+      ],
+      "reference_views": [
+        {
+          "view": "three_quarter",
+          "visible": "full_body",
+          "caption_fraction": 0.004
+        },
+        {
+          "view": "front",
+          "visible": "upper_body",
+          "caption_fraction": 0.008
+        },
+        {
+          "view": "back",
+          "visible": "partial",
+          "caption_fraction": 0.008
+        },
+        {
+          "view": "side",
+          "visible": "partial",
+          "caption_fraction": 0.001
+        }
       ]
     },
     {
@@ -51,6 +107,7 @@
       "reels": [
         "DgZxfXQB3ZZ"
       ],
+      "rig_type": "classic_blocky",
       "appearance": {
         "hair_style": "messy_blonde",
         "hair_color_name": "blonde",
@@ -72,6 +129,39 @@
           "name tag"
         ]
       },
+      "appearance_note": "hex values inside 'appearance' are model guesses; 'measured_palette' is read from real pixels (y_mean 0=top of body, 1=bottom).",
+      "measured_palette": [
+        {
+          "hex": "#45090a",
+          "share": 0.304,
+          "y_mean": 0.56
+        },
+        {
+          "hex": "#1d0f0c",
+          "share": 0.264,
+          "y_mean": 0.59
+        },
+        {
+          "hex": "#373c3e",
+          "share": 0.172,
+          "y_mean": 0.38
+        },
+        {
+          "hex": "#8b8e7a",
+          "share": 0.106,
+          "y_mean": 0.43
+        },
+        {
+          "hex": "#834527",
+          "share": 0.08,
+          "y_mean": 0.25
+        },
+        {
+          "hex": "#c5c8ba",
+          "share": 0.074,
+          "y_mean": 0.69
+        }
+      ],
       "common_expressions": {
         "neutral": 0.378,
         "surprised": 0.156,
@@ -85,10 +175,32 @@
         "walk": 0.044
       },
       "reference_crops": [
-        "characters/look_011/DgZxfXQB3ZZ_59.jpg",
-        "characters/look_011/DgZxfXQB3ZZ_56.jpg",
-        "characters/look_011/DgZxfXQB3ZZ_60.jpg",
-        "characters/look_011/DgZxfXQB3ZZ_114.jpg"
+        "characters/look_011/front__DgZxfXQB3ZZ_56.jpg",
+        "characters/look_011/back__DgZxfXQB3ZZ_36.jpg",
+        "characters/look_011/side__DgZxfXQB3ZZ_42.jpg",
+        "characters/look_011/three_quarter__DgZxfXQB3ZZ_91.jpg"
+      ],
+      "reference_views": [
+        {
+          "view": "front",
+          "visible": "full_body",
+          "caption_fraction": 0.002
+        },
+        {
+          "view": "back",
+          "visible": "full_body",
+          "caption_fraction": 0.005
+        },
+        {
+          "view": "side",
+          "visible": "partial",
+          "caption_fraction": 0.003
+        },
+        {
+          "view": "three_quarter",
+          "visible": "full_body",
+          "caption_fraction": 0.007
+        }
       ]
     },
     {
@@ -98,6 +210,7 @@
       "reels": [
         "DgYgoR4PZif"
       ],
+      "rig_type": "classic_blocky",
       "appearance": {
         "hair_style": "bob",
         "hair_color_name": "grey",
@@ -118,6 +231,39 @@
           "glasses"
         ]
       },
+      "appearance_note": "hex values inside 'appearance' are model guesses; 'measured_palette' is read from real pixels (y_mean 0=top of body, 1=bottom).",
+      "measured_palette": [
+        {
+          "hex": "#9e856b",
+          "share": 0.29,
+          "y_mean": 0.55
+        },
+        {
+          "hex": "#9fa12c",
+          "share": 0.283,
+          "y_mean": 0.61
+        },
+        {
+          "hex": "#727162",
+          "share": 0.145,
+          "y_mean": 0.33
+        },
+        {
+          "hex": "#0c0805",
+          "share": 0.126,
+          "y_mean": 0.52
+        },
+        {
+          "hex": "#a3ab9f",
+          "share": 0.097,
+          "y_mean": 0.42
+        },
+        {
+          "hex": "#493c38",
+          "share": 0.058,
+          "y_mean": 0.3
+        }
+      ],
       "common_expressions": {
         "neutral": 0.353,
         "angry": 0.265,
@@ -131,10 +277,32 @@
         "other": 0.088
       },
       "reference_crops": [
-        "characters/look_012/DgYgoR4PZif_64.jpg",
-        "characters/look_012/DgYgoR4PZif_83.jpg",
-        "characters/look_012/DgYgoR4PZif_36.jpg",
-        "characters/look_012/DgYgoR4PZif_5.jpg"
+        "characters/look_012/front__DgYgoR4PZif_64.jpg",
+        "characters/look_012/three_quarter__DgYgoR4PZif_83.jpg",
+        "characters/look_012/side__DgYgoR4PZif_34.jpg",
+        "characters/look_012/back__DgYgoR4PZif_7.jpg"
+      ],
+      "reference_views": [
+        {
+          "view": "front",
+          "visible": "upper_body",
+          "caption_fraction": 0.003
+        },
+        {
+          "view": "three_quarter",
+          "visible": "head_only",
+          "caption_fraction": 0.002
+        },
+        {
+          "view": "side",
+          "visible": "head_only",
+          "caption_fraction": 0.0
+        },
+        {
+          "view": "back",
+          "visible": "head_only",
+          "caption_fraction": 0.0
+        }
       ]
     },
     {
@@ -144,6 +312,7 @@
       "reels": [
         "DghVkR2yGkj"
       ],
+      "rig_type": "classic_blocky",
       "appearance": {
         "hair_style": "short_fringe",
         "hair_color_name": "orange",
@@ -164,6 +333,39 @@
           "glasses"
         ]
       },
+      "appearance_note": "hex values inside 'appearance' are model guesses; 'measured_palette' is read from real pixels (y_mean 0=top of body, 1=bottom).",
+      "measured_palette": [
+        {
+          "hex": "#a46120",
+          "share": 0.194,
+          "y_mean": 0.51
+        },
+        {
+          "hex": "#703d12",
+          "share": 0.186,
+          "y_mean": 0.52
+        },
+        {
+          "hex": "#e2901f",
+          "share": 0.181,
+          "y_mean": 0.42
+        },
+        {
+          "hex": "#fcd723",
+          "share": 0.17,
+          "y_mean": 0.33
+        },
+        {
+          "hex": "#3a1f0d",
+          "share": 0.166,
+          "y_mean": 0.63
+        },
+        {
+          "hex": "#fbee90",
+          "share": 0.102,
+          "y_mean": 0.7
+        }
+      ],
       "common_expressions": {
         "annoyed": 0.29,
         "happy": 0.226,
@@ -177,10 +379,20 @@
         "walk": 0.129
       },
       "reference_crops": [
-        "characters/look_013/DghVkR2yGkj_95.jpg",
-        "characters/look_013/DghVkR2yGkj_85.jpg",
-        "characters/look_013/DghVkR2yGkj_65.jpg",
-        "characters/look_013/DghVkR2yGkj_99.jpg"
+        "characters/look_013/front__DghVkR2yGkj_95.jpg",
+        "characters/look_013/three_quarter__DghVkR2yGkj_97.jpg"
+      ],
+      "reference_views": [
+        {
+          "view": "front",
+          "visible": "full_body",
+          "caption_fraction": 0.005
+        },
+        {
+          "view": "three_quarter",
+          "visible": "upper_body",
+          "caption_fraction": 0.0
+        }
       ]
     },
     {
@@ -190,6 +402,7 @@
       "reels": [
         "DgjDSsjSTP5"
       ],
+      "rig_type": "classic_blocky",
       "appearance": {
         "hair_style": "short_messy",
         "hair_color_name": "blonde",
@@ -208,6 +421,39 @@
         "bottom_hex": "#111111",
         "accessories": []
       },
+      "appearance_note": "hex values inside 'appearance' are model guesses; 'measured_palette' is read from real pixels (y_mean 0=top of body, 1=bottom).",
+      "measured_palette": [
+        {
+          "hex": "#060302",
+          "share": 0.388,
+          "y_mean": 0.63
+        },
+        {
+          "hex": "#856e2e",
+          "share": 0.191,
+          "y_mean": 0.46
+        },
+        {
+          "hex": "#41301a",
+          "share": 0.155,
+          "y_mean": 0.44
+        },
+        {
+          "hex": "#dfb846",
+          "share": 0.105,
+          "y_mean": 0.33
+        },
+        {
+          "hex": "#af946a",
+          "share": 0.081,
+          "y_mean": 0.41
+        },
+        {
+          "hex": "#dcc8a4",
+          "share": 0.079,
+          "y_mean": 0.46
+        }
+      ],
       "common_expressions": {
         "neutral": 0.355,
         "sad": 0.258,
@@ -220,10 +466,32 @@
         "lie_down": 0.161
       },
       "reference_crops": [
-        "characters/look_014/DgjDSsjSTP5_101.jpg",
-        "characters/look_014/DgjDSsjSTP5_73.jpg",
-        "characters/look_014/DgjDSsjSTP5_1.jpg",
-        "characters/look_014/DgjDSsjSTP5_96.jpg"
+        "characters/look_014/three_quarter__DgjDSsjSTP5_1.jpg",
+        "characters/look_014/front__DgjDSsjSTP5_73.jpg",
+        "characters/look_014/side__DgjDSsjSTP5_46.jpg",
+        "characters/look_014/back__DgjDSsjSTP5_38.jpg"
+      ],
+      "reference_views": [
+        {
+          "view": "three_quarter",
+          "visible": "full_body",
+          "caption_fraction": 0.0
+        },
+        {
+          "view": "front",
+          "visible": "upper_body",
+          "caption_fraction": 0.007
+        },
+        {
+          "view": "side",
+          "visible": "full_body",
+          "caption_fraction": 0.007
+        },
+        {
+          "view": "back",
+          "visible": "upper_body",
+          "caption_fraction": 0.004
+        }
       ]
     },
     {
@@ -233,6 +501,7 @@
       "reels": [
         "DgYgoR4PZif"
       ],
+      "rig_type": "classic_blocky",
       "appearance": {
         "hair_style": "dark_messy_hair",
         "hair_color_name": "dark_brown",
@@ -251,6 +520,39 @@
         "bottom_hex": "#808080",
         "accessories": []
       },
+      "appearance_note": "hex values inside 'appearance' are model guesses; 'measured_palette' is read from real pixels (y_mean 0=top of body, 1=bottom).",
+      "measured_palette": [
+        {
+          "hex": "#070302",
+          "share": 0.315,
+          "y_mean": 0.47
+        },
+        {
+          "hex": "#3f0085",
+          "share": 0.251,
+          "y_mean": 0.61
+        },
+        {
+          "hex": "#977f66",
+          "share": 0.231,
+          "y_mean": 0.48
+        },
+        {
+          "hex": "#a7a9a4",
+          "share": 0.086,
+          "y_mean": 0.39
+        },
+        {
+          "hex": "#230c5a",
+          "share": 0.078,
+          "y_mean": 0.61
+        },
+        {
+          "hex": "#553e30",
+          "share": 0.039,
+          "y_mean": 0.37
+        }
+      ],
       "common_expressions": {
         "neutral": 0.32,
         "happy": 0.32,
@@ -264,10 +566,20 @@
         "talk": 0.04
       },
       "reference_crops": [
-        "characters/look_015/DgYgoR4PZif_42.jpg",
-        "characters/look_015/DgYgoR4PZif_45.jpg",
-        "characters/look_015/DgYgoR4PZif_49.jpg",
-        "characters/look_015/DgYgoR4PZif_85.jpg"
+        "characters/look_015/front__DgYgoR4PZif_42.jpg",
+        "characters/look_015/three_quarter__DgYgoR4PZif_85.jpg"
+      ],
+      "reference_views": [
+        {
+          "view": "front",
+          "visible": "full_body",
+          "caption_fraction": 0.004
+        },
+        {
+          "view": "three_quarter",
+          "visible": "upper_body",
+          "caption_fraction": 0.002
+        }
       ]
     },
     {
@@ -277,6 +589,7 @@
       "reels": [
         "DgZxfXQB3ZZ"
       ],
+      "rig_type": "classic_blocky",
       "appearance": {
         "hair_style": "short_messy",
         "hair_color_name": "blonde",
@@ -297,6 +610,39 @@
           "helmet"
         ]
       },
+      "appearance_note": "hex values inside 'appearance' are model guesses; 'measured_palette' is read from real pixels (y_mean 0=top of body, 1=bottom).",
+      "measured_palette": [
+        {
+          "hex": "#0f0a16",
+          "share": 0.316,
+          "y_mean": 0.52
+        },
+        {
+          "hex": "#867c47",
+          "share": 0.304,
+          "y_mean": 0.51
+        },
+        {
+          "hex": "#513d2c",
+          "share": 0.239,
+          "y_mean": 0.51
+        },
+        {
+          "hex": "#908ba8",
+          "share": 0.065,
+          "y_mean": 0.31
+        },
+        {
+          "hex": "#391873",
+          "share": 0.054,
+          "y_mean": 0.6
+        },
+        {
+          "hex": "#ebe099",
+          "share": 0.022,
+          "y_mean": 0.45
+        }
+      ],
       "common_expressions": {
         "neutral": 0.45,
         "happy": 0.3,
@@ -310,10 +656,26 @@
         "hold_item": 0.05
       },
       "reference_crops": [
-        "characters/look_016/DgZxfXQB3ZZ_116.jpg",
-        "characters/look_016/DgZxfXQB3ZZ_112.jpg",
-        "characters/look_016/DgZxfXQB3ZZ_123.jpg",
-        "characters/look_016/DgZxfXQB3ZZ_101.jpg"
+        "characters/look_016/front__DgZxfXQB3ZZ_116.jpg",
+        "characters/look_016/three_quarter__DgZxfXQB3ZZ_124.jpg",
+        "characters/look_016/back__DgZxfXQB3ZZ_102.jpg"
+      ],
+      "reference_views": [
+        {
+          "view": "front",
+          "visible": "full_body",
+          "caption_fraction": 0.003
+        },
+        {
+          "view": "three_quarter",
+          "visible": "full_body",
+          "caption_fraction": 0.003
+        },
+        {
+          "view": "back",
+          "visible": "full_body",
+          "caption_fraction": 0.0
+        }
       ]
     },
     {
@@ -323,6 +685,7 @@
       "reels": [
         "DghVkR2yGkj"
       ],
+      "rig_type": "classic_blocky",
       "appearance": {
         "hair_style": "spiky",
         "hair_color_name": "gold",
@@ -343,6 +706,39 @@
           "sun crown"
         ]
       },
+      "appearance_note": "hex values inside 'appearance' are model guesses; 'measured_palette' is read from real pixels (y_mean 0=top of body, 1=bottom).",
+      "measured_palette": [
+        {
+          "hex": "#fde41f",
+          "share": 0.281,
+          "y_mean": 0.41
+        },
+        {
+          "hex": "#f09d13",
+          "share": 0.221,
+          "y_mean": 0.46
+        },
+        {
+          "hex": "#4d1306",
+          "share": 0.162,
+          "y_mean": 0.65
+        },
+        {
+          "hex": "#fcee96",
+          "share": 0.146,
+          "y_mean": 0.46
+        },
+        {
+          "hex": "#a85713",
+          "share": 0.114,
+          "y_mean": 0.6
+        },
+        {
+          "hex": "#e21404",
+          "share": 0.076,
+          "y_mean": 0.6
+        }
+      ],
       "common_expressions": {
         "happy": 0.2,
         "other": 0.15,
@@ -355,10 +751,32 @@
         "talk": 0.1
       },
       "reference_crops": [
-        "characters/look_017/DghVkR2yGkj_50.jpg",
-        "characters/look_017/DghVkR2yGkj_53.jpg",
-        "characters/look_017/DghVkR2yGkj_76.jpg",
-        "characters/look_017/DghVkR2yGkj_40.jpg"
+        "characters/look_017/three_quarter__DghVkR2yGkj_50.jpg",
+        "characters/look_017/front__DghVkR2yGkj_40.jpg",
+        "characters/look_017/side__DghVkR2yGkj_49.jpg",
+        "characters/look_017/back__DghVkR2yGkj_54.jpg"
+      ],
+      "reference_views": [
+        {
+          "view": "three_quarter",
+          "visible": "full_body",
+          "caption_fraction": 0.001
+        },
+        {
+          "view": "front",
+          "visible": "upper_body",
+          "caption_fraction": 0.0
+        },
+        {
+          "view": "side",
+          "visible": "partial",
+          "caption_fraction": 0.001
+        },
+        {
+          "view": "back",
+          "visible": "partial",
+          "caption_fraction": 0.003
+        }
       ]
     },
     {
@@ -369,6 +787,7 @@
         "DgYc0sdv4kf",
         "DgbZWGZB3Yu"
       ],
+      "rig_type": "classic_blocky",
       "appearance": {
         "hair_style": "spiky",
         "hair_color_name": "green",
@@ -387,6 +806,39 @@
         "bottom_hex": "#000000",
         "accessories": []
       },
+      "appearance_note": "hex values inside 'appearance' are model guesses; 'measured_palette' is read from real pixels (y_mean 0=top of body, 1=bottom).",
+      "measured_palette": [
+        {
+          "hex": "#020703",
+          "share": 0.341,
+          "y_mean": 0.64
+        },
+        {
+          "hex": "#213d14",
+          "share": 0.207,
+          "y_mean": 0.34
+        },
+        {
+          "hex": "#8e7c64",
+          "share": 0.171,
+          "y_mean": 0.46
+        },
+        {
+          "hex": "#467a34",
+          "share": 0.149,
+          "y_mean": 0.5
+        },
+        {
+          "hex": "#72401c",
+          "share": 0.088,
+          "y_mean": 0.53
+        },
+        {
+          "hex": "#b1a99a",
+          "share": 0.045,
+          "y_mean": 0.41
+        }
+      ],
       "common_expressions": {
         "neutral": 0.333,
         "happy": 0.222,
@@ -400,10 +852,32 @@
         "walk": 0.056
       },
       "reference_crops": [
-        "characters/look_018/DgYc0sdv4kf_19.jpg",
-        "characters/look_018/DgbZWGZB3Yu_1.jpg",
-        "characters/look_018/DgbZWGZB3Yu_3.jpg",
-        "characters/look_018/DgbZWGZB3Yu_5.jpg"
+        "characters/look_018/front__DgYc0sdv4kf_19.jpg",
+        "characters/look_018/three_quarter__DgYc0sdv4kf_18.jpg",
+        "characters/look_018/side__DgYc0sdv4kf_5.jpg",
+        "characters/look_018/back__DgbZWGZB3Yu_6.jpg"
+      ],
+      "reference_views": [
+        {
+          "view": "front",
+          "visible": "head_only",
+          "caption_fraction": 0.007
+        },
+        {
+          "view": "three_quarter",
+          "visible": "upper_body",
+          "caption_fraction": 0.0
+        },
+        {
+          "view": "side",
+          "visible": "upper_body",
+          "caption_fraction": 0.088
+        },
+        {
+          "view": "back",
+          "visible": "full_body",
+          "caption_fraction": 0.023
+        }
       ]
     },
     {
@@ -413,6 +887,7 @@
       "reels": [
         "DgZxfXQB3ZZ"
       ],
+      "rig_type": "classic_blocky",
       "appearance": {
         "hair_style": "black_cap",
         "hair_color_name": "black",
@@ -434,6 +909,39 @@
           "cap"
         ]
       },
+      "appearance_note": "hex values inside 'appearance' are model guesses; 'measured_palette' is read from real pixels (y_mean 0=top of body, 1=bottom).",
+      "measured_palette": [
+        {
+          "hex": "#1d2017",
+          "share": 0.379,
+          "y_mean": 0.56
+        },
+        {
+          "hex": "#3d4340",
+          "share": 0.213,
+          "y_mean": 0.49
+        },
+        {
+          "hex": "#676d68",
+          "share": 0.181,
+          "y_mean": 0.55
+        },
+        {
+          "hex": "#64452b",
+          "share": 0.112,
+          "y_mean": 0.51
+        },
+        {
+          "hex": "#9e9e94",
+          "share": 0.089,
+          "y_mean": 0.32
+        },
+        {
+          "hex": "#397dc5",
+          "share": 0.025,
+          "y_mean": 0.1
+        }
+      ],
       "common_expressions": {
         "neutral": 0.4,
         "surprised": 0.133,
@@ -446,54 +954,32 @@
         "fall": 0.067
       },
       "reference_crops": [
-        "characters/look_019/DgZxfXQB3ZZ_63.jpg",
-        "characters/look_019/DgZxfXQB3ZZ_35.jpg",
-        "characters/look_019/DgZxfXQB3ZZ_79.jpg",
-        "characters/look_019/DgZxfXQB3ZZ_77.jpg"
-      ]
-    },
-    {
-      "id": "look_020",
-      "key": "messy|orange|light_blue|solid|black",
-      "sightings": 15,
-      "reels": [
-        "Dgh5dUMSUZN"
+        "characters/look_019/front__DgZxfXQB3ZZ_63.jpg",
+        "characters/look_019/side__DgZxfXQB3ZZ_82.jpg",
+        "characters/look_019/back__DgZxfXQB3ZZ_80.jpg",
+        "characters/look_019/three_quarter__DgZxfXQB3ZZ_33.jpg"
       ],
-      "appearance": {
-        "hair_style": "messy",
-        "hair_color_name": "orange",
-        "top_desc": "light blue t-shirt",
-        "top_color_name": "light_blue",
-        "top_pattern": "solid",
-        "bottom_desc": "black shorts",
-        "bottom_color_name": "black",
-        "shoes": "none",
-        "face_style": "standard",
-        "body_type": "classic_blocky",
-        "notable": "main character in library",
-        "hair_hex": "#ff4500",
-        "skin_hex": "#f5d0a9",
-        "top_hex": "#87ceeb",
-        "bottom_hex": "#000000",
-        "accessories": []
-      },
-      "common_expressions": {
-        "neutral": 0.533,
-        "surprised": 0.2,
-        "sad": 0.067,
-        "happy": 0.067
-      },
-      "common_actions": {
-        "idle": 0.667,
-        "sit": 0.2,
-        "recoil": 0.067,
-        "look_around": 0.067
-      },
-      "reference_crops": [
-        "characters/look_020/Dgh5dUMSUZN_42.jpg",
-        "characters/look_020/Dgh5dUMSUZN_59.jpg",
-        "characters/look_020/Dgh5dUMSUZN_66.jpg",
-        "characters/look_020/Dgh5dUMSUZN_71.jpg"
+      "reference_views": [
+        {
+          "view": "front",
+          "visible": "full_body",
+          "caption_fraction": 0.003
+        },
+        {
+          "view": "side",
+          "visible": "full_body",
+          "caption_fraction": 0.008
+        },
+        {
+          "view": "back",
+          "visible": "upper_body",
+          "caption_fraction": 0.003
+        },
+        {
+          "view": "three_quarter",
+          "visible": "upper_body",
+          "caption_fraction": 0.0
+        }
       ]
     },
     {
@@ -503,6 +989,7 @@
       "reels": [
         "DgjDSsjSTP5"
       ],
+      "rig_type": "classic_blocky",
       "appearance": {
         "hair_style": "long_braided",
         "hair_color_name": "brown",
@@ -521,6 +1008,39 @@
         "bottom_hex": "#add8e6",
         "accessories": []
       },
+      "appearance_note": "hex values inside 'appearance' are model guesses; 'measured_palette' is read from real pixels (y_mean 0=top of body, 1=bottom).",
+      "measured_palette": [
+        {
+          "hex": "#2a1208",
+          "share": 0.269,
+          "y_mean": 0.55
+        },
+        {
+          "hex": "#bd8f42",
+          "share": 0.183,
+          "y_mean": 0.34
+        },
+        {
+          "hex": "#593623",
+          "share": 0.179,
+          "y_mean": 0.49
+        },
+        {
+          "hex": "#ccb8a0",
+          "share": 0.162,
+          "y_mean": 0.6
+        },
+        {
+          "hex": "#837d74",
+          "share": 0.115,
+          "y_mean": 0.61
+        },
+        {
+          "hex": "#a04c22",
+          "share": 0.093,
+          "y_mean": 0.42
+        }
+      ],
       "common_expressions": {
         "happy": 0.462,
         "neutral": 0.308,
@@ -534,10 +1054,20 @@
         "other": 0.077
       },
       "reference_crops": [
-        "characters/look_021/DgjDSsjSTP5_43.jpg",
-        "characters/look_021/DgjDSsjSTP5_26.jpg",
-        "characters/look_021/DgjDSsjSTP5_12.jpg",
-        "characters/look_021/DgjDSsjSTP5_11.jpg"
+        "characters/look_021/three_quarter__DgjDSsjSTP5_43.jpg",
+        "characters/look_021/front__DgjDSsjSTP5_26.jpg"
+      ],
+      "reference_views": [
+        {
+          "view": "three_quarter",
+          "visible": "full_body",
+          "caption_fraction": 0.003
+        },
+        {
+          "view": "front",
+          "visible": "upper_body",
+          "caption_fraction": 0.0
+        }
       ]
     },
     {
@@ -547,6 +1077,7 @@
       "reels": [
         "DgYgoR4PZif"
       ],
+      "rig_type": "classic_blocky",
       "appearance": {
         "hair_style": "short_parted",
         "hair_color_name": "blonde",
@@ -565,6 +1096,39 @@
         "bottom_hex": "#000000",
         "accessories": []
       },
+      "appearance_note": "hex values inside 'appearance' are model guesses; 'measured_palette' is read from real pixels (y_mean 0=top of body, 1=bottom).",
+      "measured_palette": [
+        {
+          "hex": "#020202",
+          "share": 0.358,
+          "y_mean": 0.63
+        },
+        {
+          "hex": "#938269",
+          "share": 0.216,
+          "y_mean": 0.48
+        },
+        {
+          "hex": "#c0bdb0",
+          "share": 0.146,
+          "y_mean": 0.47
+        },
+        {
+          "hex": "#736241",
+          "share": 0.146,
+          "y_mean": 0.29
+        },
+        {
+          "hex": "#472a17",
+          "share": 0.09,
+          "y_mean": 0.31
+        },
+        {
+          "hex": "#3b0e81",
+          "share": 0.044,
+          "y_mean": 0.82
+        }
+      ],
       "common_expressions": {
         "happy": 0.333,
         "sad": 0.167,
@@ -578,10 +1142,26 @@
         "other": 0.083
       },
       "reference_crops": [
-        "characters/look_022/DgYgoR4PZif_3.jpg",
-        "characters/look_022/DgYgoR4PZif_69.jpg",
-        "characters/look_022/DgYgoR4PZif_33.jpg",
-        "characters/look_022/DgYgoR4PZif_1.jpg"
+        "characters/look_022/front__DgYgoR4PZif_3.jpg",
+        "characters/look_022/three_quarter__DgYgoR4PZif_69.jpg",
+        "characters/look_022/side__DgYgoR4PZif_37.jpg"
+      ],
+      "reference_views": [
+        {
+          "view": "front",
+          "visible": "upper_body",
+          "caption_fraction": 0.005
+        },
+        {
+          "view": "three_quarter",
+          "visible": "head_only",
+          "caption_fraction": 0.005
+        },
+        {
+          "view": "side",
+          "visible": "upper_body",
+          "caption_fraction": 0.0
+        }
       ]
     },
     {
@@ -591,6 +1171,7 @@
       "reels": [
         "DghVkR2yGkj"
       ],
+      "rig_type": "classic_blocky",
       "appearance": {
         "hair_style": "short_messy",
         "hair_color_name": "white",
@@ -609,6 +1190,39 @@
         "bottom_hex": "#aaddff",
         "accessories": []
       },
+      "appearance_note": "hex values inside 'appearance' are model guesses; 'measured_palette' is read from real pixels (y_mean 0=top of body, 1=bottom).",
+      "measured_palette": [
+        {
+          "hex": "#deeafe",
+          "share": 0.607,
+          "y_mean": 0.38
+        },
+        {
+          "hex": "#88aff1",
+          "share": 0.117,
+          "y_mean": 0.59
+        },
+        {
+          "hex": "#6a93e3",
+          "share": 0.099,
+          "y_mean": 0.68
+        },
+        {
+          "hex": "#28356f",
+          "share": 0.061,
+          "y_mean": 0.89
+        },
+        {
+          "hex": "#4f5ca2",
+          "share": 0.058,
+          "y_mean": 0.89
+        },
+        {
+          "hex": "#b7d2f8",
+          "share": 0.058,
+          "y_mean": 0.6
+        }
+      ],
       "common_expressions": {
         "neutral": 0.833,
         "surprised": 0.083,
@@ -620,10 +1234,20 @@
         "other": 0.083
       },
       "reference_crops": [
-        "characters/look_010/DghVkR2yGkj_117.jpg",
-        "characters/look_010/DghVkR2yGkj_19.jpg",
-        "characters/look_010/DghVkR2yGkj_128.jpg",
-        "characters/look_010/DghVkR2yGkj_15.jpg"
+        "characters/look_010/three_quarter__DghVkR2yGkj_117.jpg",
+        "characters/look_010/front__DghVkR2yGkj_19.jpg"
+      ],
+      "reference_views": [
+        {
+          "view": "three_quarter",
+          "visible": "upper_body",
+          "caption_fraction": 0.36
+        },
+        {
+          "view": "front",
+          "visible": "full_body",
+          "caption_fraction": 0.138
+        }
       ]
     },
     {
@@ -633,6 +1257,7 @@
       "reels": [
         "DgUhT6NtUcg"
       ],
+      "rig_type": "classic_blocky",
       "appearance": {
         "hair_style": "grey_medium_hair_tied_back",
         "hair_color_name": "grey",
@@ -653,6 +1278,39 @@
           "glasses"
         ]
       },
+      "appearance_note": "hex values inside 'appearance' are model guesses; 'measured_palette' is read from real pixels (y_mean 0=top of body, 1=bottom).",
+      "measured_palette": [
+        {
+          "hex": "#937661",
+          "share": 0.234,
+          "y_mean": 0.44
+        },
+        {
+          "hex": "#9e978e",
+          "share": 0.212,
+          "y_mean": 0.41
+        },
+        {
+          "hex": "#533c26",
+          "share": 0.168,
+          "y_mean": 0.69
+        },
+        {
+          "hex": "#685e56",
+          "share": 0.162,
+          "y_mean": 0.43
+        },
+        {
+          "hex": "#12101b",
+          "share": 0.122,
+          "y_mean": 0.73
+        },
+        {
+          "hex": "#e0d4be",
+          "share": 0.103,
+          "y_mean": 0.36
+        }
+      ],
       "common_expressions": {
         "happy": 0.727,
         "neutral": 0.273
@@ -664,10 +1322,26 @@
         "hold_item": 0.091
       },
       "reference_crops": [
-        "characters/look_023/DgUhT6NtUcg_2.jpg",
-        "characters/look_023/DgUhT6NtUcg_17.jpg",
-        "characters/look_023/DgUhT6NtUcg_18.jpg",
-        "characters/look_023/DgUhT6NtUcg_20.jpg"
+        "characters/look_023/three_quarter__DgUhT6NtUcg_2.jpg",
+        "characters/look_023/side__DgUhT6NtUcg_15.jpg",
+        "characters/look_023/front__DgUhT6NtUcg_16.jpg"
+      ],
+      "reference_views": [
+        {
+          "view": "three_quarter",
+          "visible": "upper_body",
+          "caption_fraction": 0.004
+        },
+        {
+          "view": "side",
+          "visible": "full_body",
+          "caption_fraction": 0.0
+        },
+        {
+          "view": "front",
+          "visible": "upper_body",
+          "caption_fraction": 0.0
+        }
       ]
     },
     {
@@ -677,6 +1351,7 @@
       "reels": [
         "DgZxfXQB3ZZ"
       ],
+      "rig_type": "classic_blocky",
       "appearance": {
         "hair_style": "short",
         "hair_color_name": "black",
@@ -697,6 +1372,39 @@
           "helmet"
         ]
       },
+      "appearance_note": "hex values inside 'appearance' are model guesses; 'measured_palette' is read from real pixels (y_mean 0=top of body, 1=bottom).",
+      "measured_palette": [
+        {
+          "hex": "#101416",
+          "share": 0.371,
+          "y_mean": 0.56
+        },
+        {
+          "hex": "#606768",
+          "share": 0.196,
+          "y_mean": 0.57
+        },
+        {
+          "hex": "#453f2f",
+          "share": 0.181,
+          "y_mean": 0.58
+        },
+        {
+          "hex": "#7e8c96",
+          "share": 0.154,
+          "y_mean": 0.32
+        },
+        {
+          "hex": "#ae8552",
+          "share": 0.068,
+          "y_mean": 0.37
+        },
+        {
+          "hex": "#c1c7ca",
+          "share": 0.03,
+          "y_mean": 0.27
+        }
+      ],
       "common_expressions": {
         "happy": 0.455,
         "surprised": 0.273,
@@ -708,10 +1416,26 @@
         "talk": 0.182
       },
       "reference_crops": [
-        "characters/look_024/DgZxfXQB3ZZ_69.jpg",
-        "characters/look_024/DgZxfXQB3ZZ_20.jpg",
-        "characters/look_024/DgZxfXQB3ZZ_68.jpg",
-        "characters/look_024/DgZxfXQB3ZZ_21.jpg"
+        "characters/look_024/front__DgZxfXQB3ZZ_69.jpg",
+        "characters/look_024/three_quarter__DgZxfXQB3ZZ_40.jpg",
+        "characters/look_024/side__DgZxfXQB3ZZ_47.jpg"
+      ],
+      "reference_views": [
+        {
+          "view": "front",
+          "visible": "head_only",
+          "caption_fraction": 0.005
+        },
+        {
+          "view": "three_quarter",
+          "visible": "upper_body",
+          "caption_fraction": 0.003
+        },
+        {
+          "view": "side",
+          "visible": "upper_body",
+          "caption_fraction": 0.0
+        }
       ]
     },
     {
@@ -721,6 +1445,7 @@
       "reels": [
         "DgUhT6NtUcg"
       ],
+      "rig_type": "classic_blocky",
       "appearance": {
         "hair_style": "dark_messy_hair_with_red_cap",
         "hair_color_name": "black",
@@ -741,6 +1466,39 @@
           "red cap"
         ]
       },
+      "appearance_note": "hex values inside 'appearance' are model guesses; 'measured_palette' is read from real pixels (y_mean 0=top of body, 1=bottom).",
+      "measured_palette": [
+        {
+          "hex": "#11090d",
+          "share": 0.277,
+          "y_mean": 0.47
+        },
+        {
+          "hex": "#4e3a2a",
+          "share": 0.203,
+          "y_mean": 0.68
+        },
+        {
+          "hex": "#04124b",
+          "share": 0.195,
+          "y_mean": 0.49
+        },
+        {
+          "hex": "#88654c",
+          "share": 0.154,
+          "y_mean": 0.52
+        },
+        {
+          "hex": "#b29d8a",
+          "share": 0.086,
+          "y_mean": 0.36
+        },
+        {
+          "hex": "#8d0807",
+          "share": 0.086,
+          "y_mean": 0.33
+        }
+      ],
       "common_expressions": {
         "neutral": 0.5,
         "happy": 0.3,
@@ -754,10 +1512,32 @@
         "wave": 0.1
       },
       "reference_crops": [
-        "characters/look_025/DgUhT6NtUcg_23.jpg",
-        "characters/look_025/DgUhT6NtUcg_6.jpg",
-        "characters/look_025/DgUhT6NtUcg_14.jpg",
-        "characters/look_025/DgUhT6NtUcg_22.jpg"
+        "characters/look_025/front__DgUhT6NtUcg_14.jpg",
+        "characters/look_025/back__DgUhT6NtUcg_9.jpg",
+        "characters/look_025/side__DgUhT6NtUcg_15.jpg",
+        "characters/look_025/three_quarter__DgUhT6NtUcg_8.jpg"
+      ],
+      "reference_views": [
+        {
+          "view": "front",
+          "visible": "full_body",
+          "caption_fraction": 0.006
+        },
+        {
+          "view": "back",
+          "visible": "upper_body",
+          "caption_fraction": 0.008
+        },
+        {
+          "view": "side",
+          "visible": "full_body",
+          "caption_fraction": 0.004
+        },
+        {
+          "view": "three_quarter",
+          "visible": "full_body",
+          "caption_fraction": 0.072
+        }
       ]
     },
     {
@@ -767,6 +1547,7 @@
       "reels": [
         "DgZxfXQB3ZZ"
       ],
+      "rig_type": "classic_blocky",
       "appearance": {
         "hair_style": "bald",
         "hair_color_name": "none",
@@ -789,6 +1570,39 @@
           "lanyard"
         ]
       },
+      "appearance_note": "hex values inside 'appearance' are model guesses; 'measured_palette' is read from real pixels (y_mean 0=top of body, 1=bottom).",
+      "measured_palette": [
+        {
+          "hex": "#090d14",
+          "share": 0.472,
+          "y_mean": 0.58
+        },
+        {
+          "hex": "#432c1e",
+          "share": 0.136,
+          "y_mean": 0.65
+        },
+        {
+          "hex": "#707150",
+          "share": 0.133,
+          "y_mean": 0.34
+        },
+        {
+          "hex": "#c3c0b5",
+          "share": 0.108,
+          "y_mean": 0.41
+        },
+        {
+          "hex": "#999387",
+          "share": 0.085,
+          "y_mean": 0.34
+        },
+        {
+          "hex": "#4a5554",
+          "share": 0.065,
+          "y_mean": 0.38
+        }
+      ],
       "common_expressions": {
         "surprised": 0.3,
         "angry": 0.2,
@@ -801,10 +1615,14 @@
         "point": 0.1
       },
       "reference_crops": [
-        "characters/look_026/DgZxfXQB3ZZ_88.jpg",
-        "characters/look_026/DgZxfXQB3ZZ_67.jpg",
-        "characters/look_026/DgZxfXQB3ZZ_75.jpg",
-        "characters/look_026/DgZxfXQB3ZZ_18.jpg"
+        "characters/look_026/front__DgZxfXQB3ZZ_88.jpg"
+      ],
+      "reference_views": [
+        {
+          "view": "front",
+          "visible": "full_body",
+          "caption_fraction": 0.004
+        }
       ]
     },
     {
@@ -814,6 +1632,7 @@
       "reels": [
         "DgjDSsjSTP5"
       ],
+      "rig_type": "classic_blocky",
       "appearance": {
         "hair_style": "messy_short",
         "hair_color_name": "blonde",
@@ -832,6 +1651,39 @@
         "bottom_hex": "#000000",
         "accessories": []
       },
+      "appearance_note": "hex values inside 'appearance' are model guesses; 'measured_palette' is read from real pixels (y_mean 0=top of body, 1=bottom).",
+      "measured_palette": [
+        {
+          "hex": "#080201",
+          "share": 0.294,
+          "y_mean": 0.7
+        },
+        {
+          "hex": "#cca446",
+          "share": 0.218,
+          "y_mean": 0.36
+        },
+        {
+          "hex": "#ae936d",
+          "share": 0.169,
+          "y_mean": 0.54
+        },
+        {
+          "hex": "#50371e",
+          "share": 0.126,
+          "y_mean": 0.42
+        },
+        {
+          "hex": "#67645b",
+          "share": 0.124,
+          "y_mean": 0.41
+        },
+        {
+          "hex": "#d8bf94",
+          "share": 0.07,
+          "y_mean": 0.37
+        }
+      ],
       "common_expressions": {
         "neutral": 0.6,
         "happy": 0.2,
@@ -842,10 +1694,26 @@
         "idle": 1.0
       },
       "reference_crops": [
-        "characters/look_027/DgjDSsjSTP5_129.jpg",
-        "characters/look_027/DgjDSsjSTP5_114.jpg",
-        "characters/look_027/DgjDSsjSTP5_112.jpg",
-        "characters/look_027/DgjDSsjSTP5_117.jpg"
+        "characters/look_027/side__DgjDSsjSTP5_114.jpg",
+        "characters/look_027/front__DgjDSsjSTP5_129.jpg",
+        "characters/look_027/three_quarter__DgjDSsjSTP5_113.jpg"
+      ],
+      "reference_views": [
+        {
+          "view": "side",
+          "visible": "upper_body",
+          "caption_fraction": 0.0
+        },
+        {
+          "view": "front",
+          "visible": "upper_body",
+          "caption_fraction": 0.005
+        },
+        {
+          "view": "three_quarter",
+          "visible": "partial",
+          "caption_fraction": 0.0
+        }
       ]
     },
     {
@@ -855,6 +1723,7 @@
       "reels": [
         "DgYgoR4PZif"
       ],
+      "rig_type": "classic_blocky",
       "appearance": {
         "hair_style": "bald",
         "hair_color_name": "none",
@@ -876,6 +1745,39 @@
           "principal_badge"
         ]
       },
+      "appearance_note": "hex values inside 'appearance' are model guesses; 'measured_palette' is read from real pixels (y_mean 0=top of body, 1=bottom).",
+      "measured_palette": [
+        {
+          "hex": "#030409",
+          "share": 0.42,
+          "y_mean": 0.59
+        },
+        {
+          "hex": "#9b7b5d",
+          "share": 0.288,
+          "y_mean": 0.38
+        },
+        {
+          "hex": "#9b9d98",
+          "share": 0.11,
+          "y_mean": 0.49
+        },
+        {
+          "hex": "#301733",
+          "share": 0.08,
+          "y_mean": 0.39
+        },
+        {
+          "hex": "#ded8a4",
+          "share": 0.054,
+          "y_mean": 0.67
+        },
+        {
+          "hex": "#575c5b",
+          "share": 0.048,
+          "y_mean": 0.55
+        }
+      ],
       "common_expressions": {
         "angry": 0.667,
         "annoyed": 0.222,
@@ -886,10 +1788,20 @@
         "talk": 0.222
       },
       "reference_crops": [
-        "characters/look_028/DgYgoR4PZif_4.jpg",
-        "characters/look_028/DgYgoR4PZif_82.jpg",
-        "characters/look_028/DgYgoR4PZif_87.jpg",
-        "characters/look_028/DgYgoR4PZif_40.jpg"
+        "characters/look_028/front__DgYgoR4PZif_4.jpg",
+        "characters/look_028/three_quarter__DgYgoR4PZif_40.jpg"
+      ],
+      "reference_views": [
+        {
+          "view": "front",
+          "visible": "upper_body",
+          "caption_fraction": 0.006
+        },
+        {
+          "view": "three_quarter",
+          "visible": "upper_body",
+          "caption_fraction": 0.005
+        }
       ]
     },
     {
@@ -899,6 +1811,7 @@
       "reels": [
         "DghVkR2yGkj"
       ],
+      "rig_type": "classic_blocky",
       "appearance": {
         "hair_style": "helmet",
         "hair_color_name": "silver",
@@ -919,6 +1832,39 @@
           "roman helmet"
         ]
       },
+      "appearance_note": "hex values inside 'appearance' are model guesses; 'measured_palette' is read from real pixels (y_mean 0=top of body, 1=bottom).",
+      "measured_palette": [
+        {
+          "hex": "#4c2602",
+          "share": 0.331,
+          "y_mean": 0.65
+        },
+        {
+          "hex": "#d98614",
+          "share": 0.184,
+          "y_mean": 0.39
+        },
+        {
+          "hex": "#fcd21d",
+          "share": 0.179,
+          "y_mean": 0.58
+        },
+        {
+          "hex": "#8c4a0b",
+          "share": 0.155,
+          "y_mean": 0.48
+        },
+        {
+          "hex": "#edb74e",
+          "share": 0.1,
+          "y_mean": 0.28
+        },
+        {
+          "hex": "#070101",
+          "share": 0.052,
+          "y_mean": 0.23
+        }
+      ],
       "common_expressions": {
         "neutral": 0.444,
         "other": 0.333,
@@ -929,10 +1875,32 @@
         "idle": 1.0
       },
       "reference_crops": [
-        "characters/look_029/DghVkR2yGkj_80.jpg",
-        "characters/look_029/DghVkR2yGkj_118.jpg",
-        "characters/look_029/DghVkR2yGkj_77.jpg",
-        "characters/look_029/DghVkR2yGkj_64.jpg"
+        "characters/look_029/back__DghVkR2yGkj_80.jpg",
+        "characters/look_029/three_quarter__DghVkR2yGkj_118.jpg",
+        "characters/look_029/front__DghVkR2yGkj_77.jpg",
+        "characters/look_029/side__DghVkR2yGkj_81.jpg"
+      ],
+      "reference_views": [
+        {
+          "view": "back",
+          "visible": "partial",
+          "caption_fraction": 0.0
+        },
+        {
+          "view": "three_quarter",
+          "visible": "upper_body",
+          "caption_fraction": 0.0
+        },
+        {
+          "view": "front",
+          "visible": "upper_body",
+          "caption_fraction": 0.0
+        },
+        {
+          "view": "side",
+          "visible": "upper_body",
+          "caption_fraction": 0.0
+        }
       ]
     },
     {
@@ -942,6 +1910,7 @@
       "reels": [
         "DgjDSsjSTP5"
       ],
+      "rig_type": "classic_blocky",
       "appearance": {
         "hair_style": "short_neat",
         "hair_color_name": "brown",
@@ -960,6 +1929,39 @@
         "bottom_hex": "#202020",
         "accessories": []
       },
+      "appearance_note": "hex values inside 'appearance' are model guesses; 'measured_palette' is read from real pixels (y_mean 0=top of body, 1=bottom).",
+      "measured_palette": [
+        {
+          "hex": "#140e06",
+          "share": 0.352,
+          "y_mean": 0.54
+        },
+        {
+          "hex": "#2f2011",
+          "share": 0.239,
+          "y_mean": 0.52
+        },
+        {
+          "hex": "#cbb190",
+          "share": 0.206,
+          "y_mean": 0.32
+        },
+        {
+          "hex": "#68361c",
+          "share": 0.107,
+          "y_mean": 0.59
+        },
+        {
+          "hex": "#7f7468",
+          "share": 0.055,
+          "y_mean": 0.52
+        },
+        {
+          "hex": "#010755",
+          "share": 0.041,
+          "y_mean": 0.83
+        }
+      ],
       "common_expressions": {
         "surprised": 0.333,
         "neutral": 0.222,
@@ -970,10 +1972,26 @@
         "idle": 1.0
       },
       "reference_crops": [
-        "characters/look_030/DgjDSsjSTP5_98.jpg",
-        "characters/look_030/DgjDSsjSTP5_96.jpg",
-        "characters/look_030/DgjDSsjSTP5_78.jpg",
-        "characters/look_030/DgjDSsjSTP5_101.jpg"
+        "characters/look_030/three_quarter__DgjDSsjSTP5_98.jpg",
+        "characters/look_030/front__DgjDSsjSTP5_55.jpg",
+        "characters/look_030/back__DgjDSsjSTP5_102.jpg"
+      ],
+      "reference_views": [
+        {
+          "view": "three_quarter",
+          "visible": "full_body",
+          "caption_fraction": 0.006
+        },
+        {
+          "view": "front",
+          "visible": "upper_body",
+          "caption_fraction": 0.003
+        },
+        {
+          "view": "back",
+          "visible": "partial",
+          "caption_fraction": 0.0
+        }
       ]
     },
     {
@@ -983,6 +2001,7 @@
       "reels": [
         "DgjDSsjSTP5"
       ],
+      "rig_type": "other",
       "appearance": {
         "hair_style": "none",
         "hair_color_name": "none",
@@ -1001,6 +2020,39 @@
         "bottom_hex": "#000000",
         "accessories": []
       },
+      "appearance_note": "hex values inside 'appearance' are model guesses; 'measured_palette' is read from real pixels (y_mean 0=top of body, 1=bottom).",
+      "measured_palette": [
+        {
+          "hex": "#06050a",
+          "share": 0.578,
+          "y_mean": 0.49
+        },
+        {
+          "hex": "#040840",
+          "share": 0.099,
+          "y_mean": 0.22
+        },
+        {
+          "hex": "#a19785",
+          "share": 0.092,
+          "y_mean": 0.67
+        },
+        {
+          "hex": "#3e3737",
+          "share": 0.078,
+          "y_mean": 0.56
+        },
+        {
+          "hex": "#d8d1d0",
+          "share": 0.077,
+          "y_mean": 0.56
+        },
+        {
+          "hex": "#716860",
+          "share": 0.077,
+          "y_mean": 0.62
+        }
+      ],
       "common_expressions": {
         "other": 1.0
       },
@@ -1008,10 +2060,14 @@
         "idle": 1.0
       },
       "reference_crops": [
-        "characters/look_031/DgjDSsjSTP5_127.jpg",
-        "characters/look_031/DgjDSsjSTP5_126.jpg",
-        "characters/look_031/DgjDSsjSTP5_128.jpg",
-        "characters/look_031/DgjDSsjSTP5_131.jpg"
+        "characters/look_031/front__DgjDSsjSTP5_127.jpg"
+      ],
+      "reference_views": [
+        {
+          "view": "front",
+          "visible": "full_body",
+          "caption_fraction": 0.006
+        }
       ]
     },
     {
@@ -1021,6 +2077,7 @@
       "reels": [
         "DgYgoR4PZif"
       ],
+      "rig_type": "classic_blocky",
       "appearance": {
         "hair_style": "short_messy_dark",
         "hair_color_name": "dark_brown",
@@ -1039,6 +2096,39 @@
         "bottom_hex": "#6b1bb5",
         "accessories": []
       },
+      "appearance_note": "hex values inside 'appearance' are model guesses; 'measured_palette' is read from real pixels (y_mean 0=top of body, 1=bottom).",
+      "measured_palette": [
+        {
+          "hex": "#977e65",
+          "share": 0.242,
+          "y_mean": 0.5
+        },
+        {
+          "hex": "#160b08",
+          "share": 0.203,
+          "y_mean": 0.25
+        },
+        {
+          "hex": "#3c047d",
+          "share": 0.168,
+          "y_mean": 0.72
+        },
+        {
+          "hex": "#701baf",
+          "share": 0.162,
+          "y_mean": 0.68
+        },
+        {
+          "hex": "#633a26",
+          "share": 0.116,
+          "y_mean": 0.46
+        },
+        {
+          "hex": "#c5beb4",
+          "share": 0.109,
+          "y_mean": 0.45
+        }
+      ],
       "common_expressions": {
         "happy": 0.571,
         "surprised": 0.286,
@@ -1048,10 +2138,14 @@
         "sit": 1.0
       },
       "reference_crops": [
-        "characters/look_032/DgYgoR4PZif_29.jpg",
-        "characters/look_032/DgYgoR4PZif_31.jpg",
-        "characters/look_032/DgYgoR4PZif_37.jpg",
-        "characters/look_032/DgYgoR4PZif_32.jpg"
+        "characters/look_032/three_quarter__DgYgoR4PZif_29.jpg"
+      ],
+      "reference_views": [
+        {
+          "view": "three_quarter",
+          "visible": "upper_body",
+          "caption_fraction": 0.0
+        }
       ]
     },
     {
@@ -1061,6 +2155,7 @@
       "reels": [
         "DgjDSsjSTP5"
       ],
+      "rig_type": "classic_blocky",
       "appearance": {
         "hair_style": "messy_spiky_medium",
         "hair_color_name": "grey",
@@ -1081,6 +2176,39 @@
           "white face mask"
         ]
       },
+      "appearance_note": "hex values inside 'appearance' are model guesses; 'measured_palette' is read from real pixels (y_mean 0=top of body, 1=bottom).",
+      "measured_palette": [
+        {
+          "hex": "#121112",
+          "share": 0.348,
+          "y_mean": 0.65
+        },
+        {
+          "hex": "#7c6f62",
+          "share": 0.205,
+          "y_mean": 0.46
+        },
+        {
+          "hex": "#958b7e",
+          "share": 0.188,
+          "y_mean": 0.43
+        },
+        {
+          "hex": "#4e3121",
+          "share": 0.11,
+          "y_mean": 0.52
+        },
+        {
+          "hex": "#c2bcb6",
+          "share": 0.108,
+          "y_mean": 0.27
+        },
+        {
+          "hex": "#1d3e88",
+          "share": 0.041,
+          "y_mean": 0.47
+        }
+      ],
       "common_expressions": {
         "neutral": 0.286,
         "surprised": 0.286,
@@ -1092,10 +2220,20 @@
         "run": 0.143
       },
       "reference_crops": [
-        "characters/look_033/DgjDSsjSTP5_14.jpg",
-        "characters/look_033/DgjDSsjSTP5_15.jpg",
-        "characters/look_033/DgjDSsjSTP5_13.jpg",
-        "characters/look_033/DgjDSsjSTP5_72.jpg"
+        "characters/look_033/three_quarter__DgjDSsjSTP5_14.jpg",
+        "characters/look_033/front__DgjDSsjSTP5_72.jpg"
+      ],
+      "reference_views": [
+        {
+          "view": "three_quarter",
+          "visible": "full_body",
+          "caption_fraction": 0.004
+        },
+        {
+          "view": "front",
+          "visible": "full_body",
+          "caption_fraction": 0.001
+        }
       ]
     },
     {
@@ -1105,6 +2243,7 @@
       "reels": [
         "DgZxfXQB3ZZ"
       ],
+      "rig_type": "classic_blocky",
       "appearance": {
         "hair_style": "short_styled_blond",
         "hair_color_name": "blond",
@@ -1123,6 +2262,39 @@
         "bottom_hex": "#111111",
         "accessories": []
       },
+      "appearance_note": "hex values inside 'appearance' are model guesses; 'measured_palette' is read from real pixels (y_mean 0=top of body, 1=bottom).",
+      "measured_palette": [
+        {
+          "hex": "#110e10",
+          "share": 0.518,
+          "y_mean": 0.56
+        },
+        {
+          "hex": "#6b7673",
+          "share": 0.12,
+          "y_mean": 0.52
+        },
+        {
+          "hex": "#343b34",
+          "share": 0.113,
+          "y_mean": 0.39
+        },
+        {
+          "hex": "#670b0c",
+          "share": 0.103,
+          "y_mean": 0.46
+        },
+        {
+          "hex": "#c6c2b3",
+          "share": 0.088,
+          "y_mean": 0.54
+        },
+        {
+          "hex": "#995d37",
+          "share": 0.059,
+          "y_mean": 0.29
+        }
+      ],
       "common_expressions": {
         "surprised": 0.5,
         "other": 0.333,
@@ -1134,50 +2306,32 @@
         "fall": 0.167
       },
       "reference_crops": [
-        "characters/look_034/DgZxfXQB3ZZ_62.jpg",
-        "characters/look_034/DgZxfXQB3ZZ_61.jpg",
-        "characters/look_034/DgZxfXQB3ZZ_26.jpg",
-        "characters/look_034/DgZxfXQB3ZZ_38.jpg"
-      ]
-    },
-    {
-      "id": "look_035",
-      "key": "braided|red|white|solid|brown",
-      "sightings": 6,
-      "reels": [
-        "Dgh5dUMSUZN"
+        "characters/look_034/side__DgZxfXQB3ZZ_62.jpg",
+        "characters/look_034/three_quarter__DgZxfXQB3ZZ_38.jpg",
+        "characters/look_034/front__DgZxfXQB3ZZ_26.jpg",
+        "characters/look_034/back__DgZxfXQB3ZZ_74.jpg"
       ],
-      "appearance": {
-        "hair_style": "braided",
-        "hair_color_name": "red",
-        "top_desc": "white long sleeve shirt with brown apron",
-        "top_color_name": "white",
-        "top_pattern": "solid",
-        "bottom_desc": "brown trousers",
-        "bottom_color_name": "brown",
-        "shoes": "brown shoes",
-        "face_style": "default",
-        "body_type": "classic_blocky",
-        "notable": "has an apron",
-        "hair_hex": "#cc3300",
-        "skin_hex": "#f5d0b1",
-        "top_hex": "#ffffff",
-        "bottom_hex": "#8c6b4f",
-        "accessories": []
-      },
-      "common_expressions": {
-        "happy": 0.667,
-        "neutral": 0.333
-      },
-      "common_actions": {
-        "idle": 0.833,
-        "talk": 0.167
-      },
-      "reference_crops": [
-        "characters/look_035/Dgh5dUMSUZN_53.jpg",
-        "characters/look_035/Dgh5dUMSUZN_61.jpg",
-        "characters/look_035/Dgh5dUMSUZN_52.jpg",
-        "characters/look_035/Dgh5dUMSUZN_56.jpg"
+      "reference_views": [
+        {
+          "view": "side",
+          "visible": "full_body",
+          "caption_fraction": 0.005
+        },
+        {
+          "view": "three_quarter",
+          "visible": "upper_body",
+          "caption_fraction": 0.0
+        },
+        {
+          "view": "front",
+          "visible": "upper_body",
+          "caption_fraction": 0.01
+        },
+        {
+          "view": "back",
+          "visible": "full_body",
+          "caption_fraction": 0.02
+        }
       ]
     },
     {
@@ -1187,6 +2341,7 @@
       "reels": [
         "DghVkR2yGkj"
       ],
+      "rig_type": "classic_blocky",
       "appearance": {
         "hair_style": "long_wavy_glowing_hair",
         "hair_color_name": "pale_pink",
@@ -1205,6 +2360,39 @@
         "bottom_hex": "#4a4a55",
         "accessories": []
       },
+      "appearance_note": "hex values inside 'appearance' are model guesses; 'measured_palette' is read from real pixels (y_mean 0=top of body, 1=bottom).",
+      "measured_palette": [
+        {
+          "hex": "#f9dfc3",
+          "share": 0.323,
+          "y_mean": 0.41
+        },
+        {
+          "hex": "#42373d",
+          "share": 0.223,
+          "y_mean": 0.61
+        },
+        {
+          "hex": "#675756",
+          "share": 0.14,
+          "y_mean": 0.57
+        },
+        {
+          "hex": "#c7b39e",
+          "share": 0.117,
+          "y_mean": 0.44
+        },
+        {
+          "hex": "#211c22",
+          "share": 0.113,
+          "y_mean": 0.58
+        },
+        {
+          "hex": "#968277",
+          "share": 0.083,
+          "y_mean": 0.48
+        }
+      ],
       "common_expressions": {
         "happy": 0.833,
         "neutral": 0.167
@@ -1216,10 +2404,26 @@
         "look_around": 0.167
       },
       "reference_crops": [
-        "characters/look_036/DghVkR2yGkj_24.jpg",
-        "characters/look_036/DghVkR2yGkj_21.jpg",
-        "characters/look_036/DghVkR2yGkj_23.jpg",
-        "characters/look_036/DghVkR2yGkj_31.jpg"
+        "characters/look_036/front__DghVkR2yGkj_21.jpg",
+        "characters/look_036/three_quarter__DghVkR2yGkj_20.jpg",
+        "characters/look_036/side__DghVkR2yGkj_22.jpg"
+      ],
+      "reference_views": [
+        {
+          "view": "front",
+          "visible": "upper_body",
+          "caption_fraction": 0.006
+        },
+        {
+          "view": "three_quarter",
+          "visible": "full_body",
+          "caption_fraction": 0.001
+        },
+        {
+          "view": "side",
+          "visible": "partial",
+          "caption_fraction": 0.0
+        }
       ]
     },
     {
@@ -1229,6 +2433,7 @@
       "reels": [
         "DghVkR2yGkj"
       ],
+      "rig_type": "classic_blocky",
       "appearance": {
         "hair_style": "messy_short_hair",
         "hair_color_name": "yellow",
@@ -1249,6 +2454,8 @@
           "glowing lantern"
         ]
       },
+      "appearance_note": "hex values inside 'appearance' are model guesses; 'measured_palette' is read from real pixels (y_mean 0=top of body, 1=bottom).",
+      "measured_palette": [],
       "common_expressions": {
         "neutral": 0.833,
         "happy": 0.167
@@ -1258,10 +2465,14 @@
         "walk": 0.5
       },
       "reference_crops": [
-        "characters/look_037/DghVkR2yGkj_109.jpg",
-        "characters/look_037/DghVkR2yGkj_108.jpg",
-        "characters/look_037/DghVkR2yGkj_105.jpg",
-        "characters/look_037/DghVkR2yGkj_110.jpg"
+        "characters/look_037/three_quarter__DghVkR2yGkj_109.jpg"
+      ],
+      "reference_views": [
+        {
+          "view": "three_quarter",
+          "visible": "full_body",
+          "caption_fraction": 0.17
+        }
       ]
     },
     {
@@ -1271,6 +2482,7 @@
       "reels": [
         "DgjDSsjSTP5"
       ],
+      "rig_type": "classic_blocky",
       "appearance": {
         "hair_style": "short_parted",
         "hair_color_name": "blonde",
@@ -1289,6 +2501,39 @@
         "bottom_hex": "#17252a",
         "accessories": []
       },
+      "appearance_note": "hex values inside 'appearance' are model guesses; 'measured_palette' is read from real pixels (y_mean 0=top of body, 1=bottom).",
+      "measured_palette": [
+        {
+          "hex": "#140d0f",
+          "share": 0.403,
+          "y_mean": 0.62
+        },
+        {
+          "hex": "#14335b",
+          "share": 0.191,
+          "y_mean": 0.46
+        },
+        {
+          "hex": "#d1c5b5",
+          "share": 0.166,
+          "y_mean": 0.45
+        },
+        {
+          "hex": "#cbad58",
+          "share": 0.106,
+          "y_mean": 0.42
+        },
+        {
+          "hex": "#79684d",
+          "share": 0.083,
+          "y_mean": 0.5
+        },
+        {
+          "hex": "#5990da",
+          "share": 0.05,
+          "y_mean": 0.14
+        }
+      ],
       "common_expressions": {
         "neutral": 0.5,
         "smug": 0.167,
@@ -1301,10 +2546,20 @@
         "recoil": 0.167
       },
       "reference_crops": [
-        "characters/look_038/DgjDSsjSTP5_43.jpg",
-        "characters/look_038/DgjDSsjSTP5_78.jpg",
-        "characters/look_038/DgjDSsjSTP5_9.jpg",
-        "characters/look_038/DgjDSsjSTP5_79.jpg"
+        "characters/look_038/three_quarter__DgjDSsjSTP5_43.jpg",
+        "characters/look_038/front__DgjDSsjSTP5_78.jpg"
+      ],
+      "reference_views": [
+        {
+          "view": "three_quarter",
+          "visible": "upper_body",
+          "caption_fraction": 0.0
+        },
+        {
+          "view": "front",
+          "visible": "full_body",
+          "caption_fraction": 0.011
+        }
       ]
     },
     {
@@ -1314,6 +2569,7 @@
       "reels": [
         "DgjDSsjSTP5"
       ],
+      "rig_type": "classic_blocky",
       "appearance": {
         "hair_style": "medium_parted",
         "hair_color_name": "brown",
@@ -1332,6 +2588,39 @@
         "bottom_hex": "#111111",
         "accessories": []
       },
+      "appearance_note": "hex values inside 'appearance' are model guesses; 'measured_palette' is read from real pixels (y_mean 0=top of body, 1=bottom).",
+      "measured_palette": [
+        {
+          "hex": "#0c090e",
+          "share": 0.374,
+          "y_mean": 0.47
+        },
+        {
+          "hex": "#684526",
+          "share": 0.205,
+          "y_mean": 0.58
+        },
+        {
+          "hex": "#9c8e7e",
+          "share": 0.189,
+          "y_mean": 0.43
+        },
+        {
+          "hex": "#dacaad",
+          "share": 0.129,
+          "y_mean": 0.54
+        },
+        {
+          "hex": "#dd451f",
+          "share": 0.076,
+          "y_mean": 0.52
+        },
+        {
+          "hex": "#2754d5",
+          "share": 0.028,
+          "y_mean": 0.65
+        }
+      ],
       "common_expressions": {
         "neutral": 0.667,
         "happy": 0.333
@@ -1342,10 +2631,26 @@
         "fly_float": 0.167
       },
       "reference_crops": [
-        "characters/look_039/DgjDSsjSTP5_33.jpg",
-        "characters/look_039/DgjDSsjSTP5_44.jpg",
-        "characters/look_039/DgjDSsjSTP5_71.jpg",
-        "characters/look_039/DgjDSsjSTP5_8.jpg"
+        "characters/look_039/side__DgjDSsjSTP5_33.jpg",
+        "characters/look_039/front__DgjDSsjSTP5_44.jpg",
+        "characters/look_039/three_quarter__DgjDSsjSTP5_8.jpg"
+      ],
+      "reference_views": [
+        {
+          "view": "side",
+          "visible": "full_body",
+          "caption_fraction": 0.006
+        },
+        {
+          "view": "front",
+          "visible": "full_body",
+          "caption_fraction": 0.008
+        },
+        {
+          "view": "three_quarter",
+          "visible": "full_body",
+          "caption_fraction": 0.0
+        }
       ]
     },
     {
@@ -1355,6 +2660,7 @@
       "reels": [
         "DgYgoR4PZif"
       ],
+      "rig_type": "classic_blocky",
       "appearance": {
         "hair_style": "black_cap",
         "hair_color_name": "black",
@@ -1375,6 +2681,39 @@
           "cap"
         ]
       },
+      "appearance_note": "hex values inside 'appearance' are model guesses; 'measured_palette' is read from real pixels (y_mean 0=top of body, 1=bottom).",
+      "measured_palette": [
+        {
+          "hex": "#0a0a04",
+          "share": 0.37,
+          "y_mean": 0.43
+        },
+        {
+          "hex": "#805335",
+          "share": 0.284,
+          "y_mean": 0.57
+        },
+        {
+          "hex": "#a2aaa0",
+          "share": 0.11,
+          "y_mean": 0.31
+        },
+        {
+          "hex": "#0b6905",
+          "share": 0.087,
+          "y_mean": 0.82
+        },
+        {
+          "hex": "#587163",
+          "share": 0.08,
+          "y_mean": 0.44
+        },
+        {
+          "hex": "#3c2825",
+          "share": 0.07,
+          "y_mean": 0.6
+        }
+      ],
       "common_expressions": {
         "neutral": 0.6,
         "happy": 0.2,
@@ -1385,10 +2724,20 @@
         "idle": 0.4
       },
       "reference_crops": [
-        "characters/look_040/DgYgoR4PZif_8.jpg",
-        "characters/look_040/DgYgoR4PZif_26.jpg",
-        "characters/look_040/DgYgoR4PZif_10.jpg",
-        "characters/look_040/DgYgoR4PZif_35.jpg"
+        "characters/look_040/three_quarter__DgYgoR4PZif_8.jpg",
+        "characters/look_040/front__DgYgoR4PZif_10.jpg"
+      ],
+      "reference_views": [
+        {
+          "view": "three_quarter",
+          "visible": "upper_body",
+          "caption_fraction": 0.0
+        },
+        {
+          "view": "front",
+          "visible": "upper_body",
+          "caption_fraction": 0.0
+        }
       ]
     },
     {
@@ -1398,6 +2747,7 @@
       "reels": [
         "DgYgoR4PZif"
       ],
+      "rig_type": "classic_blocky",
       "appearance": {
         "hair_style": "long_wavy",
         "hair_color_name": "brown",
@@ -1418,6 +2768,39 @@
           "red_hair_bow"
         ]
       },
+      "appearance_note": "hex values inside 'appearance' are model guesses; 'measured_palette' is read from real pixels (y_mean 0=top of body, 1=bottom).",
+      "measured_palette": [
+        {
+          "hex": "#150a06",
+          "share": 0.408,
+          "y_mean": 0.45
+        },
+        {
+          "hex": "#522d21",
+          "share": 0.19,
+          "y_mean": 0.39
+        },
+        {
+          "hex": "#807360",
+          "share": 0.157,
+          "y_mean": 0.6
+        },
+        {
+          "hex": "#c5b9a7",
+          "share": 0.123,
+          "y_mean": 0.62
+        },
+        {
+          "hex": "#27435e",
+          "share": 0.065,
+          "y_mean": 0.72
+        },
+        {
+          "hex": "#b65824",
+          "share": 0.059,
+          "y_mean": 0.51
+        }
+      ],
       "common_expressions": {
         "neutral": 0.8,
         "happy": 0.2
@@ -1427,178 +2810,204 @@
         "hold_item": 0.4
       },
       "reference_crops": [
-        "characters/look_041/DgYgoR4PZif_66.jpg",
-        "characters/look_041/DgYgoR4PZif_68.jpg",
-        "characters/look_041/DgYgoR4PZif_91.jpg",
-        "characters/look_041/DgYgoR4PZif_17.jpg"
+        "characters/look_041/three_quarter__DgYgoR4PZif_66.jpg",
+        "characters/look_041/side__DgYgoR4PZif_91.jpg",
+        "characters/look_041/front__DgYgoR4PZif_68.jpg"
+      ],
+      "reference_views": [
+        {
+          "view": "three_quarter",
+          "visible": "upper_body",
+          "caption_fraction": 0.002
+        },
+        {
+          "view": "side",
+          "visible": "partial",
+          "caption_fraction": 0.0
+        },
+        {
+          "view": "front",
+          "visible": "upper_body",
+          "caption_fraction": 0.012
+        }
       ]
     },
     {
-      "id": "look_001",
-      "key": "blonde_pigtails|blonde|yellow|solid|white",
+      "id": "look_081",
+      "key": "short_cropped|brown|navy_blue|solid|navy_blue",
       "sightings": 5,
       "reels": [
-        "Dgh5dUMSUZN"
+        "Dggw83iSs3M"
       ],
+      "rig_type": "classic_blocky",
       "appearance": {
-        "hair_style": "blonde_pigtails",
-        "hair_color_name": "blonde",
-        "top_desc": "yellow cardigan over white shirt",
-        "top_color_name": "yellow",
+        "hair_style": "short_cropped",
+        "hair_color_name": "brown",
+        "top_desc": "navy blue shirt with brown straps",
+        "top_color_name": "navy_blue",
         "top_pattern": "solid",
-        "bottom_desc": "white pants",
-        "bottom_color_name": "white",
-        "shoes": "white shoes",
-        "face_style": "deadpan dots",
+        "bottom_desc": "navy blue pants",
+        "bottom_color_name": "navy_blue",
+        "shoes": "brown boots",
+        "face_style": "drawn line face",
         "body_type": "classic_blocky",
-        "notable": "blonde pigtails",
-        "hair_hex": "#e5d175",
-        "skin_hex": "#f5f5f5",
-        "top_hex": "#dfdc9a",
-        "bottom_hex": "#f0f0f0",
-        "accessories": [
-          "chain necklace"
-        ]
+        "notable": "carrying a large white egg prop",
+        "hair_hex": "#4A2A18",
+        "skin_hex": "#E2AB86",
+        "top_hex": "#1D2C4D",
+        "bottom_hex": "#1D2C4D",
+        "accessories": []
       },
+      "appearance_note": "hex values inside 'appearance' are model guesses; 'measured_palette' is read from real pixels (y_mean 0=top of body, 1=bottom).",
+      "measured_palette": [
+        {
+          "hex": "#1b202e",
+          "share": 0.275,
+          "y_mean": 0.69
+        },
+        {
+          "hex": "#22150e",
+          "share": 0.266,
+          "y_mean": 0.38
+        },
+        {
+          "hex": "#967850",
+          "share": 0.191,
+          "y_mean": 0.45
+        },
+        {
+          "hex": "#2f6529",
+          "share": 0.127,
+          "y_mean": 0.47
+        },
+        {
+          "hex": "#593d2d",
+          "share": 0.097,
+          "y_mean": 0.5
+        },
+        {
+          "hex": "#ccb89d",
+          "share": 0.044,
+          "y_mean": 0.41
+        }
+      ],
       "common_expressions": {
-        "annoyed": 0.4,
-        "deadpan": 0.4,
-        "happy": 0.2
+        "neutral": 0.4,
+        "happy": 0.2,
+        "other": 0.2,
+        "deadpan": 0.2
       },
       "common_actions": {
         "idle": 0.6,
-        "talk": 0.2,
-        "hold_item": 0.2
+        "hold_item": 0.2,
+        "walk": 0.2
       },
       "reference_crops": [
-        "characters/look_001/Dgh5dUMSUZN_15.jpg",
-        "characters/look_001/Dgh5dUMSUZN_12.jpg",
-        "characters/look_001/Dgh5dUMSUZN_14.jpg",
-        "characters/look_001/Dgh5dUMSUZN_11.jpg"
-      ]
-    },
-    {
-      "id": "look_042",
-      "key": "spiky|blonde|yellow_and_white|solid|white",
-      "sightings": 5,
-      "reels": [
-        "Dgh5dUMSUZN"
+        "characters/look_081/back__Dggw83iSs3M_9.jpg",
+        "characters/look_081/three_quarter__Dggw83iSs3M_7.jpg",
+        "characters/look_081/front__Dggw83iSs3M_1.jpg"
       ],
-      "appearance": {
-        "hair_style": "spiky",
-        "hair_color_name": "blonde",
-        "top_desc": "varsity jacket",
-        "top_color_name": "yellow_and_white",
-        "top_pattern": "solid",
-        "bottom_desc": "pants",
-        "bottom_color_name": "white",
-        "shoes": "white",
-        "face_style": "simple",
-        "body_type": "classic_blocky",
-        "notable": null,
-        "hair_hex": "#f5d061",
-        "skin_hex": "#f5d061",
-        "top_hex": "#f0e68c",
-        "bottom_hex": "#ffffff",
-        "accessories": []
-      },
-      "common_expressions": {
-        "happy": 0.4,
-        "angry": 0.2,
-        "cry": 0.2,
-        "neutral": 0.2
-      },
-      "common_actions": {
-        "idle": 0.8,
-        "push_pull": 0.2
-      },
-      "reference_crops": [
-        "characters/look_042/Dgh5dUMSUZN_27.jpg",
-        "characters/look_042/Dgh5dUMSUZN_25.jpg",
-        "characters/look_042/Dgh5dUMSUZN_52.jpg",
-        "characters/look_042/Dgh5dUMSUZN_53.jpg"
+      "reference_views": [
+        {
+          "view": "back",
+          "visible": "upper_body",
+          "caption_fraction": 0.002
+        },
+        {
+          "view": "three_quarter",
+          "visible": "upper_body",
+          "caption_fraction": 0.006
+        },
+        {
+          "view": "front",
+          "visible": "full_body",
+          "caption_fraction": 0.021
+        }
       ]
     },
     {
-      "id": "look_006",
-      "key": "short_black_slicked|black|black|solid|black",
+      "id": "look_082",
+      "key": "spiky_messy_short|brown|beige|other|dark_brown",
       "sightings": 4,
       "reels": [
         "Dgh5dUMSUZN"
       ],
+      "rig_type": "classic_blocky",
       "appearance": {
-        "hair_style": "short_black_slicked",
-        "hair_color_name": "black",
-        "top_desc": "black suit jacket and white shirt with black tie",
-        "top_color_name": "black",
-        "top_pattern": "solid",
-        "bottom_desc": "black suit trousers",
-        "bottom_color_name": "black",
-        "shoes": "black shoes",
-        "face_style": "default",
+        "hair_style": "spiky_messy_short",
+        "hair_color_name": "brown",
+        "top_desc": "ragged beige tunic with cord belt",
+        "top_color_name": "beige",
+        "top_pattern": "other",
+        "bottom_desc": "rough dark brown work pants",
+        "bottom_color_name": "dark_brown",
+        "shoes": "brown boots",
+        "face_style": "two dot eyes and straight line mouth",
         "body_type": "classic_blocky",
-        "notable": "wearing formal suit",
-        "hair_hex": "#1a1a1a",
-        "skin_hex": "#f5f5f5",
-        "top_hex": "#1a1a1a",
-        "bottom_hex": "#1a1a1a",
+        "notable": "medieval peasant worker avatar",
+        "hair_hex": "#442e20",
+        "skin_hex": "#e8c9a7",
+        "top_hex": "#c3b999",
+        "bottom_hex": "#2e2b26",
         "accessories": []
       },
-      "common_expressions": {
-        "happy": 0.5,
-        "annoyed": 0.25,
-        "sad": 0.25
-      },
-      "common_actions": {
-        "idle": 1.0
-      },
-      "reference_crops": [
-        "characters/look_006/Dgh5dUMSUZN_8.jpg",
-        "characters/look_006/Dgh5dUMSUZN_51.jpg",
-        "characters/look_006/Dgh5dUMSUZN_43.jpg",
-        "characters/look_006/Dgh5dUMSUZN_49.jpg"
-      ]
-    },
-    {
-      "id": "look_043",
-      "key": "long_straight|red|black|solid|dark_green",
-      "sightings": 4,
-      "reels": [
-        "Dgh5dUMSUZN"
+      "appearance_note": "hex values inside 'appearance' are model guesses; 'measured_palette' is read from real pixels (y_mean 0=top of body, 1=bottom).",
+      "measured_palette": [
+        {
+          "hex": "#191e28",
+          "share": 0.328,
+          "y_mean": 0.59
+        },
+        {
+          "hex": "#535860",
+          "share": 0.197,
+          "y_mean": 0.49
+        },
+        {
+          "hex": "#b5bfc9",
+          "share": 0.166,
+          "y_mean": 0.52
+        },
+        {
+          "hex": "#b36822",
+          "share": 0.112,
+          "y_mean": 0.5
+        },
+        {
+          "hex": "#728da9",
+          "share": 0.108,
+          "y_mean": 0.37
+        },
+        {
+          "hex": "#f0b658",
+          "share": 0.089,
+          "y_mean": 0.37
+        }
       ],
-      "appearance": {
-        "hair_style": "long_straight",
-        "hair_color_name": "red",
-        "top_desc": "black formal jacket with white cravat",
-        "top_color_name": "black",
-        "top_pattern": "solid",
-        "bottom_desc": "dark green trousers",
-        "bottom_color_name": "dark_green",
-        "shoes": "black",
-        "face_style": "default",
-        "body_type": "classic_blocky",
-        "notable": "null",
-        "hair_hex": "#d33d1a",
-        "skin_hex": "#ffffff",
-        "top_hex": "#1a1a1a",
-        "bottom_hex": "#1a331a",
-        "accessories": []
-      },
       "common_expressions": {
-        "neutral": 0.5,
-        "happy": 0.25,
-        "annoyed": 0.25
+        "deadpan": 0.5,
+        "sad": 0.5
       },
       "common_actions": {
-        "throw": 0.5,
-        "idle": 0.25,
-        "talk": 0.25
+        "run": 0.5,
+        "hold_item": 0.25,
+        "idle": 0.25
       },
       "reference_crops": [
-        "characters/look_043/Dgh5dUMSUZN_70.jpg",
-        "characters/look_043/Dgh5dUMSUZN_69.jpg",
-        "characters/look_043/Dgh5dUMSUZN_68.jpg",
-        "characters/look_043/Dgh5dUMSUZN_49.jpg"
+        "characters/look_082/front__Dgh5dUMSUZN_3.jpg",
+        "characters/look_082/three_quarter__Dgh5dUMSUZN_4.jpg"
+      ],
+      "reference_views": [
+        {
+          "view": "front",
+          "visible": "full_body",
+          "caption_fraction": 0.006
+        },
+        {
+          "view": "three_quarter",
+          "visible": "full_body",
+          "caption_fraction": 0.003
+        }
       ]
     },
     {
@@ -1608,6 +3017,7 @@
       "reels": [
         "DgjDSsjSTP5"
       ],
+      "rig_type": "other",
       "appearance": {
         "hair_style": "none",
         "hair_color_name": "green",
@@ -1626,6 +3036,39 @@
         "bottom_hex": "#66cc33",
         "accessories": []
       },
+      "appearance_note": "hex values inside 'appearance' are model guesses; 'measured_palette' is read from real pixels (y_mean 0=top of body, 1=bottom).",
+      "measured_palette": [
+        {
+          "hex": "#5f8c2d",
+          "share": 0.405,
+          "y_mean": 0.55
+        },
+        {
+          "hex": "#89b551",
+          "share": 0.202,
+          "y_mean": 0.48
+        },
+        {
+          "hex": "#1f1608",
+          "share": 0.133,
+          "y_mean": 0.29
+        },
+        {
+          "hex": "#463e28",
+          "share": 0.118,
+          "y_mean": 0.71
+        },
+        {
+          "hex": "#e8c593",
+          "share": 0.089,
+          "y_mean": 0.34
+        },
+        {
+          "hex": "#94553b",
+          "share": 0.053,
+          "y_mean": 0.67
+        }
+      ],
       "common_expressions": {
         "neutral": 0.75,
         "surprised": 0.25
@@ -1635,10 +3078,14 @@
         "idle": 0.25
       },
       "reference_crops": [
-        "characters/look_044/DgjDSsjSTP5_68.jpg",
-        "characters/look_044/DgjDSsjSTP5_47.jpg",
-        "characters/look_044/DgjDSsjSTP5_45.jpg",
-        "characters/look_044/DgjDSsjSTP5_46.jpg"
+        "characters/look_044/three_quarter__DgjDSsjSTP5_47.jpg"
+      ],
+      "reference_views": [
+        {
+          "view": "three_quarter",
+          "visible": "full_body",
+          "caption_fraction": 0.0
+        }
       ]
     },
     {
@@ -1648,6 +3095,7 @@
       "reels": [
         "DgUhT6NtUcg"
       ],
+      "rig_type": "classic_blocky",
       "appearance": {
         "hair_style": "long_black_hair_with_hair_clips",
         "hair_color_name": "black",
@@ -1666,6 +3114,39 @@
         "bottom_hex": "#6b8296",
         "accessories": []
       },
+      "appearance_note": "hex values inside 'appearance' are model guesses; 'measured_palette' is read from real pixels (y_mean 0=top of body, 1=bottom).",
+      "measured_palette": [
+        {
+          "hex": "#63472a",
+          "share": 0.229,
+          "y_mean": 0.5
+        },
+        {
+          "hex": "#826f63",
+          "share": 0.228,
+          "y_mean": 0.66
+        },
+        {
+          "hex": "#0b0302",
+          "share": 0.176,
+          "y_mean": 0.39
+        },
+        {
+          "hex": "#431d0b",
+          "share": 0.172,
+          "y_mean": 0.43
+        },
+        {
+          "hex": "#e9cba6",
+          "share": 0.111,
+          "y_mean": 0.52
+        },
+        {
+          "hex": "#ba9270",
+          "share": 0.084,
+          "y_mean": 0.46
+        }
+      ],
       "common_expressions": {
         "neutral": 0.333,
         "happy": 0.333,
@@ -1677,9 +3158,20 @@
         "idle": 0.333
       },
       "reference_crops": [
-        "characters/look_045/DgUhT6NtUcg_12.jpg",
-        "characters/look_045/DgUhT6NtUcg_3.jpg",
-        "characters/look_045/DgUhT6NtUcg_0.jpg"
+        "characters/look_045/front__DgUhT6NtUcg_12.jpg",
+        "characters/look_045/three_quarter__DgUhT6NtUcg_3.jpg"
+      ],
+      "reference_views": [
+        {
+          "view": "front",
+          "visible": "upper_body",
+          "caption_fraction": 0.009
+        },
+        {
+          "view": "three_quarter",
+          "visible": "upper_body",
+          "caption_fraction": 0.009
+        }
       ]
     },
     {
@@ -1689,6 +3181,7 @@
       "reels": [
         "DgYc0sdv4kf"
       ],
+      "rig_type": "classic_blocky",
       "appearance": {
         "hair_style": "straight_bob",
         "hair_color_name": "black",
@@ -1707,6 +3200,39 @@
         "bottom_hex": "#000000",
         "accessories": []
       },
+      "appearance_note": "hex values inside 'appearance' are model guesses; 'measured_palette' is read from real pixels (y_mean 0=top of body, 1=bottom).",
+      "measured_palette": [
+        {
+          "hex": "#090604",
+          "share": 0.267,
+          "y_mean": 0.34
+        },
+        {
+          "hex": "#784620",
+          "share": 0.21,
+          "y_mean": 0.62
+        },
+        {
+          "hex": "#231c19",
+          "share": 0.165,
+          "y_mean": 0.45
+        },
+        {
+          "hex": "#c2b7a0",
+          "share": 0.155,
+          "y_mean": 0.63
+        },
+        {
+          "hex": "#b9824a",
+          "share": 0.141,
+          "y_mean": 0.54
+        },
+        {
+          "hex": "#ded7ca",
+          "share": 0.061,
+          "y_mean": 0.59
+        }
+      ],
       "common_expressions": {
         "happy": 0.667,
         "neutral": 0.333
@@ -1715,9 +3241,14 @@
         "idle": 1.0
       },
       "reference_crops": [
-        "characters/look_046/DgYc0sdv4kf_4.jpg",
-        "characters/look_046/DgYc0sdv4kf_11.jpg",
-        "characters/look_046/DgYc0sdv4kf_1.jpg"
+        "characters/look_046/front__DgYc0sdv4kf_4.jpg"
+      ],
+      "reference_views": [
+        {
+          "view": "front",
+          "visible": "upper_body",
+          "caption_fraction": 0.0
+        }
       ]
     },
     {
@@ -1727,6 +3258,7 @@
       "reels": [
         "DgYc0sdv4kf"
       ],
+      "rig_type": "classic_blocky",
       "appearance": {
         "hair_style": "short_neat",
         "hair_color_name": "brown",
@@ -1745,6 +3277,39 @@
         "bottom_hex": "#000000",
         "accessories": []
       },
+      "appearance_note": "hex values inside 'appearance' are model guesses; 'measured_palette' is read from real pixels (y_mean 0=top of body, 1=bottom).",
+      "measured_palette": [
+        {
+          "hex": "#03030b",
+          "share": 0.695,
+          "y_mean": 0.53
+        },
+        {
+          "hex": "#77421e",
+          "share": 0.131,
+          "y_mean": 0.64
+        },
+        {
+          "hex": "#341d15",
+          "share": 0.063,
+          "y_mean": 0.21
+        },
+        {
+          "hex": "#8e7e67",
+          "share": 0.052,
+          "y_mean": 0.65
+        },
+        {
+          "hex": "#d69e63",
+          "share": 0.034,
+          "y_mean": 0.18
+        },
+        {
+          "hex": "#c7c3bd",
+          "share": 0.025,
+          "y_mean": 0.12
+        }
+      ],
       "common_expressions": {
         "happy": 0.667,
         "neutral": 0.333
@@ -1753,9 +3318,20 @@
         "idle": 1.0
       },
       "reference_crops": [
-        "characters/look_047/DgYc0sdv4kf_9.jpg",
-        "characters/look_047/DgYc0sdv4kf_22.jpg",
-        "characters/look_047/DgYc0sdv4kf_13.jpg"
+        "characters/look_047/front__DgYc0sdv4kf_9.jpg",
+        "characters/look_047/back__DgYc0sdv4kf_13.jpg"
+      ],
+      "reference_views": [
+        {
+          "view": "front",
+          "visible": "upper_body",
+          "caption_fraction": 0.001
+        },
+        {
+          "view": "back",
+          "visible": "upper_body",
+          "caption_fraction": 0.0
+        }
       ]
     },
     {
@@ -1765,6 +3341,7 @@
       "reels": [
         "DgYgoR4PZif"
       ],
+      "rig_type": "classic_blocky",
       "appearance": {
         "hair_style": "updo_bun",
         "hair_color_name": "pink",
@@ -1783,6 +3360,39 @@
         "bottom_hex": "#808080",
         "accessories": []
       },
+      "appearance_note": "hex values inside 'appearance' are model guesses; 'measured_palette' is read from real pixels (y_mean 0=top of body, 1=bottom).",
+      "measured_palette": [
+        {
+          "hex": "#191626",
+          "share": 0.243,
+          "y_mean": 0.72
+        },
+        {
+          "hex": "#897f6b",
+          "share": 0.184,
+          "y_mean": 0.71
+        },
+        {
+          "hex": "#8d4f8b",
+          "share": 0.181,
+          "y_mean": 0.32
+        },
+        {
+          "hex": "#b076b0",
+          "share": 0.158,
+          "y_mean": 0.38
+        },
+        {
+          "hex": "#9da79f",
+          "share": 0.122,
+          "y_mean": 0.27
+        },
+        {
+          "hex": "#56454c",
+          "share": 0.111,
+          "y_mean": 0.44
+        }
+      ],
       "common_expressions": {
         "neutral": 0.667,
         "surprised": 0.333
@@ -1792,9 +3402,20 @@
         "idle": 0.333
       },
       "reference_crops": [
-        "characters/look_048/DgYgoR4PZif_35.jpg",
-        "characters/look_048/DgYgoR4PZif_39.jpg",
-        "characters/look_048/DgYgoR4PZif_10.jpg"
+        "characters/look_048/side__DgYgoR4PZif_35.jpg",
+        "characters/look_048/front__DgYgoR4PZif_10.jpg"
+      ],
+      "reference_views": [
+        {
+          "view": "side",
+          "visible": "upper_body",
+          "caption_fraction": 0.0
+        },
+        {
+          "view": "front",
+          "visible": "upper_body",
+          "caption_fraction": 0.0
+        }
       ]
     },
     {
@@ -1804,6 +3425,7 @@
       "reels": [
         "DgZxfXQB3ZZ"
       ],
+      "rig_type": "classic_blocky",
       "appearance": {
         "hair_style": "short_grey",
         "hair_color_name": "grey",
@@ -1825,6 +3447,39 @@
           "mustache"
         ]
       },
+      "appearance_note": "hex values inside 'appearance' are model guesses; 'measured_palette' is read from real pixels (y_mean 0=top of body, 1=bottom).",
+      "measured_palette": [
+        {
+          "hex": "#392414",
+          "share": 0.331,
+          "y_mean": 0.63
+        },
+        {
+          "hex": "#afaa96",
+          "share": 0.223,
+          "y_mean": 0.61
+        },
+        {
+          "hex": "#d4cbb0",
+          "share": 0.132,
+          "y_mean": 0.27
+        },
+        {
+          "hex": "#6c482c",
+          "share": 0.128,
+          "y_mean": 0.4
+        },
+        {
+          "hex": "#170b04",
+          "share": 0.112,
+          "y_mean": 0.48
+        },
+        {
+          "hex": "#7f7867",
+          "share": 0.073,
+          "y_mean": 0.24
+        }
+      ],
       "common_expressions": {
         "happy": 1.0
       },
@@ -1832,47 +3487,20 @@
         "idle": 1.0
       },
       "reference_crops": [
-        "characters/look_049/DgZxfXQB3ZZ_108.jpg",
-        "characters/look_049/DgZxfXQB3ZZ_109.jpg",
-        "characters/look_049/DgZxfXQB3ZZ_107.jpg"
-      ]
-    },
-    {
-      "id": "look_050",
-      "key": "long_straight|red|black|other|black",
-      "sightings": 3,
-      "reels": [
-        "Dgh5dUMSUZN"
+        "characters/look_049/three_quarter__DgZxfXQB3ZZ_109.jpg",
+        "characters/look_049/front__DgZxfXQB3ZZ_107.jpg"
       ],
-      "appearance": {
-        "hair_style": "long_straight",
-        "hair_color_name": "red",
-        "top_desc": "black top with red patterned sleeves",
-        "top_color_name": "black",
-        "top_pattern": "other",
-        "bottom_desc": "black trousers",
-        "bottom_color_name": "black",
-        "shoes": "black",
-        "face_style": "default",
-        "body_type": "classic_blocky",
-        "notable": "null",
-        "hair_hex": "#d33d1a",
-        "skin_hex": "#ffffff",
-        "top_hex": "#1a1a1a",
-        "bottom_hex": "#1a1a1a",
-        "accessories": []
-      },
-      "common_expressions": {
-        "neutral": 1.0
-      },
-      "common_actions": {
-        "idle": 0.667,
-        "other": 0.333
-      },
-      "reference_crops": [
-        "characters/look_050/Dgh5dUMSUZN_55.jpg",
-        "characters/look_050/Dgh5dUMSUZN_49.jpg",
-        "characters/look_050/Dgh5dUMSUZN_54.jpg"
+      "reference_views": [
+        {
+          "view": "three_quarter",
+          "visible": "upper_body",
+          "caption_fraction": 0.003
+        },
+        {
+          "view": "front",
+          "visible": "upper_body",
+          "caption_fraction": 0.015
+        }
       ]
     },
     {
@@ -1882,6 +3510,7 @@
       "reels": [
         "DghVkR2yGkj"
       ],
+      "rig_type": "classic_blocky",
       "appearance": {
         "hair_style": "short_blonde_hair_with_stubble",
         "hair_color_name": "blonde",
@@ -1900,6 +3529,39 @@
         "bottom_hex": "#222222",
         "accessories": []
       },
+      "appearance_note": "hex values inside 'appearance' are model guesses; 'measured_palette' is read from real pixels (y_mean 0=top of body, 1=bottom).",
+      "measured_palette": [
+        {
+          "hex": "#29161b",
+          "share": 0.299,
+          "y_mean": 0.45
+        },
+        {
+          "hex": "#be7743",
+          "share": 0.263,
+          "y_mean": 0.7
+        },
+        {
+          "hex": "#a15328",
+          "share": 0.17,
+          "y_mean": 0.74
+        },
+        {
+          "hex": "#643d3e",
+          "share": 0.142,
+          "y_mean": 0.32
+        },
+        {
+          "hex": "#fbd9e9",
+          "share": 0.069,
+          "y_mean": 0.1
+        },
+        {
+          "hex": "#d6a79d",
+          "share": 0.057,
+          "y_mean": 0.21
+        }
+      ],
       "common_expressions": {
         "annoyed": 0.333,
         "surprised": 0.333,
@@ -1911,9 +3573,20 @@
         "jump": 0.333
       },
       "reference_crops": [
-        "characters/look_005/DghVkR2yGkj_17.jpg",
-        "characters/look_005/DghVkR2yGkj_12.jpg",
-        "characters/look_005/DghVkR2yGkj_11.jpg"
+        "characters/look_005/other__DghVkR2yGkj_17.jpg",
+        "characters/look_005/front__DghVkR2yGkj_12.jpg"
+      ],
+      "reference_views": [
+        {
+          "view": "other",
+          "visible": "partial",
+          "caption_fraction": 0.007
+        },
+        {
+          "view": "front",
+          "visible": "upper_body",
+          "caption_fraction": 0.013
+        }
       ]
     },
     {
@@ -1923,6 +3596,7 @@
       "reels": [
         "DghVkR2yGkj"
       ],
+      "rig_type": "classic_blocky",
       "appearance": {
         "hair_style": "short_parted_glowing_hair",
         "hair_color_name": "yellow",
@@ -1943,6 +3617,39 @@
           "glasses"
         ]
       },
+      "appearance_note": "hex values inside 'appearance' are model guesses; 'measured_palette' is read from real pixels (y_mean 0=top of body, 1=bottom).",
+      "measured_palette": [
+        {
+          "hex": "#5d4524",
+          "share": 0.238,
+          "y_mean": 0.64
+        },
+        {
+          "hex": "#86653a",
+          "share": 0.211,
+          "y_mean": 0.53
+        },
+        {
+          "hex": "#fcde92",
+          "share": 0.18,
+          "y_mean": 0.62
+        },
+        {
+          "hex": "#b08b55",
+          "share": 0.178,
+          "y_mean": 0.45
+        },
+        {
+          "hex": "#e2ba69",
+          "share": 0.154,
+          "y_mean": 0.24
+        },
+        {
+          "hex": "#110907",
+          "share": 0.038,
+          "y_mean": 0.28
+        }
+      ],
       "common_expressions": {
         "love": 0.667,
         "happy": 0.333
@@ -1953,9 +3660,20 @@
         "cheer": 0.333
       },
       "reference_crops": [
-        "characters/look_051/DghVkR2yGkj_22.jpg",
-        "characters/look_051/DghVkR2yGkj_23.jpg",
-        "characters/look_051/DghVkR2yGkj_20.jpg"
+        "characters/look_051/three_quarter__DghVkR2yGkj_20.jpg",
+        "characters/look_051/front__DghVkR2yGkj_23.jpg"
+      ],
+      "reference_views": [
+        {
+          "view": "three_quarter",
+          "visible": "full_body",
+          "caption_fraction": 0.0
+        },
+        {
+          "view": "front",
+          "visible": "full_body",
+          "caption_fraction": 0.006
+        }
       ]
     },
     {
@@ -1965,6 +3683,7 @@
       "reels": [
         "DgjDSsjSTP5"
       ],
+      "rig_type": "classic_blocky",
       "appearance": {
         "hair_style": "braided",
         "hair_color_name": "brown",
@@ -1983,6 +3702,39 @@
         "bottom_hex": "#1A1A1A",
         "accessories": []
       },
+      "appearance_note": "hex values inside 'appearance' are model guesses; 'measured_palette' is read from real pixels (y_mean 0=top of body, 1=bottom).",
+      "measured_palette": [
+        {
+          "hex": "#0b0503",
+          "share": 0.398,
+          "y_mean": 0.52
+        },
+        {
+          "hex": "#a1988b",
+          "share": 0.255,
+          "y_mean": 0.66
+        },
+        {
+          "hex": "#6c230d",
+          "share": 0.134,
+          "y_mean": 0.41
+        },
+        {
+          "hex": "#8e5c33",
+          "share": 0.116,
+          "y_mean": 0.21
+        },
+        {
+          "hex": "#e5d4b8",
+          "share": 0.055,
+          "y_mean": 0.59
+        },
+        {
+          "hex": "#735a71",
+          "share": 0.043,
+          "y_mean": 0.43
+        }
+      ],
       "common_expressions": {
         "angry": 1.0
       },
@@ -1990,9 +3742,20 @@
         "idle": 1.0
       },
       "reference_crops": [
-        "characters/look_052/DgjDSsjSTP5_33.jpg",
-        "characters/look_052/DgjDSsjSTP5_32.jpg",
-        "characters/look_052/DgjDSsjSTP5_39.jpg"
+        "characters/look_052/three_quarter__DgjDSsjSTP5_33.jpg",
+        "characters/look_052/front__DgjDSsjSTP5_39.jpg"
+      ],
+      "reference_views": [
+        {
+          "view": "three_quarter",
+          "visible": "upper_body",
+          "caption_fraction": 0.0
+        },
+        {
+          "view": "front",
+          "visible": "full_body",
+          "caption_fraction": 0.0
+        }
       ]
     },
     {
@@ -2002,6 +3765,7 @@
       "reels": [
         "DgjDSsjSTP5"
       ],
+      "rig_type": "classic_blocky",
       "appearance": {
         "hair_style": "short_messy",
         "hair_color_name": "brown",
@@ -2020,6 +3784,39 @@
         "bottom_hex": "#202020",
         "accessories": []
       },
+      "appearance_note": "hex values inside 'appearance' are model guesses; 'measured_palette' is read from real pixels (y_mean 0=top of body, 1=bottom).",
+      "measured_palette": [
+        {
+          "hex": "#100603",
+          "share": 0.42,
+          "y_mean": 0.46
+        },
+        {
+          "hex": "#47180a",
+          "share": 0.181,
+          "y_mean": 0.58
+        },
+        {
+          "hex": "#722611",
+          "share": 0.132,
+          "y_mean": 0.56
+        },
+        {
+          "hex": "#a38872",
+          "share": 0.113,
+          "y_mean": 0.59
+        },
+        {
+          "hex": "#ccbdb1",
+          "share": 0.1,
+          "y_mean": 0.33
+        },
+        {
+          "hex": "#745b4c",
+          "share": 0.054,
+          "y_mean": 0.57
+        }
+      ],
       "common_expressions": {
         "neutral": 0.667,
         "angry": 0.333
@@ -2028,9 +3825,14 @@
         "idle": 1.0
       },
       "reference_crops": [
-        "characters/look_053/DgjDSsjSTP5_52.jpg",
-        "characters/look_053/DgjDSsjSTP5_72.jpg",
-        "characters/look_053/DgjDSsjSTP5_54.jpg"
+        "characters/look_053/front__DgjDSsjSTP5_52.jpg"
+      ],
+      "reference_views": [
+        {
+          "view": "front",
+          "visible": "upper_body",
+          "caption_fraction": 0.003
+        }
       ]
     },
     {
@@ -2040,6 +3842,7 @@
       "reels": [
         "DgjDSsjSTP5"
       ],
+      "rig_type": "classic_blocky",
       "appearance": {
         "hair_style": "short_parted",
         "hair_color_name": "brown",
@@ -2058,6 +3861,39 @@
         "bottom_hex": "#000000",
         "accessories": []
       },
+      "appearance_note": "hex values inside 'appearance' are model guesses; 'measured_palette' is read from real pixels (y_mean 0=top of body, 1=bottom).",
+      "measured_palette": [
+        {
+          "hex": "#151007",
+          "share": 0.464,
+          "y_mean": 0.45
+        },
+        {
+          "hex": "#593e26",
+          "share": 0.151,
+          "y_mean": 0.76
+        },
+        {
+          "hex": "#352318",
+          "share": 0.145,
+          "y_mean": 0.6
+        },
+        {
+          "hex": "#c7b297",
+          "share": 0.115,
+          "y_mean": 0.28
+        },
+        {
+          "hex": "#b79670",
+          "share": 0.078,
+          "y_mean": 0.39
+        },
+        {
+          "hex": "#7d7069",
+          "share": 0.046,
+          "y_mean": 0.69
+        }
+      ],
       "common_expressions": {
         "sad": 0.667,
         "angry": 0.333
@@ -2066,9 +3902,103 @@
         "idle": 1.0
       },
       "reference_crops": [
-        "characters/look_054/DgjDSsjSTP5_113.jpg",
-        "characters/look_054/DgjDSsjSTP5_129.jpg",
-        "characters/look_054/DgjDSsjSTP5_112.jpg"
+        "characters/look_054/three_quarter__DgjDSsjSTP5_129.jpg",
+        "characters/look_054/front__DgjDSsjSTP5_112.jpg"
+      ],
+      "reference_views": [
+        {
+          "view": "three_quarter",
+          "visible": "upper_body",
+          "caption_fraction": 0.004
+        },
+        {
+          "view": "front",
+          "visible": "upper_body",
+          "caption_fraction": 0.004
+        }
+      ]
+    },
+    {
+      "id": "look_083",
+      "key": "bacon_hair|brown|brown|solid|dark_blue",
+      "sightings": 3,
+      "reels": [
+        "DgjxjgAyznY"
+      ],
+      "rig_type": "bulky",
+      "appearance": {
+        "hair_style": "bacon_hair",
+        "hair_color_name": "brown",
+        "top_desc": "brown sleeveless muscular top",
+        "top_color_name": "brown",
+        "top_pattern": "solid",
+        "bottom_desc": "dark blue pants",
+        "bottom_color_name": "dark_blue",
+        "shoes": "dark shoes",
+        "face_style": "classic blocky",
+        "body_type": "bulky",
+        "notable": "exaggerated muscular white/pale arms",
+        "hair_hex": "#73331b",
+        "skin_hex": "#e3d3bd",
+        "top_hex": "#6a3522",
+        "bottom_hex": "#202a3a",
+        "accessories": []
+      },
+      "appearance_note": "hex values inside 'appearance' are model guesses; 'measured_palette' is read from real pixels (y_mean 0=top of body, 1=bottom).",
+      "measured_palette": [
+        {
+          "hex": "#625242",
+          "share": 0.305,
+          "y_mean": 0.49
+        },
+        {
+          "hex": "#191411",
+          "share": 0.228,
+          "y_mean": 0.71
+        },
+        {
+          "hex": "#56290d",
+          "share": 0.205,
+          "y_mean": 0.31
+        },
+        {
+          "hex": "#85735c",
+          "share": 0.113,
+          "y_mean": 0.58
+        },
+        {
+          "hex": "#f4ddac",
+          "share": 0.076,
+          "y_mean": 0.31
+        },
+        {
+          "hex": "#b8a77d",
+          "share": 0.074,
+          "y_mean": 0.58
+        }
+      ],
+      "common_expressions": {
+        "neutral": 1.0
+      },
+      "common_actions": {
+        "idle": 0.667,
+        "crouch": 0.333
+      },
+      "reference_crops": [
+        "characters/look_083/three_quarter__DgjxjgAyznY_0.jpg",
+        "characters/look_083/back__DgjxjgAyznY_3.jpg"
+      ],
+      "reference_views": [
+        {
+          "view": "three_quarter",
+          "visible": "full_body",
+          "caption_fraction": 0.0
+        },
+        {
+          "view": "back",
+          "visible": "upper_body",
+          "caption_fraction": 0.0
+        }
       ]
     },
     {
@@ -2078,6 +4008,7 @@
       "reels": [
         "DgUhT6NtUcg"
       ],
+      "rig_type": "classic_blocky",
       "appearance": {
         "hair_style": "short_brown_hair",
         "hair_color_name": "brown",
@@ -2098,6 +4029,39 @@
           "firefighter hat"
         ]
       },
+      "appearance_note": "hex values inside 'appearance' are model guesses; 'measured_palette' is read from real pixels (y_mean 0=top of body, 1=bottom).",
+      "measured_palette": [
+        {
+          "hex": "#040405",
+          "share": 0.355,
+          "y_mean": 0.65
+        },
+        {
+          "hex": "#7f0102",
+          "share": 0.209,
+          "y_mean": 0.16
+        },
+        {
+          "hex": "#6c563f",
+          "share": 0.171,
+          "y_mean": 0.5
+        },
+        {
+          "hex": "#523215",
+          "share": 0.135,
+          "y_mean": 0.48
+        },
+        {
+          "hex": "#757474",
+          "share": 0.073,
+          "y_mean": 0.73
+        },
+        {
+          "hex": "#707411",
+          "share": 0.058,
+          "y_mean": 0.65
+        }
+      ],
       "common_expressions": {
         "neutral": 1.0
       },
@@ -2106,8 +4070,14 @@
         "hug": 0.5
       },
       "reference_crops": [
-        "characters/look_055/DgUhT6NtUcg_3.jpg",
-        "characters/look_055/DgUhT6NtUcg_1.jpg"
+        "characters/look_055/three_quarter__DgUhT6NtUcg_3.jpg"
+      ],
+      "reference_views": [
+        {
+          "view": "three_quarter",
+          "visible": "upper_body",
+          "caption_fraction": 0.0
+        }
       ]
     },
     {
@@ -2117,6 +4087,7 @@
       "reels": [
         "DgYc0sdv4kf"
       ],
+      "rig_type": "classic_blocky",
       "appearance": {
         "hair_style": "shoulder_length",
         "hair_color_name": "brown",
@@ -2135,6 +4106,39 @@
         "bottom_hex": "#000000",
         "accessories": []
       },
+      "appearance_note": "hex values inside 'appearance' are model guesses; 'measured_palette' is read from real pixels (y_mean 0=top of body, 1=bottom).",
+      "measured_palette": [
+        {
+          "hex": "#52170a",
+          "share": 0.364,
+          "y_mean": 0.39
+        },
+        {
+          "hex": "#a5804f",
+          "share": 0.174,
+          "y_mean": 0.56
+        },
+        {
+          "hex": "#ecbe60",
+          "share": 0.16,
+          "y_mean": 0.68
+        },
+        {
+          "hex": "#0e0301",
+          "share": 0.116,
+          "y_mean": 0.6
+        },
+        {
+          "hex": "#c4b696",
+          "share": 0.095,
+          "y_mean": 0.47
+        },
+        {
+          "hex": "#b54b23",
+          "share": 0.092,
+          "y_mean": 0.45
+        }
+      ],
       "common_expressions": {
         "worried": 1.0
       },
@@ -2142,8 +4146,20 @@
         "talk": 1.0
       },
       "reference_crops": [
-        "characters/look_056/DgYc0sdv4kf_7.jpg",
-        "characters/look_056/DgYc0sdv4kf_6.jpg"
+        "characters/look_056/front__DgYc0sdv4kf_7.jpg",
+        "characters/look_056/three_quarter__DgYc0sdv4kf_6.jpg"
+      ],
+      "reference_views": [
+        {
+          "view": "front",
+          "visible": "full_body",
+          "caption_fraction": 0.0
+        },
+        {
+          "view": "three_quarter",
+          "visible": "upper_body",
+          "caption_fraction": 0.0
+        }
       ]
     },
     {
@@ -2153,6 +4169,7 @@
       "reels": [
         "DgYgoR4PZif"
       ],
+      "rig_type": "classic_blocky",
       "appearance": {
         "hair_style": "short_messy_dark",
         "hair_color_name": "black",
@@ -2171,6 +4188,39 @@
         "bottom_hex": "#1a1a1a",
         "accessories": []
       },
+      "appearance_note": "hex values inside 'appearance' are model guesses; 'measured_palette' is read from real pixels (y_mean 0=top of body, 1=bottom).",
+      "measured_palette": [
+        {
+          "hex": "#6c4417",
+          "share": 0.286,
+          "y_mean": 0.62
+        },
+        {
+          "hex": "#3d260e",
+          "share": 0.278,
+          "y_mean": 0.6
+        },
+        {
+          "hex": "#847352",
+          "share": 0.222,
+          "y_mean": 0.53
+        },
+        {
+          "hex": "#99a598",
+          "share": 0.095,
+          "y_mean": 0.13
+        },
+        {
+          "hex": "#040201",
+          "share": 0.083,
+          "y_mean": 0.26
+        },
+        {
+          "hex": "#346e60",
+          "share": 0.036,
+          "y_mean": 0.35
+        }
+      ],
       "common_expressions": {
         "happy": 0.5,
         "neutral": 0.5
@@ -2180,8 +4230,20 @@
         "idle": 0.5
       },
       "reference_crops": [
-        "characters/look_057/DgYgoR4PZif_91.jpg",
-        "characters/look_057/DgYgoR4PZif_26.jpg"
+        "characters/look_057/back__DgYgoR4PZif_91.jpg",
+        "characters/look_057/three_quarter__DgYgoR4PZif_26.jpg"
+      ],
+      "reference_views": [
+        {
+          "view": "back",
+          "visible": "upper_body",
+          "caption_fraction": 0.0
+        },
+        {
+          "view": "three_quarter",
+          "visible": "upper_body",
+          "caption_fraction": 0.01
+        }
       ]
     },
     {
@@ -2191,6 +4253,7 @@
       "reels": [
         "DgYgoR4PZif"
       ],
+      "rig_type": "classic_blocky",
       "appearance": {
         "hair_style": "short_spiky",
         "hair_color_name": "brown",
@@ -2209,6 +4272,39 @@
         "bottom_hex": "#808080",
         "accessories": []
       },
+      "appearance_note": "hex values inside 'appearance' are model guesses; 'measured_palette' is read from real pixels (y_mean 0=top of body, 1=bottom).",
+      "measured_palette": [
+        {
+          "hex": "#a6a9a4",
+          "share": 0.318,
+          "y_mean": 0.57
+        },
+        {
+          "hex": "#9f8f78",
+          "share": 0.211,
+          "y_mean": 0.48
+        },
+        {
+          "hex": "#727f88",
+          "share": 0.209,
+          "y_mean": 0.57
+        },
+        {
+          "hex": "#070505",
+          "share": 0.122,
+          "y_mean": 0.46
+        },
+        {
+          "hex": "#11274b",
+          "share": 0.086,
+          "y_mean": 0.22
+        },
+        {
+          "hex": "#454f56",
+          "share": 0.054,
+          "y_mean": 0.53
+        }
+      ],
       "common_expressions": {
         "neutral": 0.5,
         "sad": 0.5
@@ -2217,8 +4313,14 @@
         "idle": 1.0
       },
       "reference_crops": [
-        "characters/look_058/DgYgoR4PZif_88.jpg",
-        "characters/look_058/DgYgoR4PZif_89.jpg"
+        "characters/look_058/three_quarter__DgYgoR4PZif_88.jpg"
+      ],
+      "reference_views": [
+        {
+          "view": "three_quarter",
+          "visible": "full_body",
+          "caption_fraction": 0.004
+        }
       ]
     },
     {
@@ -2228,6 +4330,7 @@
       "reels": [
         "DgZxfXQB3ZZ"
       ],
+      "rig_type": "classic_blocky",
       "appearance": {
         "hair_style": "medium_wavy",
         "hair_color_name": "brown",
@@ -2249,6 +4352,39 @@
           "reactor core"
         ]
       },
+      "appearance_note": "hex values inside 'appearance' are model guesses; 'measured_palette' is read from real pixels (y_mean 0=top of body, 1=bottom).",
+      "measured_palette": [
+        {
+          "hex": "#251523",
+          "share": 0.27,
+          "y_mean": 0.5
+        },
+        {
+          "hex": "#1f5b7d",
+          "share": 0.177,
+          "y_mean": 0.5
+        },
+        {
+          "hex": "#39a7b3",
+          "share": 0.177,
+          "y_mean": 0.57
+        },
+        {
+          "hex": "#7d9e97",
+          "share": 0.132,
+          "y_mean": 0.58
+        },
+        {
+          "hex": "#b1c4c6",
+          "share": 0.128,
+          "y_mean": 0.52
+        },
+        {
+          "hex": "#647258",
+          "share": 0.116,
+          "y_mean": 0.33
+        }
+      ],
       "common_expressions": {
         "big_smile": 0.5,
         "neutral": 0.5
@@ -2257,8 +4393,20 @@
         "idle": 1.0
       },
       "reference_crops": [
-        "characters/look_059/DgZxfXQB3ZZ_58.jpg",
-        "characters/look_059/DgZxfXQB3ZZ_85.jpg"
+        "characters/look_059/front__DgZxfXQB3ZZ_58.jpg",
+        "characters/look_059/back__DgZxfXQB3ZZ_85.jpg"
+      ],
+      "reference_views": [
+        {
+          "view": "front",
+          "visible": "full_body",
+          "caption_fraction": 0.002
+        },
+        {
+          "view": "back",
+          "visible": "full_body",
+          "caption_fraction": 0.0
+        }
       ]
     },
     {
@@ -2268,6 +4416,7 @@
       "reels": [
         "DgZxfXQB3ZZ"
       ],
+      "rig_type": "classic_blocky",
       "appearance": {
         "hair_style": "none",
         "hair_color_name": "none",
@@ -2288,6 +4437,39 @@
           "glowing_chest_core"
         ]
       },
+      "appearance_note": "hex values inside 'appearance' are model guesses; 'measured_palette' is read from real pixels (y_mean 0=top of body, 1=bottom).",
+      "measured_palette": [
+        {
+          "hex": "#322a21",
+          "share": 0.28,
+          "y_mean": 0.58
+        },
+        {
+          "hex": "#141610",
+          "share": 0.229,
+          "y_mean": 0.53
+        },
+        {
+          "hex": "#5b3b2f",
+          "share": 0.227,
+          "y_mean": 0.45
+        },
+        {
+          "hex": "#76593e",
+          "share": 0.114,
+          "y_mean": 0.53
+        },
+        {
+          "hex": "#aaaa9d",
+          "share": 0.086,
+          "y_mean": 0.58
+        },
+        {
+          "hex": "#58a3cc",
+          "share": 0.064,
+          "y_mean": 0.13
+        }
+      ],
       "common_expressions": {
         "neutral": 1.0
       },
@@ -2295,8 +4477,14 @@
         "idle": 1.0
       },
       "reference_crops": [
-        "characters/look_060/DgZxfXQB3ZZ_122.jpg",
-        "characters/look_060/DgZxfXQB3ZZ_121.jpg"
+        "characters/look_060/front__DgZxfXQB3ZZ_122.jpg"
+      ],
+      "reference_views": [
+        {
+          "view": "front",
+          "visible": "upper_body",
+          "caption_fraction": 0.0
+        }
       ]
     },
     {
@@ -2306,6 +4494,7 @@
       "reels": [
         "DgbZWGZB3Yu"
       ],
+      "rig_type": "classic_blocky",
       "appearance": {
         "hair_style": "long_wavy",
         "hair_color_name": "black",
@@ -2324,6 +4513,39 @@
         "bottom_hex": "#000000",
         "accessories": []
       },
+      "appearance_note": "hex values inside 'appearance' are model guesses; 'measured_palette' is read from real pixels (y_mean 0=top of body, 1=bottom).",
+      "measured_palette": [
+        {
+          "hex": "#0a0a0d",
+          "share": 0.369,
+          "y_mean": 0.49
+        },
+        {
+          "hex": "#28292d",
+          "share": 0.175,
+          "y_mean": 0.39
+        },
+        {
+          "hex": "#a48068",
+          "share": 0.168,
+          "y_mean": 0.5
+        },
+        {
+          "hex": "#ccc9ca",
+          "share": 0.1,
+          "y_mean": 0.69
+        },
+        {
+          "hex": "#68574d",
+          "share": 0.098,
+          "y_mean": 0.4
+        },
+        {
+          "hex": "#adabac",
+          "share": 0.09,
+          "y_mean": 0.71
+        }
+      ],
       "common_expressions": {
         "happy": 1.0
       },
@@ -2331,235 +4553,312 @@
         "idle": 1.0
       },
       "reference_crops": [
-        "characters/look_061/DgbZWGZB3Yu_1.jpg",
-        "characters/look_061/DgbZWGZB3Yu_2.jpg"
+        "characters/look_061/three_quarter__DgbZWGZB3Yu_1.jpg",
+        "characters/look_061/front__DgbZWGZB3Yu_2.jpg"
+      ],
+      "reference_views": [
+        {
+          "view": "three_quarter",
+          "visible": "full_body",
+          "caption_fraction": 0.0
+        },
+        {
+          "view": "front",
+          "visible": "full_body",
+          "caption_fraction": 0.001
+        }
       ]
     },
     {
-      "id": "look_008",
-      "key": "long_side_braid|red|black|solid|black",
+      "id": "look_084",
+      "key": "none|brown|none|solid|none",
       "sightings": 2,
       "reels": [
-        "Dgh5dUMSUZN"
+        "Dggw83iSs3M"
       ],
+      "rig_type": "creature",
       "appearance": {
-        "hair_style": "long_side_braid",
-        "hair_color_name": "red",
-        "top_desc": "black suit jacket with white ruffed cravat",
-        "top_color_name": "black",
+        "hair_style": "none",
+        "hair_color_name": "brown",
+        "top_desc": "none",
+        "top_color_name": "none",
         "top_pattern": "solid",
-        "bottom_desc": "black pants",
-        "bottom_color_name": "black",
-        "shoes": "black shoes",
-        "face_style": "deadpan dots",
-        "body_type": "classic_blocky",
-        "notable": "red braid",
-        "hair_hex": "#b53310",
-        "skin_hex": "#f5f5f5",
-        "top_hex": "#1a1a1a",
-        "bottom_hex": "#1a1a1a",
+        "bottom_desc": "none",
+        "bottom_color_name": "none",
+        "shoes": "none",
+        "face_style": "six glowing orange slit eyes on faceted head",
+        "body_type": "creature",
+        "notable": "large low-poly brown bear with multiple yellow-orange slit eyes",
+        "hair_hex": "#4a2d1d",
+        "skin_hex": "#5c3a27",
+        "top_hex": "#000000",
+        "bottom_hex": "#000000",
         "accessories": []
       },
+      "appearance_note": "hex values inside 'appearance' are model guesses; 'measured_palette' is read from real pixels (y_mean 0=top of body, 1=bottom).",
+      "measured_palette": [
+        {
+          "hex": "#492922",
+          "share": 0.41,
+          "y_mean": 0.48
+        },
+        {
+          "hex": "#2a1613",
+          "share": 0.299,
+          "y_mean": 0.54
+        },
+        {
+          "hex": "#699ccb",
+          "share": 0.122,
+          "y_mean": 0.18
+        },
+        {
+          "hex": "#a77050",
+          "share": 0.083,
+          "y_mean": 0.52
+        },
+        {
+          "hex": "#b0fdcb",
+          "share": 0.049,
+          "y_mean": 0.94
+        },
+        {
+          "hex": "#41527b",
+          "share": 0.037,
+          "y_mean": 0.88
+        }
+      ],
       "common_expressions": {
-        "deadpan": 0.5,
-        "neutral": 0.5
+        "neutral": 0.5,
+        "other": 0.5
       },
       "common_actions": {
-        "walk": 0.5,
-        "idle": 0.5
+        "idle": 1.0
       },
       "reference_crops": [
-        "characters/look_008/Dgh5dUMSUZN_10.jpg",
-        "characters/look_008/Dgh5dUMSUZN_56.jpg"
+        "characters/look_084/side__Dggw83iSs3M_13.jpg",
+        "characters/look_084/front__Dggw83iSs3M_5.jpg"
+      ],
+      "reference_views": [
+        {
+          "view": "side",
+          "visible": "partial",
+          "caption_fraction": 0.001
+        },
+        {
+          "view": "front",
+          "visible": "upper_body",
+          "caption_fraction": 0.007
+        }
       ]
     },
     {
-      "id": "look_002",
-      "key": "bald_or_smooth_blonde_cap|blonde|yellow|solid|white",
+      "id": "look_085",
+      "key": "shaggy_parted|black|dark_brown|solid|black",
+      "sightings": 2,
+      "reels": [
+        "Dggw83iSs3M"
+      ],
+      "rig_type": "classic_blocky",
+      "appearance": {
+        "hair_style": "shaggy_parted",
+        "hair_color_name": "black",
+        "top_desc": "brown winter parka with white fur trim",
+        "top_color_name": "dark_brown",
+        "top_pattern": "solid",
+        "bottom_desc": "dark trousers",
+        "bottom_color_name": "black",
+        "shoes": "black blocky shoes",
+        "face_style": "squinting closed eyes with stitched mouth",
+        "body_type": "classic_blocky",
+        "notable": "fur collar coat and squinting facial expression",
+        "hair_hex": "#201c1c",
+        "skin_hex": "#f5c9a0",
+        "top_hex": "#342621",
+        "bottom_hex": "#181717",
+        "accessories": []
+      },
+      "appearance_note": "hex values inside 'appearance' are model guesses; 'measured_palette' is read from real pixels (y_mean 0=top of body, 1=bottom).",
+      "measured_palette": [
+        {
+          "hex": "#181414",
+          "share": 0.349,
+          "y_mean": 0.48
+        },
+        {
+          "hex": "#6598d2",
+          "share": 0.2,
+          "y_mean": 0.63
+        },
+        {
+          "hex": "#3d5e8a",
+          "share": 0.176,
+          "y_mean": 0.24
+        },
+        {
+          "hex": "#8e97a4",
+          "share": 0.117,
+          "y_mean": 0.78
+        },
+        {
+          "hex": "#d1a480",
+          "share": 0.102,
+          "y_mean": 0.43
+        },
+        {
+          "hex": "#705d55",
+          "share": 0.057,
+          "y_mean": 0.47
+        }
+      ],
+      "common_expressions": {
+        "annoyed": 0.5,
+        "determined": 0.5
+      },
+      "common_actions": {
+        "carry": 0.5,
+        "run": 0.5
+      },
+      "reference_crops": [
+        "characters/look_085/front__Dggw83iSs3M_15.jpg"
+      ],
+      "reference_views": [
+        {
+          "view": "front",
+          "visible": "full_body",
+          "caption_fraction": 0.012
+        }
+      ]
+    },
+    {
+      "id": "look_086",
+      "key": "slicked_back_short|black|black|other|black",
       "sightings": 2,
       "reels": [
         "Dgh5dUMSUZN"
       ],
+      "rig_type": "classic_blocky",
       "appearance": {
-        "hair_style": "bald_or_smooth_blonde_cap",
-        "hair_color_name": "blonde",
-        "top_desc": "yellowish casual shirt with chain necklace",
+        "hair_style": "slicked_back_short",
+        "hair_color_name": "black",
+        "top_desc": "black suit jacket over white shirt and black tie",
+        "top_color_name": "black",
+        "top_pattern": "other",
+        "bottom_desc": "black formal trousers",
+        "bottom_color_name": "black",
+        "shoes": "black formal dress shoes",
+        "face_style": "minimalist dot eyes and straight line mouth",
+        "body_type": "classic_blocky",
+        "notable": "classic black suited agent",
+        "hair_hex": "#1b1b1f",
+        "skin_hex": "#fbe0c4",
+        "top_hex": "#1b1b22",
+        "bottom_hex": "#1a1a20",
+        "accessories": []
+      },
+      "appearance_note": "hex values inside 'appearance' are model guesses; 'measured_palette' is read from real pixels (y_mean 0=top of body, 1=bottom).",
+      "measured_palette": [
+        {
+          "hex": "#050e21",
+          "share": 0.536,
+          "y_mean": 0.59
+        },
+        {
+          "hex": "#232d43",
+          "share": 0.175,
+          "y_mean": 0.53
+        },
+        {
+          "hex": "#605f69",
+          "share": 0.108,
+          "y_mean": 0.38
+        },
+        {
+          "hex": "#728eb4",
+          "share": 0.087,
+          "y_mean": 0.37
+        },
+        {
+          "hex": "#a1bbd7",
+          "share": 0.065,
+          "y_mean": 0.28
+        },
+        {
+          "hex": "#2a79e1",
+          "share": 0.03,
+          "y_mean": 0.07
+        }
+      ],
+      "common_expressions": {
+        "deadpan": 1.0
+      },
+      "common_actions": {
+        "idle": 1.0
+      },
+      "reference_crops": [
+        "characters/look_086/front__Dgh5dUMSUZN_1.jpg"
+      ],
+      "reference_views": [
+        {
+          "view": "front",
+          "visible": "full_body",
+          "caption_fraction": 0.012
+        }
+      ]
+    },
+    {
+      "id": "look_087",
+      "key": "none|none|yellow|solid|white",
+      "sightings": 2,
+      "reels": [
+        "Dgh5dUMSUZN"
+      ],
+      "rig_type": "classic_blocky",
+      "appearance": {
+        "hair_style": "none",
+        "hair_color_name": "none",
+        "top_desc": "yellow top with gold chain",
         "top_color_name": "yellow",
         "top_pattern": "solid",
         "bottom_desc": "white pants",
         "bottom_color_name": "white",
-        "shoes": "white shoes",
-        "face_style": "happy face",
+        "shoes": "white",
+        "face_style": "excited smile",
         "body_type": "classic_blocky",
-        "notable": "blonde theme with big smile",
-        "hair_hex": "#ebd286",
-        "skin_hex": "#f5f5f5",
-        "top_hex": "#d4c885",
-        "bottom_hex": "#ffffff",
+        "notable": "wealthy avatar",
+        "hair_hex": null,
+        "skin_hex": "#e8e5db",
+        "top_hex": "#ded287",
+        "bottom_hex": "#e6ecf2",
         "accessories": [
-          "chain necklace"
+          "gold chain"
         ]
       },
+      "appearance_note": "hex values inside 'appearance' are model guesses; 'measured_palette' is read from real pixels (y_mean 0=top of body, 1=bottom).",
+      "measured_palette": [],
       "common_expressions": {
-        "happy": 0.5,
-        "sad": 0.5
+        "excited": 0.5,
+        "other": 0.5
       },
       "common_actions": {
-        "jump": 0.5,
+        "dance": 0.5,
         "walk": 0.5
       },
       "reference_crops": [
-        "characters/look_002/Dgh5dUMSUZN_11.jpg",
-        "characters/look_002/Dgh5dUMSUZN_13.jpg"
-      ]
-    },
-    {
-      "id": "look_003",
-      "key": "bald|none|grey|solid|black",
-      "sightings": 2,
-      "reels": [
-        "Dgh5dUMSUZN"
+        "characters/look_087/three_quarter__Dgh5dUMSUZN_5.jpg",
+        "characters/look_087/side__Dgh5dUMSUZN_6.jpg"
       ],
-      "appearance": {
-        "hair_style": "bald",
-        "hair_color_name": "none",
-        "top_desc": "damaged grey shirt with blood stain",
-        "top_color_name": "grey",
-        "top_pattern": "solid",
-        "bottom_desc": "dark pants",
-        "bottom_color_name": "black",
-        "shoes": "shoes",
-        "face_style": "crying face",
-        "body_type": "classic_blocky",
-        "notable": "crying expression with tears",
-        "hair_hex": "#f5f5f5",
-        "skin_hex": "#f5f5f5",
-        "top_hex": "#8a8a8a",
-        "bottom_hex": "#1a1a1a",
-        "accessories": []
-      },
-      "common_expressions": {
-        "sad": 0.5,
-        "cry": 0.5
-      },
-      "common_actions": {
-        "idle": 1.0
-      },
-      "reference_crops": [
-        "characters/look_003/Dgh5dUMSUZN_12.jpg",
-        "characters/look_003/Dgh5dUMSUZN_14.jpg"
-      ]
-    },
-    {
-      "id": "look_062",
-      "key": "messy_spiky|blonde|green_and_black|striped|black",
-      "sightings": 2,
-      "reels": [
-        "Dgh5dUMSUZN"
-      ],
-      "appearance": {
-        "hair_style": "messy_spiky",
-        "hair_color_name": "blonde",
-        "top_desc": "long sleeve shirt",
-        "top_color_name": "green_and_black",
-        "top_pattern": "striped",
-        "bottom_desc": "shorts",
-        "bottom_color_name": "black",
-        "shoes": "black",
-        "face_style": "simple",
-        "body_type": "classic_blocky",
-        "notable": null,
-        "hair_hex": "#f5d061",
-        "skin_hex": "#f5d061",
-        "top_hex": "#2e8b57",
-        "bottom_hex": "#000000",
-        "accessories": []
-      },
-      "common_expressions": {
-        "neutral": 0.5,
-        "scared": 0.5
-      },
-      "common_actions": {
-        "idle": 1.0
-      },
-      "reference_crops": [
-        "characters/look_062/Dgh5dUMSUZN_26.jpg",
-        "characters/look_062/Dgh5dUMSUZN_24.jpg"
-      ]
-    },
-    {
-      "id": "look_063",
-      "key": "long|blue|blue|solid|black",
-      "sightings": 2,
-      "reels": [
-        "Dgh5dUMSUZN"
-      ],
-      "appearance": {
-        "hair_style": "long",
-        "hair_color_name": "blue",
-        "top_desc": "blue hoodie with cape",
-        "top_color_name": "blue",
-        "top_pattern": "solid",
-        "bottom_desc": "black pants",
-        "bottom_color_name": "black",
-        "shoes": "black",
-        "face_style": "default",
-        "body_type": "classic_blocky",
-        "notable": "blue hair and cape",
-        "hair_hex": "#0000ff",
-        "skin_hex": "#f5c5a0",
-        "top_hex": "#0000ff",
-        "bottom_hex": "#000000",
-        "accessories": [
-          "cape"
-        ]
-      },
-      "common_expressions": {
-        "neutral": 1.0
-      },
-      "common_actions": {
-        "idle": 1.0
-      },
-      "reference_crops": [
-        "characters/look_063/Dgh5dUMSUZN_40.jpg",
-        "characters/look_063/Dgh5dUMSUZN_41.jpg"
-      ]
-    },
-    {
-      "id": "look_064",
-      "key": "long|blonde|pink|other|pink",
-      "sightings": 2,
-      "reels": [
-        "Dgh5dUMSUZN"
-      ],
-      "appearance": {
-        "hair_style": "long",
-        "hair_color_name": "blonde",
-        "top_desc": "pink star pattern pajamas",
-        "top_color_name": "pink",
-        "top_pattern": "other",
-        "bottom_desc": "pink pajama pants",
-        "bottom_color_name": "pink",
-        "shoes": "white",
-        "face_style": "default",
-        "body_type": "classic_blocky",
-        "notable": "star pattern pajamas",
-        "hair_hex": "#ffd700",
-        "skin_hex": "#f5c5a0",
-        "top_hex": "#ffc0cb",
-        "bottom_hex": "#ffc0cb",
-        "accessories": []
-      },
-      "common_expressions": {
-        "sad": 0.5,
-        "neutral": 0.5
-      },
-      "common_actions": {
-        "idle": 1.0
-      },
-      "reference_crops": [
-        "characters/look_064/Dgh5dUMSUZN_45.jpg",
-        "characters/look_064/Dgh5dUMSUZN_46.jpg"
+      "reference_views": [
+        {
+          "view": "three_quarter",
+          "visible": "full_body",
+          "caption_fraction": 0.036
+        },
+        {
+          "view": "side",
+          "visible": "partial",
+          "caption_fraction": 0.0
+        }
       ]
     },
     {
@@ -2569,6 +4868,7 @@
       "reels": [
         "DghVkR2yGkj"
       ],
+      "rig_type": "classic_blocky",
       "appearance": {
         "hair_style": "glowing_wavy_hair",
         "hair_color_name": "white",
@@ -2587,6 +4887,8 @@
         "bottom_hex": "#333333",
         "accessories": []
       },
+      "appearance_note": "hex values inside 'appearance' are model guesses; 'measured_palette' is read from real pixels (y_mean 0=top of body, 1=bottom).",
+      "measured_palette": [],
       "common_expressions": {
         "neutral": 0.5,
         "surprised": 0.5
@@ -2596,8 +4898,14 @@
         "recoil": 0.5
       },
       "reference_crops": [
-        "characters/look_009/DghVkR2yGkj_8.jpg",
-        "characters/look_009/DghVkR2yGkj_18.jpg"
+        "characters/look_009/front__DghVkR2yGkj_8.jpg"
+      ],
+      "reference_views": [
+        {
+          "view": "front",
+          "visible": "upper_body",
+          "caption_fraction": 0.261
+        }
       ]
     },
     {
@@ -2607,6 +4915,7 @@
       "reels": [
         "DghVkR2yGkj"
       ],
+      "rig_type": "classic_blocky",
       "appearance": {
         "hair_style": "bald",
         "hair_color_name": "none",
@@ -2625,6 +4934,39 @@
         "bottom_hex": "#98b1b5",
         "accessories": []
       },
+      "appearance_note": "hex values inside 'appearance' are model guesses; 'measured_palette' is read from real pixels (y_mean 0=top of body, 1=bottom).",
+      "measured_palette": [
+        {
+          "hex": "#fadfb2",
+          "share": 0.245,
+          "y_mean": 0.2
+        },
+        {
+          "hex": "#b5ac94",
+          "share": 0.211,
+          "y_mean": 0.59
+        },
+        {
+          "hex": "#ccbea2",
+          "share": 0.198,
+          "y_mean": 0.5
+        },
+        {
+          "hex": "#3d3533",
+          "share": 0.141,
+          "y_mean": 0.79
+        },
+        {
+          "hex": "#9a907f",
+          "share": 0.133,
+          "y_mean": 0.64
+        },
+        {
+          "hex": "#76675b",
+          "share": 0.072,
+          "y_mean": 0.58
+        }
+      ],
       "common_expressions": {
         "happy": 1.0
       },
@@ -2632,8 +4974,14 @@
         "idle": 1.0
       },
       "reference_crops": [
-        "characters/look_065/DghVkR2yGkj_24.jpg",
-        "characters/look_065/DghVkR2yGkj_23.jpg"
+        "characters/look_065/front__DghVkR2yGkj_23.jpg"
+      ],
+      "reference_views": [
+        {
+          "view": "front",
+          "visible": "full_body",
+          "caption_fraction": 0.0
+        }
       ]
     },
     {
@@ -2643,6 +4991,7 @@
       "reels": [
         "DgjDSsjSTP5"
       ],
+      "rig_type": "other",
       "appearance": {
         "hair_style": "none",
         "hair_color_name": "red",
@@ -2661,6 +5010,8 @@
         "bottom_hex": "#ff3333",
         "accessories": []
       },
+      "appearance_note": "hex values inside 'appearance' are model guesses; 'measured_palette' is read from real pixels (y_mean 0=top of body, 1=bottom).",
+      "measured_palette": [],
       "common_expressions": {
         "neutral": 0.5,
         "surprised": 0.5
@@ -2669,8 +5020,20 @@
         "idle": 1.0
       },
       "reference_crops": [
-        "characters/look_066/DgjDSsjSTP5_24.jpg",
-        "characters/look_066/DgjDSsjSTP5_25.jpg"
+        "characters/look_066/side__DgjDSsjSTP5_24.jpg",
+        "characters/look_066/front__DgjDSsjSTP5_25.jpg"
+      ],
+      "reference_views": [
+        {
+          "view": "side",
+          "visible": "partial",
+          "caption_fraction": 0.002
+        },
+        {
+          "view": "front",
+          "visible": "full_body",
+          "caption_fraction": 0.17
+        }
       ]
     },
     {
@@ -2680,6 +5043,7 @@
       "reels": [
         "DgjDSsjSTP5"
       ],
+      "rig_type": "classic_blocky",
       "appearance": {
         "hair_style": "messy_shag",
         "hair_color_name": "red",
@@ -2698,6 +5062,39 @@
         "bottom_hex": "#303030",
         "accessories": []
       },
+      "appearance_note": "hex values inside 'appearance' are model guesses; 'measured_palette' is read from real pixels (y_mean 0=top of body, 1=bottom).",
+      "measured_palette": [
+        {
+          "hex": "#410f05",
+          "share": 0.3,
+          "y_mean": 0.46
+        },
+        {
+          "hex": "#130705",
+          "share": 0.213,
+          "y_mean": 0.75
+        },
+        {
+          "hex": "#927862",
+          "share": 0.141,
+          "y_mean": 0.43
+        },
+        {
+          "hex": "#672810",
+          "share": 0.131,
+          "y_mean": 0.28
+        },
+        {
+          "hex": "#bca690",
+          "share": 0.113,
+          "y_mean": 0.27
+        },
+        {
+          "hex": "#664935",
+          "share": 0.102,
+          "y_mean": 0.73
+        }
+      ],
       "common_expressions": {
         "neutral": 1.0
       },
@@ -2705,8 +5102,14 @@
         "idle": 1.0
       },
       "reference_crops": [
-        "characters/look_067/DgjDSsjSTP5_135.jpg",
-        "characters/look_067/DgjDSsjSTP5_134.jpg"
+        "characters/look_067/front__DgjDSsjSTP5_135.jpg"
+      ],
+      "reference_views": [
+        {
+          "view": "front",
+          "visible": "upper_body",
+          "caption_fraction": 0.005
+        }
       ]
     },
     {
@@ -2716,6 +5119,7 @@
       "reels": [
         "DgUhT6NtUcg"
       ],
+      "rig_type": "classic_blocky",
       "appearance": {
         "hair_style": "spiky_red_hair",
         "hair_color_name": "red",
@@ -2736,6 +5140,39 @@
           "whistle"
         ]
       },
+      "appearance_note": "hex values inside 'appearance' are model guesses; 'measured_palette' is read from real pixels (y_mean 0=top of body, 1=bottom).",
+      "measured_palette": [
+        {
+          "hex": "#050304",
+          "share": 0.572,
+          "y_mean": 0.65
+        },
+        {
+          "hex": "#6c564d",
+          "share": 0.116,
+          "y_mean": 0.24
+        },
+        {
+          "hex": "#987258",
+          "share": 0.103,
+          "y_mean": 0.39
+        },
+        {
+          "hex": "#481c12",
+          "share": 0.092,
+          "y_mean": 0.38
+        },
+        {
+          "hex": "#3a4d63",
+          "share": 0.086,
+          "y_mean": 0.15
+        },
+        {
+          "hex": "#a9a6a6",
+          "share": 0.032,
+          "y_mean": 0.55
+        }
+      ],
       "common_expressions": {
         "neutral": 1.0
       },
@@ -2743,7 +5180,14 @@
         "hold_item": 1.0
       },
       "reference_crops": [
-        "characters/look_068/DgUhT6NtUcg_4.jpg"
+        "characters/look_068/three_quarter__DgUhT6NtUcg_4.jpg"
+      ],
+      "reference_views": [
+        {
+          "view": "three_quarter",
+          "visible": "upper_body",
+          "caption_fraction": 0.018
+        }
       ]
     },
     {
@@ -2753,6 +5197,7 @@
       "reels": [
         "DgYc0sdv4kf"
       ],
+      "rig_type": "classic_blocky",
       "appearance": {
         "hair_style": "short_messy",
         "hair_color_name": "brown",
@@ -2771,6 +5216,39 @@
         "bottom_hex": "#ffffff",
         "accessories": []
       },
+      "appearance_note": "hex values inside 'appearance' are model guesses; 'measured_palette' is read from real pixels (y_mean 0=top of body, 1=bottom).",
+      "measured_palette": [
+        {
+          "hex": "#3a414f",
+          "share": 0.424,
+          "y_mean": 0.46
+        },
+        {
+          "hex": "#020204",
+          "share": 0.259,
+          "y_mean": 0.56
+        },
+        {
+          "hex": "#abb1bb",
+          "share": 0.16,
+          "y_mean": 0.65
+        },
+        {
+          "hex": "#232225",
+          "share": 0.061,
+          "y_mean": 0.3
+        },
+        {
+          "hex": "#999a9d",
+          "share": 0.051,
+          "y_mean": 0.39
+        },
+        {
+          "hex": "#62666e",
+          "share": 0.045,
+          "y_mean": 0.52
+        }
+      ],
       "common_expressions": {
         "sad": 1.0
       },
@@ -2778,7 +5256,14 @@
         "idle": 1.0
       },
       "reference_crops": [
-        "characters/look_069/DgYc0sdv4kf_8.jpg"
+        "characters/look_069/front__DgYc0sdv4kf_8.jpg"
+      ],
+      "reference_views": [
+        {
+          "view": "front",
+          "visible": "upper_body",
+          "caption_fraction": 0.0
+        }
       ]
     },
     {
@@ -2788,6 +5273,7 @@
       "reels": [
         "DgYc0sdv4kf"
       ],
+      "rig_type": "classic_blocky",
       "appearance": {
         "hair_style": "short",
         "hair_color_name": "brown",
@@ -2808,6 +5294,39 @@
           "sunglasses"
         ]
       },
+      "appearance_note": "hex values inside 'appearance' are model guesses; 'measured_palette' is read from real pixels (y_mean 0=top of body, 1=bottom).",
+      "measured_palette": [
+        {
+          "hex": "#020000",
+          "share": 0.371,
+          "y_mean": 0.64
+        },
+        {
+          "hex": "#4b321a",
+          "share": 0.188,
+          "y_mean": 0.38
+        },
+        {
+          "hex": "#3c1503",
+          "share": 0.144,
+          "y_mean": 0.25
+        },
+        {
+          "hex": "#b79a6f",
+          "share": 0.108,
+          "y_mean": 0.16
+        },
+        {
+          "hex": "#f1be60",
+          "share": 0.108,
+          "y_mean": 0.88
+        },
+        {
+          "hex": "#c97234",
+          "share": 0.081,
+          "y_mean": 0.57
+        }
+      ],
       "common_expressions": {
         "neutral": 1.0
       },
@@ -2815,7 +5334,14 @@
         "idle": 1.0
       },
       "reference_crops": [
-        "characters/look_070/DgYc0sdv4kf_17.jpg"
+        "characters/look_070/side__DgYc0sdv4kf_17.jpg"
+      ],
+      "reference_views": [
+        {
+          "view": "side",
+          "visible": "upper_body",
+          "caption_fraction": 0.0
+        }
       ]
     },
     {
@@ -2825,6 +5351,7 @@
       "reels": [
         "DgYc0sdv4kf"
       ],
+      "rig_type": "classic_blocky",
       "appearance": {
         "hair_style": "bun",
         "hair_color_name": "brown",
@@ -2845,6 +5372,39 @@
           "glasses"
         ]
       },
+      "appearance_note": "hex values inside 'appearance' are model guesses; 'measured_palette' is read from real pixels (y_mean 0=top of body, 1=bottom).",
+      "measured_palette": [
+        {
+          "hex": "#070b09",
+          "share": 0.277,
+          "y_mean": 0.75
+        },
+        {
+          "hex": "#2f2816",
+          "share": 0.194,
+          "y_mean": 0.21
+        },
+        {
+          "hex": "#bdb8ae",
+          "share": 0.173,
+          "y_mean": 0.62
+        },
+        {
+          "hex": "#985e5d",
+          "share": 0.147,
+          "y_mean": 0.35
+        },
+        {
+          "hex": "#753033",
+          "share": 0.126,
+          "y_mean": 0.36
+        },
+        {
+          "hex": "#508542",
+          "share": 0.083,
+          "y_mean": 0.63
+        }
+      ],
       "common_expressions": {
         "angry": 1.0
       },
@@ -2852,7 +5412,14 @@
         "talk": 1.0
       },
       "reference_crops": [
-        "characters/look_071/DgYc0sdv4kf_18.jpg"
+        "characters/look_071/three_quarter__DgYc0sdv4kf_18.jpg"
+      ],
+      "reference_views": [
+        {
+          "view": "three_quarter",
+          "visible": "upper_body",
+          "caption_fraction": 0.0
+        }
       ]
     },
     {
@@ -2862,6 +5429,7 @@
       "reels": [
         "DgYgoR4PZif"
       ],
+      "rig_type": "classic_blocky",
       "appearance": {
         "hair_style": "blonde_bun",
         "hair_color_name": "blonde",
@@ -2880,6 +5448,39 @@
         "bottom_hex": "#1a1a1a",
         "accessories": []
       },
+      "appearance_note": "hex values inside 'appearance' are model guesses; 'measured_palette' is read from real pixels (y_mean 0=top of body, 1=bottom).",
+      "measured_palette": [
+        {
+          "hex": "#040304",
+          "share": 0.263,
+          "y_mean": 0.73
+        },
+        {
+          "hex": "#99816f",
+          "share": 0.241,
+          "y_mean": 0.35
+        },
+        {
+          "hex": "#4d211a",
+          "share": 0.146,
+          "y_mean": 0.67
+        },
+        {
+          "hex": "#395250",
+          "share": 0.143,
+          "y_mean": 0.31
+        },
+        {
+          "hex": "#a4aaaa",
+          "share": 0.118,
+          "y_mean": 0.41
+        },
+        {
+          "hex": "#804949",
+          "share": 0.089,
+          "y_mean": 0.45
+        }
+      ],
       "common_expressions": {
         "angry": 1.0
       },
@@ -2887,7 +5488,14 @@
         "idle": 1.0
       },
       "reference_crops": [
-        "characters/look_072/DgYgoR4PZif_10.jpg"
+        "characters/look_072/three_quarter__DgYgoR4PZif_10.jpg"
+      ],
+      "reference_views": [
+        {
+          "view": "three_quarter",
+          "visible": "full_body",
+          "caption_fraction": 0.003
+        }
       ]
     },
     {
@@ -2897,6 +5505,7 @@
       "reels": [
         "DgYgoR4PZif"
       ],
+      "rig_type": "classic_blocky",
       "appearance": {
         "hair_style": "short_messy",
         "hair_color_name": "brown",
@@ -2915,6 +5524,39 @@
         "bottom_hex": "#000000",
         "accessories": []
       },
+      "appearance_note": "hex values inside 'appearance' are model guesses; 'measured_palette' is read from real pixels (y_mean 0=top of body, 1=bottom).",
+      "measured_palette": [
+        {
+          "hex": "#3b0506",
+          "share": 0.395,
+          "y_mean": 0.71
+        },
+        {
+          "hex": "#0b0503",
+          "share": 0.181,
+          "y_mean": 0.28
+        },
+        {
+          "hex": "#9c7f64",
+          "share": 0.177,
+          "y_mean": 0.34
+        },
+        {
+          "hex": "#9a9d99",
+          "share": 0.12,
+          "y_mean": 0.66
+        },
+        {
+          "hex": "#051638",
+          "share": 0.097,
+          "y_mean": 0.23
+        },
+        {
+          "hex": "#6c5244",
+          "share": 0.03,
+          "y_mean": 0.43
+        }
+      ],
       "common_expressions": {
         "worried": 1.0
       },
@@ -2922,7 +5564,14 @@
         "idle": 1.0
       },
       "reference_crops": [
-        "characters/look_073/DgYgoR4PZif_51.jpg"
+        "characters/look_073/front__DgYgoR4PZif_51.jpg"
+      ],
+      "reference_views": [
+        {
+          "view": "front",
+          "visible": "upper_body",
+          "caption_fraction": 0.002
+        }
       ]
     },
     {
@@ -2932,6 +5581,7 @@
       "reels": [
         "DgYgoR4PZif"
       ],
+      "rig_type": "classic_blocky",
       "appearance": {
         "hair_style": "bun",
         "hair_color_name": "blonde",
@@ -2950,6 +5600,39 @@
         "bottom_hex": "#000000",
         "accessories": []
       },
+      "appearance_note": "hex values inside 'appearance' are model guesses; 'measured_palette' is read from real pixels (y_mean 0=top of body, 1=bottom).",
+      "measured_palette": [
+        {
+          "hex": "#050303",
+          "share": 0.349,
+          "y_mean": 0.73
+        },
+        {
+          "hex": "#99816a",
+          "share": 0.268,
+          "y_mean": 0.33
+        },
+        {
+          "hex": "#a6a69c",
+          "share": 0.141,
+          "y_mean": 0.37
+        },
+        {
+          "hex": "#77604f",
+          "share": 0.105,
+          "y_mean": 0.45
+        },
+        {
+          "hex": "#2b4b5e",
+          "share": 0.076,
+          "y_mean": 0.46
+        },
+        {
+          "hex": "#6d192d",
+          "share": 0.061,
+          "y_mean": 0.5
+        }
+      ],
       "common_expressions": {
         "neutral": 1.0
       },
@@ -2957,180 +5640,77 @@
         "idle": 1.0
       },
       "reference_crops": [
-        "characters/look_074/DgYgoR4PZif_89.jpg"
+        "characters/look_074/three_quarter__DgYgoR4PZif_89.jpg"
+      ],
+      "reference_views": [
+        {
+          "view": "three_quarter",
+          "visible": "full_body",
+          "caption_fraction": 0.002
+        }
       ]
     },
     {
-      "id": "look_007",
-      "key": "short_messy_brown|brown|beige|solid|black",
+      "id": "look_088",
+      "key": "none|none|none|other|none",
       "sightings": 1,
       "reels": [
-        "Dgh5dUMSUZN"
+        "Dggw83iSs3M"
       ],
+      "rig_type": "creature",
       "appearance": {
-        "hair_style": "short_messy_brown",
-        "hair_color_name": "brown",
-        "top_desc": "dirty light colored t-shirt",
-        "top_color_name": "beige",
-        "top_pattern": "solid",
-        "bottom_desc": "dark work trousers",
-        "bottom_color_name": "black",
-        "shoes": "dark shoes",
-        "face_style": "default",
-        "body_type": "classic_blocky",
-        "notable": "mining outfit with pickaxe",
-        "hair_hex": "#5c3a21",
-        "skin_hex": "#f5f5f5",
-        "top_hex": "#dcd0bb",
-        "bottom_hex": "#2e2b29",
-        "accessories": [
-          "pickaxe"
-        ]
-      },
-      "common_expressions": {
-        "angry": 1.0
-      },
-      "common_actions": {
-        "hold_item": 1.0
-      },
-      "reference_crops": [
-        "characters/look_007/Dgh5dUMSUZN_9.jpg"
-      ]
-    },
-    {
-      "id": "look_075",
-      "key": "short_neat|black|black|solid|black",
-      "sightings": 1,
-      "reels": [
-        "Dgh5dUMSUZN"
-      ],
-      "appearance": {
-        "hair_style": "short_neat",
-        "hair_color_name": "black",
-        "top_desc": "suit jacket",
-        "top_color_name": "black",
-        "top_pattern": "solid",
-        "bottom_desc": "suit pants",
-        "bottom_color_name": "black",
-        "shoes": "black",
-        "face_style": "simple",
-        "body_type": "classic_blocky",
-        "notable": null,
+        "hair_style": "none",
+        "hair_color_name": "none",
+        "top_desc": "none",
+        "top_color_name": "none",
+        "top_pattern": "other",
+        "bottom_desc": "none",
+        "bottom_color_name": "none",
+        "shoes": "none",
+        "face_style": "minimalist otter face",
+        "body_type": "creature",
+        "notable": "green glowing dorsal arrow marks and pinkish underbelly",
         "hair_hex": "#000000",
-        "skin_hex": "#f5d061",
+        "skin_hex": "#1d2b27",
         "top_hex": "#000000",
         "bottom_hex": "#000000",
         "accessories": [
-          "red armband"
+          "yellow bell collar"
         ]
       },
-      "common_expressions": {
-        "neutral": 1.0
-      },
-      "common_actions": {
-        "idle": 1.0
-      },
-      "reference_crops": [
-        "characters/look_075/Dgh5dUMSUZN_28.jpg"
-      ]
-    },
-    {
-      "id": "look_076",
-      "key": "messy_spiky|blonde|light_blue|solid|dark_blue",
-      "sightings": 1,
-      "reels": [
-        "Dgh5dUMSUZN"
+      "appearance_note": "hex values inside 'appearance' are model guesses; 'measured_palette' is read from real pixels (y_mean 0=top of body, 1=bottom).",
+      "measured_palette": [
+        {
+          "hex": "#385474",
+          "share": 0.294,
+          "y_mean": 0.58
+        },
+        {
+          "hex": "#1e353a",
+          "share": 0.249,
+          "y_mean": 0.56
+        },
+        {
+          "hex": "#142022",
+          "share": 0.217,
+          "y_mean": 0.53
+        },
+        {
+          "hex": "#b4838a",
+          "share": 0.11,
+          "y_mean": 0.5
+        },
+        {
+          "hex": "#542828",
+          "share": 0.105,
+          "y_mean": 0.11
+        },
+        {
+          "hex": "#a7f4b4",
+          "share": 0.025,
+          "y_mean": 0.45
+        }
       ],
-      "appearance": {
-        "hair_style": "messy_spiky",
-        "hair_color_name": "blonde",
-        "top_desc": "t-shirt",
-        "top_color_name": "light_blue",
-        "top_pattern": "solid",
-        "bottom_desc": "shorts",
-        "bottom_color_name": "dark_blue",
-        "shoes": "black",
-        "face_style": "simple",
-        "body_type": "classic_blocky",
-        "notable": null,
-        "hair_hex": "#f5d061",
-        "skin_hex": "#f5d061",
-        "top_hex": "#87ceeb",
-        "bottom_hex": "#191970",
-        "accessories": []
-      },
-      "common_expressions": {
-        "neutral": 1.0
-      },
-      "common_actions": {
-        "idle": 1.0
-      },
-      "reference_crops": [
-        "characters/look_076/Dgh5dUMSUZN_31.jpg"
-      ]
-    },
-    {
-      "id": "look_077",
-      "key": "long|blonde|white|solid|beige",
-      "sightings": 1,
-      "reels": [
-        "Dgh5dUMSUZN"
-      ],
-      "appearance": {
-        "hair_style": "long",
-        "hair_color_name": "blonde",
-        "top_desc": "white blouse",
-        "top_color_name": "white",
-        "top_pattern": "solid",
-        "bottom_desc": "beige pants",
-        "bottom_color_name": "beige",
-        "shoes": "black",
-        "face_style": "default",
-        "body_type": "classic_blocky",
-        "notable": "crying expression",
-        "hair_hex": "#ffd700",
-        "skin_hex": "#f5c5a0",
-        "top_hex": "#ffffff",
-        "bottom_hex": "#f5f5dc",
-        "accessories": []
-      },
-      "common_expressions": {
-        "cry": 1.0
-      },
-      "common_actions": {
-        "idle": 1.0
-      },
-      "reference_crops": [
-        "characters/look_077/Dgh5dUMSUZN_43.jpg"
-      ]
-    },
-    {
-      "id": "look_078",
-      "key": "short_spiky|brown|beige|solid|black",
-      "sightings": 1,
-      "reels": [
-        "Dgh5dUMSUZN"
-      ],
-      "appearance": {
-        "hair_style": "short_spiky",
-        "hair_color_name": "brown",
-        "top_desc": "medieval beige tunic",
-        "top_color_name": "beige",
-        "top_pattern": "solid",
-        "bottom_desc": "dark pants",
-        "bottom_color_name": "black",
-        "shoes": "dark shoes",
-        "face_style": "classic blocky",
-        "body_type": "classic_blocky",
-        "notable": "giant spider attached to back",
-        "hair_hex": "#4a2d18",
-        "skin_hex": "#ffe0bd",
-        "top_hex": "#c6a376",
-        "bottom_hex": "#222222",
-        "accessories": [
-          "spider on back"
-        ]
-      },
       "common_expressions": {
         "neutral": 1.0
       },
@@ -3138,81 +5718,14 @@
         "walk": 1.0
       },
       "reference_crops": [
-        "characters/look_078/Dgh5dUMSUZN_65.jpg"
-      ]
-    },
-    {
-      "id": "look_079",
-      "key": "short_brownish_hair_under_cap|brown|grey|solid|black",
-      "sightings": 1,
-      "reels": [
-        "Dgh5dUMSUZN"
+        "characters/look_088/three_quarter__Dggw83iSs3M_14.jpg"
       ],
-      "appearance": {
-        "hair_style": "short_brownish_hair_under_cap",
-        "hair_color_name": "brown",
-        "top_desc": "chainmail shirt",
-        "top_color_name": "grey",
-        "top_pattern": "solid",
-        "bottom_desc": "dark trousers",
-        "bottom_color_name": "black",
-        "shoes": "dark boots",
-        "face_style": "classic blocky",
-        "body_type": "classic_blocky",
-        "notable": "spider on back and helmet/cap",
-        "hair_hex": "#4a2d18",
-        "skin_hex": "#ffe0bd",
-        "top_hex": "#888888",
-        "bottom_hex": "#1a1a1a",
-        "accessories": [
-          "spider on back"
-        ]
-      },
-      "common_expressions": {
-        "neutral": 1.0
-      },
-      "common_actions": {
-        "walk": 1.0
-      },
-      "reference_crops": [
-        "characters/look_079/Dgh5dUMSUZN_65.jpg"
-      ]
-    },
-    {
-      "id": "look_080",
-      "key": "blonde_ponytail|blonde|white|striped|white",
-      "sightings": 1,
-      "reels": [
-        "Dgh5dUMSUZN"
-      ],
-      "appearance": {
-        "hair_style": "blonde_ponytail",
-        "hair_color_name": "blonde",
-        "top_desc": "white jacket with yellow stripes",
-        "top_color_name": "white",
-        "top_pattern": "striped",
-        "bottom_desc": "white pants",
-        "bottom_color_name": "white",
-        "shoes": "white sneakers",
-        "face_style": "classic blocky",
-        "body_type": "classic_blocky",
-        "notable": "sports tracksuit with yellow accents",
-        "hair_hex": "#e6ca65",
-        "skin_hex": "#ffe0bd",
-        "top_hex": "#ffffff",
-        "bottom_hex": "#ffffff",
-        "accessories": [
-          "spider on back"
-        ]
-      },
-      "common_expressions": {
-        "neutral": 1.0
-      },
-      "common_actions": {
-        "walk": 1.0
-      },
-      "reference_crops": [
-        "characters/look_080/Dgh5dUMSUZN_67.jpg"
+      "reference_views": [
+        {
+          "view": "three_quarter",
+          "visible": "full_body",
+          "caption_fraction": 0.0
+        }
       ]
     }
   ],
@@ -3232,7 +5745,6 @@
     [
       "look_026",
       "look_028",
-      "look_003",
       "look_065"
     ],
     [
@@ -3241,29 +5753,15 @@
     ],
     [
       "look_031",
-      "look_060"
-    ],
-    [
-      "look_043",
-      "look_050"
+      "look_060",
+      "look_087",
+      "look_088"
     ],
     [
       "look_053",
       "look_069",
       "look_073"
-    ],
-    [
-      "look_058",
-      "look_078"
-    ],
-    [
-      "look_062",
-      "look_076"
-    ],
-    [
-      "look_064",
-      "look_077"
     ]
   ],
-  "note": "A look is one outfit+hair combination. Merging looks into characters needs a human/Claude review of the crops."
+  "note": "A look is one outfit+hair combination. Merging looks into characters needs a review of the crops."
 }

@@ -1,0 +1,118 @@
+[
+  {
+    "what": "reels not yet vision-analysed",
+    "count": 98,
+    "fix": "keep running the workflow (stage cuts)"
+  },
+  {
+    "what": "reels without dense frames: camera motion can't be measured",
+    "count": 37,
+    "fix": "run the workflow once with with_video=true (re-downloads reels, measures at 12 fps)"
+  },
+  {
+    "what": "expressions with fewer than 5 samples",
+    "detail": {
+      "smug": 4,
+      "big_smile": 2,
+      "laugh": 2,
+      "love": 2,
+      "determined": 1,
+      "excited": 1,
+      "sleepy": 1,
+      "confused": 1,
+      "wink": 1
+    },
+    "fix": "more reels analysed, or send reels that use these faces"
+  },
+  {
+    "what": "actions with fewer than 5 samples",
+    "detail": {
+      "recoil": 4,
+      "look_around": 3,
+      "fall": 3,
+      "carry": 3,
+      "hug": 2,
+      "dance": 2,
+      "point": 1,
+      "jump": 1,
+      "cheer": 1,
+      "shrug": 1,
+      "crouch": 1
+    },
+    "fix": "more reels analysed"
+  },
+  {
+    "what": "outfit looks seen only once",
+    "count": 8,
+    "ids": [
+      "look_068",
+      "look_069",
+      "look_070",
+      "look_071",
+      "look_072",
+      "look_073",
+      "look_074",
+      "look_088"
+    ]
+  },
+  {
+    "what": "looks with no front-facing reference",
+    "count": 14,
+    "ids": [
+      "look_032",
+      "look_037",
+      "look_044",
+      "look_083",
+      "look_055",
+      "look_057",
+      "look_058",
+      "look_087",
+      "look_068",
+      "look_070",
+      "look_071",
+      "look_072",
+      "look_074",
+      "look_088"
+    ]
+  },
+  {
+    "what": "places with fewer than 2 clean reference frames",
+    "count": 32,
+    "ids": [
+      "village_meadow",
+      "field_fence",
+      "grassy_ground",
+      "mystical_nest",
+      "volcano_exterior",
+      "tundra_clearing",
+      "layered_valley_biome",
+      "timbered_house_exterior",
+      "grassy_hills",
+      "grassy_field",
+      "path_near_hills",
+      "lawn",
+      "cottage_window",
+      "frozen_forest",
+      "canal_valley",
+      "ice_room",
+      "cobblestone_street",
+      "grassland_meadow",
+      "outdoor_meadow",
+      "mountain_forest",
+      "dark_forest",
+      "farm_gate",
+      "dirt_farmland",
+      "mine_shaft",
+      "decayed_building",
+      "suburban_street",
+      "mansion_exterior",
+      "mansion_lawn",
+      "forest_clearing",
+      "deep_dark_pit"
+    ]
+  },
+  {
+    "what": "voice, captions, music, sound effects",
+    "note": "intentionally not captured yet"
+  }
+]

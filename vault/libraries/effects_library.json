@@ -1,0 +1,49 @@
+{
+  "glow": {
+    "count": 7,
+    "reels": 1,
+    "median_cut_duration_s": 1.5,
+    "usual_shot_size": {
+      "ms": 0.429,
+      "ins": 0.143,
+      "cu": 0.143
+    },
+    "usual_action": {
+      "idle": 0.6,
+      "walk": 0.2,
+      "run": 0.2
+    },
+    "notes": [
+      "green glowing aura around egg",
+      "bright yellow glow around egg base",
+      "soft green radiance from egg",
+      "bright neon green egg glow",
+      "glowing neon green markings",
+      "yellow glowing creature eyes"
+    ],
+    "reference_crops": [
+      "effects_refs/glow/Dggw83iSs3M_3.jpg",
+      "effects_refs/glow/Dggw83iSs3M_4.jpg",
+      "effects_refs/glow/Dggw83iSs3M_5.jpg",
+      "effects_refs/glow/Dggw83iSs3M_13.jpg",
+      "effects_refs/glow/Dggw83iSs3M_14.jpg"
+    ]
+  },
+  "sparkles": {
+    "count": 1,
+    "reels": 1,
+    "median_cut_duration_s": 2.233,
+    "usual_shot_size": {
+      "ms": 1.0
+    },
+    "usual_action": {
+      "idle": 1.0
+    },
+    "notes": [
+      "floating green square leaf particles"
+    ],
+    "reference_crops": [
+      "effects_refs/sparkles/DgjxjgAyznY_1.jpg"
+    ]
+  }
+}
