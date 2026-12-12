@@ -1431,7 +1431,641 @@
         "center_y": 0.557,
         "bottom_y": 0.81
       }
+    },
+    {
+      "cut_index": 16,
+      "t0": 15.1,
+      "dur": 2.0,
+      "shot_size": "ws",
+      "camera_angle": "eye",
+      "setting": "space_sun_disc",
+      "focus_object": "split sun-moon disc with central character",
+      "background": {
+        "place_type": "space_sun_disc",
+        "layout": "Central split disc with moon left and sun right, surrounded by space and pillars",
+        "key_objects": [
+          {
+            "name": "moon_pillars",
+            "box": [
+              0.0,
+              200.0,
+              300.0,
+              400.0
+            ],
+            "color_hex": "#E0E0E0"
+          },
+          {
+            "name": "sun_pillars",
+            "box": [
+              600.0,
+              150.0,
+              900.0,
+              350.0
+            ],
+            "color_hex": "#FFD700"
+          },
+          {
+            "name": "split_disc",
+            "box": [
+              150.0,
+              250.0,
+              850.0,
+              750.0
+            ],
+            "color_hex": "#FFFFFF"
+          }
+        ],
+        "floor": "split white and gold disc surface",
+        "walls": "none",
+        "lighting": "night",
+        "sky_or_ceiling": "starry space with planets",
+        "depth": "deep",
+        "effects": "glowing yellow rings and light beams"
+      },
+      "effects": [
+        {
+          "type": "glow",
+          "box": [
+            0.0,
+            0.0,
+            1000.0,
+            1000.0
+          ],
+          "note": "yellow rings and light beams"
+        }
+      ],
+      "characters": [
+        {
+          "label": "SunMoon_split",
+          "box": [
+            430.0,
+            430.0,
+            560.0,
+            560.0
+          ],
+          "face_box": [
+            460.0,
+            460.0,
+            520.0,
+            520.0
+          ],
+          "pose": "standing on the line between sun and moon halves",
+          "holding": "",
+          "emotion_note": "calm",
+          "visible": "full_body",
+          "facing": "front",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "SunMoon_split",
+        "height_ratio": 0.13,
+        "center_x": 0.495,
+        "center_y": 0.495,
+        "bottom_y": 0.56
+      },
+      "model_used": "openrouter:openrouter/free"
+    },
+    {
+      "cut_index": 17,
+      "t0": 17.1,
+      "dur": 2.033,
+      "shot_size": "cu",
+      "camera_angle": "high",
+      "setting": "space_sun_disc",
+      "focus_object": "large dark structure descending onto platform",
+      "background": {
+        "place_type": "space_sun_disc",
+        "layout": "Large dark object top center, purple platform below, space background with nebula",
+        "key_objects": [
+          {
+            "name": "dark_structure",
+            "box": [
+              300.0,
+              0.0,
+              1000.0,
+              650.0
+            ],
+            "color_hex": "#2B2B2B"
+          },
+          {
+            "name": "platform",
+            "box": [
+              50.0,
+              500.0,
+              1000.0,
+              1000.0
+            ],
+            "color_hex": "#5D4037"
+          }
+        ],
+        "floor": "purple stone platform",
+        "walls": "none",
+        "lighting": "night",
+        "sky_or_ceiling": "starry space with purple nebula",
+        "depth": "medium",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [],
+      "model_used": "openrouter:openrouter/free"
+    },
+    {
+      "cut_index": 18,
+      "t0": 19.133,
+      "dur": 0.367,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "space_sun_disc",
+      "focus_object": "yellow-haired character in black suit",
+      "background": {
+        "place_type": "space_sun_disc",
+        "layout": "Character on tiled platform, blue pillars and railing visible, space behind",
+        "key_objects": [
+          {
+            "name": "blue_pillars",
+            "box": [
+              580.0,
+              200.0,
+              780.0,
+              500.0
+            ],
+            "color_hex": "#3B4CCA"
+          },
+          {
+            "name": "railing",
+            "box": [
+              0.0,
+              520.0,
+              300.0,
+              650.0
+            ],
+            "color_hex": "#E0E0E0"
+          },
+          {
+            "name": "platform",
+            "box": [
+              0.0,
+              550.0,
+              1000.0,
+              1000.0
+            ],
+            "color_hex": "#F0F0F0"
+          }
+        ],
+        "floor": "white tiled platform",
+        "walls": "none",
+        "lighting": "night",
+        "sky_or_ceiling": "starry space",
+        "depth": "medium",
+        "effects": "glow around character hair"
+      },
+      "effects": [
+        {
+          "type": "glow",
+          "box": [
+            380.0,
+            350.0,
+            580.0,
+            450.0
+          ],
+          "note": "yellow aura around hair"
+        }
+      ],
+      "characters": [
+        {
+          "label": "YellowHair_black_suit",
+          "box": [
+            250.0,
+            370.0,
+            660.0,
+            650.0
+          ],
+          "face_box": [
+            400.0,
+            380.0,
+            500.0,
+            460.0
+          ],
+          "pose": "standing holding a book or object",
+          "holding": "book",
+          "emotion_note": "anxious",
+          "visible": "full_body",
+          "facing": "front",
+          "expression": "worried",
+          "mouth": "open_small",
+          "eyes": "wide",
+          "brows": "worried",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "YellowHair_black_suit",
+        "height_ratio": 0.41,
+        "center_x": 0.51,
+        "center_y": 0.455,
+        "bottom_y": 0.66
+      },
+      "model_used": "openrouter:openrouter/free"
+    },
+    {
+      "cut_index": 19,
+      "t0": 19.5,
+      "dur": 0.233,
+      "shot_size": "ws",
+      "camera_angle": "high",
+      "setting": "space_sun_disc platform at night, icy area",
+      "focus_object": "Moon_glowing_figure",
+      "background": {
+        "place_type": "space_sun_disc",
+        "layout": "Icy platform foreground, railing left behind figure, lit buildings and sun structure top right, starry sky behind",
+        "key_objects": [
+          {
+            "name": "railing",
+            "box": [
+              520.0,
+              0.0,
+              660.0,
+              350.0
+            ],
+            "color_hex": "#b8c4d8"
+          },
+          {
+            "name": "distant_buildings",
+            "box": [
+              245.0,
+              640.0,
+              355.0,
+              925.0
+            ],
+            "color_hex": "#8a6d4b"
+          },
+          {
+            "name": "sun_structure",
+            "box": [
+              0.0,
+              760.0,
+              260.0,
+              1000.0
+            ],
+            "color_hex": "#f2c94c"
+          },
+          {
+            "name": "circular_platform_disc",
+            "box": [
+              460.0,
+              790.0,
+              585.0,
+              1000.0
+            ],
+            "color_hex": "#e8eef5"
+          },
+          {
+            "name": "floating_asteroid",
+            "box": [
+              270.0,
+              85.0,
+              315.0,
+              135.0
+            ],
+            "color_hex": "#6b6560"
+          }
+        ],
+        "floor": "pale icy blue-white tiled platform floor",
+        "walls": "no walls; low white railing at platform edge",
+        "lighting": "night",
+        "sky_or_ceiling": "dark purple-black starry space sky",
+        "depth": "medium",
+        "effects": "floating asteroids and glowing yellow light streaks in sky"
+      },
+      "effects": [
+        {
+          "type": "glow",
+          "box": [
+            325.0,
+            210.0,
+            765.0,
+            775.0
+          ],
+          "note": "icy blue glow around figure"
+        },
+        {
+          "type": "ice_freeze",
+          "box": [
+            325.0,
+            210.0,
+            765.0,
+            775.0
+          ],
+          "note": "ice crystal armor spikes"
+        }
+      ],
+      "characters": [
+        {
+          "label": "Moon_glowing_figure",
+          "box": [
+            325.0,
+            210.0,
+            765.0,
+            775.0
+          ],
+          "face_box": [
+            380.0,
+            405.0,
+            480.0,
+            500.0
+          ],
+          "pose": "standing front, spiky arms spread wide",
+          "holding": "none",
+          "emotion_note": "surprised open-mouth expression",
+          "visible": "full_body",
+          "facing": "front",
+          "expression": "surprised",
+          "mouth": "o_shape",
+          "eyes": "wide",
+          "brows": "none_visible",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "Moon_glowing_figure",
+        "height_ratio": 0.44,
+        "center_x": 0.492,
+        "center_y": 0.545,
+        "bottom_y": 0.765
+      },
+      "model_used": "openrouter:openrouter/free"
+    },
+    {
+      "cut_index": 20,
+      "t0": 19.733,
+      "dur": 1.167,
+      "shot_size": "two",
+      "camera_angle": "high",
+      "setting": "space_sun_disc platform at night",
+      "focus_object": "Moon_glowing_dark_top and YellowHair_plaid_shirt",
+      "background": {
+        "place_type": "space_sun_disc",
+        "layout": "Split circular platform foreground, crystal spires left, glowing sun pillar right, railing and starry sky behind",
+        "key_objects": [
+          {
+            "name": "crystal_spires",
+            "box": [
+              115.0,
+              0.0,
+              440.0,
+              195.0
+            ],
+            "color_hex": "#d9d2c2"
+          },
+          {
+            "name": "sun_pillar",
+            "box": [
+              60.0,
+              735.0,
+              425.0,
+              910.0
+            ],
+            "color_hex": "#e6c87e"
+          },
+          {
+            "name": "railing",
+            "box": [
+              330.0,
+              185.0,
+              425.0,
+              1000.0
+            ],
+            "color_hex": "#e8ddc8"
+          },
+          {
+            "name": "moon",
+            "box": [
+              50.0,
+              15.0,
+              145.0,
+              145.0
+            ],
+            "color_hex": "#fff3c4"
+          },
+          {
+            "name": "platform_disc",
+            "box": [
+              430.0,
+              0.0,
+              1000.0,
+              1000.0
+            ],
+            "color_hex": "#f5e6b8"
+          }
+        ],
+        "floor": "split circular disc, white moon half left and pale yellow su",
+        "walls": "no walls; curved white railing around platform edge",
+        "lighting": "night",
+        "sky_or_ceiling": "black starry night sky with glowing moon top left",
+        "depth": "medium",
+        "effects": "warm glow from sun pillar and moon character, floating pink "
+      },
+      "effects": [
+        {
+          "type": "glow",
+          "box": [
+            375.0,
+            120.0,
+            675.0,
+            475.0
+          ],
+          "note": "bright glow around moon character"
+        },
+        {
+          "type": "sparkles",
+          "box": [
+            250.0,
+            440.0,
+            385.0,
+            515.0
+          ],
+          "note": "pink hearts floating between characters"
+        },
+        {
+          "type": "glow",
+          "box": [
+            60.0,
+            735.0,
+            425.0,
+            910.0
+          ],
+          "note": "glowing sun pillar lamp"
+        }
+      ],
+      "characters": [
+        {
+          "label": "Moon_glowing_dark_top",
+          "box": [
+            375.0,
+            120.0,
+            675.0,
+            475.0
+          ],
+          "face_box": null,
+          "pose": "standing facing partner, one arm raised",
+          "holding": "none",
+          "emotion_note": "face turned away, glowing hair obscures face",
+          "visible": "full_body",
+          "facing": "three_quarter_back",
+          "expression": "other",
+          "mouth": "other",
+          "eyes": "other",
+          "brows": "none_visible",
+          "action": "wave"
+        },
+        {
+          "label": "YellowHair_plaid_shirt",
+          "box": [
+            370.0,
+            495.0,
+            655.0,
+            855.0
+          ],
+          "face_box": [
+            405.0,
+            620.0,
+            475.0,
+            700.0
+          ],
+          "pose": "standing in profile facing left character, arm raised",
+          "holding": "none",
+          "emotion_note": "looking at glowing partner through glasses",
+          "visible": "full_body",
+          "facing": "side_left",
+          "expression": "neutral",
+          "mouth": "other",
+          "eyes": "side_glance",
+          "brows": "none_visible",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "Moon_glowing_dark_top",
+        "height_ratio": 0.3,
+        "center_x": 0.297,
+        "center_y": 0.525,
+        "bottom_y": 0.675
+      },
+      "model_used": "openrouter:openrouter/free"
+    },
+    {
+      "cut_index": 21,
+      "t0": 20.9,
+      "dur": 0.867,
+      "shot_size": "mcu",
+      "camera_angle": "eye",
+      "setting": "space_sun_disc platform at night, close view",
+      "focus_object": "Moon_glowing_dark_top",
+      "background": {
+        "place_type": "space_sun_disc",
+        "layout": "Large cratered moon left, crystal spires center-right behind character, glowing moon in starry sky top right",
+        "key_objects": [
+          {
+            "name": "cratered_moon_planet",
+            "box": [
+              45.0,
+              0.0,
+              450.0,
+              285.0
+            ],
+            "color_hex": "#cfc8b8"
+          },
+          {
+            "name": "crystal_spires",
+            "box": [
+              230.0,
+              495.0,
+              520.0,
+              850.0
+            ],
+            "color_hex": "#ddd6c4"
+          },
+          {
+            "name": "glowing_moon",
+            "box": [
+              135.0,
+              605.0,
+              250.0,
+              765.0
+            ],
+            "color_hex": "#fff2b8"
+          },
+          {
+            "name": "partial_partner_arm",
+            "box": [
+              420.0,
+              830.0,
+              1000.0,
+              1000.0
+            ],
+            "color_hex": "#b9974f"
+          }
+        ],
+        "floor": "pale cream platform floor at bottom",
+        "walls": "no walls; open space platform edge behind character",
+        "lighting": "night",
+        "sky_or_ceiling": "black-purple starry space sky",
+        "depth": "medium",
+        "effects": "bright white glow washing out character hair and face"
+      },
+      "effects": [
+        {
+          "type": "glow",
+          "box": [
+            350.0,
+            230.0,
+            700.0,
+            700.0
+          ],
+          "note": "white glow overexposing hair and face"
+        }
+      ],
+      "characters": [
+        {
+          "label": "Moon_glowing_dark_top",
+          "box": [
+            350.0,
+            0.0,
+            1000.0,
+            975.0
+          ],
+          "face_box": [
+            430.0,
+            395.0,
+            550.0,
+            570.0
+          ],
+          "pose": "standing front, arms spread wide at sides",
+          "holding": "none",
+          "emotion_note": "gentle smiling expression, eyes closed",
+          "visible": "partial",
+          "facing": "front",
+          "expression": "happy",
+          "mouth": "smile",
+          "eyes": "closed",
+          "brows": "none_visible",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "Moon_glowing_dark_top",
+        "height_ratio": 0.65,
+        "center_x": 0.487,
+        "center_y": 0.675,
+        "bottom_y": 1.0
+      },
+      "model_used": "openrouter:openrouter/free"
     }
   ],
-  "model_calls": 4
+  "model_calls": 6
 }
