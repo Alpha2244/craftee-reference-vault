@@ -1,67 +1,191 @@
 {
   "reel_id": "DgHmVeNv99g",
-  "hook_formula": "The 0-3s hook uses a high-energy, extreme close-up of a distressed character screaming, immediately followed by a high-angle establishing shot of a dystopian world. It creates a 'curiosity gap' by presenting a bizarre premise (glass walls) that forces the viewer to watch to understand the rules.",
-  "story_arc": "Setup: Protagonist introduces a transparent world vs. a stone-walled world. Escalation: A mysterious connection (Mia) via a crack in the wall, followed by a series of escalating personal tragedies. Twist/Payoff: The protagonist climbs the wall to find they are the star of a reality TV show, with their entire life being broadcast to the 'stone' side.",
+  "hook_formula": "Dramatic high-stakes cliff hanger introducing a divided planet split by a giant wall.",
+  "story_arc": "A boy grows up in a city made entirely of transparent glass adjacent to a giant cliff wall, communicating with a mystery person through a crack in the wall until she disappears, prompting him to scale the wall only to discover his entire world is a staged reality TV show.",
   "pacing": {
     "words_per_sec": 3.41,
     "avg_cut_sec": 1.71,
     "total_cuts": 92
   },
-  "visual_style": {
-    "environments_seen": [
-      "Glass-walled suburban neighborhood",
-      "Great Wall (stone barrier)",
-      "Protagonist's bedroom",
-      "Mia's dark stone room/theater"
-    ],
-    "background_details": "Minimalist Roblox aesthetic; glass houses with interior furniture; massive, imposing stone wall; theater seating with screens on the other side.",
-    "camera_patterns": [
-      "MCU -> WS -> ECU -> POV -> Low Angle -> Wide Shot -> Over-the-Shoulder"
-    ],
-    "lighting_moods": [
-      "Bright daylight (glass side)",
-      "Dark/Shadowy (stone side)",
-      "Dramatic spotlighting (reveal)"
-    ],
-    "character_archetypes": [
-      {
-        "role": "protagonist",
-        "gender": "male",
-        "skin_hex": "#f8d08b",
-        "hair_style": "spiky",
-        "outfit_style": "red long-sleeve shirt with white stripe",
-        "primary_colors": [
-          "#ff0000",
-          "#0000ff"
-        ]
-      }
-    ],
-    "character_interactions": [
-      "Direct eye contact with camera during narration",
-      "Physical climbing of the wall",
-      "Note sliding through crack"
-    ],
-    "visual_gags_and_fx": [
-      "Red light camera indicator",
-      "Crunchy-O's cereal box",
-      "Fireworks",
-      "Scribbled sun drawing",
-      "Theater screen reveal"
-    ]
-  },
-  "shot_rhythm_template": [
+  "locations_and_objects": [
     {
-      "beat": "hook",
-      "target_sec": 1.6,
-      "cam": "mcu",
-      "move": "crash_in",
-      "energy": "high"
+      "location_name": "GreatWall_Exterior",
+      "season": "bright_day",
+      "weather": "sunny",
+      "floor_color": "#7c5936",
+      "wall_color": "#63472e",
+      "objects": [
+        "RockCliffWall",
+        "Ladder",
+        "WarningSign",
+        "RedCrossIcon",
+        "ClimbingPegs",
+        "PaperNote",
+        "GrassTile"
+      ]
+    },
+    {
+      "location_name": "GlassCity_OutdoorStreet",
+      "season": "bright_day",
+      "weather": "clear",
+      "floor_color": "#949494",
+      "wall_color": "#a1d8f5",
+      "objects": [
+        "GlassHouse",
+        "GlassSchool",
+        "StreetLight",
+        "PineTree",
+        "PowerLines",
+        "CerealBox",
+        "Trophy",
+        "Fireworks",
+        "Bench",
+        "Sidewalk"
+      ]
+    },
+    {
+      "location_name": "GlassHouse_Bedroom",
+      "season": "bright_day",
+      "weather": "clear",
+      "floor_color": "#a8784d",
+      "wall_color": "#c0e5f7",
+      "objects": [
+        "Bed",
+        "WoodenBedFrame",
+        "Pajamas",
+        "GlassWall",
+        "PaperNote",
+        "Marker",
+        "Desk",
+        "SunDrawing",
+        "Pillow",
+        "WallCrack"
+      ]
+    },
+    {
+      "location_name": "GlassHouse_DiningRoom",
+      "season": "bright_day",
+      "weather": "clear",
+      "floor_color": "#333333",
+      "wall_color": "#b8e6fe",
+      "objects": [
+        "MarbleTable",
+        "DiningChair",
+        "GlassWall",
+        "CerealBox",
+        "SmokeAlarm",
+        "CeilingLight",
+        "PhotoFrame",
+        "CardboardBox"
+      ]
+    },
+    {
+      "location_name": "StoneCity_Classroom",
+      "season": "bright_day",
+      "weather": "clear",
+      "floor_color": "#b59b7c",
+      "wall_color": "#706f6e",
+      "objects": [
+        "StoneWallBlock",
+        "SchoolDesk",
+        "WoodenChair",
+        "WallSideSign",
+        "ConcretePillar"
+      ]
+    },
+    {
+      "location_name": "ControlRoom_Auditorium",
+      "season": "bright_day",
+      "weather": "night",
+      "floor_color": "#111111",
+      "wall_color": "#0a0a0a",
+      "objects": [
+        "VideoScreen",
+        "AudienceSeat",
+        "CeilingCamera",
+        "Spotlight",
+        "StageMonitor",
+        "ReplayBanner"
+      ]
     }
   ],
-  "model_used": "gemini-3.1-flash-lite",
-  "vision_transport": "gemini_files_api_100pct",
-  "frames_analyzed_count": 315,
-  "sheets_analyzed_count": 13,
-  "source_transcript": "In my world, on our half of the planet, every wall is made of glass. Houses, schools, even bathrooms. Nobody here has a secret. If you dance in your pajamas, the whole street sees it. My neighbor sings in the shower. Badly. We all know the words now. Kids can't hide their report cards. Grandma can't hide her snacks. On the other half of the planet, it's the opposite. Every wall is thick stone. No windows. Nobody trusts anybody. Between us is the Great Wall. And there's one rule. Never cross it. The wall people will lock you in the dark forever, Dad says. Uncle Ray climbed it in 1999. We never saw him again. Our house is the last one before the Great Wall. And there's a tiny crack in it. The day I turned 12, a note slid through. Hi. I wrote back on my glass wall with a marker. Hi. Who are you? Mia, the next note said. For a year, we talked every day. She asked what the sun felt like. I asked what being alone felt like. She said it was quiet. She drew me the sun from what I told her. A yellow scribble. I kept it. Every night I fell asleep looking at the crack. She always knew things when I lost my first race, when I broke my arm. Lucky guess, she wrote. Sometimes she wrote, good job, before I even told her. And weird things happen here. Every glass house has a little red light in the corner. Smoke alarm, Dad says. Every week, a free box of crunchy-os shows up at our door. Dad always eats them right in front of the window. And whenever something big happens to me, I hear clapping from the other side of the wall. On my last birthday, the whole wall side set off fireworks. Coincidence, Mom said. Mia told me something else. Our king has a giant screen in his palace. It's always on. He laughs at it all day. Then my life started falling apart. Week one, our power went out. Only our house. Week two, a pipe burst and flooded my room. Week three, Dad lost his job. Mom cried in the kitchen. The whole street could see. Week four, our roof leaked right over my bed. And from over the wall, I heard people gasping. Every time something bad happened, the clapping got louder. Then a note slid through. They want you to cry, don't. Then Mia stopped writing. One day, five days, ten. So I did the one thing nobody ever does. I climbed the Great Wall. Mom screamed my name. Dad ran out in his socks. Halfway up, a stone broke under my foot. I hung on with one hand. My hands were bleeding. I reached the top. I jumped down into the dark and waited to be locked away. Nothing happened. Then I heard it. A thousand people breathing. Then I turned around. Every window on the wall side had a screen in it. And on every screen was me. The red lights were cameras. The crunchy-os were ads. My life was their number one TV show since the day I was born.",
-  "source_words_per_sec": 3.41
+  "visual_style": {
+    "environments_seen": [
+      "GreatWall_Exterior",
+      "GlassCity_OutdoorStreet",
+      "GlassHouse_Bedroom",
+      "GlassHouse_DiningRoom",
+      "StoneCity_Classroom",
+      "ControlRoom_Auditorium"
+    ],
+    "seasons_and_weather": [
+      "bright_day",
+      "sunny",
+      "clear",
+      "night"
+    ],
+    "all_objects_seen": [
+      "RockCliffWall",
+      "Ladder",
+      "WarningSign",
+      "RedCrossIcon",
+      "ClimbingPegs",
+      "PaperNote",
+      "GrassTile",
+      "GlassHouse",
+      "GlassSchool",
+      "StreetLight",
+      "PineTree",
+      "PowerLines",
+      "CerealBox",
+      "Trophy",
+      "Fireworks",
+      "Bench",
+      "Sidewalk",
+      "Bed",
+      "WoodenBedFrame",
+      "Pajamas",
+      "GlassWall",
+      "Marker",
+      "Desk",
+      "SunDrawing",
+      "Pillow",
+      "WallCrack",
+      "MarbleTable",
+      "DiningChair",
+      "SmokeAlarm",
+      "CeilingLight",
+      "PhotoFrame",
+      "CardboardBox",
+      "StoneWallBlock",
+      "SchoolDesk",
+      "WoodenChair",
+      "WallSideSign",
+      "ConcretePillar",
+      "VideoScreen",
+      "AudienceSeat",
+      "CeilingCamera",
+      "Spotlight",
+      "StageMonitor",
+      "ReplayBanner"
+    ],
+    "camera_patterns": [
+      "ecu -> low -> ws -> mcu -> ins -> high -> tilt -> pan -> cu"
+    ],
+    "lighting_moods": [
+      "bright_day",
+      "sunny",
+      "dramatic_shadows",
+      "dark_auditorium"
+    ],
+    "visual_gags_and_fx": [
+      "written_marker_text_overlay",
+      "fireworks_glow",
+      "screen_wall_reveal",
+      "blood_drips_on_hands"
+    ]
+  },
+  "model_used": "gemini-3.6-flash",
+  "frames_analyzed_count": 95,
+  "sheets_analyzed_count": 13
 }

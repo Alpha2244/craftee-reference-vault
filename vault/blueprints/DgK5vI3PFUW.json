@@ -1,228 +1,262 @@
 {
   "reel_id": "DgK5vI3PFUW",
-  "analysis_mode": "offline_deterministic_fallback",
-  "hook_formula": "Immediate 0-3s high-stakes action line with crash-in zoom and rapid visual cut",
-  "story_arc": "Fast hook -> rapid escalating micro-beats -> sudden twist -> comedic/dramatic payoff",
+  "hook_formula": "In this world, flowers literally bloom into real money, but the rarest seeds unlock a hidden secret.",
+  "story_arc": "In a town where plants produce cash, a poor boy living in an apartment gets barely any money from his small flowers while a greedy neighbor makes fortunes. The boy discovers a mysterious black seed that produces keys instead of cash, unlocking an underground original greenhouse with the sacred money tree. When the greedy farmer tries to seize it, the boy plants the seed in the central basin, dispersing rare money flowers across the whole town to all citizens. After moving into a comfortable home, the boy discovers a new terrifying tree growing countdown pocket watches.",
   "pacing": {
     "words_per_sec": 3.91,
     "avg_cut_sec": 1.19,
     "total_cuts": 124
   },
-  "visual_style": {
-    "environments_seen": [
-      "MusicRow",
-      "TownPool",
-      "Gym",
-      "Street",
-      "School"
-    ],
-    "camera_patterns": [
-      "mcu -> ins -> ws -> low -> ecu -> two"
-    ],
-    "lighting_moods": [
-      "sunny",
-      "bright_day",
-      "sunset"
-    ],
-    "character_archetypes": [
-      {
-        "role": "protagonist",
-        "gender": "male",
-        "outfit_style": "vibrant streetwear",
-        "primary_colors": [
-          "#1e73f2",
-          "#f5c29b"
-        ]
-      },
-      {
-        "role": "sister_or_friend",
-        "gender": "female",
-        "outfit_style": "colorful casual",
-        "primary_colors": [
-          "#ff4f8b",
-          "#f7c7a3"
-        ]
-      }
-    ],
-    "background_crowd_density": "4-6 background NPCs in wide shots",
-    "visual_gags_and_fx": [
-      "crash_in",
-      "whoosh",
-      "boom",
-      "raincloud",
-      "bolt"
-    ]
-  },
-  "shot_rhythm_template": [
+  "locations_and_objects": [
     {
-      "beat": "hook",
-      "target_sec": 1.2,
-      "cam": "mcu",
-      "move": "crash_in",
-      "energy": "high"
+      "location_name": "Town_Street",
+      "season": "summer",
+      "weather": "sunny",
+      "floor_color": "#7ca442",
+      "wall_color": "#4a92e8",
+      "objects": [
+        "SuburbanHouse",
+        "WhitePicketFence",
+        "Mailbox",
+        "TrashCan",
+        "FlowerBed",
+        "MoneyFlowerRed",
+        "MoneyFlowerDaisy",
+        "CashStack",
+        "AsphaltRoad",
+        "SidewalkPavement",
+        "AuctionHouseBuilding"
+      ]
     },
     {
-      "beat": "hook",
-      "target_sec": 1.2,
-      "cam": "ins",
-      "move": "push",
-      "energy": "high"
+      "location_name": "Farm_SunflowerField",
+      "season": "summer",
+      "weather": "sunny",
+      "floor_color": "#769e38",
+      "wall_color": "#4895ee",
+      "objects": [
+        "GiantSunflower",
+        "WoodFence",
+        "Signboard",
+        "CashParticle",
+        "FarmShed",
+        "FloatingBill"
+      ]
     },
     {
-      "beat": "escalation",
-      "target_sec": 1.2,
-      "cam": "ws",
-      "move": "reveal_push",
-      "energy": "high"
+      "location_name": "Apartment_Backyard",
+      "season": "summer",
+      "weather": "sunny",
+      "floor_color": "#7da645",
+      "wall_color": "#8fa8b8",
+      "objects": [
+        "ApartmentBuildingWall",
+        "WoodenPlanterBox",
+        "TerracottaPot",
+        "ApartmentDoor",
+        "DoorSignApt4",
+        "WateringCan",
+        "DaisyFlower",
+        "SmallRose",
+        "BlueKeyFlower",
+        "SilverKey",
+        "BlackSeed"
+      ]
     },
     {
-      "beat": "escalation",
-      "target_sec": 1.2,
-      "cam": "low",
-      "move": "creep",
-      "energy": "high"
+      "location_name": "RareSeed_AuctionStage",
+      "season": "summer",
+      "weather": "clear",
+      "floor_color": "#404040",
+      "wall_color": "#181824",
+      "objects": [
+        "AuctionBooth",
+        "SignRareSeedAuction",
+        "PedestalCylinder",
+        "GlassDisplayDome",
+        "VelvetCushionRed",
+        "DiamondLilyFlower",
+        "DiamondSparks",
+        "AuctionChairs"
+      ]
     },
     {
-      "beat": "escalation",
-      "target_sec": 1.234,
-      "cam": "ecu",
-      "move": "drift",
-      "energy": "high"
+      "location_name": "Underground_Foundations_Tunnels",
+      "season": "bright_day",
+      "weather": "clear",
+      "floor_color": "#5e432d",
+      "wall_color": "#42301f",
+      "objects": [
+        "DirtTunnelWall",
+        "CopperPipe",
+        "HangingPendantLight",
+        "ExposedTreeRoot",
+        "MetalVaultDoor",
+        "KeyholePanel",
+        "WoodSignAptBlock4Foundation"
+      ]
     },
     {
-      "beat": "escalation",
-      "target_sec": 1.2,
-      "cam": "two",
-      "move": "lock",
-      "energy": "high"
+      "location_name": "Underground_OriginalGreenhouse",
+      "season": "spring",
+      "weather": "clear",
+      "floor_color": "#63503b",
+      "wall_color": "#3f4c4c",
+      "objects": [
+        "GiantMoneyTree",
+        "GlowingSeeds",
+        "CenterGoldenBasin",
+        "WoodenPlaqueTrunk",
+        "WallPlaqueNote",
+        "RaisedGardenBed",
+        "DiamondLilyPlant",
+        "GoldCoinFlower",
+        "FloatingSparks",
+        "MoneyBriefcase",
+        "CashStackPackets",
+        "IndustrialMetalDoors"
+      ]
     },
     {
-      "beat": "escalation",
-      "target_sec": 1.2,
-      "cam": "ms",
-      "move": "crash_in",
-      "energy": "high"
+      "location_name": "Schoolyard_Front",
+      "season": "summer",
+      "weather": "sunny",
+      "floor_color": "#769e38",
+      "wall_color": "#4895ee",
+      "objects": [
+        "RedSchoolBuilding",
+        "SchoolSign",
+        "ConcretePlanterBox",
+        "DiamondLilyFlower",
+        "CashSparks"
+      ]
     },
     {
-      "beat": "escalation",
-      "target_sec": 1.533,
-      "cam": "ots",
-      "move": "push",
-      "energy": "high"
+      "location_name": "City_Park",
+      "season": "summer",
+      "weather": "sunny",
+      "floor_color": "#739b36",
+      "wall_color": "#4a92e8",
+      "objects": [
+        "ParkLawn",
+        "DeciduousTree",
+        "WoodenPlanterBed",
+        "CityParkWoodSign",
+        "GoldenRose",
+        "SilverLily",
+        "CashBurstParticles"
+      ]
     },
     {
-      "beat": "escalation",
-      "target_sec": 1.2,
-      "cam": "mcu",
-      "move": "reveal_push",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.867,
-      "cam": "ins",
-      "move": "creep",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.666,
-      "cam": "ws",
-      "move": "drift",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.5,
-      "cam": "low",
-      "move": "lock",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.2,
-      "cam": "ecu",
-      "move": "crash_in",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.2,
-      "cam": "two",
-      "move": "push",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.2,
-      "cam": "ms",
-      "move": "reveal_push",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.2,
-      "cam": "ots",
-      "move": "creep",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.2,
-      "cam": "mcu",
-      "move": "drift",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.4,
-      "cam": "ins",
-      "move": "lock",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.2,
-      "cam": "ws",
-      "move": "crash_in",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.2,
-      "cam": "low",
-      "move": "push",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.333,
-      "cam": "ecu",
-      "move": "reveal_push",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.333,
-      "cam": "two",
-      "move": "creep",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.2,
-      "cam": "ms",
-      "move": "drift",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.2,
-      "cam": "ots",
-      "move": "lock",
-      "energy": "high"
+      "location_name": "House_FrontYard_New",
+      "season": "summer",
+      "weather": "sunny",
+      "floor_color": "#79a13d",
+      "wall_color": "#4a92e8",
+      "objects": [
+        "ModernSuburbanHouse",
+        "ConcreteWalkway",
+        "BlueRoofShingles",
+        "RectangularPlanterBox",
+        "SilverLilyFlower",
+        "DaisyFlower",
+        "BlackWatchTree",
+        "HangingPocketWatches",
+        "DigitalCountdownDial"
+      ]
     }
   ],
-  "source_transcript": "In this town, flowers are basically money farms. Every flower grows real money instead of petals. And the rarer the flower, the more money it produces. Roses grow 100 dollar bills, and golden sunflowers can produce thousands of dollars every morning. Because of this, everyone owns a garden. Some families have entire farms filled with money flowers, while rich collectors spend millions buying rare seeds. But there's one flower nobody has successfully grown, the Diamond Lily. It's rumored to produce a million dollars every day. My family only had a tiny garden behind our apartment. We grew three daisies and one small rose, which barely gave us enough money to buy groceries. Meanwhile, our neighbor owned an enormous sunflower farm, and made more money in one week than my family earned in a year. One morning, I discovered a strange seed underneath our oldest flower pot. It was completely black, with a tiny golden symbol on it. I planted it immediately, hoping it would grow something valuable. The next morning, a tiny blue flower appeared. It didn't grow money. Instead, it produced a small silver key. I showed my dad, but he told me to throw it away. He said flowers sometimes produced unusual objects when their roots touched old pipes underground. But the following morning, the flower produced another key, and then another. I decided to investigate. I followed the roots beneath the garden, and discovered an old metal door hidden underneath our apartment building. The keys fit perfectly. Inside was a giant underground greenhouse filled with strange flowers. Some grew diamonds, others produced gold coins, and one enormous tree had hundreds of glowing seeds hanging from its branches. A note on the wall explained that this was the original money garden. Hundreds of years ago, every flower in town came from these seeds. But someone had stolen the rarest seeds and sold them to wealthy families, leaving ordinary people with only the cheapest varieties. Then, I heard footsteps. Our neighbor, the sunflower farmer, entered the greenhouse with several workers. He had been following me because he wanted to find the legendary seeds. He explained that he already owned most of the valuable flowers in town, but the original garden could make him richer than anyone alive. He offered to buy my black seed for an enormous amount of money. I refused, so he ordered his workers to grab it. I ran toward the glowing tree, and noticed something written on its trunk. The garden only grows when everyone can share. I suddenly understood why the rare flowers had stopped appearing. They weren't meant to belong to one person. Their seeds had to be planted across the town. I threw the black seed into the center of the greenhouse. They traveled through the pipes and appeared in gardens, parks, school yards, and empty fields. The next morning, strange flowers began growing everywhere. Families who had never owned valuable plants suddenly had golden roses and silver lilies. The sunflower farmer's private garden stopped producing money because the original garden had returned to the town. My family finally had enough money to move into a comfortable house. I even planted a small garden outside our new home. But one morning, I noticed something strange growing beside the flowers. A tiny black tree. It had no leaves, no petals, and no money. Instead, every branch was covered in little golden watches. And every watch was counting down.",
-  "source_words_per_sec": 3.91
+  "visual_style": {
+    "environments_seen": [
+      "Town_Street",
+      "Farm_SunflowerField",
+      "Apartment_Backyard",
+      "RareSeed_AuctionStage",
+      "Underground_Foundations_Tunnels",
+      "Underground_OriginalGreenhouse",
+      "Schoolyard_Front",
+      "City_Park",
+      "House_FrontYard_New"
+    ],
+    "seasons_and_weather": [
+      "summer_sunny",
+      "spring_clear",
+      "underground_lit"
+    ],
+    "all_objects_seen": [
+      "SuburbanHouse",
+      "WhitePicketFence",
+      "Mailbox",
+      "TrashCan",
+      "FlowerBed",
+      "MoneyFlowerRed",
+      "MoneyFlowerDaisy",
+      "GiantSunflower",
+      "WoodFence",
+      "Signboard",
+      "CashParticle",
+      "ApartmentBuildingWall",
+      "WoodenPlanterBox",
+      "TerracottaPot",
+      "ApartmentDoor",
+      "DoorSignApt4",
+      "WateringCan",
+      "DaisyFlower",
+      "SmallRose",
+      "BlueKeyFlower",
+      "SilverKey",
+      "BlackSeed",
+      "AuctionBooth",
+      "SignRareSeedAuction",
+      "PedestalCylinder",
+      "GlassDisplayDome",
+      "VelvetCushionRed",
+      "DiamondLilyFlower",
+      "CopperPipe",
+      "HangingPendantLight",
+      "ExposedTreeRoot",
+      "MetalVaultDoor",
+      "KeyholePanel",
+      "WoodSignAptBlock4Foundation",
+      "GiantMoneyTree",
+      "GlowingSeeds",
+      "CenterGoldenBasin",
+      "WoodenPlaqueTrunk",
+      "WallPlaqueNote",
+      "GoldCoinFlower",
+      "MoneyBriefcase",
+      "RedSchoolBuilding",
+      "CityParkWoodSign",
+      "BlackWatchTree",
+      "HangingPocketWatches"
+    ],
+    "camera_patterns": [
+      "low_angle_worm_eye",
+      "medium_close_up",
+      "wide_establishing",
+      "insert_macro_detail",
+      "slow_push_in",
+      "crash_zoom_dramatic",
+      "eye_level_medium"
+    ],
+    "lighting_moods": [
+      "bright_day",
+      "sunny",
+      "underground_warm_glow",
+      "mystical_illuminated_greenhouse",
+      "sunset_golden_hour"
+    ],
+    "visual_gags_and_fx": [
+      "floating_cash_bursts",
+      "money_raining_from_flower_heads",
+      "glowing_sparkle_particles",
+      "power_symbol_seed_glow",
+      "expanding_golden_shockwave_ring",
+      "seeds_shooting_through_pipes_tunnel_vortex",
+      "animated_digital_countdown_watch_faces"
+    ]
+  },
+  "model_used": "gemini-3.8-flash",
+  "frames_analyzed_count": 132,
+  "sheets_analyzed_count": 24
 }
