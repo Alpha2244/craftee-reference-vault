@@ -1,58 +1,59 @@
 {
   "stationary": {
-    "count": 68,
+    "count": 225,
     "speed_screen_widths_per_s_median": 0.0,
     "speed_words": {
-      "none": 0.941,
-      "normal": 0.044,
-      "slow": 0.015
+      "none": 0.982,
+      "normal": 0.013,
+      "slow": 0.004
     },
     "direction": {
-      "none": 0.956,
-      "left": 0.044
+      "none": 0.987,
+      "left": 0.013
     },
     "height_change_median": 0.0,
-    "mouth_moving_share": 0.52,
-    "camera_follows_share": 0.12,
+    "mouth_moving_share": 0.58,
+    "camera_follows_share": 0.04,
     "pose_start_examples": [
-      "sitting at desk, smiling",
+      "standing in background",
+      "standing facing forward",
       "sitting at desk",
-      "sitting at desk, facing forward",
-      "standing upright, facing forward",
-      "standing with smile"
+      "sitting at desk, smiling",
+      "standing"
     ],
     "pose_end_examples": [
-      "sitting at desk, smiling",
+      "standing in background",
       "sitting at desk",
-      "panned off screen left",
-      "sitting at desk, facing forward",
-      "standing, then out of view"
+      "standing facing forward",
+      "sitting at desk, smiling",
+      "standing"
     ],
     "special_notes": [
+      "character is static while speaking",
+      "character is static",
+      "background character",
+      "character is sitting and talking",
       "subtitles change across frames",
-      "camera zooms in on character",
-      "camera pans right across row",
-      "head bobs slightly up and down",
-      "speaking, camera pans to red figure",
-      "remain in place, no translation"
+      "camera zooms in on character"
     ]
   },
   "walk": {
-    "count": 19,
-    "speed_screen_widths_per_s_median": 0.3,
+    "count": 30,
+    "speed_screen_widths_per_s_median": 0.175,
     "speed_words": {
-      "normal": 0.895,
-      "slow": 0.053,
-      "fast": 0.053
+      "normal": 0.933,
+      "slow": 0.033,
+      "fast": 0.033
     },
     "direction": {
-      "right": 0.579,
-      "toward_camera": 0.263,
-      "away_from_camera": 0.158
+      "right": 0.467,
+      "toward_camera": 0.3,
+      "away_from_camera": 0.133,
+      "down": 0.033
     },
     "height_change_median": 0.0,
-    "mouth_moving_share": 0.59,
-    "camera_follows_share": 0.26,
+    "mouth_moving_share": 0.53,
+    "camera_follows_share": 0.23,
     "pose_start_examples": [
       "standing with arms out",
       "standing",
@@ -77,21 +78,22 @@
     ]
   },
   "other": {
-    "count": 11,
-    "speed_screen_widths_per_s_median": 0.104,
+    "count": 18,
+    "speed_screen_widths_per_s_median": 0.032,
     "speed_words": {
-      "normal": 0.636,
-      "fast": 0.364
+      "normal": 0.556,
+      "fast": 0.222,
+      "none": 0.222
     },
     "direction": {
-      "toward_camera": 0.273,
-      "none": 0.273,
-      "up": 0.182,
-      "right": 0.182
+      "none": 0.556,
+      "toward_camera": 0.167,
+      "up": 0.111,
+      "right": 0.111
     },
-    "height_change_median": 0.26,
-    "mouth_moving_share": 0.86,
-    "camera_follows_share": 0.36,
+    "height_change_median": 0.012,
+    "mouth_moving_share": 0.73,
+    "camera_follows_share": 0.22,
     "pose_start_examples": [
       "standing in room background",
       "standing inside doorway",
@@ -116,70 +118,219 @@
     ]
   },
   "fly_float": {
-    "count": 4,
-    "speed_screen_widths_per_s_median": 0.307,
+    "count": 8,
+    "speed_screen_widths_per_s_median": 0.0,
     "speed_words": {
-      "fast": 0.5,
-      "normal": 0.5
+      "fast": 0.375,
+      "normal": 0.375,
+      "slow": 0.125,
+      "none": 0.125
     },
     "direction": {
-      "up": 0.75,
-      "right": 0.25
-    },
-    "height_change_median": 0.0,
-    "mouth_moving_share": 1.0,
-    "camera_follows_share": 0.5,
-    "pose_start_examples": [
-      "swinging back",
-      "standing upright, arms at sides",
-      "hovering near ceiling, rockets active",
-      "flying with flames"
-    ],
-    "pose_end_examples": [
-      "swinging high up, hat flying off",
-      "floating high, arms slightly out",
-      "hovering near ceiling, rockets active",
-      "landing near door"
-    ],
-    "special_notes": [
-      "swinging high with hat flying off",
-      "rockets ignite on legs and arms, propelling upward.",
-      "hovers steadily near the ceiling tiles.",
-      "engulfed in fire effects"
-    ]
-  },
-  "turn": {
-    "count": 4,
-    "speed_screen_widths_per_s_median": 0.167,
-    "speed_words": {
-      "normal": 0.75,
-      "fast": 0.25
-    },
-    "direction": {
-      "away_from_camera": 0.5,
-      "toward_camera": 0.25,
-      "none": 0.25
+      "up": 0.5,
+      "none": 0.25,
+      "right": 0.125,
+      "away_from_camera": 0.125
     },
     "height_change_median": 0.0,
     "mouth_moving_share": 1.0,
     "camera_follows_share": 0.25,
     "pose_start_examples": [
+      "swinging back",
+      "standing upright, arms at sides",
+      "hovering near ceiling, rockets active",
+      "flying with flames",
+      "flying up close to camera"
+    ],
+    "pose_end_examples": [
+      "swinging high up, hat flying off",
+      "floating high, arms slightly out",
+      "hovering near ceiling, rockets active",
+      "landing near door",
+      "flying away towards mountains"
+    ],
+    "special_notes": [
+      "swinging high with hat flying off",
+      "rockets ignite on legs and arms, propelling upward.",
+      "hovers steadily near the ceiling tiles.",
+      "engulfed in fire effects",
+      "character launches into the sky.",
+      "character is hovering in the air"
+    ]
+  },
+  "fall": {
+    "count": 8,
+    "speed_screen_widths_per_s_median": 0.151,
+    "speed_words": {
+      "normal": 0.75,
+      "fast": 0.25
+    },
+    "direction": {
+      "down": 0.875,
+      "diagonal": 0.125
+    },
+    "height_change_median": -0.033,
+    "mouth_moving_share": 0.0,
+    "camera_follows_share": 0.0,
+    "pose_start_examples": [
+      "laying down",
+      "climbing high up cliff",
+      "tumbling through air down slope",
+      "reaching down",
+      "standing on dock"
+    ],
+    "pose_end_examples": [
+      "only helmet and arm visible at bottom",
+      "landing and standing on rocky hill",
+      "falling into water",
+      "splash in water",
+      "lying down underwater"
+    ],
+    "special_notes": [
+      "rocks fall down past the character",
+      "mountain of debris collapses behind",
+      "jumps or falls down into the water.",
+      "falls from dock into water",
+      "character falls backward underwater",
+      "character appears in final frame only"
+    ]
+  },
+  "stand_up": {
+    "count": 6,
+    "speed_screen_widths_per_s_median": 0.069,
+    "speed_words": {
+      "normal": 0.667,
+      "fast": 0.333
+    },
+    "direction": {
+      "up": 0.5,
+      "toward_camera": 0.167,
+      "none": 0.167,
+      "diagonal": 0.167
+    },
+    "height_change_median": 0.08,
+    "mouth_moving_share": 0.67,
+    "camera_follows_share": 0.17,
+    "pose_start_examples": [
+      "seated in classroom background",
+      "sitting on bench",
+      "lying on back looking up",
+      "underwater",
+      "sitting in wooden boat"
+    ],
+    "pose_end_examples": [
+      "standing up with arms raised cheering",
+      "standing by bag",
+      "standing up ready to shoot",
+      "emerging from water",
+      "standing inside structure beam spotlight"
+    ],
+    "special_notes": [
+      "stands up near backpack",
+      "character quickly gets up from a fallen pose.",
+      "pops up out of the water unexpectedly.",
+      "character stands up from boat into spotlight",
+      "scene transitions to group celebration"
+    ]
+  },
+  "dance": {
+    "count": 5,
+    "speed_screen_widths_per_s_median": 0.0,
+    "speed_words": {
+      "normal": 1.0
+    },
+    "direction": {
+      "none": 1.0
+    },
+    "height_change_median": 0.0,
+    "mouth_moving_share": 1.0,
+    "camera_follows_share": 0.0,
+    "pose_start_examples": [
+      "arm raised in doorway",
+      "landing from air",
+      "dancing in place",
+      "standing facing forward",
+      "standing dancing"
+    ],
+    "pose_end_examples": [
+      "standing in doorway cheering",
+      "doing sprinkler dance",
+      "dancing in place",
+      "standing facing forward",
+      "standing dancing"
+    ],
+    "special_notes": [
+      "joyful pose inside doorway",
+      "performs sprinkler emote",
+      "dancing rhythmically with arms moving",
+      "dancing rhythmically in a line",
+      "dancing rhythmically next to others"
+    ]
+  },
+  "turn": {
+    "count": 5,
+    "speed_screen_widths_per_s_median": 0.334,
+    "speed_words": {
+      "normal": 0.8,
+      "fast": 0.2
+    },
+    "direction": {
+      "away_from_camera": 0.4,
+      "none": 0.4,
+      "toward_camera": 0.2
+    },
+    "height_change_median": 0.0,
+    "mouth_moving_share": 1.0,
+    "camera_follows_share": 0.2,
+    "pose_start_examples": [
       "standing facing forward arms out",
       "back to camera",
       "standing upright, facing forward",
-      "back view, arms down"
+      "back view, arms down",
+      "standing facing forward"
     ],
     "pose_end_examples": [
       "back to camera",
       "facing camera angry",
       "standing upright, facing backward",
-      "front view, arms out"
+      "front view, arms out",
+      "turning around to face away"
     ],
     "special_notes": [
       "turns to show back of head",
       "turns around with angry expression",
       "character turns around to face away",
-      "rockets unfold and ignite at feet"
+      "rockets unfold and ignite at feet",
+      "character pivots around while speaking."
+    ]
+  },
+  "sit_down": {
+    "count": 3,
+    "speed_screen_widths_per_s_median": 0.0,
+    "speed_words": {
+      "normal": 1.0
+    },
+    "direction": {
+      "none": 0.667,
+      "up": 0.333
+    },
+    "height_change_median": 0.0,
+    "mouth_moving_share": 1.0,
+    "camera_follows_share": 0.0,
+    "pose_start_examples": [
+      "holding barbell down",
+      "sitting on edge",
+      "sitting in boat"
+    ],
+    "pose_end_examples": [
+      "lifting barbell up overhead",
+      "sitting on edge",
+      "sitting in boat"
+    ],
+    "special_notes": [
+      "lifts heavy weights upwards",
+      "sitting on dock edge",
+      "sitting in a small rowboat"
     ]
   },
   "run": {
@@ -208,61 +359,12 @@
       "exits scene quickly"
     ]
   },
-  "stand_up": {
-    "count": 2,
-    "speed_screen_widths_per_s_median": 0.118,
-    "speed_words": {
-      "normal": 1.0
-    },
-    "direction": {
-      "toward_camera": 0.5,
-      "none": 0.5
-    },
-    "height_change_median": 0.275,
-    "mouth_moving_share": 1.0,
-    "camera_follows_share": 0.5,
-    "pose_start_examples": [
-      "seated in classroom background",
-      "sitting on bench"
-    ],
-    "pose_end_examples": [
-      "standing up with arms raised cheering",
-      "standing by bag"
-    ],
-    "special_notes": [
-      "stands up near backpack"
-    ]
-  },
-  "dance": {
-    "count": 2,
-    "speed_screen_widths_per_s_median": 0.231,
-    "speed_words": {
-      "normal": 1.0
-    },
-    "direction": {
-      "none": 1.0
-    },
-    "height_change_median": 0.0,
-    "mouth_moving_share": 1.0,
-    "camera_follows_share": 0.0,
-    "pose_start_examples": [
-      "arm raised in doorway",
-      "landing from air"
-    ],
-    "pose_end_examples": [
-      "standing in doorway cheering",
-      "doing sprinkler dance"
-    ],
-    "special_notes": [
-      "joyful pose inside doorway",
-      "performs sprinkler emote"
-    ]
-  },
   "shake_tremble": {
-    "count": 1,
+    "count": 2,
     "speed_screen_widths_per_s_median": 0.0,
     "speed_words": {
-      "fast": 1.0
+      "fast": 0.5,
+      "normal": 0.5
     },
     "direction": {
       "none": 1.0
@@ -271,13 +373,16 @@
     "mouth_moving_share": 1.0,
     "camera_follows_share": 0.0,
     "pose_start_examples": [
-      "hands on head cowering"
+      "hands on head cowering",
+      "standing with arms down"
     ],
     "pose_end_examples": [
-      "scared expression with wide open mouth"
+      "scared expression with wide open mouth",
+      "screaming with arms raised"
     ],
     "special_notes": [
-      "excitedly reacting to fireworks"
+      "excitedly reacting to fireworks",
+      "principal reacts by raising arms and opening mouth."
     ]
   },
   "fight_hit": {
@@ -300,6 +405,28 @@
     ],
     "special_notes": [
       "hits boy with book"
+    ]
+  },
+  "crawl": {
+    "count": 1,
+    "speed_screen_widths_per_s_median": 0.192,
+    "speed_words": {
+      "normal": 1.0
+    },
+    "direction": {
+      "toward_camera": 1.0
+    },
+    "height_change_median": 0.05,
+    "mouth_moving_share": 0.0,
+    "camera_follows_share": 0.0,
+    "pose_start_examples": [
+      "wolf creature running forward"
+    ],
+    "pose_end_examples": [
+      "crawling on all fours forward"
+    ],
+    "special_notes": [
+      "wolf creature transforms into crawling stance approaching camera."
     ]
   }
 }

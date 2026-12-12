@@ -1,156 +1,341 @@
 {
   "reel_id": "DgYc0sdv4kf",
+  "schema": 3,
   "complete": true,
   "roster": {
-    "GreenHairBoy": {
+    "green_hair_boy": {
       "first_cut": 0,
       "appearance": {
         "hair_style": "spiky",
         "hair_color_name": "green",
         "hair_hex": "#00ff00",
-        "skin_hex": "#f5d0a9",
+        "skin_hex": "#f8d08b",
         "top_desc": "striped long sleeve shirt",
         "top_color_name": "green_and_black",
         "top_hex": "#00ff00",
         "top_pattern": "striped",
-        "bottom_desc": "black pants",
+        "bottom_desc": "pants",
         "bottom_color_name": "black",
         "bottom_hex": "#000000",
-        "shoes": "black",
-        "accessories": [],
-        "face_style": "default",
-        "body_type": "classic_blocky",
-        "notable": "distinctive green hair"
-      }
-    },
-    "BlackHairGirl": {
-      "first_cut": 0,
-      "appearance": {
-        "hair_style": "straight_bob",
-        "hair_color_name": "black",
-        "hair_hex": "#000000",
-        "skin_hex": "#f5d0a9",
-        "top_desc": "black blazer over white shirt",
-        "top_color_name": "black",
-        "top_hex": "#000000",
-        "top_pattern": "solid",
-        "bottom_desc": "black skirt",
-        "bottom_color_name": "black",
-        "bottom_hex": "#000000",
-        "shoes": "black",
-        "accessories": [],
-        "face_style": "default",
-        "body_type": "classic_blocky",
-        "notable": "resembles Wednesday Addams"
-      }
-    },
-    "Mom": {
-      "first_cut": 0,
-      "appearance": {
-        "hair_style": "shoulder_length",
-        "hair_color_name": "brown",
-        "hair_hex": "#a0522d",
-        "skin_hex": "#f5d0a9",
-        "top_desc": "red double-breasted blazer",
-        "top_color_name": "red",
-        "top_hex": "#8b0000",
-        "top_pattern": "solid",
-        "bottom_desc": "black pants",
-        "bottom_color_name": "black",
-        "bottom_hex": "#000000",
-        "shoes": "white",
-        "accessories": [],
-        "face_style": "default",
-        "body_type": "classic_blocky",
-        "notable": "appears in portraits and kitchen"
-      }
-    },
-    "Prisoner": {
-      "first_cut": 8,
-      "appearance": {
-        "hair_style": "short_messy",
-        "hair_color_name": "brown",
-        "hair_hex": "#3d2b1f",
-        "skin_hex": "#f8d08b",
-        "top_desc": "striped_prison_uniform",
-        "top_color_name": "black_and_white",
-        "top_hex": "#ffffff",
-        "top_pattern": "striped",
-        "bottom_desc": "striped_prison_pants",
-        "bottom_color_name": "black_and_white",
-        "bottom_hex": "#ffffff",
         "shoes": "none_visible",
         "accessories": [],
         "face_style": "classic",
         "body_type": "classic_blocky",
-        "notable": "wearing prison stripes"
+        "notable": "distinctive green spiky hair"
       }
     },
-    "President": {
-      "first_cut": 8,
+    "black_hair_girl": {
+      "first_cut": 0,
       "appearance": {
-        "hair_style": "short_neat",
-        "hair_color_name": "brown",
-        "hair_hex": "#3d2b1f",
-        "skin_hex": "#d2a679",
-        "top_desc": "suit_jacket_with_tie",
-        "top_color_name": "navy_blue",
-        "top_hex": "#1a237e",
+        "hair_style": "long_straight",
+        "hair_color_name": "black",
+        "hair_hex": "#000000",
+        "skin_hex": "#f8d08b",
+        "top_desc": "blazer with white shirt",
+        "top_color_name": "black",
+        "top_hex": "#000000",
         "top_pattern": "solid",
-        "bottom_desc": "suit_pants",
+        "bottom_desc": "skirt",
         "bottom_color_name": "black",
         "bottom_hex": "#000000",
-        "shoes": "formal_shoes",
+        "shoes": "none_visible",
         "accessories": [],
         "face_style": "classic",
         "body_type": "classic_blocky",
-        "notable": "wearing a suit and red tie"
+        "notable": "school uniform"
       }
     },
-    "SecretService": {
-      "first_cut": 16,
+    "agent_one": {
+      "first_cut": 0,
       "appearance": {
         "hair_style": "short",
-        "hair_color_name": "brown",
-        "hair_hex": "#4b2c20",
-        "skin_hex": "#d2b48c",
+        "hair_color_name": "black",
+        "hair_hex": "#000000",
+        "skin_hex": "#f8d08b",
         "top_desc": "suit jacket",
         "top_color_name": "black",
         "top_hex": "#000000",
         "top_pattern": "solid",
-        "bottom_desc": "suit pants",
+        "bottom_desc": "pants",
         "bottom_color_name": "black",
         "bottom_hex": "#000000",
-        "shoes": "black shoes",
+        "shoes": "none_visible",
         "accessories": [
           "sunglasses"
         ],
-        "face_style": "mustache",
+        "face_style": "classic",
+        "body_type": "classic_blocky",
+        "notable": "wearing sunglasses"
+      }
+    },
+    "agent_two": {
+      "first_cut": 0,
+      "appearance": {
+        "hair_style": "short",
+        "hair_color_name": "black",
+        "hair_hex": "#000000",
+        "skin_hex": "#8d5524",
+        "top_desc": "suit jacket",
+        "top_color_name": "black",
+        "top_hex": "#000000",
+        "top_pattern": "solid",
+        "bottom_desc": "pants",
+        "bottom_color_name": "black",
+        "bottom_hex": "#000000",
+        "shoes": "none_visible",
+        "accessories": [
+          "sunglasses"
+        ],
+        "face_style": "classic",
+        "body_type": "classic_blocky",
+        "notable": "wearing sunglasses"
+      }
+    },
+    "brown_hair_girl": {
+      "first_cut": 6,
+      "appearance": {
+        "hair_style": "shoulder_length_straight",
+        "hair_color_name": "brown",
+        "hair_hex": "#8b4513",
+        "skin_hex": "#f5d0a9",
+        "top_desc": "red_blazer",
+        "top_color_name": "red",
+        "top_hex": "#8b0000",
+        "top_pattern": "solid",
+        "bottom_desc": "black_pants",
+        "bottom_color_name": "black",
+        "bottom_hex": "#000000",
+        "shoes": "white_boots",
+        "accessories": [],
+        "face_style": "classic_roblox",
         "body_type": "classic_blocky",
         "notable": "null"
       }
     },
-    "Teacher": {
-      "first_cut": 16,
+    "prisoner_boy": {
+      "first_cut": 6,
+      "appearance": {
+        "hair_style": "messy_short",
+        "hair_color_name": "black",
+        "hair_hex": "#000000",
+        "skin_hex": "#f5d0a9",
+        "top_desc": "striped_shirt",
+        "top_color_name": "black_and_white",
+        "top_hex": "#ffffff",
+        "top_pattern": "striped",
+        "bottom_desc": "striped_pants",
+        "bottom_color_name": "black_and_white",
+        "bottom_hex": "#ffffff",
+        "shoes": "none_visible",
+        "accessories": [],
+        "face_style": "classic_roblox",
+        "body_type": "classic_blocky",
+        "notable": "null"
+      }
+    },
+    "president_boy": {
+      "first_cut": 9,
+      "appearance": {
+        "hair_style": "short_brown",
+        "hair_color_name": "brown",
+        "hair_hex": "#4b3621",
+        "skin_hex": "#d2b48c",
+        "top_desc": "suit_jacket",
+        "top_color_name": "navy",
+        "top_hex": "#000080",
+        "top_pattern": "solid",
+        "bottom_desc": "dress_pants",
+        "bottom_color_name": "black",
+        "bottom_hex": "#000000",
+        "shoes": "black_dress_shoes",
+        "accessories": [
+          "red_tie"
+        ],
+        "face_style": "classic",
+        "body_type": "classic_blocky",
+        "notable": "null"
+      }
+    },
+    "suit_man": {
+      "first_cut": 12,
+      "appearance": {
+        "hair_style": "short_neat",
+        "hair_color_name": "black",
+        "hair_hex": "#000000",
+        "skin_hex": "#d2b48c",
+        "top_desc": "dark blue suit jacket with red tie",
+        "top_color_name": "dark_blue",
+        "top_hex": "#191970",
+        "top_pattern": "solid",
+        "bottom_desc": "dark blue trousers",
+        "bottom_color_name": "dark_blue",
+        "bottom_hex": "#191970",
+        "shoes": "black",
+        "accessories": [],
+        "face_style": "classic",
+        "body_type": "classic_blocky",
+        "notable": "authority figure"
+      }
+    },
+    "teacher_woman": {
+      "first_cut": 18,
       "appearance": {
         "hair_style": "bun",
         "hair_color_name": "brown",
-        "hair_hex": "#65350f",
-        "skin_hex": "#d2b48c",
+        "hair_hex": "#65351f",
+        "skin_hex": "#d2a07d",
         "top_desc": "pink vest over white shirt",
         "top_color_name": "pink",
-        "top_hex": "#ff69b4",
+        "top_hex": "#d95775",
         "top_pattern": "solid",
-        "bottom_desc": "skirt",
-        "bottom_color_name": "white",
-        "bottom_hex": "#ffffff",
-        "shoes": "other",
+        "bottom_desc": "black skirt",
+        "bottom_color_name": "black",
+        "bottom_hex": "#1b1b1b",
+        "shoes": "null",
         "accessories": [
           "glasses"
         ],
-        "face_style": "default",
+        "face_style": "classic",
         "body_type": "classic_blocky",
         "notable": "null"
+      }
+    },
+    "press_blonde_boy": {
+      "first_cut": 18,
+      "appearance": {
+        "hair_style": "spiky",
+        "hair_color_name": "blonde",
+        "hair_hex": "#fce06e",
+        "skin_hex": "#f5c5a0",
+        "top_desc": "white shirt with blue sleeves",
+        "top_color_name": "white",
+        "top_hex": "#ffffff",
+        "top_pattern": "solid",
+        "bottom_desc": "light blue jeans",
+        "bottom_color_name": "light_blue",
+        "bottom_hex": "#a0c8e8",
+        "shoes": "null",
+        "accessories": [
+          "glasses",
+          "camera"
+        ],
+        "face_style": "classic",
+        "body_type": "classic_blocky",
+        "notable": "null"
+      }
+    },
+    "press_black_hair_boy": {
+      "first_cut": 18,
+      "appearance": {
+        "hair_style": "messy",
+        "hair_color_name": "black",
+        "hair_hex": "#222222",
+        "skin_hex": "#8d6748",
+        "top_desc": "white shirt",
+        "top_color_name": "white",
+        "top_hex": "#ffffff",
+        "top_pattern": "solid",
+        "bottom_desc": "blue jeans",
+        "bottom_color_name": "blue",
+        "bottom_hex": "#3a5a96",
+        "shoes": "null",
+        "accessories": [
+          "camera"
+        ],
+        "face_style": "classic",
+        "body_type": "classic_blocky",
+        "notable": "null"
+      }
+    },
+    "press_orange_hair_girl": {
+      "first_cut": 18,
+      "appearance": {
+        "hair_style": "long",
+        "hair_color_name": "orange",
+        "hair_hex": "#d96d2d",
+        "skin_hex": "#f5c5a0",
+        "top_desc": "white shirt with purple sleeves",
+        "top_color_name": "white",
+        "top_hex": "#ffffff",
+        "top_pattern": "solid",
+        "bottom_desc": "black jeans",
+        "bottom_color_name": "black",
+        "bottom_hex": "#1b1b1b",
+        "shoes": "null",
+        "accessories": [
+          "glasses",
+          "camera"
+        ],
+        "face_style": "classic",
+        "body_type": "classic_blocky",
+        "notable": "null"
+      }
+    },
+    "press_bald_boy": {
+      "first_cut": 18,
+      "appearance": {
+        "hair_style": "none",
+        "hair_color_name": "none",
+        "hair_hex": "#000000",
+        "skin_hex": "#f5c5a0",
+        "top_desc": "blue shirt with black vest",
+        "top_color_name": "blue",
+        "top_hex": "#3a5a96",
+        "top_pattern": "solid",
+        "bottom_desc": "light blue jeans",
+        "bottom_color_name": "light_blue",
+        "bottom_hex": "#a0c8e8",
+        "shoes": "null",
+        "accessories": [
+          "camera"
+        ],
+        "face_style": "classic",
+        "body_type": "classic_blocky",
+        "notable": "null"
+      }
+    },
+    "mother_woman": {
+      "first_cut": 24,
+      "appearance": {
+        "hair_style": "bob",
+        "hair_color_name": "brown",
+        "hair_hex": "#6b3e2a",
+        "skin_hex": "#c68e65",
+        "top_desc": "dark red blazer over black top",
+        "top_color_name": "dark_red",
+        "top_hex": "#661a1a",
+        "top_pattern": "solid",
+        "bottom_desc": "black pants",
+        "bottom_color_name": "black",
+        "bottom_hex": "#000000",
+        "shoes": "none_visible",
+        "accessories": [],
+        "face_style": "default",
+        "body_type": "classic_blocky",
+        "notable": "angry expression"
+      }
+    },
+    "black_hair_girl_v2": {
+      "first_cut": 30,
+      "appearance": {
+        "hair_style": "long_straight",
+        "hair_color_name": "black",
+        "hair_hex": "#000000",
+        "skin_hex": "#d29d7d",
+        "top_desc": "black_blazer_white_shirt_tie",
+        "top_color_name": "black",
+        "top_hex": "#000000",
+        "top_pattern": "solid",
+        "bottom_desc": "black_pleated_skirt",
+        "bottom_color_name": "black",
+        "bottom_hex": "#000000",
+        "shoes": "black_boots",
+        "accessories": [
+          "white_leg_warmers"
+        ],
+        "face_style": "blushing_smile",
+        "body_type": "classic_blocky",
+        "notable": "blushing_cheeks"
       }
     }
   },
@@ -159,11 +344,68 @@
       "cut_index": 0,
       "t0": 0.033,
       "dur": 1.634,
-      "shot_size": "ws",
+      "shot_size": "ms",
       "camera_angle": "eye",
       "setting": "classroom",
-      "focus_object": "desks",
-      "characters": []
+      "focus_object": "students",
+      "background": {
+        "place_type": "indoor_room",
+        "layout": "classroom with desks arranged in rows",
+        "key_objects": [
+          {
+            "name": "desk",
+            "box": [
+              300.0,
+              0.0,
+              500.0,
+              1000.0
+            ],
+            "color_hex": "#d2b48c"
+          }
+        ],
+        "floor": "white tiles",
+        "walls": "white",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "white ceiling",
+        "depth": "medium",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "black_hair_girl",
+          "box": [
+            120.0,
+            380.0,
+            250.0,
+            550.0
+          ],
+          "face_box": [
+            120.0,
+            400.0,
+            180.0,
+            480.0
+          ],
+          "pose": "sitting at desk",
+          "holding": "none",
+          "emotion_note": "calm",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "black_hair_girl",
+        "height_ratio": 0.13,
+        "center_x": 0.465,
+        "center_y": 0.185,
+        "bottom_y": 0.25
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
     },
     {
       "cut_index": 1,
@@ -172,23 +414,46 @@
       "shot_size": "ms",
       "camera_angle": "eye",
       "setting": "classroom",
-      "focus_object": "GreenHairBoy",
+      "focus_object": "students",
+      "background": {
+        "place_type": "indoor_room",
+        "layout": "classroom with desks and wall posters",
+        "key_objects": [
+          {
+            "name": "poster",
+            "box": [
+              230.0,
+              0.0,
+              350.0,
+              400.0
+            ],
+            "color_hex": "#ffffff"
+          }
+        ],
+        "floor": "white tiles",
+        "walls": "white",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "white ceiling",
+        "depth": "medium",
+        "effects": "none"
+      },
+      "effects": [],
       "characters": [
         {
-          "label": "GreenHairBoy",
+          "label": "green_hair_boy",
           "box": [
             400.0,
-            200.0,
-            800.0,
-            500.0
+            220.0,
+            600.0,
+            450.0
           ],
           "face_box": [
             400.0,
             250.0,
-            550.0,
-            400.0
+            500.0,
+            350.0
           ],
-          "pose": "sitting at desk, hands on table",
+          "pose": "sitting at desk",
           "holding": "none",
           "emotion_note": "neutral",
           "visible": "upper_body",
@@ -200,17 +465,17 @@
           "action": "idle"
         },
         {
-          "label": "BlackHairGirl",
+          "label": "black_hair_girl",
           "box": [
             430.0,
-            600.0,
-            850.0,
+            610.0,
+            620.0,
             950.0
           ],
           "face_box": [
             430.0,
-            650.0,
-            580.0,
+            680.0,
+            530.0,
             850.0
           ],
           "pose": "sitting at desk",
@@ -226,22 +491,115 @@
         }
       ],
       "main_subject": {
-        "label": "BlackHairGirl",
-        "height_ratio": 0.42,
-        "center_x": 0.775,
-        "center_y": 0.64,
-        "bottom_y": 0.85
-      }
+        "label": "black_hair_girl",
+        "height_ratio": 0.19,
+        "center_x": 0.78,
+        "center_y": 0.525,
+        "bottom_y": 0.62
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
     },
     {
       "cut_index": 2,
       "t0": 3.367,
       "dur": 1.133,
-      "shot_size": "ws",
+      "shot_size": "ms",
       "camera_angle": "eye",
-      "setting": "school hallway",
-      "focus_object": "door",
-      "characters": []
+      "setting": "school_corridor",
+      "focus_object": "doorway",
+      "background": {
+        "place_type": "indoor_room",
+        "layout": "corridor with lockers and a large wooden door",
+        "key_objects": [
+          {
+            "name": "door",
+            "box": [
+              50.0,
+              150.0,
+              650.0,
+              850.0
+            ],
+            "color_hex": "#8b4513"
+          },
+          {
+            "name": "locker",
+            "box": [
+              390.0,
+              130.0,
+              640.0,
+              250.0
+            ],
+            "color_hex": "#0000ff"
+          }
+        ],
+        "floor": "white tiles",
+        "walls": "white",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "white ceiling",
+        "depth": "medium",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "agent_one",
+          "box": [
+            370.0,
+            480.0,
+            490.0,
+            530.0
+          ],
+          "face_box": [
+            370.0,
+            480.0,
+            420.0,
+            530.0
+          ],
+          "pose": "peeking through door window",
+          "holding": "none",
+          "emotion_note": "stealthy",
+          "visible": "head_only",
+          "facing": "front",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "look_around"
+        },
+        {
+          "label": "agent_two",
+          "box": [
+            390.0,
+            520.0,
+            490.0,
+            620.0
+          ],
+          "face_box": [
+            390.0,
+            520.0,
+            450.0,
+            620.0
+          ],
+          "pose": "peeking through door window",
+          "holding": "none",
+          "emotion_note": "stealthy",
+          "visible": "head_only",
+          "facing": "front",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "look_around"
+        }
+      ],
+      "main_subject": {
+        "label": "agent_two",
+        "height_ratio": 0.1,
+        "center_x": 0.57,
+        "center_y": 0.44,
+        "bottom_y": 0.49
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
     },
     {
       "cut_index": 3,
@@ -250,41 +608,75 @@
       "shot_size": "ms",
       "camera_angle": "eye",
       "setting": "classroom",
-      "focus_object": "GreenHairBoy",
+      "focus_object": "green_hair_boy",
+      "background": {
+        "place_type": "indoor_room",
+        "layout": "classroom with desks, bookshelf in background, globe poster on wall",
+        "key_objects": [
+          {
+            "name": "bookshelf",
+            "box": [
+              270.0,
+              0.0,
+              370.0,
+              350.0
+            ],
+            "color_hex": "#8b4513"
+          },
+          {
+            "name": "desk",
+            "box": [
+              510.0,
+              0.0,
+              715.0,
+              950.0
+            ],
+            "color_hex": "#d2691e"
+          }
+        ],
+        "floor": "white tiles",
+        "walls": "white",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "null",
+        "depth": "medium",
+        "effects": "null"
+      },
+      "effects": [],
       "characters": [
         {
-          "label": "GreenHairBoy",
+          "label": "green_hair_boy",
           "box": [
-            250.0,
-            250.0,
-            850.0,
-            750.0
+            260.0,
+            240.0,
+            530.0,
+            850.0
           ],
           "face_box": [
-            250.0,
-            350.0,
-            450.0,
-            600.0
+            260.0,
+            430.0,
+            430.0,
+            650.0
           ],
-          "pose": "sitting at desk",
-          "holding": "none",
-          "emotion_note": "sad",
+          "pose": "sitting at desk, hands resting on desk",
+          "holding": "null",
+          "emotion_note": "looks distressed",
           "visible": "upper_body",
           "facing": "front",
           "expression": "sad",
           "mouth": "open_small",
-          "eyes": "open",
+          "eyes": "closed",
           "brows": "furrowed",
-          "action": "talk"
+          "action": "idle"
         }
       ],
       "main_subject": {
-        "label": "GreenHairBoy",
-        "height_ratio": 0.6,
-        "center_x": 0.5,
-        "center_y": 0.55,
-        "bottom_y": 0.85
-      }
+        "label": "green_hair_boy",
+        "height_ratio": 0.27,
+        "center_x": 0.545,
+        "center_y": 0.395,
+        "bottom_y": 0.53
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
     },
     {
       "cut_index": 4,
@@ -293,28 +685,51 @@
       "shot_size": "ms",
       "camera_angle": "eye",
       "setting": "classroom",
-      "focus_object": "BlackHairGirl",
+      "focus_object": "black_hair_girl",
+      "background": {
+        "place_type": "indoor_room",
+        "layout": "classroom with desks, blue curtain on left, windows on right",
+        "key_objects": [
+          {
+            "name": "desk",
+            "box": [
+              360.0,
+              370.0,
+              990.0,
+              1000.0
+            ],
+            "color_hex": "#d2691e"
+          }
+        ],
+        "floor": "null",
+        "walls": "white",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "null",
+        "depth": "medium",
+        "effects": "null"
+      },
+      "effects": [],
       "characters": [
         {
-          "label": "BlackHairGirl",
+          "label": "black_hair_girl",
           "box": [
             300.0,
-            200.0,
-            850.0,
-            800.0
+            210.0,
+            610.0,
+            830.0
           ],
           "face_box": [
             300.0,
-            350.0,
-            500.0,
-            600.0
+            380.0,
+            480.0,
+            580.0
           ],
           "pose": "sitting at desk, arms crossed",
-          "holding": "none",
-          "emotion_note": "happy",
+          "holding": "null",
+          "emotion_note": "smug expression",
           "visible": "upper_body",
           "facing": "front",
-          "expression": "happy",
+          "expression": "smug",
           "mouth": "smile",
           "eyes": "open",
           "brows": "neutral",
@@ -322,12 +737,13 @@
         }
       ],
       "main_subject": {
-        "label": "BlackHairGirl",
-        "height_ratio": 0.55,
-        "center_x": 0.5,
-        "center_y": 0.575,
-        "bottom_y": 0.85
-      }
+        "label": "black_hair_girl",
+        "height_ratio": 0.31,
+        "center_x": 0.52,
+        "center_y": 0.455,
+        "bottom_y": 0.61
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
     },
     {
       "cut_index": 5,
@@ -335,42 +751,76 @@
       "dur": 1.667,
       "shot_size": "ms",
       "camera_angle": "eye",
-      "setting": "room with portraits",
-      "focus_object": "GreenHairBoy",
+      "setting": "indoor_room",
+      "focus_object": "green_hair_boy",
+      "background": {
+        "place_type": "indoor_room",
+        "layout": "room with portraits on wall, table with plant",
+        "key_objects": [
+          {
+            "name": "portrait",
+            "box": [
+              100.0,
+              290.0,
+              330.0,
+              620.0
+            ],
+            "color_hex": "#daa520"
+          },
+          {
+            "name": "plant",
+            "box": [
+              440.0,
+              30.0,
+              610.0,
+              230.0
+            ],
+            "color_hex": "#32cd32"
+          }
+        ],
+        "floor": "wood",
+        "walls": "beige",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "null",
+        "depth": "shallow",
+        "effects": "null"
+      },
+      "effects": [],
       "characters": [
         {
-          "label": "GreenHairBoy",
+          "label": "green_hair_boy",
           "box": [
             400.0,
-            250.0,
-            950.0,
-            750.0
+            100.0,
+            1000.0,
+            890.0
           ],
           "face_box": [
             400.0,
-            350.0,
-            600.0,
-            600.0
+            360.0,
+            590.0,
+            610.0
           ],
           "pose": "standing, looking to the right",
-          "holding": "none",
-          "emotion_note": "annoyed",
+          "holding": "null",
+          "emotion_note": "null",
           "visible": "upper_body",
           "facing": "side_right",
-          "expression": "annoyed",
+          "expression": "neutral",
           "mouth": "closed",
-          "eyes": "side_glance",
-          "brows": "furrowed",
+          "eyes": "open",
+          "brows": "neutral",
           "action": "look_around"
         }
       ],
       "main_subject": {
-        "label": "GreenHairBoy",
-        "height_ratio": 0.55,
-        "center_x": 0.5,
-        "center_y": 0.675,
-        "bottom_y": 0.95
-      }
+        "label": "green_hair_boy",
+        "height_ratio": 0.6,
+        "center_x": 0.495,
+        "center_y": 0.7,
+        "bottom_y": 1.0
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
     },
     {
       "cut_index": 6,
@@ -378,67 +828,101 @@
       "dur": 0.7,
       "shot_size": "ms",
       "camera_angle": "eye",
-      "setting": "kitchen",
-      "focus_object": "Mom",
+      "setting": "indoor_room",
+      "focus_object": "characters_at_table",
+      "background": {
+        "place_type": "indoor_room",
+        "layout": "kitchen_counter_behind_table_with_two_characters",
+        "key_objects": [
+          {
+            "name": "table",
+            "box": [
+              550.0,
+              0.0,
+              1000.0,
+              1000.0
+            ],
+            "color_hex": "#d2b48c"
+          },
+          {
+            "name": "counter",
+            "box": [
+              250.0,
+              0.0,
+              450.0,
+              1000.0
+            ],
+            "color_hex": "#d3d3d3"
+          }
+        ],
+        "floor": "light_wood",
+        "walls": "brown_wood_panels",
+        "lighting": "warm_indoor",
+        "sky_or_ceiling": "none_visible",
+        "depth": "medium",
+        "effects": "none"
+      },
+      "effects": [],
       "characters": [
         {
-          "label": "Mom",
+          "label": "brown_hair_girl",
           "box": [
-            300.0,
-            20.0,
-            850.0,
+            330.0,
+            25.0,
+            580.0,
             450.0
           ],
           "face_box": [
-            300.0,
-            100.0,
-            450.0,
+            350.0,
+            180.0,
+            440.0,
             300.0
           ],
-          "pose": "sitting at table",
+          "pose": "sitting_at_table_arms_crossed",
           "holding": "none",
-          "emotion_note": "worried",
+          "emotion_note": "concerned",
           "visible": "upper_body",
           "facing": "three_quarter_right",
           "expression": "worried",
-          "mouth": "frown",
+          "mouth": "open_small",
           "eyes": "open",
           "brows": "worried",
-          "action": "talk"
+          "action": "idle"
         },
         {
-          "label": "GreenHairBoy",
+          "label": "green_hair_boy",
           "box": [
-            300.0,
-            450.0,
-            850.0,
-            950.0
+            320.0,
+            440.0,
+            570.0,
+            980.0
           ],
           "face_box": [
-            300.0,
-            550.0,
-            450.0,
-            750.0
+            340.0,
+            620.0,
+            460.0,
+            780.0
           ],
-          "pose": "sitting at table",
+          "pose": "sitting_at_table_facing_girl",
           "holding": "none",
-          "emotion_note": "neutral",
+          "emotion_note": "arrogant",
           "visible": "upper_body",
           "facing": "three_quarter_left",
-          "expression": "neutral",
+          "expression": "smug",
           "mouth": "closed",
           "eyes": "open",
-          "brows": "neutral",
+          "brows": "furrowed",
           "action": "idle"
         }
       ],
       "main_subject": {
-        "label": "GreenHairBoy",
-        "height_ratio": 0.55,
-        "center_x": 0.7,
-        "center_y": 0.575,
-        "bottom_y": 0.85
-      }
+        "label": "green_hair_boy",
+        "height_ratio": 0.25,
+        "center_x": 0.71,
+        "center_y": 0.445,
+        "bottom_y": 0.57
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
     },
     {
       "cut_index": 7,
@@ -446,42 +930,76 @@
       "dur": 0.933,
       "shot_size": "ms",
       "camera_angle": "eye",
-      "setting": "kitchen",
-      "focus_object": "Mom",
+      "setting": "indoor_room",
+      "focus_object": "brown_hair_girl",
+      "background": {
+        "place_type": "indoor_room",
+        "layout": "kitchen_counter_with_jars_and_phone",
+        "key_objects": [
+          {
+            "name": "counter",
+            "box": [
+              280.0,
+              0.0,
+              450.0,
+              1000.0
+            ],
+            "color_hex": "#d3d3d3"
+          },
+          {
+            "name": "phone",
+            "box": [
+              300.0,
+              40.0,
+              380.0,
+              200.0
+            ],
+            "color_hex": "#f5deb3"
+          }
+        ],
+        "floor": "light_wood",
+        "walls": "brown_wood_panels",
+        "lighting": "warm_indoor",
+        "sky_or_ceiling": "none_visible",
+        "depth": "medium",
+        "effects": "none"
+      },
+      "effects": [],
       "characters": [
         {
-          "label": "Mom",
+          "label": "brown_hair_girl",
           "box": [
-            300.0,
-            200.0,
-            950.0,
-            800.0
+            310.0,
+            210.0,
+            890.0,
+            960.0
           ],
           "face_box": [
-            300.0,
-            350.0,
-            500.0,
-            650.0
+            320.0,
+            440.0,
+            470.0,
+            680.0
           ],
-          "pose": "standing in kitchen",
+          "pose": "standing_facing_camera",
           "holding": "none",
-          "emotion_note": "worried",
+          "emotion_note": "distressed",
           "visible": "full_body",
           "facing": "front",
           "expression": "worried",
           "mouth": "open_small",
           "eyes": "open",
           "brows": "worried",
-          "action": "talk"
+          "action": "idle"
         }
       ],
       "main_subject": {
-        "label": "Mom",
-        "height_ratio": 0.65,
-        "center_x": 0.5,
-        "center_y": 0.625,
-        "bottom_y": 0.95
-      }
+        "label": "brown_hair_girl",
+        "height_ratio": 0.58,
+        "center_x": 0.585,
+        "center_y": 0.6,
+        "bottom_y": 0.89
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
     },
     {
       "cut_index": 8,
@@ -489,42 +1007,76 @@
       "dur": 1.867,
       "shot_size": "ms",
       "camera_angle": "eye",
-      "setting": "prison_cell",
-      "focus_object": "Prisoner",
+      "setting": "mine_shaft",
+      "focus_object": "prisoner_boy",
+      "background": {
+        "place_type": "mine_shaft",
+        "layout": "prison_bars_in_foreground_brick_wall_behind",
+        "key_objects": [
+          {
+            "name": "bars",
+            "box": [
+              0.0,
+              0.0,
+              1000.0,
+              1000.0
+            ],
+            "color_hex": "#708090"
+          },
+          {
+            "name": "wall",
+            "box": [
+              100.0,
+              200.0,
+              800.0,
+              800.0
+            ],
+            "color_hex": "#dcdcdc"
+          }
+        ],
+        "floor": "grey_concrete",
+        "walls": "grey_brick",
+        "lighting": "overcast",
+        "sky_or_ceiling": "none_visible",
+        "depth": "shallow",
+        "effects": "none"
+      },
+      "effects": [],
       "characters": [
         {
-          "label": "Prisoner",
+          "label": "prisoner_boy",
           "box": [
             280.0,
-            330.0,
-            980.0,
-            670.0
+            50.0,
+            1000.0,
+            950.0
           ],
           "face_box": [
-            280.0,
-            420.0,
-            450.0,
-            580.0
+            290.0,
+            360.0,
+            460.0,
+            640.0
           ],
-          "pose": "standing behind bars with hands visible",
+          "pose": "standing_behind_bars",
           "holding": "none",
-          "emotion_note": "looks depressed",
-          "visible": "upper_body",
+          "emotion_note": "gloomy",
+          "visible": "full_body",
           "facing": "front",
           "expression": "sad",
           "mouth": "frown",
           "eyes": "open",
-          "brows": "furrowed",
+          "brows": "worried",
           "action": "idle"
         }
       ],
       "main_subject": {
-        "label": "Prisoner",
-        "height_ratio": 0.7,
+        "label": "prisoner_boy",
+        "height_ratio": 0.72,
         "center_x": 0.5,
-        "center_y": 0.63,
-        "bottom_y": 0.98
-      }
+        "center_y": 0.64,
+        "bottom_y": 1.0
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
     },
     {
       "cut_index": 9,
@@ -532,26 +1084,59 @@
       "dur": 1.133,
       "shot_size": "ms",
       "camera_angle": "eye",
-      "setting": "classroom",
-      "focus_object": "President",
+      "setting": "indoor_room",
+      "focus_object": "president_boy",
+      "background": {
+        "place_type": "indoor_room",
+        "layout": "classroom with desks and whiteboard",
+        "key_objects": [
+          {
+            "name": "whiteboard",
+            "box": [
+              0.0,
+              215.0,
+              330.0,
+              1000.0
+            ],
+            "color_hex": "#ffffff"
+          },
+          {
+            "name": "desk",
+            "box": [
+              445.0,
+              0.0,
+              775.0,
+              110.0
+            ],
+            "color_hex": "#a0522d"
+          }
+        ],
+        "floor": "white_tiles",
+        "walls": "white_with_brown_trim",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "null",
+        "depth": "medium",
+        "effects": "null"
+      },
+      "effects": [],
       "characters": [
         {
-          "label": "President",
+          "label": "president_boy",
           "box": [
-            300.0,
+            295.0,
             140.0,
-            820.0,
+            815.0,
             860.0
           ],
           "face_box": [
             300.0,
             400.0,
-            440.0,
-            600.0
+            435.0,
+            580.0
           ],
-          "pose": "standing in front of classroom",
-          "holding": "none",
-          "emotion_note": "friendly",
+          "pose": "standing facing forward",
+          "holding": "null",
+          "emotion_note": "confident",
           "visible": "upper_body",
           "facing": "front",
           "expression": "happy",
@@ -562,12 +1147,13 @@
         }
       ],
       "main_subject": {
-        "label": "President",
+        "label": "president_boy",
         "height_ratio": 0.52,
         "center_x": 0.5,
-        "center_y": 0.56,
-        "bottom_y": 0.82
-      }
+        "center_y": 0.555,
+        "bottom_y": 0.815
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
     },
     {
       "cut_index": 10,
@@ -575,42 +1161,76 @@
       "dur": 1.0,
       "shot_size": "ms",
       "camera_angle": "eye",
-      "setting": "classroom",
-      "focus_object": "GreenHairBoy",
+      "setting": "indoor_room",
+      "focus_object": "green_hair_boy",
+      "background": {
+        "place_type": "indoor_room",
+        "layout": "classroom with desks and wall charts",
+        "key_objects": [
+          {
+            "name": "desk",
+            "box": [
+              495.0,
+              0.0,
+              680.0,
+              860.0
+            ],
+            "color_hex": "#d2691e"
+          },
+          {
+            "name": "wall_chart",
+            "box": [
+              95.0,
+              0.0,
+              245.0,
+              400.0
+            ],
+            "color_hex": "#ffffff"
+          }
+        ],
+        "floor": "white_tiles",
+        "walls": "white_with_brown_trim",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "null",
+        "depth": "medium",
+        "effects": "null"
+      },
+      "effects": [],
       "characters": [
         {
-          "label": "GreenHairBoy",
+          "label": "green_hair_boy",
           "box": [
-            300.0,
+            295.0,
             280.0,
-            520.0,
-            720.0
+            515.0,
+            675.0
           ],
           "face_box": [
             300.0,
-            420.0,
-            440.0,
-            580.0
+            450.0,
+            430.0,
+            585.0
           ],
           "pose": "sitting at desk",
-          "holding": "none",
-          "emotion_note": "anxious",
+          "holding": "null",
+          "emotion_note": "nervous",
           "visible": "upper_body",
           "facing": "front",
           "expression": "worried",
           "mouth": "open_small",
           "eyes": "open",
-          "brows": "worried",
+          "brows": "furrowed",
           "action": "idle"
         }
       ],
       "main_subject": {
-        "label": "GreenHairBoy",
+        "label": "green_hair_boy",
         "height_ratio": 0.22,
-        "center_x": 0.5,
-        "center_y": 0.41,
-        "bottom_y": 0.52
-      }
+        "center_x": 0.477,
+        "center_y": 0.405,
+        "bottom_y": 0.515
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
     },
     {
       "cut_index": 11,
@@ -618,29 +1238,52 @@
       "dur": 1.7,
       "shot_size": "mcu",
       "camera_angle": "eye",
-      "setting": "classroom",
-      "focus_object": "BlackHairGirl",
+      "setting": "indoor_room",
+      "focus_object": "black_hair_girl",
+      "background": {
+        "place_type": "indoor_room",
+        "layout": "classroom with wall posters",
+        "key_objects": [
+          {
+            "name": "poster",
+            "box": [
+              130.0,
+              485.0,
+              315.0,
+              745.0
+            ],
+            "color_hex": "#ffffff"
+          }
+        ],
+        "floor": "null",
+        "walls": "white_with_brown_trim",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "null",
+        "depth": "shallow",
+        "effects": "null"
+      },
+      "effects": [],
       "characters": [
         {
-          "label": "BlackHairGirl",
+          "label": "black_hair_girl",
           "box": [
-            330.0,
-            280.0,
+            335.0,
+            285.0,
             800.0,
-            720.0
+            765.0
           ],
           "face_box": [
-            330.0,
-            380.0,
-            500.0,
-            620.0
+            335.0,
+            360.0,
+            570.0,
+            630.0
           ],
-          "pose": "sitting at desk",
-          "holding": "none",
-          "emotion_note": "content",
+          "pose": "sitting, leaning forward",
+          "holding": "null",
+          "emotion_note": "flirtatious",
           "visible": "upper_body",
           "facing": "front",
-          "expression": "happy",
+          "expression": "smug",
           "mouth": "smile",
           "eyes": "closed",
           "brows": "neutral",
@@ -648,12 +1291,13 @@
         }
       ],
       "main_subject": {
-        "label": "BlackHairGirl",
-        "height_ratio": 0.47,
-        "center_x": 0.5,
-        "center_y": 0.565,
+        "label": "black_hair_girl",
+        "height_ratio": 0.465,
+        "center_x": 0.525,
+        "center_y": 0.568,
         "bottom_y": 0.8
-      }
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
     },
     {
       "cut_index": 12,
@@ -661,42 +1305,76 @@
       "dur": 1.2,
       "shot_size": "ms",
       "camera_angle": "eye",
-      "setting": "classroom",
-      "focus_object": "GreenHairBoy",
+      "setting": "indoor_room",
+      "focus_object": "green_hair_boy",
+      "background": {
+        "place_type": "indoor_room",
+        "layout": "classroom with desks, wall art, and students",
+        "key_objects": [
+          {
+            "name": "desk",
+            "box": [
+              435.0,
+              520.0,
+              575.0,
+              830.0
+            ],
+            "color_hex": "#a0522d"
+          },
+          {
+            "name": "wall_art",
+            "box": [
+              130.0,
+              330.0,
+              260.0,
+              720.0
+            ],
+            "color_hex": "#ffffff"
+          }
+        ],
+        "floor": "light_grey_tile",
+        "walls": "white_upper_brown_lower",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "white_ceiling_with_lights",
+        "depth": "medium",
+        "effects": "none"
+      },
+      "effects": [],
       "characters": [
         {
-          "label": "GreenHairBoy",
+          "label": "green_hair_boy",
           "box": [
             370.0,
             520.0,
-            660.0,
-            770.0
+            650.0,
+            870.0
           ],
           "face_box": [
             370.0,
             610.0,
-            470.0,
-            700.0
+            490.0,
+            750.0
           ],
-          "pose": "standing in classroom",
+          "pose": "standing behind desk",
           "holding": "none",
           "emotion_note": "shocked",
           "visible": "upper_body",
           "facing": "front",
           "expression": "surprised",
           "mouth": "o_shape",
-          "eyes": "wide",
+          "eyes": "open",
           "brows": "raised",
           "action": "idle"
         }
       ],
       "main_subject": {
-        "label": "GreenHairBoy",
-        "height_ratio": 0.29,
-        "center_x": 0.645,
-        "center_y": 0.515,
-        "bottom_y": 0.66
-      }
+        "label": "green_hair_boy",
+        "height_ratio": 0.28,
+        "center_x": 0.695,
+        "center_y": 0.51,
+        "bottom_y": 0.65
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
     },
     {
       "cut_index": 13,
@@ -704,43 +1382,76 @@
       "dur": 0.967,
       "shot_size": "ms",
       "camera_angle": "eye",
-      "setting": "classroom",
-      "focus_object": "President",
+      "setting": "indoor_room",
+      "focus_object": "suit_man",
+      "background": {
+        "place_type": "indoor_room",
+        "layout": "classroom with desks and wall charts",
+        "key_objects": [
+          {
+            "name": "desk",
+            "box": [
+              690.0,
+              0.0,
+              1000.0,
+              820.0
+            ],
+            "color_hex": "#a0522d"
+          },
+          {
+            "name": "bookshelf",
+            "box": [
+              380.0,
+              0.0,
+              490.0,
+              250.0
+            ],
+            "color_hex": "#8b4513"
+          }
+        ],
+        "floor": "light_grey_tile",
+        "walls": "white_upper_brown_lower",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "white_ceiling_with_lights",
+        "depth": "medium",
+        "effects": "none"
+      },
+      "effects": [],
       "characters": [
         {
-          "label": "President",
+          "label": "suit_man",
           "box": [
             310.0,
-            320.0,
+            40.0,
             950.0,
-            680.0
+            980.0
           ],
           "face_box": [
             310.0,
             370.0,
-            480.0,
+            460.0,
             630.0
           ],
-          "pose": "standing with back to camera",
+          "pose": "standing facing away",
           "holding": "none",
           "emotion_note": "none",
           "visible": "upper_body",
           "facing": "back",
           "expression": "neutral",
           "mouth": "closed",
-          "eyes": "other",
-          "eyes_raw": "none_visible",
-          "brows": "none_visible",
+          "eyes": "closed",
+          "brows": "neutral",
           "action": "idle"
         }
       ],
       "main_subject": {
-        "label": "President",
+        "label": "suit_man",
         "height_ratio": 0.64,
-        "center_x": 0.5,
+        "center_x": 0.51,
         "center_y": 0.63,
         "bottom_y": 0.95
-      }
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
     },
     {
       "cut_index": 14,
@@ -748,42 +1459,101 @@
       "dur": 1.6,
       "shot_size": "ms",
       "camera_angle": "eye",
-      "setting": "classroom",
-      "focus_object": "GreenHairBoy",
+      "setting": "indoor_room",
+      "focus_object": "suit_man",
+      "background": {
+        "place_type": "indoor_room",
+        "layout": "classroom with desks and wall art",
+        "key_objects": [
+          {
+            "name": "desk",
+            "box": [
+              630.0,
+              0.0,
+              1000.0,
+              700.0
+            ],
+            "color_hex": "#a0522d"
+          },
+          {
+            "name": "wall_art",
+            "box": [
+              130.0,
+              360.0,
+              280.0,
+              830.0
+            ],
+            "color_hex": "#ffffff"
+          }
+        ],
+        "floor": "light_grey_tile",
+        "walls": "white_upper_brown_lower",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "white_ceiling_with_lights",
+        "depth": "medium",
+        "effects": "none"
+      },
+      "effects": [],
       "characters": [
         {
-          "label": "GreenHairBoy",
+          "label": "suit_man",
+          "box": [
+            330.0,
+            0.0,
+            780.0,
+            430.0
+          ],
+          "face_box": [
+            330.0,
+            110.0,
+            450.0,
+            280.0
+          ],
+          "pose": "standing facing green_hair_boy",
+          "holding": "none",
+          "emotion_note": "friendly",
+          "visible": "upper_body",
+          "facing": "three_quarter_right",
+          "expression": "happy",
+          "mouth": "smile",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "talk"
+        },
+        {
+          "label": "green_hair_boy",
           "box": [
             340.0,
-            520.0,
-            680.0,
-            780.0
+            420.0,
+            870.0,
+            990.0
           ],
           "face_box": [
             340.0,
             610.0,
             490.0,
-            710.0
+            780.0
           ],
-          "pose": "standing in classroom",
+          "pose": "standing behind desk",
           "holding": "none",
           "emotion_note": "shocked",
           "visible": "upper_body",
-          "facing": "front",
+          "facing": "three_quarter_left",
           "expression": "surprised",
           "mouth": "o_shape",
-          "eyes": "wide",
+          "eyes": "open",
           "brows": "raised",
           "action": "idle"
         }
       ],
       "main_subject": {
-        "label": "GreenHairBoy",
-        "height_ratio": 0.34,
-        "center_x": 0.65,
-        "center_y": 0.51,
-        "bottom_y": 0.68
-      }
+        "label": "green_hair_boy",
+        "height_ratio": 0.53,
+        "center_x": 0.705,
+        "center_y": 0.605,
+        "bottom_y": 0.87
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
     },
     {
       "cut_index": 15,
@@ -791,24 +1561,57 @@
       "dur": 1.6,
       "shot_size": "ms",
       "camera_angle": "eye",
-      "setting": "classroom",
-      "focus_object": "GreenHairBoy",
+      "setting": "indoor_room",
+      "focus_object": "green_hair_boy",
+      "background": {
+        "place_type": "indoor_room",
+        "layout": "classroom with desks and posters on back wall",
+        "key_objects": [
+          {
+            "name": "desk",
+            "box": [
+              475.0,
+              0.0,
+              535.0,
+              280.0
+            ],
+            "color_hex": "#a0522d"
+          },
+          {
+            "name": "poster",
+            "box": [
+              145.0,
+              515.0,
+              275.0,
+              680.0
+            ],
+            "color_hex": "#ffffff"
+          }
+        ],
+        "floor": "white tiles",
+        "walls": "white with dark wood trim",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "white ceiling",
+        "depth": "medium",
+        "effects": "none"
+      },
+      "effects": [],
       "characters": [
         {
-          "label": "GreenHairBoy",
+          "label": "green_hair_boy",
           "box": [
             320.0,
-            520.0,
-            680.0,
-            770.0
+            440.0,
+            685.0,
+            940.0
           ],
           "face_box": [
             320.0,
-            610.0,
-            470.0,
-            710.0
+            590.0,
+            440.0,
+            750.0
           ],
-          "pose": "standing in classroom",
+          "pose": "standing behind desk",
           "holding": "none",
           "emotion_note": "shocked",
           "visible": "upper_body",
@@ -816,17 +1619,18 @@
           "expression": "surprised",
           "mouth": "o_shape",
           "eyes": "wide",
-          "brows": "raised",
+          "brows": "neutral",
           "action": "idle"
         }
       ],
       "main_subject": {
-        "label": "GreenHairBoy",
-        "height_ratio": 0.36,
-        "center_x": 0.645,
-        "center_y": 0.5,
-        "bottom_y": 0.68
-      }
+        "label": "green_hair_boy",
+        "height_ratio": 0.365,
+        "center_x": 0.69,
+        "center_y": 0.502,
+        "bottom_y": 0.685
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
     },
     {
       "cut_index": 16,
@@ -834,42 +1638,66 @@
       "dur": 1.633,
       "shot_size": "ws",
       "camera_angle": "eye",
-      "setting": "classroom",
-      "focus_object": "GreenHairBoy",
+      "setting": "indoor_room",
+      "focus_object": "green_hair_boy",
+      "background": {
+        "place_type": "indoor_room",
+        "layout": "large screen displaying classroom scene to crowd",
+        "key_objects": [
+          {
+            "name": "screen",
+            "box": [
+              195.0,
+              25.0,
+              505.0,
+              975.0
+            ],
+            "color_hex": "#000000"
+          }
+        ],
+        "floor": "paved ground",
+        "walls": "building exterior",
+        "lighting": "night",
+        "sky_or_ceiling": "dark night sky",
+        "depth": "deep",
+        "effects": "string lights"
+      },
+      "effects": [],
       "characters": [
         {
-          "label": "GreenHairBoy",
+          "label": "green_hair_boy",
           "box": [
-            260.0,
-            350.0,
-            450.0,
-            650.0
+            275.0,
+            365.0,
+            440.0,
+            500.0
           ],
           "face_box": [
-            260.0,
-            450.0,
-            350.0,
-            550.0
+            275.0,
+            415.0,
+            335.0,
+            465.0
           ],
-          "pose": "arms outstretched to sides",
+          "pose": "standing on screen",
           "holding": "none",
-          "emotion_note": "happy",
+          "emotion_note": "none",
           "visible": "upper_body",
           "facing": "front",
-          "expression": "happy",
-          "mouth": "smile",
-          "eyes": "open",
+          "expression": "surprised",
+          "mouth": "o_shape",
+          "eyes": "wide",
           "brows": "neutral",
           "action": "idle"
         }
       ],
       "main_subject": {
-        "label": "GreenHairBoy",
-        "height_ratio": 0.19,
-        "center_x": 0.5,
-        "center_y": 0.355,
-        "bottom_y": 0.45
-      }
+        "label": "green_hair_boy",
+        "height_ratio": 0.165,
+        "center_x": 0.432,
+        "center_y": 0.357,
+        "bottom_y": 0.44
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
     },
     {
       "cut_index": 17,
@@ -877,26 +1705,59 @@
       "dur": 1.067,
       "shot_size": "ms",
       "camera_angle": "eye",
-      "setting": "kitchen",
-      "focus_object": "GreenHairBoy",
+      "setting": "indoor_room",
+      "focus_object": "suit_man",
+      "background": {
+        "place_type": "indoor_room",
+        "layout": "kitchen table with food",
+        "key_objects": [
+          {
+            "name": "table",
+            "box": [
+              530.0,
+              0.0,
+              1000.0,
+              1000.0
+            ],
+            "color_hex": "#deb887"
+          },
+          {
+            "name": "plate",
+            "box": [
+              535.0,
+              680.0,
+              610.0,
+              960.0
+            ],
+            "color_hex": "#ffffff"
+          }
+        ],
+        "floor": "light wood",
+        "walls": "dark wood cabinets",
+        "lighting": "warm_indoor",
+        "sky_or_ceiling": "not visible",
+        "depth": "shallow",
+        "effects": "none"
+      },
+      "effects": [],
       "characters": [
         {
-          "label": "SecretService",
+          "label": "suit_man",
           "box": [
-            360.0,
+            365.0,
             30.0,
-            590.0,
-            460.0
+            595.0,
+            465.0
           ],
           "face_box": [
-            360.0,
-            220.0,
-            450.0,
-            380.0
+            370.0,
+            215.0,
+            465.0,
+            395.0
           ],
           "pose": "sitting at table",
           "holding": "none",
-          "emotion_note": "neutral",
+          "emotion_note": "none",
           "visible": "upper_body",
           "facing": "side_right",
           "expression": "neutral",
@@ -906,22 +1767,22 @@
           "action": "idle"
         },
         {
-          "label": "GreenHairBoy",
+          "label": "green_hair_boy",
           "box": [
-            320.0,
-            550.0,
-            540.0,
-            990.0
+            325.0,
+            555.0,
+            545.0,
+            890.0
           ],
           "face_box": [
-            320.0,
-            710.0,
-            450.0,
-            880.0
+            325.0,
+            715.0,
+            455.0,
+            865.0
           ],
           "pose": "sitting at table",
           "holding": "none",
-          "emotion_note": "suspicious",
+          "emotion_note": "none",
           "visible": "upper_body",
           "facing": "side_left",
           "expression": "neutral",
@@ -932,12 +1793,13 @@
         }
       ],
       "main_subject": {
-        "label": "SecretService",
+        "label": "suit_man",
         "height_ratio": 0.23,
-        "center_x": 0.245,
-        "center_y": 0.475,
-        "bottom_y": 0.59
-      }
+        "center_x": 0.247,
+        "center_y": 0.48,
+        "bottom_y": 0.595
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
     },
     {
       "cut_index": 18,
@@ -945,48 +1807,76 @@
       "dur": 0.966,
       "shot_size": "ms",
       "camera_angle": "eye",
-      "setting": "classroom",
-      "focus_object": "Teacher",
+      "setting": "indoor_room",
+      "focus_object": "teacher_woman",
+      "background": {
+        "place_type": "indoor_room",
+        "layout": "classroom with chalkboard behind characters",
+        "key_objects": [
+          {
+            "name": "chalkboard",
+            "box": [
+              194.0,
+              0.0,
+              440.0,
+              775.0
+            ],
+            "color_hex": "#2d5a3a"
+          }
+        ],
+        "floor": "light wood",
+        "walls": "light blue",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "white ceiling",
+        "depth": "medium",
+        "effects": "none"
+      },
+      "effects": [],
       "characters": [
         {
-          "label": "Teacher",
+          "label": "teacher_woman",
           "box": [
             310.0,
-            170.0,
-            780.0,
+            172.0,
+            800.0,
             440.0
           ],
           "face_box": [
             360.0,
-            250.0,
-            450.0,
-            360.0
+            230.0,
+            460.0,
+            380.0
           ],
           "pose": "standing behind desk",
           "holding": "none",
-          "emotion_note": "angry",
+          "emotion_note": "annoyed at student",
           "visible": "upper_body",
           "facing": "three_quarter_right",
           "expression": "angry",
           "mouth": "open_small",
           "eyes": "open",
           "brows": "furrowed",
-          "action": "talk"
+          "action": "idle"
         },
         {
-          "label": "GreenHairBoy",
+          "label": "green_hair_boy",
           "box": [
-            340.0,
-            270.0,
-            750.0,
-            990.0
+            335.0,
+            275.0,
+            770.0,
+            985.0
           ],
-          "face_box": null,
+          "face_box": [
+            335.0,
+            550.0,
+            515.0,
+            770.0
+          ],
           "pose": "sitting at desk",
           "holding": "none",
-          "emotion_note": "neutral",
+          "emotion_note": "null",
           "visible": "upper_body",
-          "facing": "three_quarter_left",
+          "facing": "back",
           "expression": "neutral",
           "mouth": "closed",
           "eyes": "open",
@@ -995,12 +1885,13 @@
         }
       ],
       "main_subject": {
-        "label": "GreenHairBoy",
-        "height_ratio": 0.41,
+        "label": "green_hair_boy",
+        "height_ratio": 0.435,
         "center_x": 0.63,
-        "center_y": 0.545,
-        "bottom_y": 0.75
-      }
+        "center_y": 0.552,
+        "bottom_y": 0.77
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
     },
     {
       "cut_index": 19,
@@ -1008,26 +1899,49 @@
       "dur": 1.0,
       "shot_size": "cu",
       "camera_angle": "eye",
-      "setting": "classroom",
-      "focus_object": "GreenHairBoy",
+      "setting": "indoor_room",
+      "focus_object": "green_hair_boy",
+      "background": {
+        "place_type": "indoor_room",
+        "layout": "classroom interior with bulletin board behind",
+        "key_objects": [
+          {
+            "name": "bulletin_board",
+            "box": [
+              300.0,
+              0.0,
+              430.0,
+              900.0
+            ],
+            "color_hex": "#e0c59e"
+          }
+        ],
+        "floor": "light wood",
+        "walls": "light blue",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "white ceiling",
+        "depth": "shallow",
+        "effects": "none"
+      },
+      "effects": [],
       "characters": [
         {
-          "label": "GreenHairBoy",
+          "label": "green_hair_boy",
           "box": [
             210.0,
-            150.0,
-            990.0,
-            850.0
+            160.0,
+            1000.0,
+            840.0
           ],
           "face_box": [
             210.0,
-            250.0,
-            600.0,
-            750.0
+            160.0,
+            640.0,
+            740.0
           ],
-          "pose": "holding paper",
+          "pose": "holding paper up to camera",
           "holding": "paper",
-          "emotion_note": "proud",
+          "emotion_note": "proud of grade",
           "visible": "head_only",
           "facing": "front",
           "expression": "happy",
@@ -1038,12 +1952,13 @@
         }
       ],
       "main_subject": {
-        "label": "GreenHairBoy",
-        "height_ratio": 0.78,
+        "label": "green_hair_boy",
+        "height_ratio": 0.79,
         "center_x": 0.5,
-        "center_y": 0.6,
-        "bottom_y": 0.99
-      }
+        "center_y": 0.605,
+        "bottom_y": 1.0
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
     },
     {
       "cut_index": 20,
@@ -1051,46 +1966,159 @@
       "dur": 0.967,
       "shot_size": "ws",
       "camera_angle": "low",
-      "setting": "white house exterior",
-      "focus_object": "crowd",
-      "characters": []
-    },
-    {
-      "cut_index": 21,
-      "t0": 26.1,
-      "dur": 1.367,
-      "shot_size": "ms",
-      "camera_angle": "eye",
-      "setting": "office",
-      "focus_object": "family tree",
-      "characters": []
-    },
-    {
-      "cut_index": 22,
-      "t0": 27.467,
-      "dur": 1.166,
-      "shot_size": "ms",
-      "camera_angle": "eye",
-      "setting": "office",
-      "focus_object": "President",
+      "setting": "mansion_exterior",
+      "focus_object": "press_group",
+      "background": {
+        "place_type": "mansion_exterior",
+        "layout": "large white building with columns and fountain in front",
+        "key_objects": [
+          {
+            "name": "mansion",
+            "box": [
+              250.0,
+              0.0,
+              850.0,
+              1000.0
+            ],
+            "color_hex": "#ffffff"
+          },
+          {
+            "name": "fountain",
+            "box": [
+              475.0,
+              470.0,
+              700.0,
+              820.0
+            ],
+            "color_hex": "#a0d8ef"
+          }
+        ],
+        "floor": "grass",
+        "walls": "white stone",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "clear blue sky",
+        "depth": "deep",
+        "effects": "none"
+      },
+      "effects": [],
       "characters": [
         {
-          "label": "President",
+          "label": "press_blonde_boy",
           "box": [
-            320.0,
-            240.0,
-            990.0,
-            750.0
+            660.0,
+            0.0,
+            890.0,
+            110.0
           ],
           "face_box": [
-            320.0,
-            350.0,
-            490.0,
-            600.0
+            660.0,
+            0.0,
+            730.0,
+            100.0
           ],
-          "pose": "standing",
-          "holding": "none",
-          "emotion_note": "neutral",
+          "pose": "standing in line",
+          "holding": "camera",
+          "emotion_note": "null",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        },
+        {
+          "label": "teacher_woman",
+          "box": [
+            640.0,
+            160.0,
+            905.0,
+            380.0
+          ],
+          "face_box": [
+            640.0,
+            180.0,
+            735.0,
+            300.0
+          ],
+          "pose": "standing in line",
+          "holding": "camera",
+          "emotion_note": "null",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "closed",
+          "brows": "neutral",
+          "action": "idle"
+        },
+        {
+          "label": "press_black_hair_boy",
+          "box": [
+            670.0,
+            360.0,
+            890.0,
+            520.0
+          ],
+          "face_box": [
+            670.0,
+            380.0,
+            730.0,
+            480.0
+          ],
+          "pose": "standing in line",
+          "holding": "camera",
+          "emotion_note": "null",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        },
+        {
+          "label": "press_orange_hair_girl",
+          "box": [
+            670.0,
+            510.0,
+            905.0,
+            770.0
+          ],
+          "face_box": [
+            670.0,
+            550.0,
+            740.0,
+            680.0
+          ],
+          "pose": "standing in line",
+          "holding": "camera",
+          "emotion_note": "null",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        },
+        {
+          "label": "press_bald_boy",
+          "box": [
+            670.0,
+            760.0,
+            890.0,
+            970.0
+          ],
+          "face_box": [
+            670.0,
+            790.0,
+            740.0,
+            900.0
+          ],
+          "pose": "standing in line",
+          "holding": "camera",
+          "emotion_note": "null",
           "visible": "upper_body",
           "facing": "front",
           "expression": "happy",
@@ -1101,22 +2129,197 @@
         }
       ],
       "main_subject": {
-        "label": "President",
+        "label": "press_orange_hair_girl",
+        "height_ratio": 0.235,
+        "center_x": 0.64,
+        "center_y": 0.787,
+        "bottom_y": 0.905
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 21,
+      "t0": 26.1,
+      "dur": 1.367,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "indoor_room",
+      "focus_object": "easel_with_family_tree",
+      "background": {
+        "place_type": "indoor_room",
+        "layout": "easel_in_center_with_american_flag_behind_left",
+        "key_objects": [
+          {
+            "name": "easel",
+            "box": [
+              220.0,
+              300.0,
+              680.0,
+              730.0
+            ],
+            "color_hex": "#8b4513"
+          },
+          {
+            "name": "american_flag",
+            "box": [
+              160.0,
+              220.0,
+              360.0,
+              330.0
+            ],
+            "color_hex": "#b22234"
+          }
+        ],
+        "floor": "red_carpet",
+        "walls": "light_blue_walls_with_dark_wood_wainscoting",
+        "lighting": "warm_indoor",
+        "sky_or_ceiling": "white_ceiling",
+        "depth": "medium",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "brown_hair_girl",
+          "box": [
+            390.0,
+            540.0,
+            800.0,
+            980.0
+          ],
+          "face_box": null,
+          "pose": "standing_facing_easel",
+          "holding": "none",
+          "emotion_note": "neutral",
+          "visible": "upper_body",
+          "facing": "three_quarter_right",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "brown_hair_girl",
+        "height_ratio": 0.41,
+        "center_x": 0.76,
+        "center_y": 0.595,
+        "bottom_y": 0.8
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 22,
+      "t0": 27.467,
+      "dur": 1.166,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "indoor_room",
+      "focus_object": "president_boy",
+      "background": {
+        "place_type": "indoor_room",
+        "layout": "bookshelf_behind_left_easel_on_right",
+        "key_objects": [
+          {
+            "name": "bookshelf",
+            "box": [
+              170.0,
+              30.0,
+              450.0,
+              350.0
+            ],
+            "color_hex": "#4b3621"
+          }
+        ],
+        "floor": "red_carpet",
+        "walls": "light_blue_walls",
+        "lighting": "warm_indoor",
+        "sky_or_ceiling": "white_ceiling",
+        "depth": "medium",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "president_boy",
+          "box": [
+            320.0,
+            40.0,
+            990.0,
+            750.0
+          ],
+          "face_box": [
+            320.0,
+            350.0,
+            490.0,
+            610.0
+          ],
+          "pose": "standing_facing_camera",
+          "holding": "none",
+          "emotion_note": "happy",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "happy",
+          "mouth": "smile",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "president_boy",
         "height_ratio": 0.67,
-        "center_x": 0.495,
+        "center_x": 0.395,
         "center_y": 0.655,
         "bottom_y": 0.99
-      }
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
     },
     {
       "cut_index": 23,
       "t0": 28.633,
       "dur": 0.5,
-      "shot_size": "ms",
+      "shot_size": "ecu",
       "camera_angle": "eye",
-      "setting": "office",
-      "focus_object": "family tree",
-      "characters": []
+      "setting": "indoor_room",
+      "focus_object": "easel_with_family_tree",
+      "background": {
+        "place_type": "indoor_room",
+        "layout": "close_up_on_easel_canvas",
+        "key_objects": [
+          {
+            "name": "easel",
+            "box": [
+              0.0,
+              0.0,
+              1000.0,
+              1000.0
+            ],
+            "color_hex": "#8b4513"
+          }
+        ],
+        "floor": "none",
+        "walls": "none",
+        "lighting": "warm_indoor",
+        "sky_or_ceiling": "none",
+        "depth": "shallow",
+        "effects": "none"
+      },
+      "effects": [
+        {
+          "type": "other",
+          "box": [
+            330.0,
+            60.0,
+            580.0,
+            930.0
+          ],
+          "note": "red_circle_drawn_on_screen"
+        }
+      ],
+      "characters": [],
+      "model_used": "gemini:gemini-3.1-flash-lite"
     },
     {
       "cut_index": 24,
@@ -1124,9 +2327,66 @@
       "dur": 1.434,
       "shot_size": "ms",
       "camera_angle": "eye",
-      "setting": "Oval Office",
-      "focus_object": "President at desk",
-      "characters": []
+      "setting": "indoor_room",
+      "focus_object": "president_boy",
+      "background": {
+        "place_type": "indoor_room",
+        "layout": "office with desk in center, windows behind",
+        "key_objects": [
+          {
+            "name": "desk",
+            "box": [
+              453.0,
+              105.0,
+              761.0,
+              866.0
+            ],
+            "color_hex": "#4a2c1e"
+          }
+        ],
+        "floor": "wood with circular rug",
+        "walls": "wood paneling",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "bright sky outside windows",
+        "depth": "medium",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "president_boy",
+          "box": [
+            329.0,
+            368.0,
+            491.0,
+            632.0
+          ],
+          "face_box": [
+            329.0,
+            486.0,
+            413.0,
+            614.0
+          ],
+          "pose": "sitting at desk, hands on surface",
+          "holding": "none",
+          "emotion_note": "calm",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "neutral",
+          "mouth": "smile",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "president_boy",
+        "height_ratio": 0.162,
+        "center_x": 0.5,
+        "center_y": 0.41,
+        "bottom_y": 0.491
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
     },
     {
       "cut_index": 25,
@@ -1134,19 +2394,168 @@
       "dur": 0.8,
       "shot_size": "ms",
       "camera_angle": "eye",
-      "setting": "Oval Office",
-      "focus_object": "doorway entrance",
-      "characters": []
+      "setting": "indoor_room",
+      "focus_object": "mother_woman",
+      "background": {
+        "place_type": "indoor_room",
+        "layout": "room with yellow chair in foreground, two people standing behind",
+        "key_objects": [
+          {
+            "name": "yellow_chair",
+            "box": [
+              363.0,
+              0.0,
+              1000.0,
+              506.0
+            ],
+            "color_hex": "#f0e68c"
+          }
+        ],
+        "floor": "wood",
+        "walls": "plain light walls",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "none_visible",
+        "depth": "medium",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "mother_woman",
+          "box": [
+            327.0,
+            402.0,
+            701.0,
+            571.0
+          ],
+          "face_box": [
+            327.0,
+            402.0,
+            420.0,
+            571.0
+          ],
+          "pose": "standing behind chair",
+          "holding": "none",
+          "emotion_note": "furious",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "angry",
+          "mouth": "frown",
+          "eyes": "squint",
+          "brows": "furrowed",
+          "action": "idle"
+        },
+        {
+          "label": "president_boy",
+          "box": [
+            329.0,
+            751.0,
+            520.0,
+            993.0
+          ],
+          "face_box": [
+            329.0,
+            751.0,
+            407.0,
+            892.0
+          ],
+          "pose": "standing",
+          "holding": "none",
+          "emotion_note": "none",
+          "visible": "upper_body",
+          "facing": "side_left",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "mother_woman",
+        "height_ratio": 0.374,
+        "center_x": 0.486,
+        "center_y": 0.514,
+        "bottom_y": 0.701
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
     },
     {
       "cut_index": 26,
       "t0": 31.367,
       "dur": 1.033,
-      "shot_size": "cu",
+      "shot_size": "mcu",
       "camera_angle": "eye",
-      "setting": "Oval Office",
-      "focus_object": "Mom at desk",
-      "characters": []
+      "setting": "indoor_room",
+      "focus_object": "mother_woman",
+      "background": {
+        "place_type": "indoor_room",
+        "layout": "office with bookshelf and lamp in background",
+        "key_objects": [
+          {
+            "name": "bookshelf",
+            "box": [
+              153.0,
+              776.0,
+              353.0,
+              996.0
+            ],
+            "color_hex": "#ffffff"
+          },
+          {
+            "name": "lamp",
+            "box": [
+              290.0,
+              85.0,
+              528.0,
+              258.0
+            ],
+            "color_hex": "#ffffff"
+          }
+        ],
+        "floor": "wood",
+        "walls": "light walls",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "none_visible",
+        "depth": "medium",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "mother_woman",
+          "box": [
+            319.0,
+            291.0,
+            1000.0,
+            711.0
+          ],
+          "face_box": [
+            319.0,
+            363.0,
+            537.0,
+            637.0
+          ],
+          "pose": "leaning over desk",
+          "holding": "none",
+          "emotion_note": "intense anger",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "angry",
+          "mouth": "frown",
+          "eyes": "squint",
+          "brows": "furrowed",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "mother_woman",
+        "height_ratio": 0.681,
+        "center_x": 0.501,
+        "center_y": 0.659,
+        "bottom_y": 1.0
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
     },
     {
       "cut_index": 27,
@@ -1154,9 +2563,76 @@
       "dur": 1.933,
       "shot_size": "ms",
       "camera_angle": "eye",
-      "setting": "Oval Office",
-      "focus_object": "President reacting",
-      "characters": []
+      "setting": "indoor_room",
+      "focus_object": "president_boy",
+      "background": {
+        "place_type": "indoor_room",
+        "layout": "Office with wooden walls and a large window behind the character.",
+        "key_objects": [
+          {
+            "name": "desk",
+            "box": [
+              566.0,
+              0.0,
+              1000.0,
+              245.0
+            ],
+            "color_hex": "#5c3a21"
+          },
+          {
+            "name": "window",
+            "box": [
+              0.0,
+              235.0,
+              450.0,
+              565.0
+            ],
+            "color_hex": "#ffffff"
+          }
+        ],
+        "floor": "wooden floor",
+        "walls": "vertical wooden paneling",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "blue sky visible through window",
+        "depth": "medium",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "president_boy",
+          "box": [
+            310.0,
+            65.0,
+            1000.0,
+            845.0
+          ],
+          "face_box": [
+            310.0,
+            340.0,
+            480.0,
+            610.0
+          ],
+          "pose": "standing behind desk with hands clasped",
+          "holding": "none",
+          "emotion_note": "looks concerned or stressed",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "worried",
+          "mouth": "open_small",
+          "eyes": "open",
+          "brows": "furrowed",
+          "action": "talk"
+        }
+      ],
+      "main_subject": {
+        "label": "president_boy",
+        "height_ratio": 0.69,
+        "center_x": 0.455,
+        "center_y": 0.655,
+        "bottom_y": 1.0
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
     },
     {
       "cut_index": 28,
@@ -1164,9 +2640,76 @@
       "dur": 0.767,
       "shot_size": "ms",
       "camera_angle": "eye",
-      "setting": "Oval Office",
-      "focus_object": "President looking up",
-      "characters": []
+      "setting": "indoor_room",
+      "focus_object": "president_boy",
+      "background": {
+        "place_type": "indoor_room",
+        "layout": "Office with wooden walls and a large window behind the character.",
+        "key_objects": [
+          {
+            "name": "desk",
+            "box": [
+              585.0,
+              0.0,
+              1000.0,
+              425.0
+            ],
+            "color_hex": "#5c3a21"
+          },
+          {
+            "name": "window",
+            "box": [
+              0.0,
+              0.0,
+              485.0,
+              1000.0
+            ],
+            "color_hex": "#ffffff"
+          }
+        ],
+        "floor": "wooden floor",
+        "walls": "vertical wooden paneling",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "blue sky visible through window",
+        "depth": "medium",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "president_boy",
+          "box": [
+            320.0,
+            120.0,
+            1000.0,
+            1000.0
+          ],
+          "face_box": [
+            320.0,
+            410.0,
+            485.0,
+            685.0
+          ],
+          "pose": "standing behind desk with arms spread",
+          "holding": "none",
+          "emotion_note": "looks confident and proud",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "happy",
+          "mouth": "smile",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "president_boy",
+        "height_ratio": 0.68,
+        "center_x": 0.56,
+        "center_y": 0.66,
+        "bottom_y": 1.0
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
     },
     {
       "cut_index": 29,
@@ -1174,9 +2717,91 @@
       "dur": 0.8,
       "shot_size": "ms",
       "camera_angle": "eye",
-      "setting": "Oval Office",
-      "focus_object": "GreenHairBoy and SecretService",
-      "characters": []
+      "setting": "indoor_room",
+      "focus_object": "green_hair_boy",
+      "background": {
+        "place_type": "indoor_room",
+        "layout": "Room with a picture frame on the wall.",
+        "key_objects": [
+          {
+            "name": "picture_frame",
+            "box": [
+              40.0,
+              0.0,
+              215.0,
+              335.0
+            ],
+            "color_hex": "#e6c26e"
+          }
+        ],
+        "floor": "wooden floor",
+        "walls": "plain light walls",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "none",
+        "depth": "medium",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "green_hair_boy",
+          "box": [
+            250.0,
+            20.0,
+            1000.0,
+            705.0
+          ],
+          "face_box": [
+            250.0,
+            170.0,
+            495.0,
+            495.0
+          ],
+          "pose": "standing in foreground facing left",
+          "holding": "none",
+          "emotion_note": "observing",
+          "visible": "upper_body",
+          "facing": "side_left",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        },
+        {
+          "label": "president_boy",
+          "box": [
+            250.0,
+            515.0,
+            1000.0,
+            1000.0
+          ],
+          "face_box": [
+            250.0,
+            515.0,
+            495.0,
+            785.0
+          ],
+          "pose": "standing behind green_hair_boy looking at him",
+          "holding": "none",
+          "emotion_note": "looks surprised and concerned",
+          "visible": "upper_body",
+          "facing": "side_right",
+          "expression": "worried",
+          "mouth": "open_small",
+          "eyes": "open",
+          "brows": "furrowed",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "green_hair_boy",
+        "height_ratio": 0.75,
+        "center_x": 0.362,
+        "center_y": 0.625,
+        "bottom_y": 1.0
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
     },
     {
       "cut_index": 30,
@@ -1184,9 +2809,76 @@
       "dur": 0.867,
       "shot_size": "ms",
       "camera_angle": "eye",
-      "setting": "Oval Office",
-      "focus_object": "BlackHairGirl",
-      "characters": []
+      "setting": "indoor_room",
+      "focus_object": "black_hair_girl_v2",
+      "background": {
+        "place_type": "indoor_room",
+        "layout": "room with yellow armchair and painting on wall",
+        "key_objects": [
+          {
+            "name": "armchair",
+            "box": [
+              314.0,
+              670.0,
+              784.0,
+              999.0
+            ],
+            "color_hex": "#f0e68c"
+          },
+          {
+            "name": "painting",
+            "box": [
+              40.0,
+              636.0,
+              226.0,
+              999.0
+            ],
+            "color_hex": "#deb887"
+          }
+        ],
+        "floor": "dark_wood",
+        "walls": "beige",
+        "lighting": "warm_indoor",
+        "sky_or_ceiling": "none",
+        "depth": "medium",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "black_hair_girl_v2",
+          "box": [
+            316.0,
+            166.0,
+            900.0,
+            942.0
+          ],
+          "face_box": [
+            358.0,
+            406.0,
+            466.0,
+            574.0
+          ],
+          "pose": "standing facing forward with arms slightly out",
+          "holding": "none",
+          "emotion_note": "blushing",
+          "visible": "full_body",
+          "facing": "front",
+          "expression": "happy",
+          "mouth": "smile",
+          "eyes": "closed",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "black_hair_girl_v2",
+        "height_ratio": 0.584,
+        "center_x": 0.554,
+        "center_y": 0.608,
+        "bottom_y": 0.9
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
     },
     {
       "cut_index": 31,
@@ -1194,10 +2886,102 @@
       "dur": 0.871,
       "shot_size": "ms",
       "camera_angle": "eye",
-      "setting": "Oval Office",
-      "focus_object": "SecretService and GreenHairBoy",
-      "characters": []
+      "setting": "indoor_room",
+      "focus_object": "green_hair_boy",
+      "background": {
+        "place_type": "indoor_room",
+        "layout": "room with yellow armchair and painting on wall",
+        "key_objects": [
+          {
+            "name": "armchair",
+            "box": [
+              442.0,
+              24.0,
+              642.0,
+              272.0
+            ],
+            "color_hex": "#f0e68c"
+          },
+          {
+            "name": "painting",
+            "box": [
+              78.0,
+              404.0,
+              250.0,
+              758.0
+            ],
+            "color_hex": "#deb887"
+          }
+        ],
+        "floor": "dark_wood",
+        "walls": "beige",
+        "lighting": "warm_indoor",
+        "sky_or_ceiling": "none",
+        "depth": "medium",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "green_hair_boy",
+          "box": [
+            288.0,
+            242.0,
+            976.0,
+            512.0
+          ],
+          "face_box": [
+            288.0,
+            242.0,
+            458.0,
+            456.0
+          ],
+          "pose": "standing profile",
+          "holding": "none",
+          "emotion_note": "annoyed",
+          "visible": "full_body",
+          "facing": "side_left",
+          "expression": "annoyed",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "furrowed",
+          "action": "idle"
+        },
+        {
+          "label": "black_hair_girl",
+          "box": [
+            266.0,
+            444.0,
+            872.0,
+            774.0
+          ],
+          "face_box": [
+            266.0,
+            444.0,
+            442.0,
+            748.0
+          ],
+          "pose": "standing facing forward",
+          "holding": "none",
+          "emotion_note": "worried",
+          "visible": "full_body",
+          "facing": "front",
+          "expression": "worried",
+          "mouth": "open_small",
+          "eyes": "open",
+          "brows": "furrowed",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "black_hair_girl",
+        "height_ratio": 0.606,
+        "center_x": 0.609,
+        "center_y": 0.569,
+        "bottom_y": 0.872
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
     }
   ],
-  "model_calls": 4
+  "model_calls": 11
 }

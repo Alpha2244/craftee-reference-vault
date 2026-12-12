@@ -1,0 +1,2048 @@
+{
+  "reel_id": "Dgiy2eLS8u_",
+  "schema": 3,
+  "complete": false,
+  "roster": {
+    "police_officer": {
+      "first_cut": 0,
+      "appearance": {
+        "hair_style": "short_messy",
+        "hair_color_name": "orange",
+        "hair_hex": "#d2691e",
+        "skin_hex": "#f5d0a9",
+        "top_desc": "light blue police shirt with tie",
+        "top_color_name": "light_blue",
+        "top_hex": "#add8e6",
+        "top_pattern": "solid",
+        "bottom_desc": "dark blue trousers",
+        "bottom_color_name": "dark_blue",
+        "bottom_hex": "#00008b",
+        "shoes": "black",
+        "accessories": [
+          "police_cap",
+          "badge"
+        ],
+        "face_style": "classic",
+        "body_type": "classic_blocky",
+        "notable": "none"
+      }
+    },
+    "bodyguard_bald": {
+      "first_cut": 0,
+      "appearance": {
+        "hair_style": "bald",
+        "hair_color_name": "none",
+        "hair_hex": "#000000",
+        "skin_hex": "#d2a679",
+        "top_desc": "black suit with red tie",
+        "top_color_name": "black",
+        "top_hex": "#000000",
+        "top_pattern": "solid",
+        "bottom_desc": "black trousers",
+        "bottom_color_name": "black",
+        "bottom_hex": "#000000",
+        "shoes": "black",
+        "accessories": [
+          "sunglasses",
+          "earpiece"
+        ],
+        "face_style": "classic",
+        "body_type": "classic_blocky",
+        "notable": "none"
+      }
+    },
+    "bodyguard_black_hair": {
+      "first_cut": 0,
+      "appearance": {
+        "hair_style": "short_spiky",
+        "hair_color_name": "black",
+        "hair_hex": "#000000",
+        "skin_hex": "#f5d0a9",
+        "top_desc": "black suit",
+        "top_color_name": "black",
+        "top_hex": "#000000",
+        "top_pattern": "solid",
+        "bottom_desc": "black trousers",
+        "bottom_color_name": "black",
+        "bottom_hex": "#000000",
+        "shoes": "black",
+        "accessories": [
+          "sunglasses"
+        ],
+        "face_style": "classic",
+        "body_type": "classic_blocky",
+        "notable": "none"
+      }
+    },
+    "blonde_man": {
+      "first_cut": 0,
+      "appearance": {
+        "hair_style": "short_messy",
+        "hair_color_name": "blonde",
+        "hair_hex": "#e1c699",
+        "skin_hex": "#f5d0a9",
+        "top_desc": "black suit with white shirt and black tie",
+        "top_color_name": "black",
+        "top_hex": "#000000",
+        "top_pattern": "solid",
+        "bottom_desc": "black trousers",
+        "bottom_color_name": "black",
+        "bottom_hex": "#000000",
+        "shoes": "other",
+        "accessories": [],
+        "face_style": "classic",
+        "body_type": "classic_blocky",
+        "notable": "none"
+      }
+    },
+    "green_jacket_man": {
+      "first_cut": 0,
+      "appearance": {
+        "hair_style": "short_cap",
+        "hair_color_name": "black",
+        "hair_hex": "#000000",
+        "skin_hex": "#d2a679",
+        "top_desc": "green jacket over white shirt",
+        "top_color_name": "green",
+        "top_hex": "#008000",
+        "top_pattern": "solid",
+        "bottom_desc": "other",
+        "bottom_color_name": "other",
+        "bottom_hex": "#000000",
+        "shoes": "other",
+        "accessories": [
+          "cap"
+        ],
+        "face_style": "classic",
+        "body_type": "classic_blocky",
+        "notable": "none"
+      }
+    },
+    "rose": {
+      "first_cut": 3,
+      "appearance": {
+        "hair_style": "long_wavy",
+        "hair_color_name": "brown",
+        "hair_hex": "#4a2c2a",
+        "skin_hex": "#f3d3b5",
+        "top_desc": "red tube top",
+        "top_color_name": "red",
+        "top_hex": "#b30000",
+        "top_pattern": "solid",
+        "bottom_desc": "black skirt",
+        "bottom_color_name": "black",
+        "bottom_hex": "#000000",
+        "shoes": "other",
+        "accessories": [
+          "red hair bow"
+        ],
+        "face_style": "classic",
+        "body_type": "classic_blocky",
+        "notable": "null"
+      }
+    },
+    "brother": {
+      "first_cut": 3,
+      "appearance": {
+        "hair_style": "short_messy",
+        "hair_color_name": "brown",
+        "hair_hex": "#3d2b1f",
+        "skin_hex": "#d2b48c",
+        "top_desc": "purple t-shirt",
+        "top_color_name": "purple",
+        "top_hex": "#6a0dad",
+        "top_pattern": "solid",
+        "bottom_desc": "black pants",
+        "bottom_color_name": "black",
+        "bottom_hex": "#000000",
+        "shoes": "other",
+        "accessories": [],
+        "face_style": "classic",
+        "body_type": "classic_blocky",
+        "notable": "null"
+      }
+    },
+    "principal_bald": {
+      "first_cut": 6,
+      "appearance": {
+        "hair_style": "bald",
+        "hair_color_name": "none",
+        "hair_hex": "#000000",
+        "skin_hex": "#f5c5a0",
+        "top_desc": "navy blue blazer with white shirt and black tie",
+        "top_color_name": "navy",
+        "top_hex": "#1a237e",
+        "top_pattern": "solid",
+        "bottom_desc": "black trousers",
+        "bottom_color_name": "black",
+        "bottom_hex": "#000000",
+        "shoes": "black dress shoes",
+        "accessories": [
+          "glasses",
+          "principal ID badge"
+        ],
+        "face_style": "classic_blocky",
+        "body_type": "classic_blocky",
+        "notable": "wears a principal ID badge around neck"
+      }
+    },
+    "Leo": {
+      "first_cut": 9,
+      "appearance": {
+        "hair_style": "short_messy",
+        "hair_color_name": "brown",
+        "hair_hex": "#3d2b1f",
+        "skin_hex": "#f3d3b5",
+        "top_desc": "purple t-shirt",
+        "top_color_name": "purple",
+        "top_hex": "#6a0dad",
+        "top_pattern": "solid",
+        "bottom_desc": "black cargo pants",
+        "bottom_color_name": "black",
+        "bottom_hex": "#1a1a1a",
+        "shoes": "purple sneakers",
+        "accessories": [],
+        "face_style": "classic",
+        "body_type": "classic_blocky",
+        "notable": "has number 20 on shirt"
+      }
+    },
+    "teacher": {
+      "first_cut": 9,
+      "appearance": {
+        "hair_style": "bob_cut",
+        "hair_color_name": "blonde",
+        "hair_hex": "#d4c4a8",
+        "skin_hex": "#f3d3b5",
+        "top_desc": "yellow cardigan over white shirt",
+        "top_color_name": "yellow",
+        "top_hex": "#e4e440",
+        "top_pattern": "solid",
+        "bottom_desc": "black skirt",
+        "bottom_color_name": "black",
+        "bottom_hex": "#000000",
+        "shoes": "null",
+        "accessories": [
+          "glasses"
+        ],
+        "face_style": "classic",
+        "body_type": "classic_blocky",
+        "notable": "null"
+      }
+    },
+    "Leo_purple_shirt": {
+      "first_cut": 15,
+      "appearance": {
+        "hair_style": "short_messy",
+        "hair_color_name": "brown",
+        "hair_hex": "#3d2b1f",
+        "skin_hex": "#f3d3a8",
+        "top_desc": "purple t-shirt",
+        "top_color_name": "purple",
+        "top_hex": "#6a0dad",
+        "top_pattern": "solid",
+        "bottom_desc": "null",
+        "bottom_color_name": "null",
+        "bottom_hex": "null",
+        "shoes": "null",
+        "accessories": [],
+        "face_style": "angry_brows",
+        "body_type": "classic_blocky",
+        "notable": "null"
+      }
+    },
+    "blonde_suit_man": {
+      "first_cut": 18,
+      "appearance": {
+        "hair_style": "short_spiky",
+        "hair_color_name": "blonde",
+        "hair_hex": "#c4a478",
+        "skin_hex": "#f5d0a9",
+        "top_desc": "black suit jacket with white shirt and black tie",
+        "top_color_name": "black",
+        "top_hex": "#000000",
+        "top_pattern": "solid",
+        "bottom_desc": "black trousers",
+        "bottom_color_name": "black",
+        "bottom_hex": "#000000",
+        "shoes": "black",
+        "accessories": [],
+        "face_style": "classic",
+        "body_type": "classic_blocky",
+        "notable": "wears a formal suit"
+      }
+    },
+    "brunette_red_top_girl": {
+      "first_cut": 18,
+      "appearance": {
+        "hair_style": "long_wavy",
+        "hair_color_name": "brown",
+        "hair_hex": "#4b3621",
+        "skin_hex": "#f5d0a9",
+        "top_desc": "red strapless top",
+        "top_color_name": "red",
+        "top_hex": "#cc0000",
+        "top_pattern": "solid",
+        "bottom_desc": "strawberry patterned skirt",
+        "bottom_color_name": "red",
+        "bottom_hex": "#ff0000",
+        "shoes": "null",
+        "accessories": [
+          "red hair bow"
+        ],
+        "face_style": "classic",
+        "body_type": "classic_blocky",
+        "notable": "null"
+      }
+    }
+  },
+  "cuts": [
+    {
+      "cut_index": 0,
+      "t0": 0.1,
+      "dur": 0.967,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "suburban_street",
+      "focus_object": "police_officer",
+      "background": {
+        "place_type": "suburban_street",
+        "layout": "street with shops on left, cars on right",
+        "key_objects": [
+          {
+            "name": "street_lamp",
+            "box": [
+              0.0,
+              175.0,
+              320.0,
+              245.0
+            ],
+            "color_hex": "#000000"
+          },
+          {
+            "name": "car",
+            "box": [
+              125.0,
+              625.0,
+              190.0,
+              745.0
+            ],
+            "color_hex": "#000000"
+          }
+        ],
+        "floor": "grey asphalt",
+        "walls": "colorful building facades",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "clear_sky",
+        "depth": "deep",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "police_officer",
+          "box": [
+            390.0,
+            365.0,
+            850.0,
+            635.0
+          ],
+          "face_box": [
+            430.0,
+            400.0,
+            530.0,
+            580.0
+          ],
+          "pose": "standing facing forward",
+          "holding": "none",
+          "emotion_note": "neutral",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        },
+        {
+          "label": "bodyguard_bald",
+          "box": [
+            220.0,
+            580.0,
+            590.0,
+            850.0
+          ],
+          "face_box": [
+            220.0,
+            630.0,
+            340.0,
+            800.0
+          ],
+          "pose": "standing behind officer",
+          "holding": "none",
+          "emotion_note": "neutral",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        },
+        {
+          "label": "bodyguard_black_hair",
+          "box": [
+            215.0,
+            330.0,
+            420.0,
+            480.0
+          ],
+          "face_box": [
+            215.0,
+            350.0,
+            300.0,
+            460.0
+          ],
+          "pose": "standing behind officer",
+          "holding": "none",
+          "emotion_note": "neutral",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "police_officer",
+        "height_ratio": 0.46,
+        "center_x": 0.5,
+        "center_y": 0.62,
+        "bottom_y": 0.85
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 1,
+      "t0": 1.067,
+      "dur": 0.9,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "suburban_street",
+      "focus_object": "police_officer",
+      "background": {
+        "place_type": "suburban_street",
+        "layout": "street with shops on left",
+        "key_objects": [
+          {
+            "name": "sign",
+            "box": [
+              250.0,
+              350.0,
+              350.0,
+              430.0
+            ],
+            "color_hex": "#ffff00"
+          }
+        ],
+        "floor": "grey asphalt",
+        "walls": "colorful building facades",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "clear_sky",
+        "depth": "medium",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "police_officer",
+          "box": [
+            370.0,
+            250.0,
+            900.0,
+            570.0
+          ],
+          "face_box": [
+            420.0,
+            300.0,
+            530.0,
+            500.0
+          ],
+          "pose": "standing facing forward",
+          "holding": "none",
+          "emotion_note": "neutral",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        },
+        {
+          "label": "bodyguard_bald",
+          "box": [
+            250.0,
+            580.0,
+            850.0,
+            880.0
+          ],
+          "face_box": [
+            250.0,
+            630.0,
+            380.0,
+            810.0
+          ],
+          "pose": "standing behind officer",
+          "holding": "none",
+          "emotion_note": "neutral",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "bodyguard_bald",
+        "height_ratio": 0.6,
+        "center_x": 0.73,
+        "center_y": 0.55,
+        "bottom_y": 0.85
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 2,
+      "t0": 1.967,
+      "dur": 1.233,
+      "shot_size": "cu",
+      "camera_angle": "eye",
+      "setting": "indoor_room",
+      "focus_object": "blonde_man",
+      "background": {
+        "place_type": "indoor_room",
+        "layout": "room with window looking out to street",
+        "key_objects": [
+          {
+            "name": "window",
+            "box": [
+              150.0,
+              0.0,
+              430.0,
+              350.0
+            ],
+            "color_hex": "#ffffff"
+          }
+        ],
+        "floor": "other",
+        "walls": "light blue",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "white_ceiling",
+        "depth": "shallow",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "blonde_man",
+          "box": [
+            180.0,
+            210.0,
+            950.0,
+            780.0
+          ],
+          "face_box": [
+            250.0,
+            250.0,
+            530.0,
+            730.0
+          ],
+          "pose": "standing facing forward",
+          "holding": "none",
+          "emotion_note": "happy",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "happy",
+          "mouth": "smile",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        },
+        {
+          "label": "green_jacket_man",
+          "box": [
+            200.0,
+            710.0,
+            520.0,
+            1000.0
+          ],
+          "face_box": [
+            290.0,
+            780.0,
+            420.0,
+            950.0
+          ],
+          "pose": "standing behind blonde man",
+          "holding": "none",
+          "emotion_note": "neutral",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "blonde_man",
+        "height_ratio": 0.77,
+        "center_x": 0.495,
+        "center_y": 0.565,
+        "bottom_y": 0.95
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 3,
+      "t0": 3.2,
+      "dur": 1.133,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "indoor_room",
+      "focus_object": "rose",
+      "background": {
+        "place_type": "indoor_room",
+        "layout": "doorway with characters standing in front of blue wall",
+        "key_objects": [
+          {
+            "name": "door",
+            "box": [
+              145.0,
+              285.0,
+              755.0,
+              950.0
+            ],
+            "color_hex": "#333333"
+          }
+        ],
+        "floor": "wood planks",
+        "walls": "light blue and teal",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "none",
+        "depth": "medium",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "bodyguard_bald",
+          "box": [
+            275.0,
+            545.0,
+            535.0,
+            735.0
+          ],
+          "face_box": [
+            275.0,
+            545.0,
+            385.0,
+            735.0
+          ],
+          "pose": "standing behind others",
+          "holding": "none",
+          "emotion_note": "stoic",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        },
+        {
+          "label": "brother",
+          "box": [
+            375.0,
+            375.0,
+            725.0,
+            675.0
+          ],
+          "face_box": [
+            375.0,
+            485.0,
+            485.0,
+            615.0
+          ],
+          "pose": "standing in doorway",
+          "holding": "none",
+          "emotion_note": "annoyed",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "angry",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "furrowed",
+          "action": "idle"
+        },
+        {
+          "label": "rose",
+          "box": [
+            425.0,
+            555.0,
+            765.0,
+            875.0
+          ],
+          "face_box": [
+            425.0,
+            645.0,
+            535.0,
+            765.0
+          ],
+          "pose": "standing in front of brother",
+          "holding": "none",
+          "emotion_note": "cheerful",
+          "visible": "upper_body",
+          "facing": "three_quarter_right",
+          "expression": "happy",
+          "mouth": "smile",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "rose",
+        "height_ratio": 0.34,
+        "center_x": 0.715,
+        "center_y": 0.595,
+        "bottom_y": 0.765
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 4,
+      "t0": 4.333,
+      "dur": 0.567,
+      "shot_size": "cu",
+      "camera_angle": "eye",
+      "setting": "indoor_room",
+      "focus_object": "rose",
+      "background": {
+        "place_type": "indoor_room",
+        "layout": "close up on characters in doorway",
+        "key_objects": [],
+        "floor": "none",
+        "walls": "blue wall",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "none",
+        "depth": "shallow",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "rose",
+          "box": [
+            215.0,
+            125.0,
+            995.0,
+            875.0
+          ],
+          "face_box": [
+            215.0,
+            385.0,
+            515.0,
+            625.0
+          ],
+          "pose": "waving hand",
+          "holding": "none",
+          "emotion_note": "friendly",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "happy",
+          "mouth": "smile",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "wave"
+        }
+      ],
+      "main_subject": {
+        "label": "rose",
+        "height_ratio": 0.78,
+        "center_x": 0.5,
+        "center_y": 0.605,
+        "bottom_y": 0.995
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 5,
+      "t0": 4.9,
+      "dur": 0.6,
+      "shot_size": "mcu",
+      "camera_angle": "eye",
+      "setting": "indoor_room",
+      "focus_object": "brother",
+      "background": {
+        "place_type": "indoor_room",
+        "layout": "close up on brother",
+        "key_objects": [],
+        "floor": "none",
+        "walls": "white wall",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "none",
+        "depth": "shallow",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "brother",
+          "box": [
+            155.0,
+            0.0,
+            995.0,
+            1000.0
+          ],
+          "face_box": [
+            155.0,
+            255.0,
+            465.0,
+            745.0
+          ],
+          "pose": "looking forward",
+          "holding": "none",
+          "emotion_note": "upset",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "angry",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "furrowed",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "brother",
+        "height_ratio": 0.84,
+        "center_x": 0.5,
+        "center_y": 0.575,
+        "bottom_y": 0.995
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 6,
+      "t0": 5.5,
+      "dur": 1.4,
+      "shot_size": "ms",
+      "camera_angle": "low",
+      "setting": "suburban_street",
+      "focus_object": "police_officer",
+      "background": {
+        "place_type": "suburban_street",
+        "layout": "street with a lamp post and banner in foreground",
+        "key_objects": [
+          {
+            "name": "lamp_post",
+            "box": [
+              0.0,
+              480.0,
+              800.0,
+              990.0
+            ],
+            "color_hex": "#000000"
+          },
+          {
+            "name": "banner",
+            "box": [
+              0.0,
+              480.0,
+              300.0,
+              690.0
+            ],
+            "color_hex": "#b71c1c"
+          }
+        ],
+        "floor": "grey pavement",
+        "walls": "none",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "clear blue sky",
+        "depth": "medium",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "police_officer",
+          "box": [
+            420.0,
+            110.0,
+            780.0,
+            460.0
+          ],
+          "face_box": [
+            440.0,
+            200.0,
+            510.0,
+            370.0
+          ],
+          "pose": "standing looking up at the banner",
+          "holding": "none",
+          "emotion_note": "neutral",
+          "visible": "upper_body",
+          "facing": "three_quarter_right",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "police_officer",
+        "height_ratio": 0.36,
+        "center_x": 0.285,
+        "center_y": 0.6,
+        "bottom_y": 0.78
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 7,
+      "t0": 6.9,
+      "dur": 1.267,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "indoor_room",
+      "focus_object": "principal_bald",
+      "background": {
+        "place_type": "indoor_room",
+        "layout": "brick wall on left with yellow sign, glass door on right",
+        "key_objects": [
+          {
+            "name": "yellow_sign",
+            "box": [
+              220.0,
+              40.0,
+              600.0,
+              400.0
+            ],
+            "color_hex": "#fff176"
+          },
+          {
+            "name": "brick_wall",
+            "box": [
+              0.0,
+              0.0,
+              1000.0,
+              430.0
+            ],
+            "color_hex": "#d32f2f"
+          }
+        ],
+        "floor": "light grey tile",
+        "walls": "red brick",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "white ceiling",
+        "depth": "shallow",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "principal_bald",
+          "box": [
+            360.0,
+            350.0,
+            780.0,
+            980.0
+          ],
+          "face_box": [
+            370.0,
+            590.0,
+            460.0,
+            770.0
+          ],
+          "pose": "standing with right arm extended touching the sign",
+          "holding": "none",
+          "emotion_note": "neutral",
+          "visible": "full_body",
+          "facing": "three_quarter_left",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "principal_bald",
+        "height_ratio": 0.42,
+        "center_x": 0.665,
+        "center_y": 0.57,
+        "bottom_y": 0.78
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 8,
+      "t0": 8.167,
+      "dur": 0.5,
+      "shot_size": "cu",
+      "camera_angle": "eye",
+      "setting": "indoor_room",
+      "focus_object": "clock",
+      "background": {
+        "place_type": "indoor_room",
+        "layout": "large wall clock centered",
+        "key_objects": [
+          {
+            "name": "clock",
+            "box": [
+              0.0,
+              30.0,
+              500.0,
+              970.0
+            ],
+            "color_hex": "#ffffff"
+          }
+        ],
+        "floor": "none",
+        "walls": "teal wall",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "none",
+        "depth": "shallow",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [],
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 9,
+      "t0": 8.667,
+      "dur": 1.0,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "indoor_room",
+      "focus_object": "Leo",
+      "background": {
+        "place_type": "indoor_room",
+        "layout": "blue lockers behind character, grey tiled floor",
+        "key_objects": [
+          {
+            "name": "lockers",
+            "box": [
+              330.0,
+              25.0,
+              730.0,
+              975.0
+            ],
+            "color_hex": "#2a5db0"
+          }
+        ],
+        "floor": "grey marble tiles",
+        "walls": "blue lockers",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "white ceiling",
+        "depth": "shallow",
+        "effects": "null"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "Leo",
+          "box": [
+            305.0,
+            120.0,
+            895.0,
+            880.0
+          ],
+          "face_box": [
+            305.0,
+            350.0,
+            475.0,
+            610.0
+          ],
+          "pose": "standing straight with arms at sides",
+          "holding": "null",
+          "emotion_note": "neutral",
+          "visible": "full_body",
+          "facing": "front",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "Leo",
+        "height_ratio": 0.59,
+        "center_x": 0.5,
+        "center_y": 0.6,
+        "bottom_y": 0.895
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 10,
+      "t0": 9.667,
+      "dur": 1.433,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "indoor_room",
+      "focus_object": "teacher",
+      "background": {
+        "place_type": "indoor_room",
+        "layout": "whiteboard on wall, wooden floor",
+        "key_objects": [
+          {
+            "name": "whiteboard",
+            "box": [
+              0.0,
+              0.0,
+              450.0,
+              1000.0
+            ],
+            "color_hex": "#ffffff"
+          }
+        ],
+        "floor": "brown wood planks",
+        "walls": "teal wall section",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "null",
+        "depth": "medium",
+        "effects": "null"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "teacher",
+          "box": [
+            350.0,
+            790.0,
+            980.0,
+            1000.0
+          ],
+          "face_box": [
+            350.0,
+            820.0,
+            530.0,
+            1000.0
+          ],
+          "pose": "standing sideways facing whiteboard",
+          "holding": "null",
+          "emotion_note": "neutral",
+          "visible": "upper_body",
+          "facing": "side_right",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "teacher",
+        "height_ratio": 0.63,
+        "center_x": 0.895,
+        "center_y": 0.665,
+        "bottom_y": 0.98
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 11,
+      "t0": 11.1,
+      "dur": 0.9,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "indoor_room",
+      "focus_object": "rose",
+      "background": {
+        "place_type": "indoor_room",
+        "layout": "blue lockers in background, wooden desk in foreground",
+        "key_objects": [
+          {
+            "name": "desk",
+            "box": [
+              760.0,
+              0.0,
+              1000.0,
+              1000.0
+            ],
+            "color_hex": "#8b4513"
+          }
+        ],
+        "floor": "brown wood planks",
+        "walls": "teal wall and blue lockers",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "null",
+        "depth": "medium",
+        "effects": "null"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "rose",
+          "box": [
+            220.0,
+            100.0,
+            860.0,
+            880.0
+          ],
+          "face_box": [
+            220.0,
+            250.0,
+            450.0,
+            450.0
+          ],
+          "pose": "sitting at desk looking left",
+          "holding": "null",
+          "emotion_note": "neutral",
+          "visible": "upper_body",
+          "facing": "side_left",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "rose",
+        "height_ratio": 0.64,
+        "center_x": 0.49,
+        "center_y": 0.54,
+        "bottom_y": 0.86
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 12,
+      "t0": 12.0,
+      "dur": 1.167,
+      "shot_size": "cu",
+      "camera_angle": "eye",
+      "setting": "indoor_room",
+      "focus_object": "character",
+      "background": {
+        "place_type": "indoor_room",
+        "layout": "Close up on character, light green walls behind.",
+        "key_objects": [],
+        "floor": "none_visible",
+        "walls": "light_green",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "white_ceiling",
+        "depth": "shallow",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "brother",
+          "box": [
+            174.0,
+            0.0,
+            966.0,
+            1000.0
+          ],
+          "face_box": [
+            174.0,
+            214.0,
+            458.0,
+            758.0
+          ],
+          "pose": "facing camera directly",
+          "holding": "none",
+          "emotion_note": "angry",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "angry",
+          "mouth": "frown",
+          "eyes": "open",
+          "brows": "furrowed",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "brother",
+        "height_ratio": 0.792,
+        "center_x": 0.5,
+        "center_y": 0.57,
+        "bottom_y": 0.966
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 13,
+      "t0": 13.167,
+      "dur": 1.033,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "indoor_room",
+      "focus_object": "blonde_man",
+      "background": {
+        "place_type": "indoor_room",
+        "layout": "Classroom setting with desks, windows in back.",
+        "key_objects": [
+          {
+            "name": "desk",
+            "box": [
+              584.0,
+              0.0,
+              998.0,
+              1000.0
+            ],
+            "color_hex": "#a07040"
+          },
+          {
+            "name": "window",
+            "box": [
+              188.0,
+              322.0,
+              422.0,
+              784.0
+            ],
+            "color_hex": "#ffffff"
+          }
+        ],
+        "floor": "wood_planks",
+        "walls": "light_green",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "white_ceiling",
+        "depth": "medium",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "blonde_man",
+          "box": [
+            308.0,
+            188.0,
+            590.0,
+            806.0
+          ],
+          "face_box": [
+            308.0,
+            388.0,
+            424.0,
+            590.0
+          ],
+          "pose": "sitting at desk",
+          "holding": "none",
+          "emotion_note": "sad",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "sad",
+          "mouth": "frown",
+          "eyes": "open",
+          "brows": "worried",
+          "action": "idle"
+        },
+        {
+          "label": "police_officer",
+          "box": [
+            300.0,
+            22.0,
+            622.0,
+            236.0
+          ],
+          "face_box": [
+            300.0,
+            44.0,
+            402.0,
+            236.0
+          ],
+          "pose": "standing beside desk",
+          "holding": "none",
+          "emotion_note": "sad",
+          "visible": "upper_body",
+          "facing": "three_quarter_right",
+          "expression": "sad",
+          "mouth": "frown",
+          "eyes": "open",
+          "brows": "worried",
+          "action": "idle"
+        },
+        {
+          "label": "brother",
+          "box": [
+            328.0,
+            786.0,
+            576.0,
+            960.0
+          ],
+          "face_box": [
+            328.0,
+            786.0,
+            420.0,
+            958.0
+          ],
+          "pose": "sitting at desk",
+          "holding": "none",
+          "emotion_note": "neutral",
+          "visible": "upper_body",
+          "facing": "three_quarter_left",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "blonde_man",
+        "height_ratio": 0.282,
+        "center_x": 0.497,
+        "center_y": 0.449,
+        "bottom_y": 0.59
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 14,
+      "t0": 14.2,
+      "dur": 1.3,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "indoor_room",
+      "focus_object": "blonde_man",
+      "background": {
+        "place_type": "indoor_room",
+        "layout": "Classroom setting, desks in foreground.",
+        "key_objects": [
+          {
+            "name": "desk",
+            "box": [
+              566.0,
+              0.0,
+              642.0,
+              1000.0
+            ],
+            "color_hex": "#a07040"
+          }
+        ],
+        "floor": "wood_planks",
+        "walls": "light_green",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "white_ceiling",
+        "depth": "medium",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "blonde_man",
+          "box": [
+            324.0,
+            0.0,
+            568.0,
+            348.0
+          ],
+          "face_box": [
+            324.0,
+            174.0,
+            442.0,
+            348.0
+          ],
+          "pose": "sitting at desk",
+          "holding": "none",
+          "emotion_note": "neutral",
+          "visible": "upper_body",
+          "facing": "three_quarter_right",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        },
+        {
+          "label": "brother",
+          "box": [
+            358.0,
+            328.0,
+            430.0,
+            482.0
+          ],
+          "face_box": [
+            358.0,
+            328.0,
+            430.0,
+            482.0
+          ],
+          "pose": "sitting at desk",
+          "holding": "none",
+          "emotion_note": "neutral",
+          "visible": "upper_body",
+          "facing": "three_quarter_left",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        },
+        {
+          "label": "police_officer",
+          "box": [
+            358.0,
+            468.0,
+            440.0,
+            572.0
+          ],
+          "face_box": [
+            358.0,
+            468.0,
+            440.0,
+            572.0
+          ],
+          "pose": "standing",
+          "holding": "none",
+          "emotion_note": "neutral",
+          "visible": "upper_body",
+          "facing": "three_quarter_left",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "blonde_man",
+        "height_ratio": 0.244,
+        "center_x": 0.174,
+        "center_y": 0.446,
+        "bottom_y": 0.568
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 15,
+      "t0": 15.5,
+      "dur": 0.7,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "indoor_room",
+      "focus_object": "Leo_purple_shirt",
+      "background": {
+        "place_type": "indoor_room",
+        "layout": "Classroom setting with desk and whiteboard behind",
+        "key_objects": [
+          {
+            "name": "whiteboard",
+            "box": [
+              150.0,
+              0.0,
+              250.0,
+              1000.0
+            ],
+            "color_hex": "#ffffff"
+          },
+          {
+            "name": "desk",
+            "box": [
+              450.0,
+              0.0,
+              1000.0,
+              1000.0
+            ],
+            "color_hex": "#8b4513"
+          }
+        ],
+        "floor": "null",
+        "walls": "white",
+        "lighting": "warm_indoor",
+        "sky_or_ceiling": "null",
+        "depth": "medium",
+        "effects": "null"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "Leo_purple_shirt",
+          "box": [
+            88.0,
+            222.0,
+            482.0,
+            825.0
+          ],
+          "face_box": [
+            88.0,
+            325.0,
+            345.0,
+            675.0
+          ],
+          "pose": "sitting at desk, looking forward",
+          "holding": "null",
+          "emotion_note": "angry",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "angry",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "furrowed",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "Leo_purple_shirt",
+        "height_ratio": 0.394,
+        "center_x": 0.523,
+        "center_y": 0.285,
+        "bottom_y": 0.482
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 16,
+      "t0": 16.2,
+      "dur": 0.733,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "indoor_room",
+      "focus_object": "blonde_man",
+      "background": {
+        "place_type": "indoor_room",
+        "layout": "Classroom with windows and desks",
+        "key_objects": [
+          {
+            "name": "window",
+            "box": [
+              280.0,
+              180.0,
+              520.0,
+              380.0
+            ],
+            "color_hex": "#add8e6"
+          },
+          {
+            "name": "desk",
+            "box": [
+              570.0,
+              115.0,
+              1000.0,
+              1000.0
+            ],
+            "color_hex": "#8b4513"
+          }
+        ],
+        "floor": "null",
+        "walls": "light_blue",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "null",
+        "depth": "medium",
+        "effects": "null"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "blonde_man",
+          "box": [
+            280.0,
+            280.0,
+            715.0,
+            995.0
+          ],
+          "face_box": [
+            280.0,
+            350.0,
+            445.0,
+            750.0
+          ],
+          "pose": "sitting at desk, looking forward",
+          "holding": "null",
+          "emotion_note": "surprised",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "surprised",
+          "mouth": "o_shape",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "blonde_man",
+        "height_ratio": 0.435,
+        "center_x": 0.637,
+        "center_y": 0.497,
+        "bottom_y": 0.715
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 17,
+      "t0": 16.933,
+      "dur": 0.967,
+      "shot_size": "cu",
+      "camera_angle": "eye",
+      "setting": "indoor_room",
+      "focus_object": "Leo_purple_shirt",
+      "background": {
+        "place_type": "indoor_room",
+        "layout": "Classroom with whiteboard and clock",
+        "key_objects": [
+          {
+            "name": "whiteboard",
+            "box": [
+              165.0,
+              0.0,
+              250.0,
+              1000.0
+            ],
+            "color_hex": "#ffffff"
+          },
+          {
+            "name": "clock",
+            "box": [
+              20.0,
+              800.0,
+              165.0,
+              1000.0
+            ],
+            "color_hex": "#ffffff"
+          }
+        ],
+        "floor": "null",
+        "walls": "white",
+        "lighting": "warm_indoor",
+        "sky_or_ceiling": "null",
+        "depth": "shallow",
+        "effects": "null"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "Leo_purple_shirt",
+          "box": [
+            110.0,
+            120.0,
+            840.0,
+            880.0
+          ],
+          "face_box": [
+            110.0,
+            220.0,
+            540.0,
+            780.0
+          ],
+          "pose": "looking directly at camera",
+          "holding": "null",
+          "emotion_note": "angry",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "angry",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "furrowed",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "Leo_purple_shirt",
+        "height_ratio": 0.73,
+        "center_x": 0.5,
+        "center_y": 0.475,
+        "bottom_y": 0.84
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 18,
+      "t0": 17.9,
+      "dur": 0.667,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "indoor_room",
+      "focus_object": "blonde_suit_man",
+      "background": {
+        "place_type": "indoor_room",
+        "layout": "classroom setting with desks and blue chairs",
+        "key_objects": [
+          {
+            "name": "desk",
+            "box": [
+              655.0,
+              0.0,
+              999.0,
+              1000.0
+            ],
+            "color_hex": "#a0522d"
+          }
+        ],
+        "floor": "wood",
+        "walls": "light_blue",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "white_ceiling",
+        "depth": "medium",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "blonde_suit_man",
+          "box": [
+            272.0,
+            0.0,
+            692.0,
+            538.0
+          ],
+          "face_box": [
+            272.0,
+            50.0,
+            432.0,
+            358.0
+          ],
+          "pose": "sitting at desk",
+          "holding": "null",
+          "emotion_note": "looks sad",
+          "visible": "upper_body",
+          "facing": "three_quarter_right",
+          "expression": "sad",
+          "mouth": "frown",
+          "eyes": "closed",
+          "brows": "furrowed",
+          "action": "idle"
+        },
+        {
+          "label": "brunette_red_top_girl",
+          "box": [
+            296.0,
+            506.0,
+            783.0,
+            999.0
+          ],
+          "face_box": [
+            296.0,
+            613.0,
+            497.0,
+            853.0
+          ],
+          "pose": "sitting at desk",
+          "holding": "null",
+          "emotion_note": "neutral",
+          "visible": "upper_body",
+          "facing": "three_quarter_left",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "brunette_red_top_girl",
+        "height_ratio": 0.487,
+        "center_x": 0.752,
+        "center_y": 0.539,
+        "bottom_y": 0.783
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 19,
+      "t0": 18.567,
+      "dur": 4.766,
+      "shot_size": "ws",
+      "camera_angle": "eye",
+      "setting": "indoor_room",
+      "focus_object": "blonde_suit_man",
+      "background": {
+        "place_type": "indoor_room",
+        "layout": "classroom with rows of desks and blue chairs",
+        "key_objects": [
+          {
+            "name": "desk",
+            "box": [
+              525.0,
+              125.0,
+              595.0,
+              875.0
+            ],
+            "color_hex": "#a0522d"
+          },
+          {
+            "name": "backpack",
+            "box": [
+              630.0,
+              355.0,
+              800.0,
+              580.0
+            ],
+            "color_hex": "#0000ff"
+          }
+        ],
+        "floor": "wood",
+        "walls": "light_blue",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "white_ceiling",
+        "depth": "deep",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "blonde_suit_man",
+          "box": [
+            325.0,
+            225.0,
+            595.0,
+            720.0
+          ],
+          "face_box": [
+            325.0,
+            390.0,
+            425.0,
+            550.0
+          ],
+          "pose": "sitting at desk",
+          "holding": "null",
+          "emotion_note": "looks sad",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "sad",
+          "mouth": "frown",
+          "eyes": "closed",
+          "brows": "furrowed",
+          "action": "idle"
+        },
+        {
+          "label": "brunette_red_top_girl",
+          "box": [
+            355.0,
+            775.0,
+            535.0,
+            995.0
+          ],
+          "face_box": [
+            355.0,
+            815.0,
+            445.0,
+            925.0
+          ],
+          "pose": "sitting at desk",
+          "holding": "null",
+          "emotion_note": "neutral",
+          "visible": "upper_body",
+          "facing": "three_quarter_left",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "blonde_suit_man",
+        "height_ratio": 0.27,
+        "center_x": 0.472,
+        "center_y": 0.46,
+        "bottom_y": 0.595
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 20,
+      "t0": 23.333,
+      "dur": 0.667,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "indoor_room",
+      "focus_object": "blonde_suit_man",
+      "background": {
+        "place_type": "indoor_room",
+        "layout": "classroom with desks and blue chairs",
+        "key_objects": [
+          {
+            "name": "desk",
+            "box": [
+              640.0,
+              0.0,
+              999.0,
+              1000.0
+            ],
+            "color_hex": "#a0522d"
+          }
+        ],
+        "floor": "wood",
+        "walls": "light_blue",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "white_ceiling",
+        "depth": "medium",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "blonde_suit_man",
+          "box": [
+            295.0,
+            0.0,
+            835.0,
+            540.0
+          ],
+          "face_box": [
+            295.0,
+            40.0,
+            475.0,
+            290.0
+          ],
+          "pose": "sitting at desk",
+          "holding": "null",
+          "emotion_note": "happy",
+          "visible": "upper_body",
+          "facing": "three_quarter_right",
+          "expression": "happy",
+          "mouth": "smile",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        },
+        {
+          "label": "brunette_red_top_girl",
+          "box": [
+            345.0,
+            580.0,
+            825.0,
+            999.0
+          ],
+          "face_box": [
+            345.0,
+            705.0,
+            515.0,
+            925.0
+          ],
+          "pose": "sitting at desk",
+          "holding": "null",
+          "emotion_note": "happy",
+          "visible": "upper_body",
+          "facing": "three_quarter_left",
+          "expression": "happy",
+          "mouth": "smile",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "blonde_suit_man",
+        "height_ratio": 0.54,
+        "center_x": 0.27,
+        "center_y": 0.565,
+        "bottom_y": 0.835
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    }
+  ],
+  "model_calls": 7
+}

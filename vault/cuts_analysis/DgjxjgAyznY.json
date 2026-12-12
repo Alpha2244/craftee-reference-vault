@@ -1,7 +1,7 @@
 {
   "reel_id": "DgjxjgAyznY",
   "schema": 3,
-  "complete": false,
+  "complete": true,
   "roster": {
     "Buff_Bacon": {
       "first_cut": 0,
@@ -22,6 +22,71 @@
         "face_style": "classic blocky",
         "body_type": "bulky",
         "notable": "exaggerated muscular white/pale arms"
+      }
+    },
+    "Giant_Figure": {
+      "first_cut": 7,
+      "appearance": {
+        "hair_style": "short_spiky",
+        "hair_color_name": "brown",
+        "hair_hex": "#4b3621",
+        "skin_hex": "#f5e1c8",
+        "top_desc": "dark_green_shirt",
+        "top_color_name": "dark_green",
+        "top_hex": "#3a4a3a",
+        "top_pattern": "solid",
+        "bottom_desc": "dark_pants",
+        "bottom_color_name": "dark_grey",
+        "bottom_hex": "#2e2e2e",
+        "shoes": "none",
+        "accessories": [],
+        "face_style": "anime_style",
+        "body_type": "bulky",
+        "notable": "massive_scale_giant"
+      }
+    },
+    "Girl_Blue": {
+      "first_cut": 16,
+      "appearance": {
+        "hair_style": "long_straight_with_bangs",
+        "hair_color_name": "black",
+        "hair_hex": "#000000",
+        "skin_hex": "#f8d9c5",
+        "top_desc": "blue long-sleeved shirt",
+        "top_color_name": "blue",
+        "top_hex": "#89a5c1",
+        "top_pattern": "solid",
+        "bottom_desc": "blue overalls",
+        "bottom_color_name": "blue",
+        "bottom_hex": "#4a6a8c",
+        "shoes": "null",
+        "accessories": [],
+        "face_style": "classic",
+        "body_type": "classic_blocky",
+        "notable": "null"
+      }
+    },
+    "Cap_Boy": {
+      "first_cut": 16,
+      "appearance": {
+        "hair_style": "short_brown",
+        "hair_color_name": "brown",
+        "hair_hex": "#4b3621",
+        "skin_hex": "#f8d9c5",
+        "top_desc": "plaid flannel shirt",
+        "top_color_name": "red_and_black",
+        "top_hex": "#8b0000",
+        "top_pattern": "plaid",
+        "bottom_desc": "blue pants",
+        "bottom_color_name": "blue",
+        "bottom_hex": "#0000ff",
+        "shoes": "null",
+        "accessories": [
+          "black baseball cap"
+        ],
+        "face_style": "classic",
+        "body_type": "classic_blocky",
+        "notable": "null"
       }
     }
   },
@@ -276,7 +341,1201 @@
         "center_y": 0.87,
         "bottom_y": 0.997
       }
+    },
+    {
+      "cut_index": 4,
+      "t0": 12.9,
+      "dur": 2.067,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "grassy_field",
+      "focus_object": "Buff_Bacon",
+      "background": {
+        "place_type": "grassy_field",
+        "layout": "grassy_field_with_trees_in_background_and_a_large_hole_in_the_ground",
+        "key_objects": [
+          {
+            "name": "hole",
+            "box": [
+              620.0,
+              200.0,
+              750.0,
+              400.0
+            ],
+            "color_hex": "#555555"
+          }
+        ],
+        "floor": "green_grass",
+        "walls": "none",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "blue_sky",
+        "depth": "medium",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "Buff_Bacon",
+          "box": [
+            660.0,
+            280.0,
+            950.0,
+            550.0
+          ],
+          "face_box": null,
+          "pose": "standing_facing_away_from_camera",
+          "holding": "none",
+          "emotion_note": "none",
+          "visible": "full_body",
+          "facing": "back",
+          "expression": "other",
+          "mouth": "other",
+          "eyes": "other",
+          "brows": "other",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "Buff_Bacon",
+        "height_ratio": 0.29,
+        "center_x": 0.415,
+        "center_y": 0.805,
+        "bottom_y": 0.95
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 5,
+      "t0": 14.967,
+      "dur": 2.5,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "suburban_street",
+      "focus_object": "Buff_Bacon",
+      "background": {
+        "place_type": "suburban_street",
+        "layout": "house_with_blue_siding_and_a_wooden_fence_in_the_background",
+        "key_objects": [
+          {
+            "name": "house",
+            "box": [
+              100.0,
+              150.0,
+              550.0,
+              950.0
+            ],
+            "color_hex": "#87ceeb"
+          },
+          {
+            "name": "fence",
+            "box": [
+              450.0,
+              50.0,
+              550.0,
+              500.0
+            ],
+            "color_hex": "#8b4513"
+          }
+        ],
+        "floor": "green_grass",
+        "walls": "blue_siding",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "blue_sky",
+        "depth": "medium",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "Buff_Bacon",
+          "box": [
+            350.0,
+            470.0,
+            650.0,
+            780.0
+          ],
+          "face_box": [
+            350.0,
+            550.0,
+            420.0,
+            620.0
+          ],
+          "pose": "standing_holding_a_banana",
+          "holding": "banana",
+          "emotion_note": "neutral",
+          "visible": "full_body",
+          "facing": "three_quarter_left",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "hold_item"
+        }
+      ],
+      "main_subject": {
+        "label": "Buff_Bacon",
+        "height_ratio": 0.3,
+        "center_x": 0.625,
+        "center_y": 0.5,
+        "bottom_y": 0.65
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 6,
+      "t0": 17.467,
+      "dur": 1.333,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "grassy_field",
+      "focus_object": "Buff_Bacon",
+      "background": {
+        "place_type": "grassy_field",
+        "layout": "grassy_field_with_a_large_abstract_structure_in_the_background",
+        "key_objects": [
+          {
+            "name": "structure",
+            "box": [
+              0.0,
+              0.0,
+              500.0,
+              1000.0
+            ],
+            "color_hex": "#d3d3d3"
+          }
+        ],
+        "floor": "green_grass",
+        "walls": "none",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "blue_sky",
+        "depth": "medium",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "Buff_Bacon",
+          "box": [
+            300.0,
+            200.0,
+            880.0,
+            850.0
+          ],
+          "face_box": null,
+          "pose": "standing_facing_away_from_camera",
+          "holding": "none",
+          "emotion_note": "none",
+          "visible": "full_body",
+          "facing": "back",
+          "expression": "other",
+          "mouth": "other",
+          "eyes": "other",
+          "brows": "other",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "Buff_Bacon",
+        "height_ratio": 0.58,
+        "center_x": 0.525,
+        "center_y": 0.59,
+        "bottom_y": 0.88
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 7,
+      "t0": 18.8,
+      "dur": 4.0,
+      "shot_size": "ws",
+      "camera_angle": "eye",
+      "setting": "mansion_lawn",
+      "focus_object": "Giant_Figure",
+      "background": {
+        "place_type": "mansion_lawn",
+        "layout": "house_wall_left_with_downspout_forest_background",
+        "key_objects": [
+          {
+            "name": "house_wall",
+            "box": [
+              0.0,
+              0.0,
+              600.0,
+              150.0
+            ],
+            "color_hex": "#dcd0b0"
+          },
+          {
+            "name": "pine_trees",
+            "box": [
+              0.0,
+              150.0,
+              500.0,
+              1000.0
+            ],
+            "color_hex": "#2d4a2d"
+          }
+        ],
+        "floor": "green_grass_and_grey_pavers",
+        "walls": "beige_siding",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "blue_sky",
+        "depth": "deep",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "Giant_Figure",
+          "box": [
+            460.0,
+            160.0,
+            580.0,
+            310.0
+          ],
+          "face_box": null,
+          "pose": "standing_partially_hidden_behind_house_corner",
+          "holding": "none",
+          "emotion_note": "none",
+          "visible": "partial",
+          "facing": "side_right",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "Giant_Figure",
+        "height_ratio": 0.12,
+        "center_x": 0.235,
+        "center_y": 0.52,
+        "bottom_y": 0.58
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 8,
+      "t0": 22.8,
+      "dur": 3.067,
+      "shot_size": "ecu",
+      "camera_angle": "eye",
+      "setting": "mansion_lawn",
+      "focus_object": "Giant_Figure",
+      "background": {
+        "place_type": "mansion_lawn",
+        "layout": "close_up_on_giant_face_in_fog",
+        "key_objects": [],
+        "floor": "none",
+        "walls": "none",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "blue_sky_visible_through_fog",
+        "depth": "shallow",
+        "effects": "smoke_dust"
+      },
+      "effects": [
+        {
+          "type": "smoke_dust",
+          "box": [
+            0.0,
+            0.0,
+            1000.0,
+            1000.0
+          ],
+          "note": "thick_fog_covering_face"
+        }
+      ],
+      "characters": [
+        {
+          "label": "Giant_Figure",
+          "box": [
+            0.0,
+            0.0,
+            1000.0,
+            1000.0
+          ],
+          "face_box": [
+            150.0,
+            250.0,
+            350.0,
+            750.0
+          ],
+          "pose": "looking_forward_through_fog",
+          "holding": "none",
+          "emotion_note": "none",
+          "visible": "head_only",
+          "facing": "front",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "Giant_Figure",
+        "height_ratio": 1.0,
+        "center_x": 0.5,
+        "center_y": 0.5,
+        "bottom_y": 1.0
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 9,
+      "t0": 25.867,
+      "dur": 5.066,
+      "shot_size": "ws",
+      "camera_angle": "high",
+      "setting": "mansion_lawn",
+      "focus_object": "Buff_Bacon",
+      "background": {
+        "place_type": "mansion_lawn",
+        "layout": "giant_hand_holding_small_character_over_lawn",
+        "key_objects": [
+          {
+            "name": "giant_hand",
+            "box": [
+              250.0,
+              300.0,
+              950.0,
+              950.0
+            ],
+            "color_hex": "#f5e1c8"
+          }
+        ],
+        "floor": "green_grass_and_grey_pavers",
+        "walls": "none",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "blue_sky",
+        "depth": "deep",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "Buff_Bacon",
+          "box": [
+            480.0,
+            580.0,
+            580.0,
+            730.0
+          ],
+          "face_box": null,
+          "pose": "lying_down_in_giant_palm",
+          "holding": "none",
+          "emotion_note": "none",
+          "visible": "full_body",
+          "facing": "side_right",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "Buff_Bacon",
+        "height_ratio": 0.1,
+        "center_x": 0.655,
+        "center_y": 0.53,
+        "bottom_y": 0.58
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 10,
+      "t0": 30.933,
+      "dur": 0.134,
+      "shot_size": "other",
+      "camera_angle": "eye",
+      "setting": "black_screen",
+      "focus_object": "text",
+      "background": {
+        "place_type": "black_screen",
+        "layout": "empty black screen",
+        "key_objects": [],
+        "floor": "none",
+        "walls": "none",
+        "lighting": "other",
+        "sky_or_ceiling": "none",
+        "depth": "shallow",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [],
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 11,
+      "t0": 31.067,
+      "dur": 3.466,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "indoor_room",
+      "focus_object": "Buff_Bacon",
+      "background": {
+        "place_type": "indoor_room",
+        "layout": "kitchen with table in foreground, cabinets behind",
+        "key_objects": [
+          {
+            "name": "table",
+            "box": [
+              465.0,
+              0.0,
+              830.0,
+              790.0
+            ],
+            "color_hex": "#a67c52"
+          },
+          {
+            "name": "chair",
+            "box": [
+              460.0,
+              0.0,
+              730.0,
+              310.0
+            ],
+            "color_hex": "#d1e0ea"
+          },
+          {
+            "name": "pot",
+            "box": [
+              420.0,
+              520.0,
+              485.0,
+              660.0
+            ],
+            "color_hex": "#333333"
+          }
+        ],
+        "floor": "wood",
+        "walls": "white",
+        "lighting": "warm_indoor",
+        "sky_or_ceiling": "white ceiling",
+        "depth": "medium",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "Buff_Bacon",
+          "box": [
+            328.0,
+            73.0,
+            575.0,
+            273.0
+          ],
+          "face_box": [
+            330.0,
+            155.0,
+            365.0,
+            205.0
+          ],
+          "pose": "standing behind table with arms at sides",
+          "holding": "none",
+          "emotion_note": "neutral",
+          "visible": "upper_body",
+          "facing": "three_quarter_right",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "Buff_Bacon",
+        "height_ratio": 0.247,
+        "center_x": 0.173,
+        "center_y": 0.452,
+        "bottom_y": 0.575
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 12,
+      "t0": 34.533,
+      "dur": 0.134,
+      "shot_size": "other",
+      "camera_angle": "eye",
+      "setting": "black_screen",
+      "focus_object": "text",
+      "background": {
+        "place_type": "black_screen",
+        "layout": "empty black screen",
+        "key_objects": [],
+        "floor": "none",
+        "walls": "none",
+        "lighting": "other",
+        "sky_or_ceiling": "none",
+        "depth": "shallow",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [],
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 13,
+      "t0": 34.667,
+      "dur": 4.566,
+      "shot_size": "ws",
+      "camera_angle": "low",
+      "setting": "grassy_hills",
+      "focus_object": "Buff_Bacon",
+      "background": {
+        "place_type": "grassy_hills",
+        "layout": "giant character standing over a small house in a field",
+        "key_objects": [
+          {
+            "name": "house",
+            "box": [
+              588.0,
+              0.0,
+              965.0,
+              608.0
+            ],
+            "color_hex": "#f1e6b9"
+          }
+        ],
+        "floor": "green grass",
+        "walls": "none",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "blue sky with clouds",
+        "depth": "deep",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "Buff_Bacon",
+          "box": [
+            116.0,
+            256.0,
+            780.0,
+            835.0
+          ],
+          "face_box": null,
+          "pose": "standing tall, back to camera",
+          "holding": "none",
+          "emotion_note": "none",
+          "visible": "upper_body",
+          "facing": "three_quarter_right",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "Buff_Bacon",
+        "height_ratio": 0.664,
+        "center_x": 0.545,
+        "center_y": 0.448,
+        "bottom_y": 0.78
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 14,
+      "t0": 39.233,
+      "dur": 0.967,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "grassy_hills",
+      "focus_object": "Buff_Bacon",
+      "background": {
+        "place_type": "grassy_hills",
+        "layout": "giant character holding a house on their shoulder",
+        "key_objects": [
+          {
+            "name": "house",
+            "box": [
+              300.0,
+              500.0,
+              525.0,
+              950.0
+            ],
+            "color_hex": "#f1e6b9"
+          }
+        ],
+        "floor": "green grass",
+        "walls": "none",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "blue sky",
+        "depth": "deep",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "Buff_Bacon",
+          "box": [
+            335.0,
+            0.0,
+            1000.0,
+            1000.0
+          ],
+          "face_box": [
+            380.0,
+            170.0,
+            530.0,
+            340.0
+          ],
+          "pose": "standing with house on shoulder",
+          "holding": "house",
+          "emotion_note": "surprised or happy",
+          "visible": "upper_body",
+          "facing": "side_left",
+          "expression": "happy",
+          "mouth": "open_small",
+          "eyes": "wide",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "Buff_Bacon",
+        "height_ratio": 0.665,
+        "center_x": 0.5,
+        "center_y": 0.667,
+        "bottom_y": 1.0
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 15,
+      "t0": 40.2,
+      "dur": 0.767,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "grassy_hills",
+      "focus_object": "Buff_Bacon",
+      "background": {
+        "place_type": "grassy_hills",
+        "layout": "giant character from behind holding a house",
+        "key_objects": [
+          {
+            "name": "house",
+            "box": [
+              355.0,
+              160.0,
+              535.0,
+              495.0
+            ],
+            "color_hex": "#f1e6b9"
+          }
+        ],
+        "floor": "green grass",
+        "walls": "none",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "blue sky",
+        "depth": "deep",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "Buff_Bacon",
+          "box": [
+            420.0,
+            30.0,
+            1000.0,
+            970.0
+          ],
+          "face_box": null,
+          "pose": "standing with back to camera",
+          "holding": "house",
+          "emotion_note": "none",
+          "visible": "upper_body",
+          "facing": "back",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": null,
+          "brows": null,
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "Buff_Bacon",
+        "height_ratio": 0.58,
+        "center_x": 0.5,
+        "center_y": 0.71,
+        "bottom_y": 1.0
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 16,
+      "t0": 40.967,
+      "dur": 0.466,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "indoor_room",
+      "focus_object": "table",
+      "background": {
+        "place_type": "indoor_room",
+        "layout": "dining table in center, chairs around, window behind",
+        "key_objects": [
+          {
+            "name": "table",
+            "box": [
+              515.0,
+              242.0,
+              684.0,
+              638.0
+            ],
+            "color_hex": "#a0785a"
+          },
+          {
+            "name": "pendant_light",
+            "box": [
+              278.0,
+              463.0,
+              426.0,
+              560.0
+            ],
+            "color_hex": "#fdfd96"
+          }
+        ],
+        "floor": "light wood planks",
+        "walls": "light grey",
+        "lighting": "warm_indoor",
+        "sky_or_ceiling": "white ceiling",
+        "depth": "medium",
+        "effects": "null"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "Girl_Blue",
+          "box": [
+            452.0,
+            287.0,
+            545.0,
+            425.0
+          ],
+          "face_box": [
+            452.0,
+            307.0,
+            513.0,
+            375.0
+          ],
+          "pose": "sitting at table",
+          "holding": "null",
+          "emotion_note": "null",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        },
+        {
+          "label": "Cap_Boy",
+          "box": [
+            464.0,
+            584.0,
+            622.0,
+            775.0
+          ],
+          "face_box": [
+            464.0,
+            645.0,
+            523.0,
+            725.0
+          ],
+          "pose": "sitting at table",
+          "holding": "null",
+          "emotion_note": "null",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "happy",
+          "mouth": "smile",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        },
+        {
+          "label": "Buff_Bacon",
+          "box": [
+            419.0,
+            735.0,
+            633.0,
+            975.0
+          ],
+          "face_box": [
+            419.0,
+            785.0,
+            488.0,
+            865.0
+          ],
+          "pose": "standing behind table",
+          "holding": "null",
+          "emotion_note": "null",
+          "visible": "upper_body",
+          "facing": "three_quarter_left",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "Buff_Bacon",
+        "height_ratio": 0.214,
+        "center_x": 0.855,
+        "center_y": 0.526,
+        "bottom_y": 0.633
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 17,
+      "t0": 41.433,
+      "dur": 3.867,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "indoor_room",
+      "focus_object": "table",
+      "background": {
+        "place_type": "indoor_room",
+        "layout": "dining table in center, chairs around, window behind",
+        "key_objects": [
+          {
+            "name": "table",
+            "box": [
+              541.0,
+              235.0,
+              718.0,
+              607.0
+            ],
+            "color_hex": "#a0785a"
+          }
+        ],
+        "floor": "light wood planks",
+        "walls": "light grey",
+        "lighting": "warm_indoor",
+        "sky_or_ceiling": "white ceiling",
+        "depth": "medium",
+        "effects": "null"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "Girl_Blue",
+          "box": [
+            488.0,
+            110.0,
+            645.0,
+            355.0
+          ],
+          "face_box": [
+            488.0,
+            187.0,
+            555.0,
+            275.0
+          ],
+          "pose": "sitting at table",
+          "holding": "null",
+          "emotion_note": "null",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        },
+        {
+          "label": "Cap_Boy",
+          "box": [
+            468.0,
+            505.0,
+            685.0,
+            700.0
+          ],
+          "face_box": [
+            468.0,
+            555.0,
+            535.0,
+            645.0
+          ],
+          "pose": "sitting at table",
+          "holding": "null",
+          "emotion_note": "null",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "happy",
+          "mouth": "smile",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        },
+        {
+          "label": "Buff_Bacon",
+          "box": [
+            445.0,
+            515.0,
+            642.0,
+            820.0
+          ],
+          "face_box": [
+            445.0,
+            635.0,
+            512.0,
+            715.0
+          ],
+          "pose": "standing behind table",
+          "holding": "null",
+          "emotion_note": "null",
+          "visible": "upper_body",
+          "facing": "three_quarter_left",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "Buff_Bacon",
+        "height_ratio": 0.197,
+        "center_x": 0.667,
+        "center_y": 0.543,
+        "bottom_y": 0.642
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 18,
+      "t0": 45.3,
+      "dur": 1.1,
+      "shot_size": "mcu",
+      "camera_angle": "eye",
+      "setting": "indoor_room",
+      "focus_object": "Buff_Bacon",
+      "background": {
+        "place_type": "indoor_room",
+        "layout": "plain wall with door frames",
+        "key_objects": [],
+        "floor": "light wood",
+        "walls": "light grey",
+        "lighting": "warm_indoor",
+        "sky_or_ceiling": "null",
+        "depth": "shallow",
+        "effects": "null"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "Buff_Bacon",
+          "box": [
+            208.0,
+            118.0,
+            1000.0,
+            995.0
+          ],
+          "face_box": [
+            318.0,
+            465.0,
+            455.0,
+            655.0
+          ],
+          "pose": "standing, arm raised",
+          "holding": "null",
+          "emotion_note": "shocked",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "scared",
+          "mouth": "o_shape",
+          "eyes": "open",
+          "brows": "furrowed",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "Buff_Bacon",
+        "height_ratio": 0.792,
+        "center_x": 0.556,
+        "center_y": 0.604,
+        "bottom_y": 1.0
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 19,
+      "t0": 46.4,
+      "dur": 0.933,
+      "shot_size": "mcu",
+      "camera_angle": "eye",
+      "setting": "indoor_room",
+      "focus_object": "Buff_Bacon",
+      "background": {
+        "place_type": "indoor_room",
+        "layout": "Plain light grey wall with white door frame.",
+        "key_objects": [
+          {
+            "name": "door_frame",
+            "box": [
+              0.0,
+              0.0,
+              1000.0,
+              1000.0
+            ],
+            "color_hex": "#d3d3d3"
+          }
+        ],
+        "floor": "none_visible",
+        "walls": "light grey",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "none_visible",
+        "depth": "shallow",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "Buff_Bacon",
+          "box": [
+            258.0,
+            140.0,
+            1000.0,
+            859.0
+          ],
+          "face_box": [
+            258.0,
+            288.0,
+            488.0,
+            620.0
+          ],
+          "pose": "arms raised up, showing off large muscles",
+          "holding": "none",
+          "emotion_note": "shocked or scared expression",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "scared",
+          "mouth": "o_shape",
+          "eyes": "wide",
+          "brows": "furrowed",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "Buff_Bacon",
+        "height_ratio": 0.742,
+        "center_x": 0.499,
+        "center_y": 0.629,
+        "bottom_y": 1.0
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 20,
+      "t0": 47.333,
+      "dur": 1.2,
+      "shot_size": "ws",
+      "camera_angle": "eye",
+      "setting": "pine_forest",
+      "focus_object": "space_sun_disc",
+      "background": {
+        "place_type": "pine_forest",
+        "layout": "Rolling green hills with scattered pine trees and a large disc on the hill.",
+        "key_objects": [
+          {
+            "name": "space_sun_disc",
+            "box": [
+              375.0,
+              458.0,
+              464.0,
+              640.0
+            ],
+            "color_hex": "#4a5d23"
+          }
+        ],
+        "floor": "grassy",
+        "walls": "none",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "clear blue sky",
+        "depth": "deep",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [],
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 21,
+      "t0": 48.533,
+      "dur": 1.296,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "indoor_room",
+      "focus_object": "Cap_Boy",
+      "background": {
+        "place_type": "indoor_room",
+        "layout": "Character standing in a doorway looking out at a forest.",
+        "key_objects": [
+          {
+            "name": "doorway",
+            "box": [
+              0.0,
+              610.0,
+              1000.0,
+              1000.0
+            ],
+            "color_hex": "#ffffff"
+          }
+        ],
+        "floor": "wooden planks",
+        "walls": "light grey",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "none_visible",
+        "depth": "medium",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "Cap_Boy",
+          "box": [
+            245.0,
+            335.0,
+            785.0,
+            625.0
+          ],
+          "face_box": [
+            245.0,
+            385.0,
+            420.0,
+            605.0
+          ],
+          "pose": "standing in doorway, one arm holding a box",
+          "holding": "box",
+          "emotion_note": "neutral happy",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "happy",
+          "mouth": "smile",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "Cap_Boy",
+        "height_ratio": 0.54,
+        "center_x": 0.48,
+        "center_y": 0.515,
+        "bottom_y": 0.785
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
     }
   ],
-  "model_calls": 1
+  "model_calls": 7
 }

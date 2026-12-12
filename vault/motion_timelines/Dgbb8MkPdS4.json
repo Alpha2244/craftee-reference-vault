@@ -1,0 +1,2781 @@
+{
+  "reel_id": "Dgbb8MkPdS4",
+  "schema": 1,
+  "complete": true,
+  "cuts": [
+    {
+      "cut_index": 0,
+      "t0": 0.033,
+      "dur": 1.267,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "blue_worker",
+          "start": {
+            "x": 0.0,
+            "y": 0.0,
+            "height": 0.55
+          },
+          "end": {
+            "x": 0.0,
+            "y": 0.0,
+            "height": 0.55
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "Standing near edge",
+          "pose_end": "Leaning forward",
+          "mouth_moving": null,
+          "note": "Character stays near the edge looking down."
+        },
+        {
+          "label": "orange_hair_person",
+          "start": {
+            "x": 0.15,
+            "y": 0.65,
+            "height": 0.4
+          },
+          "end": {
+            "x": 0.15,
+            "y": 0.65,
+            "height": 0.4
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "Sinking in water",
+          "pose_end": "Head only visible",
+          "mouth_moving": null,
+          "note": "Gradually sinks lower into the water."
+        }
+      ],
+      "model_used": "gemini:gemini-3.5-flash-lite"
+    },
+    {
+      "cut_index": 1,
+      "t0": 1.3,
+      "dur": 0.8,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "blue_worker",
+          "start": {
+            "x": 0.1,
+            "y": 0.15,
+            "height": 0.5
+          },
+          "end": {
+            "x": 0.0,
+            "y": 0.5,
+            "height": 0.4
+          },
+          "movement": "fall",
+          "direction": "down",
+          "speed": "fast",
+          "pose_start": "Reaching down",
+          "pose_end": "Falling into water",
+          "mouth_moving": null,
+          "note": "Jumps or falls down into the water."
+        },
+        {
+          "label": "orange_hair_person",
+          "start": {
+            "x": 0.25,
+            "y": 0.65,
+            "height": 0.3
+          },
+          "end": {
+            "x": 0.0,
+            "y": 0.0,
+            "height": 0.0
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "Head in water",
+          "pose_end": "Disappeared underwater",
+          "mouth_moving": null,
+          "note": "Fully submerges underwater."
+        }
+      ],
+      "model_used": "gemini:gemini-3.5-flash-lite"
+    },
+    {
+      "cut_index": 2,
+      "t0": 2.1,
+      "dur": 0.9,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "blue_worker",
+          "start": {
+            "x": 0.2,
+            "y": 0.7,
+            "height": 0.3
+          },
+          "end": {
+            "x": 0.0,
+            "y": 0.0,
+            "height": 0.0
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "Submerged in water",
+          "pose_end": "Disappears",
+          "mouth_moving": null,
+          "note": "Submerging in water."
+        },
+        {
+          "label": "orange_hair_person",
+          "start": {
+            "x": 0.45,
+            "y": 0.25,
+            "height": 0.3
+          },
+          "end": {
+            "x": 0.35,
+            "y": 0.3,
+            "height": 0.5
+          },
+          "movement": "stand_up",
+          "direction": "up",
+          "speed": "fast",
+          "pose_start": "Underwater",
+          "pose_end": "Emerging from water",
+          "mouth_moving": null,
+          "note": "Pops up out of the water unexpectedly."
+        }
+      ],
+      "model_used": "gemini:gemini-3.5-flash-lite"
+    },
+    {
+      "cut_index": 3,
+      "t0": 3.0,
+      "dur": 2.233,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "blue_worker",
+          "start": {
+            "x": 0.4,
+            "y": 0.18,
+            "height": 0.5
+          },
+          "end": {
+            "x": 0.25,
+            "y": 0.28,
+            "height": 0.4
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "Standing on street",
+          "pose_end": "Standing on street",
+          "mouth_moving": null,
+          "note": "background character"
+        },
+        {
+          "label": "red_face_worker",
+          "start": {
+            "x": 0.24,
+            "y": 0.18,
+            "height": 0.22
+          },
+          "end": {
+            "x": 0.05,
+            "y": 0.35,
+            "height": 0.25
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "Standing near sidewalk",
+          "pose_end": "Standing near sidewalk",
+          "mouth_moving": null,
+          "note": "background character"
+        }
+      ],
+      "model_used": "gemini:gemini-3.5-flash-lite"
+    },
+    {
+      "cut_index": 4,
+      "t0": 5.233,
+      "dur": 1.767,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "brown_hair_boy",
+          "start": {
+            "x": 0.49,
+            "y": 0.46,
+            "height": 0.49
+          },
+          "end": {
+            "x": 0.49,
+            "y": 0.46,
+            "height": 0.49
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "Sitting on ledge",
+          "pose_end": "Sitting on ledge",
+          "mouth_moving": null,
+          "note": "foreground character sitting still"
+        }
+      ],
+      "model_used": "gemini:gemini-3.5-flash-lite"
+    },
+    {
+      "cut_index": 5,
+      "t0": 7.0,
+      "dur": 1.1,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "blue_worker",
+          "start": {
+            "x": 0.3,
+            "y": 0.05,
+            "height": 0.3
+          },
+          "end": {
+            "x": 0.75,
+            "y": 0.65,
+            "height": 0.3
+          },
+          "movement": "fall",
+          "direction": "down",
+          "speed": "fast",
+          "pose_start": "Standing on dock",
+          "pose_end": "Splash in water",
+          "mouth_moving": null,
+          "note": "falls from dock into water"
+        },
+        {
+          "label": "blue_skin_worker_v2",
+          "start": {
+            "x": 0.4,
+            "y": 0.67,
+            "height": 0.17
+          },
+          "end": {
+            "x": 0.75,
+            "y": 0.65,
+            "height": 0.15
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "Leaning near pier post",
+          "pose_end": "Leaning near pier post",
+          "mouth_moving": null,
+          "note": "background character watching"
+        }
+      ],
+      "model_used": "gemini:gemini-3.5-flash-lite"
+    },
+    {
+      "cut_index": 6,
+      "t0": 8.1,
+      "dur": 0.967,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "blue_skin_worker_v2",
+          "start": {
+            "x": 0.18,
+            "y": 0.12,
+            "height": 0.71
+          },
+          "end": {
+            "x": 0.4,
+            "y": 0.38,
+            "height": 0.63
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "Leaning over balcony railing facing forward",
+          "pose_end": "Leaning over balcony railing looking down",
+          "mouth_moving": null,
+          "note": "Camera is static while character looks over balcony edge"
+        }
+      ],
+      "model_used": "gemini:gemini-3.5-flash-lite"
+    },
+    {
+      "cut_index": 7,
+      "t0": 9.067,
+      "dur": 1.733,
+      "camera_follows_subject": true,
+      "characters": [
+        {
+          "label": "blue_skin_worker_v2",
+          "start": {
+            "x": 0.48,
+            "y": 0.38,
+            "height": 0.63
+          },
+          "end": {
+            "x": 0.41,
+            "y": 0.38,
+            "height": 0.28
+          },
+          "movement": "walk",
+          "direction": "toward_camera",
+          "speed": "normal",
+          "pose_start": "Walking forward through doorway towards camera",
+          "pose_end": "Standing close to camera holding fire",
+          "mouth_moving": null,
+          "note": "Character approaches camera from a doorway in background"
+        }
+      ],
+      "model_used": "gemini:gemini-3.5-flash-lite"
+    },
+    {
+      "cut_index": 8,
+      "t0": 10.8,
+      "dur": 1.367,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "red_face_warrior",
+          "start": {
+            "x": 0.41,
+            "y": 0.38,
+            "height": 0.28
+          },
+          "end": {
+            "x": 0.41,
+            "y": 0.38,
+            "height": 0.65
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "Hands close together conjuring fire",
+          "pose_end": "Holding burning orb in one hand",
+          "mouth_moving": null,
+          "note": "Close up shot showing character summoning fire in hands"
+        }
+      ],
+      "model_used": "gemini:gemini-3.5-flash-lite"
+    },
+    {
+      "cut_index": 9,
+      "t0": 12.167,
+      "dur": 0.9,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "red_face_warrior_v2",
+          "start": {
+            "x": 0.35,
+            "y": 0.21,
+            "height": 0.55
+          },
+          "end": {
+            "x": 0.35,
+            "y": 0.21,
+            "height": 0.55
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "holding glowing flame in right hand",
+          "pose_end": "holding glowing flame in right hand",
+          "mouth_moving": false,
+          "note": "character stands still holding fire"
+        }
+      ],
+      "model_used": "gemini:gemini-3.5-flash-lite"
+    },
+    {
+      "cut_index": 10,
+      "t0": 13.067,
+      "dur": 1.633,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "red_face_warrior_v2",
+          "start": {
+            "x": 0.34,
+            "y": 0.29,
+            "height": 0.66
+          },
+          "end": {
+            "x": 0.34,
+            "y": 0.29,
+            "height": 0.66
+          },
+          "movement": "walk",
+          "direction": "toward_camera",
+          "speed": "normal",
+          "pose_start": "wolf walking through forest brush",
+          "pose_end": "wolf walking closer to camera",
+          "mouth_moving": null,
+          "note": "purple wolves approaching forward"
+        }
+      ],
+      "model_used": "gemini:gemini-3.5-flash-lite"
+    },
+    {
+      "cut_index": 11,
+      "t0": 14.7,
+      "dur": 1.267,
+      "camera_follows_subject": false,
+      "characters": [],
+      "model_used": "gemini:gemini-3.5-flash-lite"
+    },
+    {
+      "cut_index": 12,
+      "t0": 15.967,
+      "dur": 1.866,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "wolf_creature",
+          "start": {
+            "x": 0.45,
+            "y": 0.14,
+            "height": 0.5
+          },
+          "end": {
+            "x": 0.15,
+            "y": 0.03,
+            "height": 0.55
+          },
+          "movement": "crawl",
+          "direction": "toward_camera",
+          "speed": "normal",
+          "pose_start": "wolf creature running forward",
+          "pose_end": "crawling on all fours forward",
+          "mouth_moving": null,
+          "note": "Wolf creature transforms into crawling stance approaching camera."
+        }
+      ],
+      "model_used": "gemini:gemini-3.5-flash-lite"
+    },
+    {
+      "cut_index": 13,
+      "t0": 17.833,
+      "dur": 2.067,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "blue_haired_woman",
+          "start": {
+            "x": 0.36,
+            "y": 0.22,
+            "height": 0.35
+          },
+          "end": {
+            "x": 0.37,
+            "y": 0.22,
+            "height": 0.35
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "kneeling at grave crying",
+          "pose_end": "kneeling at grave crying sadly",
+          "mouth_moving": null,
+          "note": "Character stays still mourning by grave."
+        }
+      ],
+      "model_used": "gemini:gemini-3.5-flash-lite"
+    },
+    {
+      "cut_index": 14,
+      "t0": 19.9,
+      "dur": 2.1,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "lightning_kid",
+          "start": {
+            "x": 0.35,
+            "y": 0.35,
+            "height": 0.4
+          },
+          "end": {
+            "x": 0.35,
+            "y": 0.35,
+            "height": 0.4
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "arms up under lightning strike",
+          "pose_end": "arms up under lightning strike",
+          "mouth_moving": null,
+          "note": "Lightning strikes character head continuously."
+        }
+      ],
+      "model_used": "gemini:gemini-3.5-flash-lite"
+    },
+    {
+      "cut_index": 15,
+      "t0": 22.0,
+      "dur": 3.333,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "blue_skin_person",
+          "start": {
+            "x": 0.195,
+            "y": 0.205,
+            "height": 0.485
+          },
+          "end": {
+            "x": 0.195,
+            "y": 0.205,
+            "height": 0.485
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "Standing facing forward",
+          "pose_end": "Standing facing forward",
+          "mouth_moving": null,
+          "note": "Character appears only briefly in background"
+        }
+      ],
+      "model_used": "gemini:gemini-3.5-flash-lite"
+    },
+    {
+      "cut_index": 16,
+      "t0": 25.333,
+      "dur": 0.767,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "red_face_worker",
+          "start": {
+            "x": 0.0,
+            "y": 0.57,
+            "height": 0.18
+          },
+          "end": {
+            "x": 0.0,
+            "y": 0.57,
+            "height": 0.18
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "Standing wearing apron",
+          "pose_end": "Standing wearing apron",
+          "mouth_moving": null,
+          "note": "Background character"
+        },
+        {
+          "label": "white_shirt_person",
+          "start": {
+            "x": 0.45,
+            "y": 0.62,
+            "height": 0.13
+          },
+          "end": {
+            "x": 0.45,
+            "y": 0.62,
+            "height": 0.13
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "Standing beside red worker",
+          "pose_end": "Standing beside red worker",
+          "mouth_moving": null,
+          "note": "Background character"
+        }
+      ],
+      "model_used": "gemini:gemini-3.5-flash-lite"
+    },
+    {
+      "cut_index": 17,
+      "t0": 26.1,
+      "dur": 0.767,
+      "camera_follows_subject": false,
+      "characters": [],
+      "model_used": "gemini:gemini-3.5-flash-lite"
+    },
+    {
+      "cut_index": 18,
+      "t0": 26.867,
+      "dur": 0.833,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "yellow_hair_boy",
+          "start": {
+            "x": 0.2,
+            "y": 0.52,
+            "height": 0.3
+          },
+          "end": {
+            "x": 0.2,
+            "y": 0.52,
+            "height": 0.3
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "arms out",
+          "pose_end": "arms out",
+          "mouth_moving": null,
+          "note": "standing still"
+        },
+        {
+          "label": "red_face_worker_v2",
+          "start": {
+            "x": 0.7,
+            "y": 0.45,
+            "height": 0.38
+          },
+          "end": {
+            "x": 0.7,
+            "y": 0.45,
+            "height": 0.38
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "arms down",
+          "pose_end": "raising one arm",
+          "mouth_moving": null,
+          "note": "raises right arm"
+        }
+      ],
+      "model_used": "gemini:gemini-3.5-flash-lite"
+    },
+    {
+      "cut_index": 19,
+      "t0": 27.7,
+      "dur": 0.933,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "blue_skin_worker_v3",
+          "start": {
+            "x": 0.31,
+            "y": 0.45,
+            "height": 0.42
+          },
+          "end": {
+            "x": 0.31,
+            "y": 0.45,
+            "height": 0.42
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "lying down",
+          "pose_end": "lying down",
+          "mouth_moving": null,
+          "note": "lying by water"
+        },
+        {
+          "label": "brown_hair_villager_v2",
+          "start": {
+            "x": 0.78,
+            "y": 0.5,
+            "height": 0.3
+          },
+          "end": {
+            "x": 0.78,
+            "y": 0.5,
+            "height": 0.3
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "hidden",
+          "pose_end": "hidden",
+          "mouth_moving": null,
+          "note": "barely visible"
+        }
+      ],
+      "model_used": "gemini:gemini-3.5-flash-lite"
+    },
+    {
+      "cut_index": 20,
+      "t0": 28.633,
+      "dur": 0.9,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "black_hair_woman",
+          "start": {
+            "x": 0.26,
+            "y": 0.65,
+            "height": 0.27
+          },
+          "end": {
+            "x": 0.26,
+            "y": 0.65,
+            "height": 0.27
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "standing by table",
+          "pose_end": "standing by table",
+          "mouth_moving": null,
+          "note": "standing near table"
+        },
+        {
+          "label": "black_hair_warrior",
+          "start": {
+            "x": 0.52,
+            "y": 0.52,
+            "height": 0.37
+          },
+          "end": {
+            "x": 0.52,
+            "y": 0.5,
+            "height": 0.37
+          },
+          "movement": "walk",
+          "direction": "toward_camera",
+          "speed": "normal",
+          "pose_start": "stepping out of fire",
+          "pose_end": "stepping forward",
+          "mouth_moving": null,
+          "note": "walking from fire"
+        }
+      ],
+      "model_used": "gemini:gemini-3.5-flash-lite"
+    },
+    {
+      "cut_index": 22,
+      "t0": 30.033,
+      "dur": 3.167,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "red_face_warrior",
+          "start": {
+            "x": 0.28,
+            "y": 0.315,
+            "height": 0.44
+          },
+          "end": {
+            "x": 0.28,
+            "y": 0.315,
+            "height": 0.44
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "lying down",
+          "pose_end": "lying down",
+          "mouth_moving": null,
+          "note": "character lying down motionless"
+        }
+      ],
+      "model_used": "gemini:gemini-3.5-flash-lite"
+    },
+    {
+      "cut_index": 23,
+      "t0": 33.2,
+      "dur": 1.333,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "blue_skin_person",
+          "start": {
+            "x": 0.74,
+            "y": 0.52,
+            "height": 0.265
+          },
+          "end": {
+            "x": 0.74,
+            "y": 0.52,
+            "height": 0.265
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "standing looking down",
+          "pose_end": "standing looking down",
+          "mouth_moving": null,
+          "note": "character standing near bottom person"
+        }
+      ],
+      "model_used": "gemini:gemini-3.5-flash-lite"
+    },
+    {
+      "cut_index": 24,
+      "t0": 34.533,
+      "dur": 3.834,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "blue_skin_worker_v5",
+          "start": {
+            "x": 0.383,
+            "y": 0.316,
+            "height": 0.296
+          },
+          "end": {
+            "x": 0.383,
+            "y": 0.316,
+            "height": 0.296
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "standing among flames",
+          "pose_end": "standing among flames",
+          "mouth_moving": null,
+          "note": "character standing in fire"
+        }
+      ],
+      "model_used": "gemini:gemini-3.5-flash-lite"
+    },
+    {
+      "cut_index": 25,
+      "t0": 38.367,
+      "dur": 2.466,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "brown_hair_boy",
+          "start": {
+            "x": 0.277,
+            "y": 0.492,
+            "height": 0.475
+          },
+          "end": {
+            "x": 0.277,
+            "y": 0.492,
+            "height": 0.475
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "Standing among wolves in forest",
+          "pose_end": "Standing among wolves in forest",
+          "mouth_moving": false,
+          "note": "Surrounded by wolves"
+        }
+      ],
+      "model_used": "gemini:gemini-3.5-flash-lite"
+    },
+    {
+      "cut_index": 26,
+      "t0": 40.833,
+      "dur": 2.0,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "brown_hair_boy",
+          "start": {
+            "x": 0.258,
+            "y": 0.082,
+            "height": 0.218
+          },
+          "end": {
+            "x": 0.258,
+            "y": 0.082,
+            "height": 0.218
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "Red head character sitting on bench",
+          "pose_end": "Blue skin worker appears",
+          "mouth_moving": false,
+          "note": "Scene changes to village bench"
+        }
+      ],
+      "model_used": "gemini:gemini-3.5-flash-lite"
+    },
+    {
+      "cut_index": 27,
+      "t0": 42.833,
+      "dur": 2.334,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "blue_skin_worker_v5",
+          "start": {
+            "x": 0.37,
+            "y": 0.395,
+            "height": 0.275
+          },
+          "end": {
+            "x": 0.37,
+            "y": 0.395,
+            "height": 0.275
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "Blue worker sitting outdoors",
+          "pose_end": "Brown hair boy sitting next to worker",
+          "mouth_moving": false,
+          "note": "Camera shifts focus to characters sitting"
+        }
+      ],
+      "model_used": "gemini:gemini-3.5-flash-lite"
+    },
+    {
+      "cut_index": 28,
+      "t0": 45.167,
+      "dur": 1.766,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "red_face_elder",
+          "start": {
+            "x": 0.525,
+            "y": 0.456,
+            "height": 0.59
+          },
+          "end": {
+            "x": 0.525,
+            "y": 0.456,
+            "height": 0.59
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "Head facing forward",
+          "pose_end": "Head facing forward",
+          "mouth_moving": null,
+          "note": "Static head shot over water."
+        }
+      ],
+      "model_used": "gemini:gemini-3.5-flash-lite"
+    },
+    {
+      "cut_index": 29,
+      "t0": 46.933,
+      "dur": 3.734,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "blue_skin_person",
+          "start": {
+            "x": 0.425,
+            "y": 0.429,
+            "height": 0.56
+          },
+          "end": {
+            "x": 0.85,
+            "y": 0.45,
+            "height": 0.52
+          },
+          "movement": "walk",
+          "direction": "right",
+          "speed": "normal",
+          "pose_start": "Sitting at wooden table",
+          "pose_end": "Walking past camera rightward",
+          "mouth_moving": null,
+          "note": "Character walks from left into foreground view."
+        }
+      ],
+      "model_used": "gemini:gemini-3.5-flash-lite"
+    },
+    {
+      "cut_index": 30,
+      "t0": 50.667,
+      "dur": 1.333,
+      "camera_follows_subject": false,
+      "characters": [],
+      "model_used": "gemini:gemini-3.5-flash-lite"
+    },
+    {
+      "cut_index": 31,
+      "t0": 52.0,
+      "dur": 1.4,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "brown_hair_villager",
+          "start": {
+            "x": 0.65,
+            "y": 0.35,
+            "height": 0.35
+          },
+          "end": {
+            "x": 0.72,
+            "y": 0.43,
+            "height": 0.4
+          },
+          "movement": "walk",
+          "direction": "diagonal",
+          "speed": "normal",
+          "pose_start": "Villager walking forward with arms raised.",
+          "pose_end": "Villager stepping forward in village street.",
+          "mouth_moving": false,
+          "note": "Walking towards camera."
+        }
+      ],
+      "model_used": "gemini:gemini-3.5-flash-lite"
+    },
+    {
+      "cut_index": 32,
+      "t0": 53.4,
+      "dur": 1.433,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "white_hair_boy",
+          "start": {
+            "x": 0.35,
+            "y": 0.32,
+            "height": 0.495
+          },
+          "end": {
+            "x": 0.35,
+            "y": 0.32,
+            "height": 0.495
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "Character standing with X eyes facing camera.",
+          "pose_end": "Character with open eyes and sparks.",
+          "mouth_moving": false,
+          "note": "Sparks around eyes appear."
+        },
+        {
+          "label": "blue_skin_worker_v2",
+          "start": {
+            "x": 0.15,
+            "y": 0.27,
+            "height": 0.31
+          },
+          "end": {
+            "x": 0.15,
+            "y": 0.27,
+            "height": 0.31
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "Blue background character watching.",
+          "pose_end": "Blue background character watching.",
+          "mouth_moving": false,
+          "note": "Background character."
+        }
+      ],
+      "model_used": "gemini:gemini-3.5-flash-lite"
+    },
+    {
+      "cut_index": 33,
+      "t0": 54.833,
+      "dur": 0.767,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "white_hair_warrior",
+          "start": {
+            "x": 0.31,
+            "y": 0.48,
+            "height": 0.77
+          },
+          "end": {
+            "x": 0.31,
+            "y": 0.48,
+            "height": 0.77
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "Standing facing away from camera.",
+          "pose_end": "Standing facing away from camera.",
+          "mouth_moving": false,
+          "note": "Faces group of characters."
+        },
+        {
+          "label": "brown_hair_woman_v1",
+          "start": {
+            "x": 0.42,
+            "y": 0.22,
+            "height": 0.2
+          },
+          "end": {
+            "x": 0.42,
+            "y": 0.22,
+            "height": 0.2
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "Close-up profile view.",
+          "pose_end": "Close-up profile view.",
+          "mouth_moving": false,
+          "note": "Close-up shot of woman."
+        }
+      ],
+      "model_used": "gemini:gemini-3.5-flash-lite"
+    },
+    {
+      "cut_index": 34,
+      "t0": 55.6,
+      "dur": 1.733,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "white_hair_warrior",
+          "start": {
+            "x": 0.35,
+            "y": 0.0,
+            "height": 1.0
+          },
+          "end": {
+            "x": 0.35,
+            "y": 0.0,
+            "height": 1.0
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "Close up view of character speaking",
+          "pose_end": "Close up view, looking forward",
+          "mouth_moving": true,
+          "note": "Dialogue scene with mouth movements"
+        },
+        {
+          "label": "blue_skin_person",
+          "start": {
+            "x": 0.38,
+            "y": 0.15,
+            "height": 0.15
+          },
+          "end": {
+            "x": 0.82,
+            "y": 0.22,
+            "height": 0.43
+          },
+          "movement": "other",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "Partial view in background",
+          "pose_end": "Visible in upper right corner",
+          "mouth_moving": null,
+          "note": "Background character visible in last frame"
+        }
+      ],
+      "model_used": "gemini:gemini-3.5-flash-lite"
+    },
+    {
+      "cut_index": 35,
+      "t0": 57.333,
+      "dur": 2.034,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "white_hair_warrior",
+          "start": {
+            "x": 0.52,
+            "y": 0.18,
+            "height": 0.47
+          },
+          "end": {
+            "x": 0.48,
+            "y": 0.2,
+            "height": 0.45
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "Medium close up talking",
+          "pose_end": "Zooming out slightly to reveal surroundings",
+          "mouth_moving": true,
+          "note": "Camera zooms out in final frame"
+        },
+        {
+          "label": "plaid_shirt_man_v2",
+          "start": {
+            "x": 0.31,
+            "y": 0.02,
+            "height": 0.24
+          },
+          "end": {
+            "x": 0.31,
+            "y": 0.02,
+            "height": 0.24
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "Standing in background",
+          "pose_end": "Standing in background",
+          "mouth_moving": false,
+          "note": "Background observer"
+        }
+      ],
+      "model_used": "gemini:gemini-3.5-flash-lite"
+    },
+    {
+      "cut_index": 36,
+      "t0": 59.367,
+      "dur": 1.533,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "blonde_hair_villager",
+          "start": {
+            "x": 0.325,
+            "y": 0.415,
+            "height": 0.585
+          },
+          "end": {
+            "x": 0.325,
+            "y": 0.415,
+            "height": 0.585
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "Sitting down speaking with smirk",
+          "pose_end": "Sitting down with smirk",
+          "mouth_moving": true,
+          "note": "Static wide shot showing character sitting"
+        }
+      ],
+      "model_used": "gemini:gemini-3.5-flash-lite"
+    },
+    {
+      "cut_index": 37,
+      "t0": 60.9,
+      "dur": 1.267,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "blonde_hair_villager",
+          "start": {
+            "x": 0.34,
+            "y": 0.32,
+            "height": 0.68
+          },
+          "end": {
+            "x": 0.34,
+            "y": 0.32,
+            "height": 0.68
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "woman standing near board",
+          "pose_end": "woman standing facing away",
+          "mouth_moving": null,
+          "note": "character turns around"
+        }
+      ],
+      "model_used": "gemini:gemini-3.5-flash-lite"
+    },
+    {
+      "cut_index": 38,
+      "t0": 62.167,
+      "dur": 1.066,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "blonde_hair_villager",
+          "start": {
+            "x": 0.435,
+            "y": 0.345,
+            "height": 0.455
+          },
+          "end": {
+            "x": 0.435,
+            "y": 0.345,
+            "height": 0.455
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "crowd in line",
+          "pose_end": "crowd standing in line",
+          "mouth_moving": null,
+          "note": "static crowd shot"
+        }
+      ],
+      "model_used": "gemini:gemini-3.5-flash-lite"
+    },
+    {
+      "cut_index": 39,
+      "t0": 63.233,
+      "dur": 1.367,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "brown_hair_woman_v3",
+          "start": {
+            "x": 0.29,
+            "y": 0.11,
+            "height": 0.67
+          },
+          "end": {
+            "x": 0.29,
+            "y": 0.11,
+            "height": 0.67
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "two characters standing close",
+          "pose_end": "character looking straight ahead",
+          "mouth_moving": null,
+          "note": "camera cuts to close up"
+        }
+      ],
+      "model_used": "gemini:gemini-3.5-flash-lite"
+    },
+    {
+      "cut_index": 40,
+      "t0": 64.6,
+      "dur": 1.2,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "blue_skin_person",
+          "start": {
+            "x": 0.0,
+            "y": 0.28,
+            "height": 0.71
+          },
+          "end": {
+            "x": 0.0,
+            "y": 0.23,
+            "height": 0.37
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "Close-up facing forward",
+          "pose_end": "Zoomed out showing village crowd background",
+          "mouth_moving": true,
+          "note": "Camera zooms out suddenly to reveal a crowd"
+        }
+      ],
+      "model_used": "gemini:gemini-3.5-flash-lite"
+    },
+    {
+      "cut_index": 41,
+      "t0": 65.8,
+      "dur": 1.067,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "blue_skin_person",
+          "start": {
+            "x": 0.0,
+            "y": 0.23,
+            "height": 0.37
+          },
+          "end": {
+            "x": 0.0,
+            "y": 0.28,
+            "height": 0.71
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "Crowd background visible",
+          "pose_end": "Close-up on speaker holding a torch",
+          "mouth_moving": true,
+          "note": "Camera cuts back to close-up view"
+        },
+        {
+          "label": "brown_hair_boy",
+          "start": {
+            "x": 0.38,
+            "y": 0.35,
+            "height": 0.64
+          },
+          "end": {
+            "x": 0.0,
+            "y": 0.0,
+            "height": 0.0
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "Standing in crowd",
+          "pose_end": "Off-screen",
+          "mouth_moving": null,
+          "note": "Crowd member standing in background"
+        }
+      ],
+      "model_used": "gemini:gemini-3.5-flash-lite"
+    },
+    {
+      "cut_index": 42,
+      "t0": 66.867,
+      "dur": 1.666,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "blonde_hair_villager_v2",
+          "start": {
+            "x": 0.0,
+            "y": 0.295,
+            "height": 0.7
+          },
+          "end": {
+            "x": 0.0,
+            "y": 0.3,
+            "height": 0.6
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "Holding torch speaking",
+          "pose_end": "Lifting arms up excitedly",
+          "mouth_moving": true,
+          "note": "Character raises one arm up while speaking"
+        }
+      ],
+      "model_used": "gemini:gemini-3.5-flash-lite"
+    },
+    {
+      "cut_index": 43,
+      "t0": 68.533,
+      "dur": 1.8,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "blue_skin_person",
+          "start": {
+            "x": 0.1,
+            "y": 0.41,
+            "height": 0.11
+          },
+          "end": {
+            "x": 0.1,
+            "y": 0.41,
+            "height": 0.11
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "Standing in background",
+          "pose_end": "Standing in background",
+          "mouth_moving": false,
+          "note": "Static background character"
+        },
+        {
+          "label": "black_hair_woman",
+          "start": {
+            "x": 0.2,
+            "y": 0.415,
+            "height": 0.365
+          },
+          "end": {
+            "x": 0.2,
+            "y": 0.415,
+            "height": 0.365
+          },
+          "movement": "dance",
+          "direction": "none",
+          "speed": "normal",
+          "pose_start": "Dancing in place",
+          "pose_end": "Dancing in place",
+          "mouth_moving": true,
+          "note": "Dancing rhythmically with arms moving"
+        }
+      ],
+      "model_used": "gemini:gemini-3.5-flash-lite"
+    },
+    {
+      "cut_index": 44,
+      "t0": 70.333,
+      "dur": 2.3,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "blonde_hair_villager_v2",
+          "start": {
+            "x": 0.02,
+            "y": 0.37,
+            "height": 0.55
+          },
+          "end": {
+            "x": 0.02,
+            "y": 0.37,
+            "height": 0.55
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "Sitting and speaking",
+          "pose_end": "Sitting and speaking",
+          "mouth_moving": true,
+          "note": "Talking while sitting"
+        }
+      ],
+      "model_used": "gemini:gemini-3.5-flash-lite"
+    },
+    {
+      "cut_index": 46,
+      "t0": 73.167,
+      "dur": 1.1,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "blonde_hair_boy_v2",
+          "start": {
+            "x": 0.3,
+            "y": 0.3,
+            "height": 0.4
+          },
+          "end": {
+            "x": 0.3,
+            "y": 0.3,
+            "height": 0.4
+          },
+          "movement": "other",
+          "direction": "none",
+          "speed": "normal",
+          "pose_start": "Pushing pole",
+          "pose_end": "Pushing pole",
+          "mouth_moving": true,
+          "note": "Pulls lever/pole"
+        }
+      ],
+      "model_used": "gemini:gemini-3.5-flash-lite"
+    },
+    {
+      "cut_index": 47,
+      "t0": 74.267,
+      "dur": 1.566,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "blonde_hair_boy_v2",
+          "start": {
+            "x": 0.34,
+            "y": 0.29,
+            "height": 0.71
+          },
+          "end": {
+            "x": 0.35,
+            "y": 0.31,
+            "height": 0.65
+          },
+          "movement": "other",
+          "direction": "none",
+          "speed": "normal",
+          "pose_start": "Standing in boat holding blue orb",
+          "pose_end": "Sitting in boat leaning back",
+          "mouth_moving": null,
+          "note": "Character drops into boat"
+        }
+      ],
+      "model_used": "gemini:gemini-3.5-flash-lite"
+    },
+    {
+      "cut_index": 48,
+      "t0": 75.833,
+      "dur": 3.434,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "brown_hair_worker_v1",
+          "start": {
+            "x": 0.267,
+            "y": 0.065,
+            "height": 0.702
+          },
+          "end": {
+            "x": 0.45,
+            "y": 0.25,
+            "height": 0.65
+          },
+          "movement": "stand_up",
+          "direction": "up",
+          "speed": "normal",
+          "pose_start": "Sitting in wooden boat",
+          "pose_end": "Standing inside structure beam spotlight",
+          "mouth_moving": null,
+          "note": "Character stands up from boat into spotlight"
+        }
+      ],
+      "model_used": "gemini:gemini-3.5-flash-lite"
+    },
+    {
+      "cut_index": 49,
+      "t0": 79.267,
+      "dur": 5.5,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "brown_hair_worker_v1",
+          "start": {
+            "x": 0.01,
+            "y": 0.11,
+            "height": 0.415
+          },
+          "end": {
+            "x": 0.45,
+            "y": 0.35,
+            "height": 0.35
+          },
+          "movement": "fall",
+          "direction": "down",
+          "speed": "normal",
+          "pose_start": "Standing under spotlight",
+          "pose_end": "Lying down underwater",
+          "mouth_moving": null,
+          "note": "Character falls backward underwater"
+        }
+      ],
+      "model_used": "gemini:gemini-3.5-flash-lite"
+    },
+    {
+      "cut_index": 50,
+      "t0": 84.767,
+      "dur": 1.3,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "brown_hair_worker_v1",
+          "start": {
+            "x": 0.53,
+            "y": 0.51,
+            "height": 0.23
+          },
+          "end": {
+            "x": 0.53,
+            "y": 0.51,
+            "height": 0.23
+          },
+          "movement": "fall",
+          "direction": "down",
+          "speed": "normal",
+          "pose_start": "laying down",
+          "pose_end": "laying down",
+          "mouth_moving": null,
+          "note": "character appears in final frame only"
+        }
+      ],
+      "model_used": "gemini:gemini-3.5-flash-lite"
+    },
+    {
+      "cut_index": 51,
+      "t0": 86.067,
+      "dur": 2.366,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "brown_hair_boy_v2",
+          "start": {
+            "x": 0.52,
+            "y": 0.52,
+            "height": 0.24
+          },
+          "end": {
+            "x": 0.5,
+            "y": 0.53,
+            "height": 0.12
+          },
+          "movement": "fall",
+          "direction": "down",
+          "speed": "normal",
+          "pose_start": "laying down",
+          "pose_end": "shrinking into hole",
+          "mouth_moving": null,
+          "note": "character falls into darkness"
+        }
+      ],
+      "model_used": "gemini:gemini-3.5-flash-lite"
+    },
+    {
+      "cut_index": 52,
+      "t0": 88.433,
+      "dur": 1.6,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "brown_hair_boy_v2",
+          "start": {
+            "x": 0.77,
+            "y": 0.6,
+            "height": 0.12
+          },
+          "end": {
+            "x": 0.8,
+            "y": 0.65,
+            "height": 0.25
+          },
+          "movement": "fall",
+          "direction": "down",
+          "speed": "normal",
+          "pose_start": "laying on ledge",
+          "pose_end": "laying on water edge",
+          "mouth_moving": null,
+          "note": "character lands on grassy shore"
+        }
+      ],
+      "model_used": "gemini:gemini-3.5-flash-lite"
+    },
+    {
+      "cut_index": 53,
+      "t0": 90.033,
+      "dur": 2.8,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "brown_hair_boy_v2",
+          "start": {
+            "x": 0.28,
+            "y": 0.28,
+            "height": 0.38
+          },
+          "end": {
+            "x": 0.0,
+            "y": 0.0,
+            "height": 1.0
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "lying down",
+          "pose_end": "close up face",
+          "mouth_moving": true,
+          "note": "camera cuts closer to character's face"
+        }
+      ],
+      "model_used": "gemini:gemini-3.5-flash-lite"
+    },
+    {
+      "cut_index": 54,
+      "t0": 92.833,
+      "dur": 1.067,
+      "camera_follows_subject": false,
+      "characters": [],
+      "model_used": "gemini:gemini-3.5-flash-lite"
+    },
+    {
+      "cut_index": 55,
+      "t0": 93.9,
+      "dur": 1.167,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "brown_hair_warrior_v1",
+          "start": {
+            "x": 0.13,
+            "y": 0.45,
+            "height": 0.13
+          },
+          "end": {
+            "x": 0.81,
+            "y": 0.58,
+            "height": 0.53
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "overhead view of pool",
+          "pose_end": "standing looking at pool",
+          "mouth_moving": false,
+          "note": "camera cuts to wider side angle"
+        }
+      ],
+      "model_used": "gemini:gemini-3.5-flash-lite"
+    },
+    {
+      "cut_index": 56,
+      "t0": 95.067,
+      "dur": 1.033,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "brown_hair_warrior_v1",
+          "start": {
+            "x": 0.0,
+            "y": 0.33,
+            "height": 0.49
+          },
+          "end": {
+            "x": 0.82,
+            "y": 0.25,
+            "height": 0.75
+          },
+          "movement": "walk",
+          "direction": "right",
+          "speed": "normal",
+          "pose_start": "Standing sideways on shore",
+          "pose_end": "Walking right toward rocks",
+          "mouth_moving": null,
+          "note": "Steps forward onto a floating platform."
+        }
+      ],
+      "model_used": "gemini:gemini-3.5-flash-lite"
+    },
+    {
+      "cut_index": 57,
+      "t0": 96.1,
+      "dur": 1.6,
+      "camera_follows_subject": true,
+      "characters": [
+        {
+          "label": "dark_hoodie_boy",
+          "start": {
+            "x": 0.03,
+            "y": 0.21,
+            "height": 0.78
+          },
+          "end": {
+            "x": 0.34,
+            "y": 0.24,
+            "height": 0.74
+          },
+          "movement": "walk",
+          "direction": "right",
+          "speed": "normal",
+          "pose_start": "Walking forward past rocks",
+          "pose_end": "Continuing walk past rocks",
+          "mouth_moving": null,
+          "note": "Character walks steadily across the rocky terrain."
+        }
+      ],
+      "model_used": "gemini:gemini-3.5-flash-lite"
+    },
+    {
+      "cut_index": 58,
+      "t0": 97.7,
+      "dur": 1.733,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "dark_hoodie_boy",
+          "start": {
+            "x": 0.59,
+            "y": 0.79,
+            "height": 0.21
+          },
+          "end": {
+            "x": 0.81,
+            "y": 0.24,
+            "height": 0.75
+          },
+          "movement": "turn",
+          "direction": "none",
+          "speed": "normal",
+          "pose_start": "Standing facing forward",
+          "pose_end": "Turning around to face away",
+          "mouth_moving": true,
+          "note": "Character pivots around while speaking."
+        }
+      ],
+      "model_used": "gemini:gemini-3.5-flash-lite"
+    },
+    {
+      "cut_index": 59,
+      "t0": 99.433,
+      "dur": 2.034,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "dark_hoodie_boy",
+          "start": {
+            "x": 0.225,
+            "y": 0.195,
+            "height": 0.405
+          },
+          "end": {
+            "x": 0.225,
+            "y": 0.195,
+            "height": 0.405
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "Standing behind another character in rain",
+          "pose_end": "Standing behind another character in rain",
+          "mouth_moving": null,
+          "note": "Static background shot with rain falling."
+        }
+      ],
+      "model_used": "gemini:gemini-3.5-flash-lite"
+    },
+    {
+      "cut_index": 60,
+      "t0": 101.467,
+      "dur": 2.766,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "dark_hoodie_boy",
+          "start": {
+            "x": 0.64,
+            "y": 0.24,
+            "height": 0.35
+          },
+          "end": {
+            "x": 0.64,
+            "y": 0.24,
+            "height": 0.35
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "Standing stationary near pole in rain",
+          "pose_end": "Standing stationary near pole in rain",
+          "mouth_moving": null,
+          "note": "Character stays in place while another character jumps above."
+        }
+      ],
+      "model_used": "gemini:gemini-3.5-flash-lite"
+    },
+    {
+      "cut_index": 61,
+      "t0": 104.233,
+      "dur": 1.634,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "dark_hoodie_boy",
+          "start": {
+            "x": 0.0,
+            "y": 0.145,
+            "height": 0.64
+          },
+          "end": {
+            "x": 0.0,
+            "y": 0.0,
+            "height": 0.785
+          },
+          "movement": "walk",
+          "direction": "up",
+          "speed": "normal",
+          "pose_start": "Crouching on stairs in rain",
+          "pose_end": "Walking up stairs away from camera",
+          "mouth_moving": null,
+          "note": "Character moves up steps towards a red character."
+        }
+      ],
+      "model_used": "gemini:gemini-3.5-flash-lite"
+    },
+    {
+      "cut_index": 62,
+      "t0": 105.867,
+      "dur": 2.6,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "yellow_hoodie_boy",
+          "start": {
+            "x": 0.21,
+            "y": 0.46,
+            "height": 0.38
+          },
+          "end": {
+            "x": 0.21,
+            "y": 0.46,
+            "height": 0.38
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "Floating above white hair warrior",
+          "pose_end": "Floating above white hair warrior",
+          "mouth_moving": false,
+          "note": "Character hovers statically above another character."
+        },
+        {
+          "label": "white_hair_warrior",
+          "start": {
+            "x": 0.57,
+            "y": 0.38,
+            "height": 0.44
+          },
+          "end": {
+            "x": 0.57,
+            "y": 0.38,
+            "height": 0.44
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "Standing with arms raised",
+          "pose_end": "Standing with glowing hands",
+          "mouth_moving": false,
+          "note": "Energy orb appears in hands over time."
+        }
+      ],
+      "model_used": "gemini:gemini-3.5-flash-lite"
+    },
+    {
+      "cut_index": 63,
+      "t0": 108.467,
+      "dur": 1.0,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "brown_hair_boy_v3",
+          "start": {
+            "x": 0.23,
+            "y": 0.52,
+            "height": 0.24
+          },
+          "end": {
+            "x": 0.23,
+            "y": 0.52,
+            "height": 0.24
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "Crouching in rain",
+          "pose_end": "Crouching looking forward",
+          "mouth_moving": false,
+          "note": "Static crouch pose amidst falling rain."
+        }
+      ],
+      "model_used": "gemini:gemini-3.5-flash-lite"
+    },
+    {
+      "cut_index": 65,
+      "t0": 110.067,
+      "dur": 1.6,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "black_hair_warrior_v2",
+          "start": {
+            "x": 0.3,
+            "y": 0.17,
+            "height": 0.49
+          },
+          "end": {
+            "x": 0.3,
+            "y": 0.17,
+            "height": 0.49
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "Standing near glowing ring on ground",
+          "pose_end": "Standing as glow fades out",
+          "mouth_moving": false,
+          "note": "Glowing blue circle on ground disappears."
+        }
+      ],
+      "model_used": "gemini:gemini-3.5-flash-lite"
+    },
+    {
+      "cut_index": 66,
+      "t0": 111.667,
+      "dur": 1.066,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "yellow_hoodie_boy_v2",
+          "start": {
+            "x": 0.198,
+            "y": 0.017,
+            "height": 0.518
+          },
+          "end": {
+            "x": 0.198,
+            "y": 0.017,
+            "height": 0.518
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "Standing looking down sad",
+          "pose_end": "Standing looking down sad",
+          "mouth_moving": null,
+          "note": "Background character standing behind."
+        },
+        {
+          "label": "blue_skin_worker_v2",
+          "start": {
+            "x": 0.482,
+            "y": 0.318,
+            "height": 0.436
+          },
+          "end": {
+            "x": 0.482,
+            "y": 0.318,
+            "height": 0.436
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "Raising arms up",
+          "pose_end": "Raising arms up",
+          "mouth_moving": null,
+          "note": "Main action character in foreground."
+        }
+      ],
+      "model_used": "gemini:gemini-3.5-flash-lite"
+    },
+    {
+      "cut_index": 67,
+      "t0": 112.733,
+      "dur": 0.834,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "grey_shirt_man",
+          "start": {
+            "x": 0.355,
+            "y": 0.24,
+            "height": 0.58
+          },
+          "end": {
+            "x": 0.355,
+            "y": 0.24,
+            "height": 0.58
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "Looking up close",
+          "pose_end": "Looking up close",
+          "mouth_moving": null,
+          "note": "Static closeup shot."
+        }
+      ],
+      "model_used": "gemini:gemini-3.5-flash-lite"
+    },
+    {
+      "cut_index": 68,
+      "t0": 113.567,
+      "dur": 1.2,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "grey_shirt_man",
+          "start": {
+            "x": 0.355,
+            "y": 0.24,
+            "height": 0.58
+          },
+          "end": {
+            "x": 0.355,
+            "y": 0.24,
+            "height": 0.58
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "Looking up close",
+          "pose_end": "Looking up close",
+          "mouth_moving": null,
+          "note": "Wide crowd shot at final frame."
+        }
+      ],
+      "model_used": "gemini:gemini-3.5-flash-lite"
+    },
+    {
+      "cut_index": 69,
+      "t0": 114.767,
+      "dur": 1.9,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "brown_hair_boy_v4",
+          "start": {
+            "x": 0.0,
+            "y": 0.233,
+            "height": 0.767
+          },
+          "end": {
+            "x": 0.0,
+            "y": 0.233,
+            "height": 0.767
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "Standing indoors looking forward",
+          "pose_end": "Standing indoors looking forward",
+          "mouth_moving": null,
+          "note": "Lightning spell appears over the area."
+        }
+      ],
+      "model_used": "gemini:gemini-3.5-flash-lite"
+    },
+    {
+      "cut_index": 70,
+      "t0": 116.667,
+      "dur": 3.1,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "brown_hair_boy_v4",
+          "start": {
+            "x": 0.45,
+            "y": 0.15,
+            "height": 0.7
+          },
+          "end": {
+            "x": 0.35,
+            "y": 0.5,
+            "height": 0.2
+          },
+          "movement": "walk",
+          "direction": "away_from_camera",
+          "speed": "normal",
+          "pose_start": "Standing on street facing away",
+          "pose_end": "Standing far away on tower roof",
+          "mouth_moving": null,
+          "note": "Camera zooms out rapidly showing town and tower."
+        }
+      ],
+      "model_used": "gemini:gemini-3.5-flash-lite"
+    },
+    {
+      "cut_index": 71,
+      "t0": 119.767,
+      "dur": 2.333,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "white_hair_boy_v2",
+          "start": {
+            "x": 0.47,
+            "y": 0.29,
+            "height": 0.43
+          },
+          "end": {
+            "x": 0.47,
+            "y": 0.29,
+            "height": 0.43
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "Standing on tower roof facing away",
+          "pose_end": "Standing on tower roof facing away",
+          "mouth_moving": null,
+          "note": "Small figure on tower in distance."
+        },
+        {
+          "label": "brown_hair_woman_v1",
+          "start": {
+            "x": 0.16,
+            "y": 0.0,
+            "height": 0.45
+          },
+          "end": {
+            "x": 0.16,
+            "y": 0.0,
+            "height": 0.45
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "Close-up portrait smiling",
+          "pose_end": "Close-up portrait smiling",
+          "mouth_moving": null,
+          "note": "Cut switches to close-up of character."
+        }
+      ],
+      "model_used": "gemini:gemini-3.5-flash-lite"
+    },
+    {
+      "cut_index": 72,
+      "t0": 122.1,
+      "dur": 0.833,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "dark_hoodie_boy_v2",
+          "start": {
+            "x": 0.45,
+            "y": 0.1,
+            "height": 0.77
+          },
+          "end": {
+            "x": 0.45,
+            "y": 0.1,
+            "height": 0.77
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "Standing and looking slightly sad",
+          "pose_end": "Standing and looking slightly sad",
+          "mouth_moving": false,
+          "note": "Static camera shot showing character standing still."
+        }
+      ],
+      "model_used": "gemini:gemini-3.5-flash-lite"
+    },
+    {
+      "cut_index": 73,
+      "t0": 122.933,
+      "dur": 1.167,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "red_face_warrior",
+          "start": {
+            "x": 0.48,
+            "y": 0.07,
+            "height": 0.58
+          },
+          "end": {
+            "x": 0.48,
+            "y": 0.07,
+            "height": 0.58
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "Looking up with upset expression",
+          "pose_end": "Looking up with upset expression",
+          "mouth_moving": false,
+          "note": "Character stays in place under the rain."
+        }
+      ],
+      "model_used": "gemini:gemini-3.5-flash-lite"
+    },
+    {
+      "cut_index": 75,
+      "t0": 124.833,
+      "dur": 0.934,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "yellow_hoodie_girl",
+          "start": {
+            "x": 0.55,
+            "y": 0.3,
+            "height": 0.25
+          },
+          "end": {
+            "x": 0.55,
+            "y": 0.3,
+            "height": 0.25
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "Standing by fire pit",
+          "pose_end": "Standing by fire pit",
+          "mouth_moving": false,
+          "note": "Wide angle shot focusing on character near fire."
+        }
+      ],
+      "model_used": "gemini:gemini-3.5-flash-lite"
+    },
+    {
+      "cut_index": 76,
+      "t0": 125.767,
+      "dur": 1.333,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "yellow_hoodie_girl",
+          "start": {
+            "x": 0.0,
+            "y": 0.0,
+            "height": 0.35
+          },
+          "end": {
+            "x": 0.0,
+            "y": 0.0,
+            "height": 0.35
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "standing waving arms",
+          "pose_end": "standing waving arms",
+          "mouth_moving": null,
+          "note": "small bouncing character"
+        },
+        {
+          "label": "white_hair_girl",
+          "start": {
+            "x": 0.35,
+            "y": 0.35,
+            "height": 0.6
+          },
+          "end": {
+            "x": 0.35,
+            "y": 0.35,
+            "height": 0.6
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "facing away in foreground",
+          "pose_end": "facing away in foreground",
+          "mouth_moving": null,
+          "note": "partially blocking camera"
+        }
+      ],
+      "model_used": "gemini:gemini-3.5-flash-lite"
+    },
+    {
+      "cut_index": 77,
+      "t0": 127.1,
+      "dur": 1.267,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "plaid_shirt_man",
+          "start": {
+            "x": 0.48,
+            "y": 0.0,
+            "height": 1.0
+          },
+          "end": {
+            "x": 0.48,
+            "y": 0.0,
+            "height": 1.0
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "sad close up portrait",
+          "pose_end": "sad close up portrait",
+          "mouth_moving": null,
+          "note": "heavy rain effect"
+        }
+      ],
+      "model_used": "gemini:gemini-3.5-flash-lite"
+    },
+    {
+      "cut_index": 78,
+      "t0": 128.367,
+      "dur": 4.433,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "brown_hair_boy_v5",
+          "start": {
+            "x": 0.105,
+            "y": 0.205,
+            "height": 0.31
+          },
+          "end": {
+            "x": 0.105,
+            "y": 0.205,
+            "height": 0.31
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "sitting in rowing boat",
+          "pose_end": "rowing with oars",
+          "mouth_moving": null,
+          "note": "multiple characters in boats"
+        },
+        {
+          "label": "white_hair_girl_v2",
+          "start": {
+            "x": 0.345,
+            "y": 0.54,
+            "height": 0.275
+          },
+          "end": {
+            "x": 0.345,
+            "y": 0.54,
+            "height": 0.275
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "sitting in boat",
+          "pose_end": "sitting in boat",
+          "mouth_moving": null,
+          "note": "rowing formation"
+        }
+      ],
+      "model_used": "gemini:gemini-3.5-flash-lite"
+    },
+    {
+      "cut_index": 79,
+      "t0": 132.8,
+      "dur": 1.367,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "blue_skin_worker_v6",
+          "start": {
+            "x": 0.35,
+            "y": 0.22,
+            "height": 0.42
+          },
+          "end": {
+            "x": 0.35,
+            "y": 0.22,
+            "height": 0.42
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "Standing in background",
+          "pose_end": "Standing in background",
+          "mouth_moving": null,
+          "note": "Barely visible in distance"
+        },
+        {
+          "label": "brown_hair_boy_v5",
+          "start": {
+            "x": 0.49,
+            "y": 0.63,
+            "height": 0.35
+          },
+          "end": {
+            "x": 0.49,
+            "y": 0.63,
+            "height": 0.35
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "Back facing camera, viewing eye",
+          "pose_end": "Back facing camera, viewing eye",
+          "mouth_moving": false,
+          "note": "Observing giant glowing eye"
+        }
+      ],
+      "model_used": "gemini:gemini-3.5-flash-lite"
+    },
+    {
+      "cut_index": 80,
+      "t0": 134.167,
+      "dur": 0.8,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "blonde_hair_boy_v3",
+          "start": {
+            "x": 0.4,
+            "y": 0.37,
+            "height": 0.16
+          },
+          "end": {
+            "x": 0.4,
+            "y": 0.37,
+            "height": 0.16
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "Tiny background element",
+          "pose_end": "Tiny background element",
+          "mouth_moving": null,
+          "note": "Far in background"
+        },
+        {
+          "label": "brown_hair_boy_v5",
+          "start": {
+            "x": 0.54,
+            "y": 0.44,
+            "height": 0.475
+          },
+          "end": {
+            "x": 0.54,
+            "y": 0.44,
+            "height": 0.475
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "Close up face shock open mouth",
+          "pose_end": "Close up face shock open mouth growing",
+          "mouth_moving": true,
+          "note": "Speaking with wide eyes"
+        }
+      ],
+      "model_used": "gemini:gemini-3.5-flash-lite"
+    },
+    {
+      "cut_index": 81,
+      "t0": 134.967,
+      "dur": 1.633,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "blue_skin_worker_v7",
+          "start": {
+            "x": 0.24,
+            "y": 0.24,
+            "height": 0.76
+          },
+          "end": {
+            "x": 0.24,
+            "y": 0.24,
+            "height": 0.76
+          },
+          "movement": "stand_up",
+          "direction": "diagonal",
+          "speed": "normal",
+          "pose_start": "Blue worker standing",
+          "pose_end": "Crowd of characters celebrating",
+          "mouth_moving": true,
+          "note": "Scene transitions to group celebration"
+        }
+      ],
+      "model_used": "gemini:gemini-3.5-flash-lite"
+    },
+    {
+      "cut_index": 82,
+      "t0": 136.6,
+      "dur": 1.3,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "brown_hair_boy_v6",
+          "start": {
+            "x": 0.51,
+            "y": 0.4,
+            "height": 0.27
+          },
+          "end": {
+            "x": 0.51,
+            "y": 0.4,
+            "height": 0.27
+          },
+          "movement": "dance",
+          "direction": "none",
+          "speed": "normal",
+          "pose_start": "Standing facing forward",
+          "pose_end": "Standing facing forward",
+          "mouth_moving": true,
+          "note": "dancing rhythmically in a line"
+        },
+        {
+          "label": "dark_hoodie_boy_v3",
+          "start": {
+            "x": 0.32,
+            "y": 0.5,
+            "height": 0.32
+          },
+          "end": {
+            "x": 0.32,
+            "y": 0.5,
+            "height": 0.32
+          },
+          "movement": "dance",
+          "direction": "none",
+          "speed": "normal",
+          "pose_start": "Standing dancing",
+          "pose_end": "Standing dancing",
+          "mouth_moving": true,
+          "note": "dancing rhythmically next to others"
+        }
+      ],
+      "model_used": "gemini:gemini-3.5-flash-lite"
+    },
+    {
+      "cut_index": 83,
+      "t0": 137.9,
+      "dur": 1.767,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "dark_hoodie_boy_v3",
+          "start": {
+            "x": 0.58,
+            "y": 0.56,
+            "height": 0.44
+          },
+          "end": {
+            "x": 0.58,
+            "y": 0.56,
+            "height": 0.44
+          },
+          "movement": "sit_down",
+          "direction": "none",
+          "speed": "normal",
+          "pose_start": "Sitting on edge",
+          "pose_end": "Sitting on edge",
+          "mouth_moving": true,
+          "note": "sitting on dock edge"
+        }
+      ],
+      "model_used": "gemini:gemini-3.5-flash-lite"
+    },
+    {
+      "cut_index": 84,
+      "t0": 139.667,
+      "dur": 2.066,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "dark_hoodie_boy_v3",
+          "start": {
+            "x": 0.125,
+            "y": 0.215,
+            "height": 0.785
+          },
+          "end": {
+            "x": 0.125,
+            "y": 0.215,
+            "height": 0.785
+          },
+          "movement": "sit_down",
+          "direction": "none",
+          "speed": "normal",
+          "pose_start": "Sitting in boat",
+          "pose_end": "Sitting in boat",
+          "mouth_moving": true,
+          "note": "sitting in a small rowboat"
+        }
+      ],
+      "model_used": "gemini:gemini-3.5-flash-lite"
+    },
+    {
+      "cut_index": 85,
+      "t0": 141.733,
+      "dur": 4.691,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "blue_skin_worker_v7",
+          "start": {
+            "x": 0.22,
+            "y": 0.0,
+            "height": 0.55
+          },
+          "end": {
+            "x": 0.22,
+            "y": 0.0,
+            "height": 0.55
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "Standing close to camera",
+          "pose_end": "Standing close to camera",
+          "mouth_moving": null,
+          "note": "Character partially blocks camera in second frame"
+        },
+        {
+          "label": "dark_hoodie_boy_v3",
+          "start": {
+            "x": 0.46,
+            "y": 0.56,
+            "height": 0.31
+          },
+          "end": {
+            "x": 0.46,
+            "y": 0.56,
+            "height": 0.31
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "Rowing a boat",
+          "pose_end": "Rowing a boat",
+          "mouth_moving": null,
+          "note": "Seated in a small boat"
+        }
+      ],
+      "model_used": "gemini:gemini-3.5-flash-lite"
+    }
+  ]
+}

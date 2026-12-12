@@ -1,7 +1,7 @@
 {
   "reel_id": "DgZxfXQB3ZZ",
   "schema": 1,
-  "complete": false,
+  "complete": true,
   "cuts": [
     {
       "cut_index": 0,
@@ -1397,6 +1397,1901 @@
         }
       ],
       "model_used": "openrouter:openrouter/free"
+    },
+    {
+      "cut_index": 60,
+      "t0": 75.667,
+      "dur": 1.8,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "ironman_suit_blonde",
+          "start": {
+            "x": 0.2,
+            "y": 0.08,
+            "height": 0.7
+          },
+          "end": {
+            "x": 0.2,
+            "y": 0.08,
+            "height": 0.7
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "Standing holding a glowing sphere",
+          "pose_end": "Standing with serious expression",
+          "mouth_moving": false,
+          "note": "Character stands still while holding a glowing sphere."
+        }
+      ],
+      "model_used": "gemini:gemini-3.5-flash-lite"
+    },
+    {
+      "cut_index": 61,
+      "t0": 77.467,
+      "dur": 1.233,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "blue_robot_suit",
+          "start": {
+            "x": 0.61,
+            "y": 0.15,
+            "height": 0.58
+          },
+          "end": {
+            "x": 0.61,
+            "y": 0.15,
+            "height": 0.58
+          },
+          "movement": "stand_up",
+          "direction": "up",
+          "speed": "fast",
+          "pose_start": "Lying on back looking up",
+          "pose_end": "Standing up ready to shoot",
+          "mouth_moving": false,
+          "note": "Character quickly gets up from a fallen pose."
+        }
+      ],
+      "model_used": "gemini:gemini-3.5-flash-lite"
+    },
+    {
+      "cut_index": 62,
+      "t0": 78.7,
+      "dur": 1.3,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "blue_robot_suit",
+          "start": {
+            "x": 0.07,
+            "y": 0.0,
+            "height": 0.81
+          },
+          "end": {
+            "x": 0.07,
+            "y": 0.0,
+            "height": 0.81
+          },
+          "movement": "other",
+          "direction": "none",
+          "speed": "normal",
+          "pose_start": "Standing close up",
+          "pose_end": "Transforming into green suit",
+          "mouth_moving": false,
+          "note": "Character armor transforms color from blue to green."
+        }
+      ],
+      "model_used": "gemini:gemini-3.5-flash-lite"
+    },
+    {
+      "cut_index": 63,
+      "t0": 80.0,
+      "dur": 1.667,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "hulkbuster_robot",
+          "start": {
+            "x": 0.5,
+            "y": 0.08,
+            "height": 0.95
+          },
+          "end": {
+            "x": 0.5,
+            "y": 0.08,
+            "height": 0.95
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "Robot standing, arms outstretched",
+          "pose_end": "Robot gaining rock armor",
+          "mouth_moving": null,
+          "note": "Rocks magically attach to the robot's armor"
+        }
+      ],
+      "model_used": "gemini:gemini-3.5-flash-lite"
+    },
+    {
+      "cut_index": 64,
+      "t0": 81.667,
+      "dur": 1.433,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "hulkbuster_robot",
+          "start": {
+            "x": 0.5,
+            "y": 0.15,
+            "height": 0.95
+          },
+          "end": {
+            "x": 0.5,
+            "y": 0.15,
+            "height": 0.95
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "Fully armored robot standing",
+          "pose_end": "Robot disappearing off camera",
+          "mouth_moving": null,
+          "note": "Camera shifts or robot transitions out of scene"
+        }
+      ],
+      "model_used": "gemini:gemini-3.5-flash-lite"
+    },
+    {
+      "cut_index": 65,
+      "t0": 83.1,
+      "dur": 1.6,
+      "camera_follows_subject": false,
+      "characters": [],
+      "model_used": "gemini:gemini-3.5-flash-lite"
+    },
+    {
+      "cut_index": 66,
+      "t0": 84.7,
+      "dur": 1.867,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "blue_robot_suit",
+          "start": {
+            "x": 0.0,
+            "y": 0.402,
+            "height": 0.456
+          },
+          "end": {
+            "x": 0.0,
+            "y": 0.402,
+            "height": 0.456
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "Standing still near the left edge",
+          "pose_end": "Standing still near the left edge",
+          "mouth_moving": false,
+          "note": "Background character standing motionless."
+        },
+        {
+          "label": "principal_man",
+          "start": {
+            "x": 0.408,
+            "y": 0.305,
+            "height": 0.663
+          },
+          "end": {
+            "x": 0.408,
+            "y": 0.305,
+            "height": 0.663
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "Standing in the foreground",
+          "pose_end": "Standing in the foreground",
+          "mouth_moving": false,
+          "note": "Principal stands still facing forward."
+        }
+      ],
+      "model_used": "gemini:gemini-3.5-flash-lite"
+    },
+    {
+      "cut_index": 67,
+      "t0": 86.567,
+      "dur": 1.1,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "principal_man",
+          "start": {
+            "x": 0.0,
+            "y": 0.18,
+            "height": 0.8
+          },
+          "end": {
+            "x": 0.0,
+            "y": 0.18,
+            "height": 0.8
+          },
+          "movement": "shake_tremble",
+          "direction": "none",
+          "speed": "normal",
+          "pose_start": "Standing with arms down",
+          "pose_end": "Screaming with arms raised",
+          "mouth_moving": true,
+          "note": "Principal reacts by raising arms and opening mouth."
+        }
+      ],
+      "model_used": "gemini:gemini-3.5-flash-lite"
+    },
+    {
+      "cut_index": 68,
+      "t0": 87.667,
+      "dur": 0.9,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "rock_robot_suit",
+          "start": {
+            "x": 0.203,
+            "y": 0.182,
+            "height": 0.792
+          },
+          "end": {
+            "x": 0.203,
+            "y": 0.182,
+            "height": 0.792
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "Standing with arms out",
+          "pose_end": "Close-up of face smiling",
+          "mouth_moving": false,
+          "note": "Camera zooms in on rock robot face."
+        }
+      ],
+      "model_used": "gemini:gemini-3.5-flash-lite"
+    },
+    {
+      "cut_index": 69,
+      "t0": 88.567,
+      "dur": 1.2,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "rock_robot_suit",
+          "start": {
+            "x": 0.0,
+            "y": 0.0,
+            "height": 1.0
+          },
+          "end": {
+            "x": 0.0,
+            "y": 0.0,
+            "height": 1.0
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "Close up view of robot face",
+          "pose_end": "Close up view of robot face",
+          "mouth_moving": true,
+          "note": "Subtitles change while talking"
+        }
+      ],
+      "model_used": "gemini:gemini-3.5-flash-lite"
+    },
+    {
+      "cut_index": 70,
+      "t0": 89.767,
+      "dur": 1.3,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "ironman_suit_v4",
+          "start": {
+            "x": 0.257,
+            "y": 0.143,
+            "height": 0.762
+          },
+          "end": {
+            "x": 0.257,
+            "y": 0.143,
+            "height": 0.762
+          },
+          "movement": "other",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "Standing looking at small object",
+          "pose_end": "Shooting laser beam at rock",
+          "mouth_moving": false,
+          "note": "Laser beam shoots from hand to ground"
+        }
+      ],
+      "model_used": "gemini:gemini-3.5-flash-lite"
+    },
+    {
+      "cut_index": 71,
+      "t0": 91.067,
+      "dur": 1.133,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "ironman_suit_v4",
+          "start": {
+            "x": 0.257,
+            "y": 0.143,
+            "height": 0.825
+          },
+          "end": {
+            "x": 0.257,
+            "y": 0.143,
+            "height": 0.825
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "Standing proudly with a smile",
+          "pose_end": "Standing proudly with a smile",
+          "mouth_moving": false,
+          "note": "Character stands still in armor"
+        }
+      ],
+      "model_used": "gemini:gemini-3.5-flash-lite"
+    },
+    {
+      "cut_index": 72,
+      "t0": 92.2,
+      "dur": 1.633,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "ironman_suit_blonde",
+          "start": {
+            "x": 0.28,
+            "y": 0.08,
+            "height": 0.75
+          },
+          "end": {
+            "x": 0.28,
+            "y": 0.08,
+            "height": 0.75
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "standing facing forward",
+          "pose_end": "standing facing forward",
+          "mouth_moving": true,
+          "note": "character appears in the final frame"
+        }
+      ],
+      "model_used": "gemini:gemini-3.5-flash-lite"
+    },
+    {
+      "cut_index": 73,
+      "t0": 93.833,
+      "dur": 1.334,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "ironman_suit_blonde",
+          "start": {
+            "x": 0.28,
+            "y": 0.08,
+            "height": 0.75
+          },
+          "end": {
+            "x": 0.28,
+            "y": 0.08,
+            "height": 0.75
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "arms down",
+          "pose_end": "arms down",
+          "mouth_moving": true,
+          "note": "talking and making gestures"
+        }
+      ],
+      "model_used": "gemini:gemini-3.5-flash-lite"
+    },
+    {
+      "cut_index": 74,
+      "t0": 95.167,
+      "dur": 1.3,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "blue_robot_suit",
+          "start": {
+            "x": 0.0,
+            "y": 0.64,
+            "height": 0.15
+          },
+          "end": {
+            "x": 0.0,
+            "y": 0.64,
+            "height": 0.15
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "standing",
+          "pose_end": "standing",
+          "mouth_moving": null,
+          "note": "in the background left"
+        },
+        {
+          "label": "ironman_suit_v4",
+          "start": {
+            "x": 0.08,
+            "y": 0.63,
+            "height": 0.16
+          },
+          "end": {
+            "x": 0.08,
+            "y": 0.63,
+            "height": 0.16
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "standing",
+          "pose_end": "standing",
+          "mouth_moving": null,
+          "note": "in the background center"
+        }
+      ],
+      "model_used": "gemini:gemini-3.5-flash-lite"
+    },
+    {
+      "cut_index": 75,
+      "t0": 96.467,
+      "dur": 0.833,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "principal_man",
+          "start": {
+            "x": 0.438,
+            "y": 0.0,
+            "height": 1.0
+          },
+          "end": {
+            "x": 0.438,
+            "y": 0.0,
+            "height": 1.0
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "standing straight with angry expression",
+          "pose_end": "raising one arm talking",
+          "mouth_moving": true,
+          "note": "arm lifts up to point or gesture"
+        }
+      ],
+      "model_used": "gemini:gemini-3.5-flash-lite"
+    },
+    {
+      "cut_index": 76,
+      "t0": 97.3,
+      "dur": 1.167,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "ironman_suit_v4",
+          "start": {
+            "x": 0.348,
+            "y": 0.0,
+            "height": 0.462
+          },
+          "end": {
+            "x": 0.348,
+            "y": 0.0,
+            "height": 0.462
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "standing beside weights looking frustrated",
+          "pose_end": "standing looking forward",
+          "mouth_moving": true,
+          "note": "stays on the left side"
+        },
+        {
+          "label": "ironman_suit_v3",
+          "start": {
+            "x": 0.35,
+            "y": 0.35,
+            "height": 0.48
+          },
+          "end": {
+            "x": 0.35,
+            "y": 0.35,
+            "height": 0.48
+          },
+          "movement": "sit_down",
+          "direction": "up",
+          "speed": "normal",
+          "pose_start": "holding barbell down",
+          "pose_end": "lifting barbell up overhead",
+          "mouth_moving": true,
+          "note": "lifts heavy weights upwards"
+        }
+      ],
+      "model_used": "gemini:gemini-3.5-flash-lite"
+    },
+    {
+      "cut_index": 77,
+      "t0": 98.467,
+      "dur": 2.1,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "rock_robot_suit",
+          "start": {
+            "x": 0.17,
+            "y": 0.17,
+            "height": 0.82
+          },
+          "end": {
+            "x": 0.17,
+            "y": 0.17,
+            "height": 0.82
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "smiling with happy eyes",
+          "pose_end": "laughing with wide open mouth",
+          "mouth_moving": true,
+          "note": "big rock robot laughing heartily"
+        }
+      ],
+      "model_used": "gemini:gemini-3.5-flash-lite"
+    },
+    {
+      "cut_index": 78,
+      "t0": 100.567,
+      "dur": 0.9,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "rock_robot_suit",
+          "start": {
+            "x": 0.174,
+            "y": 0.0,
+            "height": 1.0
+          },
+          "end": {
+            "x": 0.174,
+            "y": 0.0,
+            "height": 1.0
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "face looking forward smiling",
+          "pose_end": "face looking forward talking",
+          "mouth_moving": true,
+          "note": "Character speaks while standing still."
+        }
+      ],
+      "model_used": "gemini:gemini-3.5-flash-lite"
+    },
+    {
+      "cut_index": 80,
+      "t0": 102.067,
+      "dur": 0.9,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "rock_robot_suit",
+          "start": {
+            "x": 0.55,
+            "y": 0.05,
+            "height": 0.95
+          },
+          "end": {
+            "x": 0.55,
+            "y": 0.05,
+            "height": 0.95
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "back turned facing mountain",
+          "pose_end": "back turned facing mountain",
+          "mouth_moving": null,
+          "note": "Character stands facing away towards a mountain."
+        }
+      ],
+      "model_used": "gemini:gemini-3.5-flash-lite"
+    },
+    {
+      "cut_index": 81,
+      "t0": 102.967,
+      "dur": 0.933,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "rock_robot_suit",
+          "start": {
+            "x": 0.3,
+            "y": 0.29,
+            "height": 0.85
+          },
+          "end": {
+            "x": 0.3,
+            "y": 0.29,
+            "height": 0.85
+          },
+          "movement": "fly_float",
+          "direction": "away_from_camera",
+          "speed": "fast",
+          "pose_start": "flying up close to camera",
+          "pose_end": "flying away towards mountains",
+          "mouth_moving": null,
+          "note": "Character launches into the sky."
+        },
+        {
+          "label": "ironman_suit_v4",
+          "start": {
+            "x": 0.59,
+            "y": 0.0,
+            "height": 0.85
+          },
+          "end": {
+            "x": 0.59,
+            "y": 0.0,
+            "height": 0.85
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "standing on the ground",
+          "pose_end": "standing on the ground",
+          "mouth_moving": null,
+          "note": "Multiple ironman suits watch from the ground."
+        }
+      ],
+      "model_used": "gemini:gemini-3.5-flash-lite"
+    },
+    {
+      "cut_index": 82,
+      "t0": 103.9,
+      "dur": 2.4,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "rock_robot_suit",
+          "start": {
+            "x": 0.25,
+            "y": 0.0,
+            "height": 0.85
+          },
+          "end": {
+            "x": 0.25,
+            "y": 0.55,
+            "height": 0.45
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "climbing cliff face side view",
+          "pose_end": "climbing cliff face side view",
+          "mouth_moving": null,
+          "note": "character drops down out of frame"
+        }
+      ],
+      "model_used": "gemini:gemini-3.5-flash-lite"
+    },
+    {
+      "cut_index": 83,
+      "t0": 106.3,
+      "dur": 1.167,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "rock_robot_suit",
+          "start": {
+            "x": 0.65,
+            "y": 0.0,
+            "height": 1.0
+          },
+          "end": {
+            "x": 0.65,
+            "y": 0.75,
+            "height": 0.25
+          },
+          "movement": "fall",
+          "direction": "down",
+          "speed": "normal",
+          "pose_start": "climbing high up cliff",
+          "pose_end": "only helmet and arm visible at bottom",
+          "mouth_moving": null,
+          "note": "rocks fall down past the character"
+        }
+      ],
+      "model_used": "gemini:gemini-3.5-flash-lite"
+    },
+    {
+      "cut_index": 84,
+      "t0": 107.467,
+      "dur": 1.933,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "ironman_suit_v4",
+          "start": {
+            "x": 0.8,
+            "y": 0.75,
+            "height": 0.2
+          },
+          "end": {
+            "x": 0.7,
+            "y": 0.55,
+            "height": 0.25
+          },
+          "movement": "fall",
+          "direction": "diagonal",
+          "speed": "normal",
+          "pose_start": "tumbling through air down slope",
+          "pose_end": "landing and standing on rocky hill",
+          "mouth_moving": null,
+          "note": "mountain of debris collapses behind"
+        }
+      ],
+      "model_used": "gemini:gemini-3.5-flash-lite"
+    },
+    {
+      "cut_index": 85,
+      "t0": 109.4,
+      "dur": 2.0,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "blue_robot_girl",
+          "start": {
+            "x": 0.15,
+            "y": 0.85,
+            "height": 0.25
+          },
+          "end": {
+            "x": 0.15,
+            "y": 0.85,
+            "height": 0.25
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "standing facing away from camera",
+          "pose_end": "standing facing away from camera",
+          "mouth_moving": null,
+          "note": "character is standing still watching the rocks"
+        },
+        {
+          "label": "ironman_suit_v4",
+          "start": {
+            "x": 0.45,
+            "y": 0.85,
+            "height": 0.25
+          },
+          "end": {
+            "x": 0.45,
+            "y": 0.85,
+            "height": 0.25
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "standing facing away from camera",
+          "pose_end": "standing facing away from camera",
+          "mouth_moving": null,
+          "note": "character is standing still watching the rocks"
+        }
+      ],
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 86,
+      "t0": 111.4,
+      "dur": 6.567,
+      "camera_follows_subject": false,
+      "characters": [],
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 87,
+      "t0": 117.967,
+      "dur": 2.1,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "hulkbuster_robot_v2",
+          "start": {
+            "x": 0.4,
+            "y": 0.5,
+            "height": 0.4
+          },
+          "end": {
+            "x": 0.4,
+            "y": 0.5,
+            "height": 0.4
+          },
+          "movement": "fly_float",
+          "direction": "none",
+          "speed": "slow",
+          "pose_start": "hovering in air",
+          "pose_end": "hovering in air",
+          "mouth_moving": null,
+          "note": "character is hovering in the air"
+        }
+      ],
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 88,
+      "t0": 120.067,
+      "dur": 0.9,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "principal_man",
+          "start": {
+            "x": 0.5,
+            "y": 0.41,
+            "height": 0.8
+          },
+          "end": {
+            "x": 0.5,
+            "y": 0.41,
+            "height": 0.8
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "standing with arms outstretched",
+          "pose_end": "standing with arms outstretched",
+          "mouth_moving": true,
+          "note": "character is speaking and looking distressed"
+        }
+      ],
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 89,
+      "t0": 120.967,
+      "dur": 1.133,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "ironman_suit_v5",
+          "start": {
+            "x": 0.5,
+            "y": 0.49,
+            "height": 0.98
+          },
+          "end": {
+            "x": 0.5,
+            "y": 0.49,
+            "height": 0.98
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "standing in armor",
+          "pose_end": "standing in armor",
+          "mouth_moving": true,
+          "note": "character is speaking while standing still"
+        }
+      ],
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 90,
+      "t0": 122.1,
+      "dur": 1.367,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "hulkbuster_robot_v2",
+          "start": {
+            "x": 0.5,
+            "y": 0.57,
+            "height": 0.42
+          },
+          "end": {
+            "x": 0.5,
+            "y": 0.57,
+            "height": 0.42
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "lying on the ground",
+          "pose_end": "lying on the ground",
+          "mouth_moving": null,
+          "note": "character is lying on the ground, stationary"
+        }
+      ],
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 91,
+      "t0": 123.467,
+      "dur": 2.1,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "hulkbuster_robot_v2",
+          "start": {
+            "x": 0.64,
+            "y": 0.325,
+            "height": 0.37
+          },
+          "end": {
+            "x": 0.5,
+            "y": 0.5,
+            "height": 0.8
+          },
+          "movement": "walk",
+          "direction": "toward_camera",
+          "speed": "normal",
+          "pose_start": "standing in armor",
+          "pose_end": "standing facing camera",
+          "mouth_moving": null,
+          "note": "character walks forward and stops"
+        }
+      ],
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 92,
+      "t0": 125.567,
+      "dur": 1.033,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "ironman_suit_v6",
+          "start": {
+            "x": 0.51,
+            "y": 0.505,
+            "height": 0.81
+          },
+          "end": {
+            "x": 0.51,
+            "y": 0.505,
+            "height": 0.81
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "arms down",
+          "pose_end": "arms raised with glowing fists",
+          "mouth_moving": true,
+          "note": "character raises arms and opens mouth"
+        }
+      ],
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 93,
+      "t0": 126.6,
+      "dur": 1.733,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "ironman_suit_v7",
+          "start": {
+            "x": 0.607,
+            "y": 0.5,
+            "height": 1.0
+          },
+          "end": {
+            "x": 0.607,
+            "y": 0.5,
+            "height": 1.0
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "arms raised",
+          "pose_end": "arms raised",
+          "mouth_moving": true,
+          "note": "character stands still while talking"
+        }
+      ],
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 94,
+      "t0": 128.333,
+      "dur": 1.367,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "ironman_suit_v7",
+          "start": {
+            "x": 0.5,
+            "y": 0.5,
+            "height": 1.0
+          },
+          "end": {
+            "x": 0.5,
+            "y": 0.5,
+            "height": 1.0
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "standing in red armor suit",
+          "pose_end": "helmet visor glowing with light",
+          "mouth_moving": false,
+          "note": "helmet visor lights up and glows"
+        }
+      ],
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 95,
+      "t0": 129.7,
+      "dur": 2.3,
+      "camera_follows_subject": false,
+      "characters": [],
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 96,
+      "t0": 132.0,
+      "dur": 1.433,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "ironman_suit_blonde",
+          "start": {
+            "x": 0.5,
+            "y": 0.5,
+            "height": 0.9
+          },
+          "end": {
+            "x": 0.5,
+            "y": 0.5,
+            "height": 0.9
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "red armor suit standing",
+          "pose_end": "cosmic armor suit standing",
+          "mouth_moving": false,
+          "note": "red armor pieces fall off revealing cosmic suit"
+        }
+      ],
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 97,
+      "t0": 133.433,
+      "dur": 1.667,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "galaxy_ironman",
+          "start": {
+            "x": 0.5,
+            "y": 0.5,
+            "height": 0.8
+          },
+          "end": {
+            "x": 0.5,
+            "y": 0.5,
+            "height": 0.8
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "standing in armor",
+          "pose_end": "standing in armor",
+          "mouth_moving": true,
+          "note": "character is standing still while talking"
+        }
+      ],
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 98,
+      "t0": 135.1,
+      "dur": 1.7,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "galaxy_ironman",
+          "start": {
+            "x": 0.5,
+            "y": 0.5,
+            "height": 0.8
+          },
+          "end": {
+            "x": 0.5,
+            "y": 0.5,
+            "height": 0.3
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "standing in armor",
+          "pose_end": "standing in armor",
+          "mouth_moving": true,
+          "note": "camera zooms out significantly"
+        }
+      ],
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 99,
+      "t0": 136.8,
+      "dur": 1.0,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "galaxy_ironman",
+          "start": {
+            "x": 0.5,
+            "y": 0.5,
+            "height": 0.7
+          },
+          "end": {
+            "x": 0.5,
+            "y": 0.8,
+            "height": 0.2
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "standing with arm raised",
+          "pose_end": "standing facing away",
+          "mouth_moving": false,
+          "note": "character stands still while camera pulls back"
+        }
+      ],
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 100,
+      "t0": 137.8,
+      "dur": 1.867,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "galaxy_ironman",
+          "start": {
+            "x": 0.75,
+            "y": 0.605,
+            "height": 0.27
+          },
+          "end": {
+            "x": 0.75,
+            "y": 0.605,
+            "height": 0.27
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "standing facing away from camera",
+          "pose_end": "standing facing away from camera",
+          "mouth_moving": null,
+          "note": "Large rock debris is falling behind character."
+        }
+      ],
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 101,
+      "t0": 139.667,
+      "dur": 0.933,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "galaxy_ironman",
+          "start": {
+            "x": 0.61,
+            "y": 0.5,
+            "height": 0.82
+          },
+          "end": {
+            "x": 0.61,
+            "y": 0.5,
+            "height": 0.82
+          },
+          "movement": "other",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "standing facing camera with glowing fist",
+          "pose_end": "standing facing camera with glowing fist",
+          "mouth_moving": true,
+          "note": "Character is talking while clenching fist."
+        }
+      ],
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 102,
+      "t0": 140.6,
+      "dur": 2.133,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "galaxy_ironman",
+          "start": {
+            "x": 0.77,
+            "y": 0.617,
+            "height": 0.295
+          },
+          "end": {
+            "x": 0.77,
+            "y": 0.617,
+            "height": 0.295
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "standing facing away from camera",
+          "pose_end": "standing facing away from camera",
+          "mouth_moving": null,
+          "note": "Dust cloud dissipates behind the character."
+        }
+      ],
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 103,
+      "t0": 142.733,
+      "dur": 1.067,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "galaxy_ironman",
+          "start": {
+            "x": 0.5,
+            "y": 0.49,
+            "height": 0.8
+          },
+          "end": {
+            "x": 0.5,
+            "y": 0.49,
+            "height": 0.8
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "standing facing forward",
+          "pose_end": "standing facing forward",
+          "mouth_moving": null,
+          "note": "character is stationary while camera focuses on him"
+        }
+      ],
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 104,
+      "t0": 143.8,
+      "dur": 1.4,
+      "camera_follows_subject": false,
+      "characters": [],
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 105,
+      "t0": 145.2,
+      "dur": 1.367,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "hulkbuster_robot",
+          "start": {
+            "x": 0.27,
+            "y": 0.5,
+            "height": 0.8
+          },
+          "end": {
+            "x": 0.27,
+            "y": 0.5,
+            "height": 0.8
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "standing tall",
+          "pose_end": "standing tall",
+          "mouth_moving": null,
+          "note": "large robot standing behind others"
+        },
+        {
+          "label": "blue_robot_suit",
+          "start": {
+            "x": 0.59,
+            "y": 0.24,
+            "height": 0.2
+          },
+          "end": {
+            "x": 0.59,
+            "y": 0.24,
+            "height": 0.2
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "standing in background",
+          "pose_end": "standing in background",
+          "mouth_moving": null,
+          "note": "small robot suit in the background"
+        }
+      ],
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 106,
+      "t0": 146.567,
+      "dur": 1.233,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "galaxy_ironman",
+          "start": {
+            "x": 0.29,
+            "y": 0.0,
+            "height": 1.0
+          },
+          "end": {
+            "x": 0.29,
+            "y": 0.0,
+            "height": 1.0
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "standing facing forward",
+          "pose_end": "standing facing forward",
+          "mouth_moving": null,
+          "note": "character is static in frame"
+        }
+      ],
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 107,
+      "t0": 147.8,
+      "dur": 1.533,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "old_man_recording",
+          "start": {
+            "x": 0.33,
+            "y": 0.18,
+            "height": 0.64
+          },
+          "end": {
+            "x": 0.33,
+            "y": 0.18,
+            "height": 0.64
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "standing facing camera",
+          "pose_end": "standing facing camera",
+          "mouth_moving": true,
+          "note": "old man is talking to camera"
+        }
+      ],
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 108,
+      "t0": 149.333,
+      "dur": 2.4,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "old_man_recording",
+          "start": {
+            "x": 0.376,
+            "y": 0.0,
+            "height": 0.323
+          },
+          "end": {
+            "x": 0.376,
+            "y": 0.0,
+            "height": 0.323
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "standing facing camera",
+          "pose_end": "standing facing camera",
+          "mouth_moving": true,
+          "note": "old man is talking"
+        },
+        {
+          "label": "galaxy_ironman",
+          "start": {
+            "x": 0.398,
+            "y": 0.428,
+            "height": 0.37
+          },
+          "end": {
+            "x": 0.398,
+            "y": 0.428,
+            "height": 0.37
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "standing in background",
+          "pose_end": "standing in background",
+          "mouth_moving": null,
+          "note": "character is standing in the background"
+        }
+      ],
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 109,
+      "t0": 151.733,
+      "dur": 3.3,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "old_man_recording",
+          "start": {
+            "x": 0.408,
+            "y": 0.0,
+            "height": 0.488
+          },
+          "end": {
+            "x": 0.408,
+            "y": 0.0,
+            "height": 0.488
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "standing holding a staff",
+          "pose_end": "standing holding a staff",
+          "mouth_moving": null,
+          "note": "old man remains stationary while observing the suit transformation"
+        },
+        {
+          "label": "galaxy_ironman",
+          "start": {
+            "x": 0.42,
+            "y": 0.458,
+            "height": 0.435
+          },
+          "end": {
+            "x": 0.42,
+            "y": 0.458,
+            "height": 0.435
+          },
+          "movement": "other",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "standing in armor",
+          "pose_end": "standing in red armor",
+          "mouth_moving": null,
+          "note": "suit changes appearance through a junk assembly effect"
+        }
+      ],
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 111,
+      "t0": 155.4,
+      "dur": 2.4,
+      "camera_follows_subject": false,
+      "characters": [],
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 112,
+      "t0": 157.8,
+      "dur": 1.367,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "galaxy_ironman_blonde",
+          "start": {
+            "x": 0.3,
+            "y": 0.025,
+            "height": 0.875
+          },
+          "end": {
+            "x": 0.3,
+            "y": 0.025,
+            "height": 0.875
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "standing facing forward",
+          "pose_end": "standing with a smile",
+          "mouth_moving": true,
+          "note": "character expression changes from neutral to smiling"
+        }
+      ],
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 117,
+      "t0": 161.2,
+      "dur": 1.867,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "galaxy_ironman_v2",
+          "start": {
+            "x": 0.525,
+            "y": 0.5,
+            "height": 0.34
+          },
+          "end": {
+            "x": 0.525,
+            "y": 0.5,
+            "height": 0.34
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "standing with arms slightly out",
+          "pose_end": "standing with arms slightly out",
+          "mouth_moving": null,
+          "note": "standing still while debris falls around him"
+        },
+        {
+          "label": "ironman_suit_v7",
+          "start": {
+            "x": 0.512,
+            "y": 0.125,
+            "height": 0.25
+          },
+          "end": {
+            "x": 0.57,
+            "y": 0.155,
+            "height": 0.31
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "standing in background",
+          "pose_end": "standing in background",
+          "mouth_moving": null,
+          "note": "stationary in the background"
+        }
+      ],
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 118,
+      "t0": 163.067,
+      "dur": 1.166,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "galaxy_ironman_v2",
+          "start": {
+            "x": 0.525,
+            "y": 0.5,
+            "height": 0.46
+          },
+          "end": {
+            "x": 0.525,
+            "y": 0.5,
+            "height": 0.46
+          },
+          "movement": "fly_float",
+          "direction": "up",
+          "speed": "normal",
+          "pose_start": "floating above ground",
+          "pose_end": "floating above ground",
+          "mouth_moving": null,
+          "note": "levitating while dumbbells float around him"
+        },
+        {
+          "label": "ironman_suit_v7",
+          "start": {
+            "x": 0.57,
+            "y": 0.155,
+            "height": 0.31
+          },
+          "end": {
+            "x": 0.57,
+            "y": 0.155,
+            "height": 0.31
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "standing in background",
+          "pose_end": "standing in background",
+          "mouth_moving": null,
+          "note": "stationary in the background"
+        }
+      ],
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 119,
+      "t0": 164.233,
+      "dur": 0.8,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "galaxy_ironman_v2",
+          "start": {
+            "x": 0.59,
+            "y": 0.495,
+            "height": 0.59
+          },
+          "end": {
+            "x": 0.59,
+            "y": 0.495,
+            "height": 0.59
+          },
+          "movement": "fly_float",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "floating in space",
+          "pose_end": "floating in space",
+          "mouth_moving": null,
+          "note": "floating in space with swirling particles"
+        }
+      ],
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 121,
+      "t0": 165.7,
+      "dur": 2.4,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "rock_giant",
+          "start": {
+            "x": 0.27,
+            "y": 0.56,
+            "height": 0.77
+          },
+          "end": {
+            "x": 0.27,
+            "y": 0.56,
+            "height": 0.77
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "standing tall behind crowd",
+          "pose_end": "standing tall behind crowd",
+          "mouth_moving": false,
+          "note": "remains in background throughout"
+        },
+        {
+          "label": "principal_man",
+          "start": {
+            "x": 0.56,
+            "y": 0.5,
+            "height": 0.36
+          },
+          "end": {
+            "x": 0.56,
+            "y": 0.5,
+            "height": 0.36
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "standing facing camera",
+          "pose_end": "standing facing camera",
+          "mouth_moving": true,
+          "note": "talking to camera"
+        }
+      ],
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 123,
+      "t0": 168.833,
+      "dur": 1.267,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "galaxy_ironman_blonde",
+          "start": {
+            "x": 0.63,
+            "y": 0.56,
+            "height": 0.66
+          },
+          "end": {
+            "x": 0.63,
+            "y": 0.56,
+            "height": 0.66
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "standing facing forward",
+          "pose_end": "standing facing forward",
+          "mouth_moving": true,
+          "note": "talking while standing still"
+        },
+        {
+          "label": "ironman_suit_v6",
+          "start": {
+            "x": 0.55,
+            "y": 0.13,
+            "height": 0.26
+          },
+          "end": {
+            "x": 0.55,
+            "y": 0.13,
+            "height": 0.26
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "standing in background",
+          "pose_end": "standing in background",
+          "mouth_moving": null,
+          "note": "partially visible in background"
+        }
+      ],
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 124,
+      "t0": 170.1,
+      "dur": 1.067,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "ironman_suit_v6",
+          "start": {
+            "x": 0.34,
+            "y": 0.75,
+            "height": 0.47
+          },
+          "end": {
+            "x": 0.34,
+            "y": 0.75,
+            "height": 0.47
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "standing in foreground",
+          "pose_end": "standing in foreground",
+          "mouth_moving": null,
+          "note": "glowing hand effect active"
+        },
+        {
+          "label": "galaxy_ironman_blonde",
+          "start": {
+            "x": 0.57,
+            "y": 0.91,
+            "height": 0.17
+          },
+          "end": {
+            "x": 0.57,
+            "y": 0.91,
+            "height": 0.17
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "standing partially visible",
+          "pose_end": "standing partially visible",
+          "mouth_moving": null,
+          "note": "only legs visible"
+        }
+      ],
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 125,
+      "t0": 171.167,
+      "dur": 1.733,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "galaxy_ironman_blonde",
+          "start": {
+            "x": 0.66,
+            "y": 0.5,
+            "height": 0.64
+          },
+          "end": {
+            "x": 0.66,
+            "y": 0.5,
+            "height": 0.64
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "standing with arms at sides",
+          "pose_end": "holding glowing green orb in hand",
+          "mouth_moving": true,
+          "note": "Character holds a glowing orb that appears in hand"
+        }
+      ],
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 126,
+      "t0": 172.9,
+      "dur": 1.4,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "galaxy_ironman_blonde",
+          "start": {
+            "x": 0.636,
+            "y": 0.571,
+            "height": 0.455
+          },
+          "end": {
+            "x": 0.636,
+            "y": 0.571,
+            "height": 0.455
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "holding glowing orb",
+          "pose_end": "standing with arms at sides",
+          "mouth_moving": true,
+          "note": "Orb disappears from hand during the cut"
+        }
+      ],
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 127,
+      "t0": 174.3,
+      "dur": 1.567,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "galaxy_ironman_blonde",
+          "start": {
+            "x": 0.653,
+            "y": 0.528,
+            "height": 0.739
+          },
+          "end": {
+            "x": 0.653,
+            "y": 0.528,
+            "height": 0.739
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "standing with arms at sides",
+          "pose_end": "standing with arms at sides",
+          "mouth_moving": true,
+          "note": "Character remains stationary while talking"
+        }
+      ],
+      "model_used": "gemini:gemini-3.1-flash-lite"
     }
   ]
 }

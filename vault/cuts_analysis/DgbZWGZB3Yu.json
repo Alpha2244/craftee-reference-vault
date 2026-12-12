@@ -1,173 +1,216 @@
 {
   "reel_id": "DgbZWGZB3Yu",
+  "schema": 3,
   "complete": true,
   "roster": {
-    "GreenStripes": {
+    "green_striped_boy": {
       "first_cut": 0,
       "appearance": {
         "hair_style": "spiky",
         "hair_color_name": "green",
-        "hair_hex": "#008000",
+        "hair_hex": "#228b22",
         "skin_hex": "#f5d0a9",
-        "top_desc": "striped long sleeve shirt",
-        "top_color_name": "green_and_black",
+        "top_desc": "green and black horizontal striped long sleeve shirt",
+        "top_color_name": "green",
         "top_hex": "#008000",
         "top_pattern": "striped",
-        "bottom_desc": "plain pants",
+        "bottom_desc": "black pants",
         "bottom_color_name": "black",
         "bottom_hex": "#000000",
-        "shoes": "none_visible",
+        "shoes": "black",
         "accessories": [],
-        "face_style": "simple_smile",
+        "face_style": "classic",
         "body_type": "classic_blocky",
-        "notable": "main character"
+        "notable": "none"
       }
     },
-    "BlackSuitGirl": {
+    "black_blazer_girl": {
       "first_cut": 0,
       "appearance": {
         "hair_style": "long_wavy",
         "hair_color_name": "black",
         "hair_hex": "#000000",
         "skin_hex": "#f5d0a9",
-        "top_desc": "black blazer with white shirt and tie",
-        "top_color_name": "black_and_white",
+        "top_desc": "black blazer with white shirt and black tie",
+        "top_color_name": "black",
         "top_hex": "#000000",
-        "top_pattern": "other",
-        "bottom_desc": "pleated skirt",
+        "top_pattern": "solid",
+        "bottom_desc": "black pleated skirt with white knee-high socks",
         "bottom_color_name": "black",
         "bottom_hex": "#000000",
-        "shoes": "black shoes with white socks",
+        "shoes": "black",
         "accessories": [],
-        "face_style": "blushing",
+        "face_style": "classic",
         "body_type": "classic_blocky",
-        "notable": "crush"
+        "notable": "blushing cheeks"
       }
     },
-    "RedHoodieBoy": {
+    "brown_hair_girl": {
       "first_cut": 0,
       "appearance": {
-        "hair_style": "short",
+        "hair_style": "medium_length",
         "hair_color_name": "brown",
-        "hair_hex": "#4b2c20",
+        "hair_hex": "#8b4513",
         "skin_hex": "#f5d0a9",
-        "top_desc": "hoodie",
+        "top_desc": "pink long sleeve shirt",
+        "top_color_name": "pink",
+        "top_hex": "#ffc0cb",
+        "top_pattern": "solid",
+        "bottom_desc": "unknown",
+        "bottom_color_name": "unknown",
+        "bottom_hex": "#000000",
+        "shoes": "unknown",
+        "accessories": [],
+        "face_style": "classic",
+        "body_type": "classic_blocky",
+        "notable": "none"
+      }
+    },
+    "red_hoodie_boy": {
+      "first_cut": 3,
+      "appearance": {
+        "hair_style": "short_brown",
+        "hair_color_name": "brown",
+        "hair_hex": "#4b3621",
+        "skin_hex": "#f5c5a0",
+        "top_desc": "red_hoodie",
         "top_color_name": "red",
         "top_hex": "#ff0000",
         "top_pattern": "solid",
-        "bottom_desc": "pants",
+        "bottom_desc": "black_pants",
         "bottom_color_name": "black",
         "bottom_hex": "#000000",
-        "shoes": "other",
+        "shoes": "white_sneakers",
         "accessories": [],
-        "face_style": "neutral",
+        "face_style": "classic",
         "body_type": "classic_blocky",
         "notable": null
       }
     },
-    "YellowHoodieBoy": {
-      "first_cut": 0,
+    "yellow_hoodie_boy": {
+      "first_cut": 3,
       "appearance": {
-        "hair_style": "short",
+        "hair_style": "short_brown",
         "hair_color_name": "brown",
-        "hair_hex": "#4b2c20",
-        "skin_hex": "#f5d0a9",
-        "top_desc": "hoodie",
+        "hair_hex": "#4b3621",
+        "skin_hex": "#f5c5a0",
+        "top_desc": "yellow_hoodie",
         "top_color_name": "yellow",
         "top_hex": "#ffff00",
         "top_pattern": "solid",
-        "bottom_desc": "pants",
-        "bottom_color_name": "tan",
-        "bottom_hex": "#d2b48c",
-        "shoes": "other",
+        "bottom_desc": "grey_pants",
+        "bottom_color_name": "grey",
+        "bottom_hex": "#808080",
+        "shoes": "grey_shoes",
         "accessories": [],
-        "face_style": "neutral",
+        "face_style": "classic",
         "body_type": "classic_blocky",
         "notable": null
       }
     },
-    "Butler": {
-      "first_cut": 8,
+    "unknown_boy_denim": {
+      "first_cut": 9,
       "appearance": {
-        "hair_style": "slicked_back_short",
+        "hair_style": "short_dark",
+        "hair_color_name": "brown",
+        "hair_hex": "#4a3728",
+        "skin_hex": "#f5c6a5",
+        "top_desc": "denim_jacket",
+        "top_color_name": "blue",
+        "top_hex": "#4a6fa5",
+        "top_pattern": "solid",
+        "bottom_desc": "jeans",
+        "bottom_color_name": "blue",
+        "bottom_hex": "#3a5a8c",
+        "shoes": "sneakers",
+        "accessories": [],
+        "face_style": "classic",
+        "body_type": "classic_blocky",
+        "notable": "part of crowd"
+      }
+    },
+    "butler_man": {
+      "first_cut": 12,
+      "appearance": {
+        "hair_style": "slicked_back",
         "hair_color_name": "grey",
         "hair_hex": "#c0c0c0",
-        "skin_hex": "#f5d6b0",
-        "top_desc": "black tuxedo jacket with white shirt and bow tie",
+        "skin_hex": "#f8d9b8",
+        "top_desc": "black tuxedo with bowtie",
         "top_color_name": "black",
-        "top_hex": "#101010",
+        "top_hex": "#000000",
         "top_pattern": "solid",
-        "bottom_desc": "black tuxedo trousers",
+        "bottom_desc": "black tuxedo pants",
         "bottom_color_name": "black",
-        "bottom_hex": "#101010",
-        "shoes": "black shoes",
+        "bottom_hex": "#000000",
+        "shoes": "black dress shoes",
         "accessories": [],
-        "face_style": "simple blocky face with smile",
+        "face_style": "classic",
         "body_type": "classic_blocky",
         "notable": "butler uniform"
       }
     },
-    "Principal": {
-      "first_cut": 16,
+    "principal_man": {
+      "first_cut": 15,
       "appearance": {
         "hair_style": "bald",
-        "hair_color_name": "gray",
-        "hair_hex": "#8c8c8c",
-        "skin_hex": "#ffdfbd",
-        "top_desc": "brown suit jacket and white shirt",
+        "hair_color_name": "none",
+        "hair_hex": "#000000",
+        "skin_hex": "#f5f5dc",
+        "top_desc": "brown suit jacket",
         "top_color_name": "brown",
-        "top_hex": "#6b5b45",
+        "top_hex": "#8b4513",
         "top_pattern": "solid",
-        "bottom_desc": "gray trousers",
-        "bottom_color_name": "gray",
-        "bottom_hex": "#595959",
-        "shoes": "black shoes",
+        "bottom_desc": "grey trousers",
+        "bottom_color_name": "grey",
+        "bottom_hex": "#808080",
+        "shoes": "black",
         "accessories": [],
-        "face_style": "angry expression with open mouth",
+        "face_style": "classic",
         "body_type": "classic_blocky",
-        "notable": "Principal character"
+        "notable": "bald head, angry expression"
       }
     },
-    "Girlfriend": {
-      "first_cut": 16,
-      "appearance": {
-        "hair_style": "long_wavy_black_hair",
-        "hair_color_name": "black",
-        "hair_hex": "#1a1a1a",
-        "skin_hex": "#d9a078",
-        "top_desc": "black jacket with white shirt and tie",
-        "top_color_name": "black",
-        "top_hex": "#1c1c1c",
-        "top_pattern": "solid",
-        "bottom_desc": "black pleated skirt and white knee-high socks",
-        "bottom_color_name": "black",
-        "bottom_hex": "#1c1c1c",
-        "shoes": "black shoes",
-        "accessories": [],
-        "face_style": "blushing cute face",
-        "body_type": "classic_blocky",
-        "notable": "Crush character"
-      }
-    },
-    "PrisonerGreenStripes": {
+    "suit_man": {
       "first_cut": 24,
+      "appearance": {
+        "hair_style": "slicked_back",
+        "hair_color_name": "black",
+        "hair_hex": "#000000",
+        "skin_hex": "#f3d3a0",
+        "top_desc": "navy blue suit jacket with white shirt and tie",
+        "top_color_name": "navy",
+        "top_hex": "#1a237e",
+        "top_pattern": "solid",
+        "bottom_desc": "matching navy blue suit trousers",
+        "bottom_color_name": "navy",
+        "bottom_hex": "#1a237e",
+        "shoes": "black dress shoes",
+        "accessories": [],
+        "face_style": "classic",
+        "body_type": "classic_blocky",
+        "notable": "resembles a secret service agent"
+      }
+    },
+    "prisoner_boy": {
+      "first_cut": 27,
       "appearance": {
         "hair_style": "spiky",
         "hair_color_name": "green",
-        "hair_hex": "#00aa00",
-        "skin_hex": "#ffcc99",
-        "top_desc": "black and white striped prisoner uniform shirt",
+        "hair_hex": "#00ff00",
+        "skin_hex": "#f8d08b",
+        "top_desc": "black and white horizontal striped shirt",
         "top_color_name": "black_and_white",
-        "top_hex": "#ffffff",
+        "top_hex": "#000000",
         "top_pattern": "striped",
-        "bottom_desc": "black and white striped prisoner pants",
+        "bottom_desc": "black and white horizontal striped pants",
         "bottom_color_name": "black_and_white",
-        "bottom_hex": "#ffffff",
-        "shoes": "other",
+        "bottom_hex": "#000000",
+        "shoes": "none",
         "accessories": [],
-        "face_style": "surprised",
+        "face_style": "cartoon_shocked",
         "body_type": "classic_blocky",
-        "notable": "prisoner outfit"
+        "notable": "wearing prison uniform"
       }
     }
   },
@@ -178,24 +221,47 @@
       "dur": 1.134,
       "shot_size": "ms",
       "camera_angle": "eye",
-      "setting": "outdoor school",
-      "focus_object": "GreenStripes",
+      "setting": "mansion_exterior",
+      "focus_object": "green_striped_boy",
+      "background": {
+        "place_type": "mansion_exterior",
+        "layout": "brick building wall behind characters, paved ground",
+        "key_objects": [
+          {
+            "name": "brick_wall",
+            "box": [
+              0.0,
+              0.0,
+              1000.0,
+              1000.0
+            ],
+            "color_hex": "#a52a2a"
+          }
+        ],
+        "floor": "grey stone tiles",
+        "walls": "red brick",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "blue sky",
+        "depth": "medium",
+        "effects": "none"
+      },
+      "effects": [],
       "characters": [
         {
-          "label": "GreenStripes",
+          "label": "green_striped_boy",
           "box": [
             135.0,
             0.0,
-            465.0,
-            280.0
+            475.0,
+            315.0
           ],
           "face_box": [
             135.0,
-            50.0,
-            230.0,
-            180.0
+            10.0,
+            235.0,
+            210.0
           ],
-          "pose": "standing with arms slightly raised",
+          "pose": "standing facing right",
           "holding": "none",
           "emotion_note": "happy",
           "visible": "upper_body",
@@ -205,15 +271,41 @@
           "eyes": "open",
           "brows": "neutral",
           "action": "idle"
+        },
+        {
+          "label": "black_blazer_girl",
+          "box": [
+            95.0,
+            255.0,
+            465.0,
+            595.0
+          ],
+          "face_box": [
+            95.0,
+            345.0,
+            205.0,
+            455.0
+          ],
+          "pose": "standing facing left",
+          "holding": "none",
+          "emotion_note": "neutral",
+          "visible": "upper_body",
+          "facing": "three_quarter_left",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
         }
       ],
       "main_subject": {
-        "label": "GreenStripes",
-        "height_ratio": 0.33,
-        "center_x": 0.14,
-        "center_y": 0.3,
+        "label": "black_blazer_girl",
+        "height_ratio": 0.37,
+        "center_x": 0.425,
+        "center_y": 0.28,
         "bottom_y": 0.465
-      }
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
     },
     {
       "cut_index": 1,
@@ -221,24 +313,68 @@
       "dur": 1.166,
       "shot_size": "ms",
       "camera_angle": "eye",
-      "setting": "outdoor school",
-      "focus_object": "GreenStripes and BlackSuitGirl",
+      "setting": "mansion_exterior",
+      "focus_object": "green_striped_boy",
+      "background": {
+        "place_type": "mansion_exterior",
+        "layout": "brick building wall behind characters, paved ground, green bush on left",
+        "key_objects": [
+          {
+            "name": "brick_wall",
+            "box": [
+              0.0,
+              0.0,
+              1000.0,
+              1000.0
+            ],
+            "color_hex": "#a52a2a"
+          },
+          {
+            "name": "bush",
+            "box": [
+              555.0,
+              10.0,
+              665.0,
+              120.0
+            ],
+            "color_hex": "#008000"
+          }
+        ],
+        "floor": "grey stone tiles",
+        "walls": "red brick",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "blue sky",
+        "depth": "medium",
+        "effects": "none"
+      },
+      "effects": [
+        {
+          "type": "smoke_dust",
+          "box": [
+            320.0,
+            280.0,
+            420.0,
+            720.0
+          ],
+          "note": "floating money bills"
+        }
+      ],
       "characters": [
         {
-          "label": "GreenStripes",
+          "label": "green_striped_boy",
           "box": [
-            400.0,
-            220.0,
-            760.0,
-            610.0
+            405.0,
+            225.0,
+            765.0,
+            615.0
           ],
           "face_box": [
-            400.0,
-            400.0,
-            500.0,
-            540.0
+            405.0,
+            415.0,
+            515.0,
+            525.0
           ],
-          "pose": "standing facing crush",
+          "pose": "standing facing right",
           "holding": "none",
           "emotion_note": "happy",
           "visible": "full_body",
@@ -250,20 +386,20 @@
           "action": "idle"
         },
         {
-          "label": "BlackSuitGirl",
+          "label": "black_blazer_girl",
           "box": [
-            390.0,
-            600.0,
-            810.0,
-            990.0
+            395.0,
+            605.0,
+            815.0,
+            965.0
           ],
           "face_box": [
-            390.0,
-            750.0,
-            490.0,
-            880.0
+            395.0,
+            735.0,
+            515.0,
+            855.0
           ],
-          "pose": "standing facing GreenStripes",
+          "pose": "standing facing left",
           "holding": "none",
           "emotion_note": "blushing",
           "visible": "full_body",
@@ -276,12 +412,13 @@
         }
       ],
       "main_subject": {
-        "label": "BlackSuitGirl",
+        "label": "black_blazer_girl",
         "height_ratio": 0.42,
-        "center_x": 0.795,
-        "center_y": 0.6,
-        "bottom_y": 0.81
-      }
+        "center_x": 0.785,
+        "center_y": 0.605,
+        "bottom_y": 0.815
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
     },
     {
       "cut_index": 2,
@@ -289,24 +426,57 @@
       "dur": 0.7,
       "shot_size": "ms",
       "camera_angle": "eye",
-      "setting": "outdoor school",
-      "focus_object": "BlackSuitGirl",
+      "setting": "mansion_exterior",
+      "focus_object": "black_blazer_girl",
+      "background": {
+        "place_type": "mansion_exterior",
+        "layout": "brick building wall behind characters, paved ground, green bush on right",
+        "key_objects": [
+          {
+            "name": "brick_wall",
+            "box": [
+              0.0,
+              0.0,
+              1000.0,
+              1000.0
+            ],
+            "color_hex": "#a52a2a"
+          },
+          {
+            "name": "bush",
+            "box": [
+              540.0,
+              585.0,
+              675.0,
+              820.0
+            ],
+            "color_hex": "#008000"
+          }
+        ],
+        "floor": "grey stone tiles",
+        "walls": "red brick",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "blue sky",
+        "depth": "medium",
+        "effects": "none"
+      },
+      "effects": [],
       "characters": [
         {
-          "label": "BlackSuitGirl",
+          "label": "black_blazer_girl",
           "box": [
-            400.0,
-            230.0,
-            770.0,
-            520.0
+            405.0,
+            235.0,
+            775.0,
+            525.0
           ],
           "face_box": [
-            400.0,
-            280.0,
-            500.0,
-            410.0
+            405.0,
+            305.0,
+            515.0,
+            415.0
           ],
-          "pose": "standing in crowd",
+          "pose": "standing facing front",
           "holding": "none",
           "emotion_note": "blushing",
           "visible": "full_body",
@@ -316,15 +486,41 @@
           "eyes": "open",
           "brows": "neutral",
           "action": "idle"
+        },
+        {
+          "label": "brown_hair_girl",
+          "box": [
+            425.0,
+            395.0,
+            725.0,
+            525.0
+          ],
+          "face_box": [
+            425.0,
+            405.0,
+            515.0,
+            495.0
+          ],
+          "pose": "standing behind",
+          "holding": "none",
+          "emotion_note": "happy",
+          "visible": "upper_body",
+          "facing": "three_quarter_right",
+          "expression": "happy",
+          "mouth": "smile",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
         }
       ],
       "main_subject": {
-        "label": "BlackSuitGirl",
+        "label": "black_blazer_girl",
         "height_ratio": 0.37,
-        "center_x": 0.375,
-        "center_y": 0.585,
-        "bottom_y": 0.77
-      }
+        "center_x": 0.38,
+        "center_y": 0.59,
+        "bottom_y": 0.775
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
     },
     {
       "cut_index": 3,
@@ -332,26 +528,59 @@
       "dur": 0.9,
       "shot_size": "ms",
       "camera_angle": "eye",
-      "setting": "outdoor school",
-      "focus_object": "GreenStripes",
+      "setting": "mansion_exterior",
+      "focus_object": "green_striped_boy",
+      "background": {
+        "place_type": "mansion_exterior",
+        "layout": "brick building with blue awning in background, characters standing in front",
+        "key_objects": [
+          {
+            "name": "mansion_wall",
+            "box": [
+              0.0,
+              0.0,
+              300.0,
+              1000.0
+            ],
+            "color_hex": "#a52a2a"
+          },
+          {
+            "name": "awning",
+            "box": [
+              160.0,
+              120.0,
+              300.0,
+              880.0
+            ],
+            "color_hex": "#00008b"
+          }
+        ],
+        "floor": "grey_cobblestone",
+        "walls": "red_brick",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "blue_sky",
+        "depth": "medium",
+        "effects": ""
+      },
+      "effects": [],
       "characters": [
         {
-          "label": "GreenStripes",
+          "label": "green_striped_boy",
           "box": [
-            320.0,
+            330.0,
             480.0,
-            690.0,
+            695.0,
             850.0
           ],
           "face_box": [
-            320.0,
-            640.0,
-            420.0,
-            770.0
+            330.0,
+            630.0,
+            440.0,
+            750.0
           ],
-          "pose": "standing in front of crowd",
-          "holding": "none",
-          "emotion_note": "sad",
+          "pose": "standing straight, arms at sides",
+          "holding": "",
+          "emotion_note": "looks sad/upset",
           "visible": "full_body",
           "facing": "front",
           "expression": "sad",
@@ -359,15 +588,66 @@
           "eyes": "open",
           "brows": "furrowed",
           "action": "idle"
+        },
+        {
+          "label": "red_hoodie_boy",
+          "box": [
+            350.0,
+            50.0,
+            640.0,
+            350.0
+          ],
+          "face_box": [
+            350.0,
+            120.0,
+            420.0,
+            230.0
+          ],
+          "pose": "standing",
+          "holding": "",
+          "emotion_note": "",
+          "visible": "full_body",
+          "facing": "front",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        },
+        {
+          "label": "yellow_hoodie_boy",
+          "box": [
+            360.0,
+            300.0,
+            610.0,
+            510.0
+          ],
+          "face_box": [
+            360.0,
+            340.0,
+            430.0,
+            440.0
+          ],
+          "pose": "standing",
+          "holding": "",
+          "emotion_note": "",
+          "visible": "full_body",
+          "facing": "front",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
         }
       ],
       "main_subject": {
-        "label": "GreenStripes",
-        "height_ratio": 0.37,
+        "label": "green_striped_boy",
+        "height_ratio": 0.365,
         "center_x": 0.665,
-        "center_y": 0.505,
-        "bottom_y": 0.69
-      }
+        "center_y": 0.512,
+        "bottom_y": 0.695
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
     },
     {
       "cut_index": 4,
@@ -375,42 +655,76 @@
       "dur": 0.934,
       "shot_size": "ms",
       "camera_angle": "low",
-      "setting": "house balcony",
-      "focus_object": "GreenStripes",
+      "setting": "indoor_room",
+      "focus_object": "green_striped_boy",
+      "background": {
+        "place_type": "indoor_room",
+        "layout": "window with flower box in front, laundry hanging below",
+        "key_objects": [
+          {
+            "name": "window",
+            "box": [
+              150.0,
+              380.0,
+              450.0,
+              620.0
+            ],
+            "color_hex": "#000000"
+          },
+          {
+            "name": "flower_box",
+            "box": [
+              420.0,
+              370.0,
+              480.0,
+              910.0
+            ],
+            "color_hex": "#8b4513"
+          }
+        ],
+        "floor": "not_visible",
+        "walls": "stone_texture",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "blue_sky",
+        "depth": "medium",
+        "effects": ""
+      },
+      "effects": [],
       "characters": [
         {
-          "label": "GreenStripes",
+          "label": "green_striped_boy",
           "box": [
             350.0,
             460.0,
-            460.0,
+            440.0,
             540.0
           ],
           "face_box": [
             350.0,
             460.0,
-            420.0,
+            440.0,
             540.0
           ],
-          "pose": "looking out from balcony",
-          "holding": "none",
-          "emotion_note": "sad",
+          "pose": "looking out of window",
+          "holding": "",
+          "emotion_note": "appears happy",
           "visible": "head_only",
           "facing": "front",
-          "expression": "sad",
-          "mouth": "frown",
+          "expression": "happy",
+          "mouth": "smile",
           "eyes": "open",
-          "brows": "furrowed",
+          "brows": "neutral",
           "action": "idle"
         }
       ],
       "main_subject": {
-        "label": "GreenStripes",
-        "height_ratio": 0.11,
+        "label": "green_striped_boy",
+        "height_ratio": 0.09,
         "center_x": 0.5,
-        "center_y": 0.405,
-        "bottom_y": 0.46
-      }
+        "center_y": 0.395,
+        "bottom_y": 0.44
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
     },
     {
       "cut_index": 5,
@@ -418,26 +732,84 @@
       "dur": 1.466,
       "shot_size": "ms",
       "camera_angle": "eye",
-      "setting": "outdoor street",
-      "focus_object": "GreenStripes",
+      "setting": "suburban_street",
+      "focus_object": "black_blazer_girl",
+      "background": {
+        "place_type": "suburban_street",
+        "layout": "sidewalk with houses in background and a large tree",
+        "key_objects": [
+          {
+            "name": "tree",
+            "box": [
+              0.0,
+              630.0,
+              450.0,
+              870.0
+            ],
+            "color_hex": "#8b4513"
+          },
+          {
+            "name": "house",
+            "box": [
+              150.0,
+              550.0,
+              450.0,
+              950.0
+            ],
+            "color_hex": "#d3d3d3"
+          }
+        ],
+        "floor": "grey_concrete",
+        "walls": "white_siding",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "blue_sky",
+        "depth": "deep",
+        "effects": ""
+      },
+      "effects": [],
       "characters": [
         {
-          "label": "GreenStripes",
+          "label": "black_blazer_girl",
+          "box": [
+            340.0,
+            180.0,
+            710.0,
+            490.0
+          ],
+          "face_box": [
+            340.0,
+            250.0,
+            440.0,
+            360.0
+          ],
+          "pose": "walking forward",
+          "holding": "",
+          "emotion_note": "happy",
+          "visible": "full_body",
+          "facing": "front",
+          "expression": "happy",
+          "mouth": "smile",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "walk"
+        },
+        {
+          "label": "green_striped_boy",
           "box": [
             330.0,
-            600.0,
-            720.0,
+            620.0,
+            730.0,
             920.0
           ],
           "face_box": [
             330.0,
-            660.0,
-            430.0,
-            790.0
+            650.0,
+            450.0,
+            780.0
           ],
-          "pose": "walking on sidewalk",
-          "holding": "none",
-          "emotion_note": "neutral",
+          "pose": "walking",
+          "holding": "",
+          "emotion_note": "",
           "visible": "full_body",
           "facing": "front",
           "expression": "neutral",
@@ -448,66 +820,129 @@
         }
       ],
       "main_subject": {
-        "label": "GreenStripes",
-        "height_ratio": 0.39,
-        "center_x": 0.76,
-        "center_y": 0.525,
-        "bottom_y": 0.72
-      }
+        "label": "green_striped_boy",
+        "height_ratio": 0.4,
+        "center_x": 0.77,
+        "center_y": 0.53,
+        "bottom_y": 0.73
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
     },
     {
       "cut_index": 6,
       "t0": 6.333,
       "dur": 0.867,
-      "shot_size": "ms",
+      "shot_size": "ws",
       "camera_angle": "low",
-      "setting": "mansion gate",
-      "focus_object": "GreenStripes",
+      "setting": "mansion_exterior",
+      "focus_object": "gate",
+      "background": {
+        "place_type": "mansion_exterior",
+        "layout": "large black iron gate in foreground, mansion building behind",
+        "key_objects": [
+          {
+            "name": "iron_gate",
+            "box": [
+              235.0,
+              0.0,
+              850.0,
+              1000.0
+            ],
+            "color_hex": "#000000"
+          },
+          {
+            "name": "mansion_building",
+            "box": [
+              165.0,
+              170.0,
+              650.0,
+              830.0
+            ],
+            "color_hex": "#ffffff"
+          }
+        ],
+        "floor": "paved stone",
+        "walls": "white mansion facade",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "clear blue sky",
+        "depth": "deep",
+        "effects": "none"
+      },
+      "effects": [],
       "characters": [
         {
-          "label": "GreenStripes",
+          "label": "green_striped_boy",
           "box": [
-            400.0,
-            220.0,
-            790.0,
-            490.0
+            395.0,
+            205.0,
+            800.0,
+            770.0
           ],
-          "face_box": [
-            400.0,
-            260.0,
-            530.0,
-            440.0
-          ],
-          "pose": "standing in front of gate",
-          "holding": "none",
+          "face_box": null,
+          "pose": "standing facing the gate",
+          "holding": "nothing",
           "emotion_note": "neutral",
-          "visible": "full_body",
+          "visible": "upper_body",
           "facing": "back",
-          "expression": "neutral",
-          "mouth": "closed",
+          "expression": "other",
+          "mouth": "other",
           "eyes": "other",
-          "eyes_raw": "none_visible",
-          "brows": "none_visible",
+          "brows": "other",
           "action": "idle"
         }
       ],
       "main_subject": {
-        "label": "GreenStripes",
-        "height_ratio": 0.39,
-        "center_x": 0.355,
-        "center_y": 0.595,
-        "bottom_y": 0.79
-      }
+        "label": "green_striped_boy",
+        "height_ratio": 0.405,
+        "center_x": 0.487,
+        "center_y": 0.598,
+        "bottom_y": 0.8
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
     },
     {
       "cut_index": 7,
       "t0": 7.2,
       "dur": 0.767,
-      "shot_size": "mcu",
+      "shot_size": "ms",
       "camera_angle": "eye",
-      "setting": "mansion gate",
+      "setting": "mansion_exterior",
       "focus_object": "keypad",
-      "characters": []
+      "background": {
+        "place_type": "mansion_exterior",
+        "layout": "stone pillar with keypad on left, iron gate on right",
+        "key_objects": [
+          {
+            "name": "keypad",
+            "box": [
+              635.0,
+              325.0,
+              820.0,
+              540.0
+            ],
+            "color_hex": "#202020"
+          },
+          {
+            "name": "stone_pillar",
+            "box": [
+              0.0,
+              0.0,
+              1000.0,
+              650.0
+            ],
+            "color_hex": "#dcdcdc"
+          }
+        ],
+        "floor": "not visible",
+        "walls": "stone pillar",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "clear blue sky",
+        "depth": "medium",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [],
+      "model_used": "gemini:gemini-3.1-flash-lite"
     },
     {
       "cut_index": 8,
@@ -515,9 +950,33 @@
       "dur": 1.6,
       "shot_size": "cu",
       "camera_angle": "eye",
-      "setting": "outdoor wall",
+      "setting": "mansion_exterior",
       "focus_object": "keypad",
-      "characters": []
+      "background": {
+        "place_type": "mansion_exterior",
+        "layout": "close up on keypad mounted on stone wall",
+        "key_objects": [
+          {
+            "name": "keypad",
+            "box": [
+              190.0,
+              105.0,
+              815.0,
+              895.0
+            ],
+            "color_hex": "#202020"
+          }
+        ],
+        "floor": "not visible",
+        "walls": "stone wall",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "not visible",
+        "depth": "shallow",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [],
+      "model_used": "gemini:gemini-3.1-flash-lite"
     },
     {
       "cut_index": 9,
@@ -525,9 +984,86 @@
       "dur": 0.766,
       "shot_size": "ms",
       "camera_angle": "eye",
-      "setting": "outdoor gated entrance",
+      "setting": "mansion_exterior",
       "focus_object": "gate",
-      "characters": []
+      "background": {
+        "place_type": "mansion_exterior",
+        "layout": "large black iron gate in center, stone pillars on sides",
+        "key_objects": [
+          {
+            "name": "iron_gate",
+            "box": [
+              128.0,
+              275.0,
+              574.0,
+              681.0
+            ],
+            "color_hex": "#000000"
+          }
+        ],
+        "floor": "grey_stone_tiles",
+        "walls": "stone_pillars",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "clear_blue_sky",
+        "depth": "medium",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "green_striped_boy",
+          "box": [
+            325.0,
+            48.0,
+            688.0,
+            391.0
+          ],
+          "face_box": null,
+          "pose": "standing with back to camera",
+          "holding": "none",
+          "emotion_note": "none",
+          "visible": "upper_body",
+          "facing": "back",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": null,
+          "brows": null,
+          "action": "idle"
+        },
+        {
+          "label": "black_blazer_girl",
+          "box": [
+            339.0,
+            551.0,
+            688.0,
+            968.0
+          ],
+          "face_box": [
+            343.0,
+            687.0,
+            434.0,
+            775.0
+          ],
+          "pose": "standing facing forward",
+          "holding": "none",
+          "emotion_note": "happy",
+          "visible": "full_body",
+          "facing": "front",
+          "expression": "happy",
+          "mouth": "smile",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "black_blazer_girl",
+        "height_ratio": 0.349,
+        "center_x": 0.759,
+        "center_y": 0.513,
+        "bottom_y": 0.688
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
     },
     {
       "cut_index": 10,
@@ -535,9 +1071,91 @@
       "dur": 1.667,
       "shot_size": "ws",
       "camera_angle": "eye",
-      "setting": "outdoor gates opened",
-      "focus_object": "group of people",
-      "characters": []
+      "setting": "mansion_exterior",
+      "focus_object": "gate",
+      "background": {
+        "place_type": "mansion_exterior",
+        "layout": "gate opening, crowd standing behind, palm trees and house in background",
+        "key_objects": [
+          {
+            "name": "iron_gate",
+            "box": [
+              0.0,
+              0.0,
+              850.0,
+              1000.0
+            ],
+            "color_hex": "#000000"
+          }
+        ],
+        "floor": "grey_stone_tiles",
+        "walls": "none",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "clear_blue_sky",
+        "depth": "deep",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "unknown_boy_denim",
+          "box": [
+            413.0,
+            126.0,
+            650.0,
+            260.0
+          ],
+          "face_box": [
+            413.0,
+            153.0,
+            483.0,
+            226.0
+          ],
+          "pose": "standing in crowd",
+          "holding": "none",
+          "emotion_note": "surprised",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "surprised",
+          "mouth": "open_small",
+          "eyes": "open",
+          "brows": "furrowed",
+          "action": "idle"
+        },
+        {
+          "label": "green_striped_boy",
+          "box": [
+            405.0,
+            650.0,
+            646.0,
+            773.0
+          ],
+          "face_box": [
+            405.0,
+            675.0,
+            492.0,
+            750.0
+          ],
+          "pose": "standing in crowd",
+          "holding": "none",
+          "emotion_note": "scared",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "scared",
+          "mouth": "o_shape",
+          "eyes": "wide",
+          "brows": "furrowed",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "unknown_boy_denim",
+        "height_ratio": 0.237,
+        "center_x": 0.193,
+        "center_y": 0.531,
+        "bottom_y": 0.65
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
     },
     {
       "cut_index": 11,
@@ -545,9 +1163,80 @@
       "dur": 0.967,
       "shot_size": "ms",
       "camera_angle": "eye",
-      "setting": "outdoor courtyard",
-      "focus_object": "crowd",
-      "characters": []
+      "setting": "mansion_exterior",
+      "focus_object": "green_striped_boy",
+      "background": {
+        "place_type": "mansion_exterior",
+        "layout": "crowd standing on stone tiles, palm trees and house behind",
+        "key_objects": [],
+        "floor": "grey_stone_tiles",
+        "walls": "none",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "clear_blue_sky",
+        "depth": "deep",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "green_striped_boy",
+          "box": [
+            345.0,
+            311.0,
+            795.0,
+            693.0
+          ],
+          "face_box": [
+            345.0,
+            532.0,
+            477.0,
+            646.0
+          ],
+          "pose": "standing in front of crowd",
+          "holding": "none",
+          "emotion_note": "happy",
+          "visible": "full_body",
+          "facing": "front",
+          "expression": "happy",
+          "mouth": "smile",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        },
+        {
+          "label": "black_blazer_girl",
+          "box": [
+            357.0,
+            133.0,
+            725.0,
+            375.0
+          ],
+          "face_box": [
+            357.0,
+            215.0,
+            442.0,
+            292.0
+          ],
+          "pose": "standing in crowd",
+          "holding": "none",
+          "emotion_note": "happy",
+          "visible": "full_body",
+          "facing": "three_quarter_right",
+          "expression": "happy",
+          "mouth": "smile",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "green_striped_boy",
+        "height_ratio": 0.45,
+        "center_x": 0.502,
+        "center_y": 0.57,
+        "bottom_y": 0.795
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
     },
     {
       "cut_index": 12,
@@ -555,9 +1244,91 @@
       "dur": 1.2,
       "shot_size": "ms",
       "camera_angle": "eye",
-      "setting": "grand interior doors",
+      "setting": "mansion_exterior",
       "focus_object": "double doors",
-      "characters": []
+      "background": {
+        "place_type": "mansion_exterior",
+        "layout": "red carpet leading to large dark wood double doors, marble pillars on sides",
+        "key_objects": [
+          {
+            "name": "double_doors",
+            "box": [
+              340.0,
+              200.0,
+              680.0,
+              930.0
+            ],
+            "color_hex": "#4a2c1a"
+          },
+          {
+            "name": "marble_pillar",
+            "box": [
+              0.0,
+              0.0,
+              1000.0,
+              180.0
+            ],
+            "color_hex": "#b0c4de"
+          }
+        ],
+        "floor": "red carpet",
+        "walls": "beige stone",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "none",
+        "depth": "medium",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "black_blazer_girl",
+          "box": [
+            468.0,
+            125.0,
+            822.0,
+            465.0
+          ],
+          "face_box": null,
+          "pose": "standing facing doors",
+          "holding": "none",
+          "emotion_note": "none",
+          "visible": "upper_body",
+          "facing": "back",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        },
+        {
+          "label": "green_striped_boy",
+          "box": [
+            448.0,
+            730.0,
+            825.0,
+            1000.0
+          ],
+          "face_box": null,
+          "pose": "standing facing doors",
+          "holding": "none",
+          "emotion_note": "none",
+          "visible": "upper_body",
+          "facing": "back",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "black_blazer_girl",
+        "height_ratio": 0.354,
+        "center_x": 0.295,
+        "center_y": 0.645,
+        "bottom_y": 0.822
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
     },
     {
       "cut_index": 13,
@@ -565,9 +1336,86 @@
       "dur": 1.366,
       "shot_size": "ms",
       "camera_angle": "eye",
-      "setting": "grand hallway",
-      "focus_object": "GreenStripes and BlackSuitGirl",
-      "characters": []
+      "setting": "mansion_exterior",
+      "focus_object": "green_striped_boy",
+      "background": {
+        "place_type": "mansion_exterior",
+        "layout": "side view of entrance with marble pillars and blue sky visible",
+        "key_objects": [
+          {
+            "name": "marble_pillar",
+            "box": [
+              0.0,
+              640.0,
+              1000.0,
+              900.0
+            ],
+            "color_hex": "#b0c4de"
+          }
+        ],
+        "floor": "grey marble",
+        "walls": "beige stone",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "blue sky",
+        "depth": "medium",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "green_striped_boy",
+          "box": [
+            375.0,
+            470.0,
+            660.0,
+            690.0
+          ],
+          "face_box": [
+            375.0,
+            565.0,
+            460.0,
+            650.0
+          ],
+          "pose": "standing looking left",
+          "holding": "none",
+          "emotion_note": "none",
+          "visible": "upper_body",
+          "facing": "three_quarter_left",
+          "expression": "neutral",
+          "mouth": "open_small",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "look_around"
+        },
+        {
+          "label": "black_blazer_girl",
+          "box": [
+            375.0,
+            660.0,
+            710.0,
+            990.0
+          ],
+          "face_box": null,
+          "pose": "standing facing left",
+          "holding": "none",
+          "emotion_note": "none",
+          "visible": "upper_body",
+          "facing": "side_left",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "black_blazer_girl",
+        "height_ratio": 0.335,
+        "center_x": 0.825,
+        "center_y": 0.542,
+        "bottom_y": 0.71
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
     },
     {
       "cut_index": 14,
@@ -575,29 +1423,228 @@
       "dur": 1.034,
       "shot_size": "ms",
       "camera_angle": "eye",
-      "setting": "grand hallway doorway",
-      "focus_object": "Butler",
-      "characters": []
+      "setting": "mansion_exterior",
+      "focus_object": "butler_man",
+      "background": {
+        "place_type": "mansion_exterior",
+        "layout": "entrance with red carpet, butler in foreground, group of characters behind",
+        "key_objects": [
+          {
+            "name": "marble_pillar",
+            "box": [
+              150.0,
+              750.0,
+              600.0,
+              950.0
+            ],
+            "color_hex": "#b0c4de"
+          }
+        ],
+        "floor": "red carpet",
+        "walls": "beige stone",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "blue sky",
+        "depth": "deep",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "butler_man",
+          "box": [
+            350.0,
+            0.0,
+            920.0,
+            515.0
+          ],
+          "face_box": [
+            350.0,
+            115.0,
+            500.0,
+            345.0
+          ],
+          "pose": "standing with hand on chest",
+          "holding": "none",
+          "emotion_note": "welcoming",
+          "visible": "full_body",
+          "facing": "three_quarter_right",
+          "expression": "happy",
+          "mouth": "smile",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        },
+        {
+          "label": "green_striped_boy",
+          "box": [
+            370.0,
+            565.0,
+            660.0,
+            720.0
+          ],
+          "face_box": [
+            370.0,
+            595.0,
+            460.0,
+            680.0
+          ],
+          "pose": "standing facing front",
+          "holding": "none",
+          "emotion_note": "none",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "happy",
+          "mouth": "smile",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        },
+        {
+          "label": "black_blazer_girl",
+          "box": [
+            375.0,
+            715.0,
+            620.0,
+            940.0
+          ],
+          "face_box": [
+            375.0,
+            745.0,
+            460.0,
+            830.0
+          ],
+          "pose": "standing facing front",
+          "holding": "none",
+          "emotion_note": "blushing",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "happy",
+          "mouth": "smile",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "butler_man",
+        "height_ratio": 0.57,
+        "center_x": 0.258,
+        "center_y": 0.635,
+        "bottom_y": 0.92
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
     },
     {
       "cut_index": 15,
       "t0": 16.567,
       "dur": 1.133,
-      "shot_size": "ws",
+      "shot_size": "ms",
       "camera_angle": "low",
-      "setting": "street outside building",
+      "setting": "suburban_street",
       "focus_object": "limo",
-      "characters": []
+      "background": {
+        "place_type": "suburban_street",
+        "layout": "brick building exterior with windows",
+        "key_objects": [
+          {
+            "name": "brick_building",
+            "box": [
+              0.0,
+              0.0,
+              468.0,
+              1000.0
+            ],
+            "color_hex": "#a0522d"
+          }
+        ],
+        "floor": "grey cobblestone",
+        "walls": "red brick",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "blue sky",
+        "depth": "medium",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [],
+      "model_used": "gemini:gemini-3.1-flash-lite"
     },
     {
       "cut_index": 16,
       "t0": 17.7,
       "dur": 1.233,
-      "shot_size": "cu",
-      "camera_angle": "low",
-      "setting": "indoor room ironing clothes",
-      "focus_object": "iron",
-      "characters": []
+      "shot_size": "mcu",
+      "camera_angle": "eye",
+      "setting": "indoor_room",
+      "focus_object": "butler_man",
+      "background": {
+        "place_type": "indoor_room",
+        "layout": "room with striped wallpaper and window",
+        "key_objects": [
+          {
+            "name": "iron",
+            "box": [
+              690.0,
+              170.0,
+              890.0,
+              520.0
+            ],
+            "color_hex": "#0000ff"
+          }
+        ],
+        "floor": "blue surface",
+        "walls": "beige striped wallpaper",
+        "lighting": "warm_indoor",
+        "sky_or_ceiling": "beige ceiling",
+        "depth": "shallow",
+        "effects": "none"
+      },
+      "effects": [
+        {
+          "type": "smoke_dust",
+          "box": [
+            680.0,
+            130.0,
+            820.0,
+            200.0
+          ],
+          "note": "steam rising from iron"
+        }
+      ],
+      "characters": [
+        {
+          "label": "butler_man",
+          "box": [
+            400.0,
+            30.0,
+            850.0,
+            980.0
+          ],
+          "face_box": [
+            400.0,
+            370.0,
+            550.0,
+            640.0
+          ],
+          "pose": "holding iron over paper",
+          "holding": "iron",
+          "emotion_note": "neutral happy",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "happy",
+          "mouth": "smile",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "hold_item"
+        }
+      ],
+      "main_subject": {
+        "label": "butler_man",
+        "height_ratio": 0.45,
+        "center_x": 0.505,
+        "center_y": 0.625,
+        "bottom_y": 0.85
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
     },
     {
       "cut_index": 17,
@@ -605,9 +1652,101 @@
       "dur": 0.767,
       "shot_size": "ms",
       "camera_angle": "eye",
-      "setting": "school office or library",
-      "focus_object": "Principal and GreenStripes",
-      "characters": []
+      "setting": "indoor_room",
+      "focus_object": "principal_man",
+      "background": {
+        "place_type": "indoor_room",
+        "layout": "office with bookshelf and painting",
+        "key_objects": [
+          {
+            "name": "bookshelf",
+            "box": [
+              40.0,
+              530.0,
+              660.0,
+              860.0
+            ],
+            "color_hex": "#8b4513"
+          },
+          {
+            "name": "painting",
+            "box": [
+              80.0,
+              0.0,
+              340.0,
+              380.0
+            ],
+            "color_hex": "#ff8c00"
+          }
+        ],
+        "floor": "red patterned rug",
+        "walls": "light wood paneling",
+        "lighting": "warm_indoor",
+        "sky_or_ceiling": "none",
+        "depth": "medium",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "principal_man",
+          "box": [
+            360.0,
+            70.0,
+            730.0,
+            450.0
+          ],
+          "face_box": [
+            360.0,
+            170.0,
+            460.0,
+            330.0
+          ],
+          "pose": "standing facing green_striped_boy",
+          "holding": "none",
+          "emotion_note": "yelling",
+          "visible": "full_body",
+          "facing": "three_quarter_right",
+          "expression": "angry",
+          "mouth": "o_shape",
+          "eyes": "wide",
+          "brows": "furrowed",
+          "action": "talk"
+        },
+        {
+          "label": "green_striped_boy",
+          "box": [
+            340.0,
+            450.0,
+            750.0,
+            1000.0
+          ],
+          "face_box": [
+            340.0,
+            630.0,
+            450.0,
+            770.0
+          ],
+          "pose": "standing facing principal_man",
+          "holding": "none",
+          "emotion_note": "calm",
+          "visible": "full_body",
+          "facing": "three_quarter_left",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "green_striped_boy",
+        "height_ratio": 0.41,
+        "center_x": 0.725,
+        "center_y": 0.545,
+        "bottom_y": 0.75
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
     },
     {
       "cut_index": 18,
@@ -615,9 +1754,91 @@
       "dur": 0.8,
       "shot_size": "ms",
       "camera_angle": "eye",
-      "setting": "luxurious hallway with painting",
-      "focus_object": "Girlfriend and GreenStripes",
-      "characters": []
+      "setting": "indoor_room",
+      "focus_object": "green_striped_boy",
+      "background": {
+        "place_type": "indoor_room",
+        "layout": "Red circular rug on floor, large painting on wall behind characters.",
+        "key_objects": [
+          {
+            "name": "painting",
+            "box": [
+              120.0,
+              350.0,
+              300.0,
+              850.0
+            ],
+            "color_hex": "#0000ff"
+          }
+        ],
+        "floor": "red_carpet",
+        "walls": "beige_wood_paneling",
+        "lighting": "warm_indoor",
+        "sky_or_ceiling": "white_ceiling",
+        "depth": "medium",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "black_blazer_girl",
+          "box": [
+            295.0,
+            185.0,
+            745.0,
+            430.0
+          ],
+          "face_box": [
+            300.0,
+            260.0,
+            400.0,
+            380.0
+          ],
+          "pose": "standing with arms slightly out",
+          "holding": "none",
+          "emotion_note": "happy",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "happy",
+          "mouth": "smile",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        },
+        {
+          "label": "green_striped_boy",
+          "box": [
+            335.0,
+            565.0,
+            700.0,
+            990.0
+          ],
+          "face_box": [
+            335.0,
+            645.0,
+            435.0,
+            775.0
+          ],
+          "pose": "standing facing girl",
+          "holding": "none",
+          "emotion_note": "happy",
+          "visible": "upper_body",
+          "facing": "three_quarter_left",
+          "expression": "happy",
+          "mouth": "smile",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "green_striped_boy",
+        "height_ratio": 0.365,
+        "center_x": 0.777,
+        "center_y": 0.517,
+        "bottom_y": 0.7
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
     },
     {
       "cut_index": 19,
@@ -625,39 +1846,284 @@
       "dur": 1.433,
       "shot_size": "ms",
       "camera_angle": "eye",
-      "setting": "hallway doorway looking outside",
-      "focus_object": "GreenStripes",
-      "characters": []
+      "setting": "indoor_room",
+      "focus_object": "butler_man",
+      "background": {
+        "place_type": "indoor_room",
+        "layout": "Doorway leading to outdoor street with fountain.",
+        "key_objects": [
+          {
+            "name": "fountain",
+            "box": [
+              150.0,
+              670.0,
+              350.0,
+              850.0
+            ],
+            "color_hex": "#add8e6"
+          }
+        ],
+        "floor": "red_carpet",
+        "walls": "beige_stone",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "none",
+        "depth": "deep",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "green_striped_boy",
+          "box": [
+            360.0,
+            0.0,
+            775.0,
+            575.0
+          ],
+          "face_box": [
+            360.0,
+            180.0,
+            500.0,
+            340.0
+          ],
+          "pose": "arms spread wide",
+          "holding": "none",
+          "emotion_note": "excited",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "happy",
+          "mouth": "teeth",
+          "eyes": "closed",
+          "brows": "neutral",
+          "action": "idle"
+        },
+        {
+          "label": "butler_man",
+          "box": [
+            285.0,
+            480.0,
+            425.0,
+            660.0
+          ],
+          "face_box": [
+            285.0,
+            545.0,
+            375.0,
+            650.0
+          ],
+          "pose": "standing in doorway",
+          "holding": "none",
+          "emotion_note": "neutral",
+          "visible": "head_only",
+          "facing": "front",
+          "expression": "happy",
+          "mouth": "smile",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        },
+        {
+          "label": "black_blazer_girl",
+          "box": [
+            340.0,
+            575.0,
+            660.0,
+            800.0
+          ],
+          "face_box": null,
+          "pose": "standing facing doorway",
+          "holding": "none",
+          "emotion_note": "none",
+          "visible": "upper_body",
+          "facing": "back",
+          "expression": "other",
+          "mouth": "other",
+          "eyes": "other",
+          "brows": "other",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "green_striped_boy",
+        "height_ratio": 0.415,
+        "center_x": 0.287,
+        "center_y": 0.568,
+        "bottom_y": 0.775
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
     },
     {
       "cut_index": 20,
       "t0": 21.933,
       "dur": 1.167,
-      "shot_size": "mcu",
+      "shot_size": "ms",
       "camera_angle": "eye",
-      "setting": "looking out window at night",
-      "focus_object": "GreenStripes",
-      "characters": []
+      "setting": "cottage_window",
+      "focus_object": "green_striped_boy",
+      "background": {
+        "place_type": "cottage_window",
+        "layout": "Window frame looking out onto a grassy field.",
+        "key_objects": [
+          {
+            "name": "window_frame",
+            "box": [
+              185.0,
+              190.0,
+              750.0,
+              815.0
+            ],
+            "color_hex": "#808080"
+          }
+        ],
+        "floor": "none",
+        "walls": "beige_stone",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "none",
+        "depth": "medium",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "green_striped_boy",
+          "box": [
+            390.0,
+            465.0,
+            645.0,
+            715.0
+          ],
+          "face_box": [
+            390.0,
+            540.0,
+            515.0,
+            710.0
+          ],
+          "pose": "leaning out of window",
+          "holding": "none",
+          "emotion_note": "shocked",
+          "visible": "upper_body",
+          "facing": "side_right",
+          "expression": "scared",
+          "mouth": "o_shape",
+          "eyes": "wide",
+          "brows": "furrowed",
+          "action": "look_around"
+        }
+      ],
+      "main_subject": {
+        "label": "green_striped_boy",
+        "height_ratio": 0.255,
+        "center_x": 0.59,
+        "center_y": 0.517,
+        "bottom_y": 0.645
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
     },
     {
       "cut_index": 21,
       "t0": 23.1,
       "dur": 0.833,
-      "shot_size": "ws",
+      "shot_size": "ms",
       "camera_angle": "eye",
-      "setting": "street at night walking home",
-      "focus_object": "GreenStripes",
-      "characters": []
+      "setting": "suburban_street",
+      "focus_object": "green_striped_boy",
+      "background": {
+        "place_type": "suburban_street",
+        "layout": "street with storefronts on the left and brick buildings on the right",
+        "key_objects": [
+          {
+            "name": "storefront",
+            "box": [
+              250.0,
+              0.0,
+              550.0,
+              350.0
+            ],
+            "color_hex": "#ffffff"
+          }
+        ],
+        "floor": "grey pavement",
+        "walls": "brick and glass storefronts",
+        "lighting": "dim_indoor",
+        "sky_or_ceiling": "none",
+        "depth": "medium",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "green_striped_boy",
+          "box": [
+            395.0,
+            495.0,
+            825.0,
+            975.0
+          ],
+          "face_box": null,
+          "pose": "walking away from camera",
+          "holding": "none",
+          "emotion_note": "neutral",
+          "visible": "upper_body",
+          "facing": "back",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "walk"
+        }
+      ],
+      "main_subject": {
+        "label": "green_striped_boy",
+        "height_ratio": 0.43,
+        "center_x": 0.735,
+        "center_y": 0.61,
+        "bottom_y": 0.825
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
     },
     {
       "cut_index": 22,
       "t0": 23.933,
       "dur": 1.234,
-      "shot_size": "ews",
+      "shot_size": "crowd",
       "camera_angle": "high",
-      "setting": "pool party outside mansion",
-      "focus_object": "crowd at pool party",
-      "characters": []
+      "setting": "mansion_lawn",
+      "focus_object": "pool",
+      "background": {
+        "place_type": "mansion_lawn",
+        "layout": "large pool with many people standing around it in front of a mansion",
+        "key_objects": [
+          {
+            "name": "pool",
+            "box": [
+              580.0,
+              0.0,
+              950.0,
+              1000.0
+            ],
+            "color_hex": "#5dade2"
+          },
+          {
+            "name": "mansion",
+            "box": [
+              0.0,
+              200.0,
+              450.0,
+              1000.0
+            ],
+            "color_hex": "#f5f5dc"
+          }
+        ],
+        "floor": "stone tiles",
+        "walls": "mansion exterior",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "clear blue sky",
+        "depth": "deep",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [],
+      "model_used": "gemini:gemini-3.1-flash-lite"
     },
     {
       "cut_index": 23,
@@ -665,19 +2131,110 @@
       "dur": 1.366,
       "shot_size": "ms",
       "camera_angle": "eye",
-      "setting": "pool party exterior",
-      "focus_object": "GreenStripes",
-      "characters": []
+      "setting": "mansion_lawn",
+      "focus_object": "green_striped_boy",
+      "background": {
+        "place_type": "mansion_lawn",
+        "layout": "poolside with mansion wall in background",
+        "key_objects": [
+          {
+            "name": "mansion_wall",
+            "box": [
+              0.0,
+              0.0,
+              750.0,
+              1000.0
+            ],
+            "color_hex": "#f5f5dc"
+          }
+        ],
+        "floor": "stone tiles",
+        "walls": "mansion exterior",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "none",
+        "depth": "medium",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "green_striped_boy",
+          "box": [
+            405.0,
+            370.0,
+            775.0,
+            935.0
+          ],
+          "face_box": [
+            415.0,
+            575.0,
+            505.0,
+            735.0
+          ],
+          "pose": "standing facing forward",
+          "holding": "none",
+          "emotion_note": "angry",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "angry",
+          "mouth": "open_wide",
+          "eyes": "open",
+          "brows": "furrowed",
+          "action": "talk"
+        }
+      ],
+      "main_subject": {
+        "label": "green_striped_boy",
+        "height_ratio": 0.37,
+        "center_x": 0.652,
+        "center_y": 0.59,
+        "bottom_y": 0.775
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
     },
     {
       "cut_index": 24,
       "t0": 26.533,
       "dur": 0.8,
       "shot_size": "ws",
-      "camera_angle": "low",
-      "setting": "outdoor",
+      "camera_angle": "eye",
+      "setting": "grassy_field",
       "focus_object": "helicopter",
-      "characters": []
+      "background": {
+        "place_type": "grassy_field",
+        "layout": "helicopter hovering above a green lawn with a hedge in the background",
+        "key_objects": [
+          {
+            "name": "helicopter",
+            "box": [
+              45.0,
+              12.0,
+              325.0,
+              945.0
+            ],
+            "color_hex": "#000000"
+          },
+          {
+            "name": "hedge",
+            "box": [
+              805.0,
+              0.0,
+              900.0,
+              1000.0
+            ],
+            "color_hex": "#4caf50"
+          }
+        ],
+        "floor": "green grass",
+        "walls": "green hedge",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "clear blue sky",
+        "depth": "deep",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [],
+      "model_used": "gemini:gemini-3.1-flash-lite"
     },
     {
       "cut_index": 25,
@@ -685,9 +2242,66 @@
       "dur": 1.234,
       "shot_size": "ms",
       "camera_angle": "eye",
-      "setting": "outdoor",
-      "focus_object": "Butler",
-      "characters": []
+      "setting": "grassy_field",
+      "focus_object": "suit_man",
+      "background": {
+        "place_type": "grassy_field",
+        "layout": "suit_man standing in front of a parked helicopter on a lawn",
+        "key_objects": [
+          {
+            "name": "helicopter",
+            "box": [
+              260.0,
+              0.0,
+              750.0,
+              1000.0
+            ],
+            "color_hex": "#000000"
+          }
+        ],
+        "floor": "green grass",
+        "walls": "none",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "clear blue sky",
+        "depth": "medium",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "suit_man",
+          "box": [
+            420.0,
+            360.0,
+            825.0,
+            885.0
+          ],
+          "face_box": [
+            420.0,
+            495.0,
+            520.0,
+            650.0
+          ],
+          "pose": "standing straight with arms at sides",
+          "holding": "none",
+          "emotion_note": "stoic",
+          "visible": "full_body",
+          "facing": "front",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "suit_man",
+        "height_ratio": 0.405,
+        "center_x": 0.623,
+        "center_y": 0.623,
+        "bottom_y": 0.825
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
     },
     {
       "cut_index": 26,
@@ -695,9 +2309,66 @@
       "dur": 1.2,
       "shot_size": "ms",
       "camera_angle": "eye",
-      "setting": "outdoor",
-      "focus_object": "Butler",
-      "characters": []
+      "setting": "grassy_field",
+      "focus_object": "suit_man",
+      "background": {
+        "place_type": "grassy_field",
+        "layout": "suit_man standing on lawn with hedge in background",
+        "key_objects": [
+          {
+            "name": "hedge",
+            "box": [
+              350.0,
+              0.0,
+              485.0,
+              815.0
+            ],
+            "color_hex": "#4caf50"
+          }
+        ],
+        "floor": "green grass",
+        "walls": "green hedge",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "clear blue sky",
+        "depth": "medium",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "suit_man",
+          "box": [
+            395.0,
+            205.0,
+            785.0,
+            715.0
+          ],
+          "face_box": [
+            395.0,
+            375.0,
+            505.0,
+            535.0
+          ],
+          "pose": "standing straight",
+          "holding": "none",
+          "emotion_note": "stoic",
+          "visible": "full_body",
+          "facing": "front",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "suit_man",
+        "height_ratio": 0.39,
+        "center_x": 0.46,
+        "center_y": 0.59,
+        "bottom_y": 0.785
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
     },
     {
       "cut_index": 27,
@@ -705,19 +2376,138 @@
       "dur": 0.766,
       "shot_size": "ms",
       "camera_angle": "eye",
-      "setting": "outdoor",
-      "focus_object": "GreenStripes",
-      "characters": []
+      "setting": "mansion_lawn",
+      "focus_object": "green_striped_boy",
+      "background": {
+        "place_type": "mansion_lawn",
+        "layout": "pool in foreground, mansion building behind, string lights overhead",
+        "key_objects": [
+          {
+            "name": "pool",
+            "box": [
+              545.0,
+              0.0,
+              800.0,
+              400.0
+            ],
+            "color_hex": "#add8e6"
+          },
+          {
+            "name": "mansion_wall",
+            "box": [
+              0.0,
+              100.0,
+              450.0,
+              900.0
+            ],
+            "color_hex": "#e0dcc8"
+          }
+        ],
+        "floor": "stone tiles",
+        "walls": "beige mansion exterior",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "clear blue sky",
+        "depth": "medium",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "green_striped_boy",
+          "box": [
+            500.0,
+            350.0,
+            950.0,
+            950.0
+          ],
+          "face_box": null,
+          "pose": "standing facing away from camera",
+          "holding": "none",
+          "emotion_note": "none",
+          "visible": "upper_body",
+          "facing": "back",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "green_striped_boy",
+        "height_ratio": 0.45,
+        "center_x": 0.65,
+        "center_y": 0.725,
+        "bottom_y": 0.95
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
     },
     {
       "cut_index": 28,
       "t0": 30.533,
       "dur": 1.667,
-      "shot_size": "mcu",
+      "shot_size": "ms",
       "camera_angle": "eye",
-      "setting": "indoor",
-      "focus_object": "PrisonerGreenStripes",
-      "characters": []
+      "setting": "indoor_room",
+      "focus_object": "prisoner_boy",
+      "background": {
+        "place_type": "indoor_room",
+        "layout": "brick wall with barred window",
+        "key_objects": [
+          {
+            "name": "barred_window",
+            "box": [
+              0.0,
+              400.0,
+              150.0,
+              600.0
+            ],
+            "color_hex": "#000000"
+          }
+        ],
+        "floor": "dark grey",
+        "walls": "dark grey brick",
+        "lighting": "dim_indoor",
+        "sky_or_ceiling": "none",
+        "depth": "shallow",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "prisoner_boy",
+          "box": [
+            300.0,
+            60.0,
+            880.0,
+            940.0
+          ],
+          "face_box": [
+            300.0,
+            400.0,
+            470.0,
+            600.0
+          ],
+          "pose": "standing with arms slightly out",
+          "holding": "none",
+          "emotion_note": "shocked expression",
+          "visible": "full_body",
+          "facing": "front",
+          "expression": "surprised",
+          "mouth": "o_shape",
+          "eyes": "open",
+          "brows": "raised",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "prisoner_boy",
+        "height_ratio": 0.58,
+        "center_x": 0.5,
+        "center_y": 0.59,
+        "bottom_y": 0.88
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
     },
     {
       "cut_index": 29,
@@ -725,9 +2515,66 @@
       "dur": 0.8,
       "shot_size": "ms",
       "camera_angle": "eye",
-      "setting": "outdoor",
-      "focus_object": "Butler",
-      "characters": []
+      "setting": "grassy_field",
+      "focus_object": "suit_man",
+      "background": {
+        "place_type": "grassy_field",
+        "layout": "helicopter in background on grass",
+        "key_objects": [
+          {
+            "name": "helicopter",
+            "box": [
+              180.0,
+              0.0,
+              450.0,
+              900.0
+            ],
+            "color_hex": "#00008b"
+          }
+        ],
+        "floor": "green grass",
+        "walls": "none",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "blue sky",
+        "depth": "deep",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "suit_man",
+          "box": [
+            340.0,
+            310.0,
+            840.0,
+            690.0
+          ],
+          "face_box": [
+            340.0,
+            500.0,
+            470.0,
+            650.0
+          ],
+          "pose": "standing straight",
+          "holding": "none",
+          "emotion_note": "none",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "suit_man",
+        "height_ratio": 0.5,
+        "center_x": 0.5,
+        "center_y": 0.59,
+        "bottom_y": 0.84
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
     },
     {
       "cut_index": 30,
@@ -735,9 +2582,100 @@
       "dur": 1.133,
       "shot_size": "ms",
       "camera_angle": "eye",
-      "setting": "outdoor",
-      "focus_object": "BlackSuitGirl",
-      "characters": []
+      "setting": "lawn",
+      "focus_object": "black_blazer_girl",
+      "background": {
+        "place_type": "lawn",
+        "layout": "Green lawn with hedge in background.",
+        "key_objects": [],
+        "floor": "green grass",
+        "walls": "green hedge",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "clear blue sky",
+        "depth": "medium",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "black_blazer_girl",
+          "box": [
+            418.0,
+            0.0,
+            940.0,
+            515.0
+          ],
+          "face_box": [
+            418.0,
+            125.0,
+            560.0,
+            255.0
+          ],
+          "pose": "standing, facing right",
+          "holding": "none",
+          "emotion_note": "shy smile",
+          "visible": "upper_body",
+          "facing": "three_quarter_right",
+          "expression": "happy",
+          "mouth": "smile",
+          "eyes": "closed",
+          "brows": "neutral",
+          "action": "idle"
+        },
+        {
+          "label": "suit_man",
+          "box": [
+            392.0,
+            345.0,
+            700.0,
+            660.0
+          ],
+          "face_box": [
+            392.0,
+            385.0,
+            540.0,
+            610.0
+          ],
+          "pose": "standing behind girl",
+          "holding": "none",
+          "emotion_note": "calm",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "neutral",
+          "mouth": "smile",
+          "eyes": "closed",
+          "brows": "neutral",
+          "action": "idle"
+        },
+        {
+          "label": "green_striped_boy",
+          "box": [
+            405.0,
+            645.0,
+            1000.0,
+            1000.0
+          ],
+          "face_box": null,
+          "pose": "standing in foreground, back to camera",
+          "holding": "none",
+          "emotion_note": "none",
+          "visible": "upper_body",
+          "facing": "back",
+          "expression": "other",
+          "mouth": "other",
+          "eyes": "other",
+          "brows": "other",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "black_blazer_girl",
+        "height_ratio": 0.522,
+        "center_x": 0.258,
+        "center_y": 0.679,
+        "bottom_y": 0.94
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
     },
     {
       "cut_index": 31,
@@ -745,10 +2683,92 @@
       "dur": 0.835,
       "shot_size": "ms",
       "camera_angle": "eye",
-      "setting": "outdoor",
-      "focus_object": "BlackSuitGirl",
-      "characters": []
+      "setting": "lawn",
+      "focus_object": "black_blazer_girl",
+      "background": {
+        "place_type": "lawn",
+        "layout": "Green lawn with helicopter on left and hedge in background.",
+        "key_objects": [
+          {
+            "name": "helicopter",
+            "box": [
+              185.0,
+              0.0,
+              465.0,
+              255.0
+            ],
+            "color_hex": "#00008b"
+          }
+        ],
+        "floor": "green grass",
+        "walls": "green hedge",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "clear blue sky",
+        "depth": "medium",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "black_blazer_girl",
+          "box": [
+            335.0,
+            220.0,
+            935.0,
+            620.0
+          ],
+          "face_box": [
+            335.0,
+            350.0,
+            485.0,
+            520.0
+          ],
+          "pose": "standing, facing front",
+          "holding": "none",
+          "emotion_note": "shy smile",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "happy",
+          "mouth": "smile",
+          "eyes": "closed",
+          "brows": "neutral",
+          "action": "idle"
+        },
+        {
+          "label": "suit_man",
+          "box": [
+            305.0,
+            605.0,
+            870.0,
+            1000.0
+          ],
+          "face_box": [
+            305.0,
+            685.0,
+            445.0,
+            825.0
+          ],
+          "pose": "standing behind girl",
+          "holding": "none",
+          "emotion_note": "calm",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "black_blazer_girl",
+        "height_ratio": 0.6,
+        "center_x": 0.42,
+        "center_y": 0.635,
+        "bottom_y": 0.935
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
     }
   ],
-  "model_calls": 4
+  "model_calls": 11
 }

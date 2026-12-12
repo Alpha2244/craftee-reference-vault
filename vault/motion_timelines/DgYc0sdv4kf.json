@@ -1,7 +1,7 @@
 {
   "reel_id": "DgYc0sdv4kf",
   "schema": 1,
-  "complete": false,
+  "complete": true,
   "cuts": [
     {
       "cut_index": 0,
@@ -92,6 +92,829 @@
           "note": "shrugs before moving to counter desk"
         }
       ]
+    },
+    {
+      "cut_index": 5,
+      "t0": 6.1,
+      "dur": 1.667,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "green_hair_boy",
+          "start": {
+            "x": 0.7,
+            "y": 0.495,
+            "height": 0.79
+          },
+          "end": {
+            "x": 0.7,
+            "y": 0.495,
+            "height": 0.79
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "sitting at table looking right",
+          "pose_end": "sitting at table looking right",
+          "mouth_moving": true,
+          "note": "character is talking while sitting"
+        }
+      ],
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 7,
+      "t0": 8.467,
+      "dur": 0.933,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "brown_hair_girl",
+          "start": {
+            "x": 0.6,
+            "y": 0.585,
+            "height": 0.75
+          },
+          "end": {
+            "x": 0.6,
+            "y": 0.585,
+            "height": 0.75
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "standing in kitchen",
+          "pose_end": "standing in kitchen",
+          "mouth_moving": true,
+          "note": "character is talking"
+        }
+      ],
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 8,
+      "t0": 9.4,
+      "dur": 1.867,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "prisoner_boy",
+          "start": {
+            "x": 0.64,
+            "y": 0.5,
+            "height": 0.9
+          },
+          "end": {
+            "x": 0.64,
+            "y": 0.5,
+            "height": 0.9
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "standing behind prison bars",
+          "pose_end": "standing behind prison bars",
+          "mouth_moving": true,
+          "note": "character is talking behind bars"
+        }
+      ],
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 9,
+      "t0": 11.267,
+      "dur": 1.133,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "president_boy",
+          "start": {
+            "x": 0.295,
+            "y": 0.14,
+            "height": 0.72
+          },
+          "end": {
+            "x": 0.295,
+            "y": 0.14,
+            "height": 0.72
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "standing facing forward",
+          "pose_end": "standing facing forward",
+          "mouth_moving": true,
+          "note": "Character is speaking while standing in front of class"
+        }
+      ],
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 10,
+      "t0": 12.4,
+      "dur": 1.0,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "green_hair_boy",
+          "start": {
+            "x": 0.295,
+            "y": 0.28,
+            "height": 0.395
+          },
+          "end": {
+            "x": 0.295,
+            "y": 0.28,
+            "height": 0.395
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "sitting at desk",
+          "pose_end": "sitting at desk",
+          "mouth_moving": true,
+          "note": "Character is sitting and talking"
+        }
+      ],
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 11,
+      "t0": 13.4,
+      "dur": 1.7,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "black_hair_girl",
+          "start": {
+            "x": 0.335,
+            "y": 0.285,
+            "height": 0.48
+          },
+          "end": {
+            "x": 0.335,
+            "y": 0.285,
+            "height": 0.48
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "sitting at desk",
+          "pose_end": "sitting at desk",
+          "mouth_moving": true,
+          "note": "Character is sitting and talking"
+        }
+      ],
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 12,
+      "t0": 15.1,
+      "dur": 1.2,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "green_hair_boy",
+          "start": {
+            "x": 0.51,
+            "y": 0.695,
+            "height": 0.35
+          },
+          "end": {
+            "x": 0.51,
+            "y": 0.695,
+            "height": 0.35
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "standing facing forward with mouth open",
+          "pose_end": "standing facing forward with mouth open",
+          "mouth_moving": true,
+          "note": "Character is standing still while talking."
+        }
+      ],
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 13,
+      "t0": 16.3,
+      "dur": 0.967,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "suit_man",
+          "start": {
+            "x": 0.63,
+            "y": 0.51,
+            "height": 0.94
+          },
+          "end": {
+            "x": 0.63,
+            "y": 0.51,
+            "height": 0.94
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "standing facing forward smiling",
+          "pose_end": "standing facing forward smiling",
+          "mouth_moving": true,
+          "note": "Character is standing still and smiling."
+        }
+      ],
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 14,
+      "t0": 17.267,
+      "dur": 1.6,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "suit_man",
+          "start": {
+            "x": 0.555,
+            "y": 0.215,
+            "height": 0.43
+          },
+          "end": {
+            "x": 0.555,
+            "y": 0.215,
+            "height": 0.43
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "standing behind boy smiling",
+          "pose_end": "standing behind boy smiling",
+          "mouth_moving": true,
+          "note": "Character is standing behind the boy."
+        },
+        {
+          "label": "green_hair_boy",
+          "start": {
+            "x": 0.605,
+            "y": 0.705,
+            "height": 0.57
+          },
+          "end": {
+            "x": 0.605,
+            "y": 0.705,
+            "height": 0.57
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "standing facing forward mouth open",
+          "pose_end": "standing facing forward mouth open",
+          "mouth_moving": true,
+          "note": "Character is standing still in front of suit man."
+        }
+      ],
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 15,
+      "t0": 18.867,
+      "dur": 1.6,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "green_hair_boy",
+          "start": {
+            "x": 0.502,
+            "y": 0.69,
+            "height": 0.5
+          },
+          "end": {
+            "x": 0.502,
+            "y": 0.69,
+            "height": 0.5
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "sitting at desk",
+          "pose_end": "sitting at desk",
+          "mouth_moving": true,
+          "note": "character is sitting and talking"
+        }
+      ],
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 16,
+      "t0": 20.467,
+      "dur": 1.633,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "green_hair_boy",
+          "start": {
+            "x": 0.357,
+            "y": 0.432,
+            "height": 0.135
+          },
+          "end": {
+            "x": 0.357,
+            "y": 0.432,
+            "height": 0.135
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "sitting at table",
+          "pose_end": "sitting at table",
+          "mouth_moving": true,
+          "note": "character is sitting at a table"
+        }
+      ],
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 17,
+      "t0": 22.1,
+      "dur": 1.067,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "suit_man",
+          "start": {
+            "x": 0.48,
+            "y": 0.247,
+            "height": 0.435
+          },
+          "end": {
+            "x": 0.48,
+            "y": 0.247,
+            "height": 0.435
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "standing",
+          "pose_end": "standing",
+          "mouth_moving": null,
+          "note": "standing behind the boy"
+        },
+        {
+          "label": "green_hair_boy",
+          "start": {
+            "x": 0.435,
+            "y": 0.722,
+            "height": 0.335
+          },
+          "end": {
+            "x": 0.435,
+            "y": 0.722,
+            "height": 0.335
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "sitting at desk",
+          "pose_end": "sitting at desk",
+          "mouth_moving": true,
+          "note": "sitting at desk"
+        }
+      ],
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 18,
+      "t0": 23.167,
+      "dur": 0.966,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "teacher_woman",
+          "start": {
+            "x": 0.55,
+            "y": 0.3,
+            "height": 0.3
+          },
+          "end": {
+            "x": 0.55,
+            "y": 0.3,
+            "height": 0.3
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "standing by easel",
+          "pose_end": "standing by easel",
+          "mouth_moving": null,
+          "note": "teacher is pointing at family tree"
+        },
+        {
+          "label": "green_hair_boy",
+          "start": {
+            "x": 0.55,
+            "y": 0.6,
+            "height": 0.7
+          },
+          "end": {
+            "x": 0.55,
+            "y": 0.6,
+            "height": 0.7
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "holding paper",
+          "pose_end": "holding paper",
+          "mouth_moving": null,
+          "note": "boy is holding an A grade paper"
+        }
+      ],
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 19,
+      "t0": 24.133,
+      "dur": 1.0,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "green_hair_boy",
+          "start": {
+            "x": 0.6,
+            "y": 0.5,
+            "height": 0.7
+          },
+          "end": {
+            "x": 0.6,
+            "y": 0.5,
+            "height": 0.7
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "holding paper",
+          "pose_end": "holding paper",
+          "mouth_moving": null,
+          "note": "boy is holding an A grade paper"
+        }
+      ],
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 20,
+      "t0": 25.133,
+      "dur": 0.967,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "press_blonde_boy",
+          "start": {
+            "x": 0.77,
+            "y": 0.05,
+            "height": 0.1
+          },
+          "end": {
+            "x": 0.77,
+            "y": 0.05,
+            "height": 0.1
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "standing in crowd",
+          "pose_end": "standing in crowd",
+          "mouth_moving": null,
+          "note": "part of a crowd of photographers"
+        },
+        {
+          "label": "teacher_woman",
+          "start": {
+            "x": 0.77,
+            "y": 0.27,
+            "height": 0.2
+          },
+          "end": {
+            "x": 0.77,
+            "y": 0.27,
+            "height": 0.2
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "standing in crowd",
+          "pose_end": "standing in crowd",
+          "mouth_moving": null,
+          "note": "part of a crowd of photographers"
+        }
+      ],
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 21,
+      "t0": 26.1,
+      "dur": 1.367,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "brown_hair_girl",
+          "start": {
+            "x": 0.595,
+            "y": 0.76,
+            "height": 0.44
+          },
+          "end": {
+            "x": 0.5,
+            "y": 0.76,
+            "height": 0.44
+          },
+          "movement": "walk",
+          "direction": "down",
+          "speed": "normal",
+          "pose_start": "walking forward through doorway",
+          "pose_end": "standing at desk looking angry",
+          "mouth_moving": false,
+          "note": "Character walks from background to foreground."
+        }
+      ],
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 22,
+      "t0": 27.467,
+      "dur": 1.166,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "president_boy",
+          "start": {
+            "x": 0.655,
+            "y": 0.395,
+            "height": 0.71
+          },
+          "end": {
+            "x": 0.655,
+            "y": 0.395,
+            "height": 0.71
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "standing behind wooden board",
+          "pose_end": "standing behind wooden board with shocked face",
+          "mouth_moving": false,
+          "note": "Facial expression changes from smiling to shocked."
+        }
+      ],
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 24,
+      "t0": 29.133,
+      "dur": 1.434,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "president_boy",
+          "start": {
+            "x": 0.41,
+            "y": 0.5,
+            "height": 0.264
+          },
+          "end": {
+            "x": 0.41,
+            "y": 0.5,
+            "height": 0.264
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "static image on family tree",
+          "pose_end": "static image on family tree",
+          "mouth_moving": null,
+          "note": "Character is a static portrait on a family tree."
+        }
+      ],
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 25,
+      "t0": 30.567,
+      "dur": 0.8,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "mother_woman",
+          "start": {
+            "x": 0.514,
+            "y": 0.486,
+            "height": 0.169
+          },
+          "end": {
+            "x": 0.514,
+            "y": 0.486,
+            "height": 0.169
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "leaning over desk with angry expression",
+          "pose_end": "leaning over desk with angry expression",
+          "mouth_moving": true,
+          "note": "character is static while speaking"
+        },
+        {
+          "label": "president_boy",
+          "start": {
+            "x": 0.424,
+            "y": 0.661,
+            "height": 0.242
+          },
+          "end": {
+            "x": 0.424,
+            "y": 0.661,
+            "height": 0.242
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "standing behind desk looking surprised",
+          "pose_end": "standing behind desk looking surprised",
+          "mouth_moving": true,
+          "note": "character is static while speaking"
+        }
+      ],
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 26,
+      "t0": 31.367,
+      "dur": 1.033,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "mother_woman",
+          "start": {
+            "x": 0.659,
+            "y": 0.501,
+            "height": 0.42
+          },
+          "end": {
+            "x": 0.659,
+            "y": 0.501,
+            "height": 0.42
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "standing behind desk gesturing with hands",
+          "pose_end": "standing behind desk gesturing with hands",
+          "mouth_moving": true,
+          "note": "character is static while speaking"
+        }
+      ],
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 27,
+      "t0": 32.4,
+      "dur": 1.933,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "president_boy",
+          "start": {
+            "x": 0.655,
+            "y": 0.527,
+            "height": 0.78
+          },
+          "end": {
+            "x": 0.655,
+            "y": 0.527,
+            "height": 0.78
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "standing behind desk with arms out",
+          "pose_end": "standing behind desk with arms out",
+          "mouth_moving": true,
+          "note": "character is static while speaking"
+        }
+      ],
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 28,
+      "t0": 34.333,
+      "dur": 0.767,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "president_boy",
+          "start": {
+            "x": 0.32,
+            "y": 0.12,
+            "height": 0.88
+          },
+          "end": {
+            "x": 0.32,
+            "y": 0.12,
+            "height": 0.88
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "standing looking forward",
+          "pose_end": "standing looking forward",
+          "mouth_moving": null,
+          "note": "character is static"
+        }
+      ],
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 29,
+      "t0": 35.1,
+      "dur": 0.8,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "green_hair_boy",
+          "start": {
+            "x": 0.25,
+            "y": 0.02,
+            "height": 0.68
+          },
+          "end": {
+            "x": 0.25,
+            "y": 0.02,
+            "height": 0.68
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "standing looking left",
+          "pose_end": "standing looking left",
+          "mouth_moving": null,
+          "note": "character is static"
+        },
+        {
+          "label": "president_boy",
+          "start": {
+            "x": 0.25,
+            "y": 0.515,
+            "height": 0.48
+          },
+          "end": {
+            "x": 0.25,
+            "y": 0.515,
+            "height": 0.48
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "standing looking left",
+          "pose_end": "standing looking left",
+          "mouth_moving": null,
+          "note": "character is static"
+        }
+      ],
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 30,
+      "t0": 35.9,
+      "dur": 0.867,
+      "camera_follows_subject": false,
+      "characters": [
+        {
+          "label": "black_hair_girl_v2",
+          "start": {
+            "x": 0.316,
+            "y": 0.166,
+            "height": 0.77
+          },
+          "end": {
+            "x": 0.316,
+            "y": 0.166,
+            "height": 0.77
+          },
+          "movement": "stationary",
+          "direction": "none",
+          "speed": "none",
+          "pose_start": "standing looking forward",
+          "pose_end": "standing looking forward",
+          "mouth_moving": null,
+          "note": "character is static"
+        }
+      ],
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 31,
+      "t0": 36.767,
+      "dur": 0.871,
+      "skipped": "too_few_frames",
+      "characters": []
     }
   ]
 }

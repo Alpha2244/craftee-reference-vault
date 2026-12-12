@@ -1,7 +1,7 @@
 {
   "reel_id": "Dggw83iSs3M",
   "schema": 3,
-  "complete": false,
+  "complete": true,
   "roster": {
     "Roblox_Boy_Navy": {
       "first_cut": 0,
@@ -305,6 +305,253 @@
         "face_style": "none_visible_back_view",
         "body_type": "classic_blocky",
         "notable": "long black hair down back, white hoodie, seen from behind on stump"
+      }
+    },
+    "Brown_Vest_Boy": {
+      "first_cut": 33,
+      "appearance": {
+        "hair_style": "short_brown",
+        "hair_color_name": "brown",
+        "hair_hex": "#3d2b1f",
+        "skin_hex": "#f8d9b5",
+        "top_desc": "navy blue shirt with tan utility vest",
+        "top_color_name": "navy_tan",
+        "top_hex": "#1a2a4a",
+        "top_pattern": "other",
+        "bottom_desc": "blue jeans",
+        "bottom_color_name": "blue",
+        "bottom_hex": "#2a4a7a",
+        "shoes": "tan_boots",
+        "accessories": [
+          "badges_on_vest"
+        ],
+        "face_style": "classic",
+        "body_type": "classic_blocky",
+        "notable": "wearing a utility vest with badges"
+      }
+    },
+    "Brown_Hair_Explorer": {
+      "first_cut": 36,
+      "appearance": {
+        "hair_style": "short_straight",
+        "hair_color_name": "brown",
+        "hair_hex": "#4b3621",
+        "skin_hex": "#f5d5c3",
+        "top_desc": "teal shirt with beige utility vest",
+        "top_color_name": "teal",
+        "top_hex": "#3d7a7a",
+        "top_pattern": "solid",
+        "bottom_desc": "dark blue jeans",
+        "bottom_color_name": "blue",
+        "bottom_hex": "#2c3e50",
+        "shoes": "tan boots",
+        "accessories": [
+          "utility vest"
+        ],
+        "face_style": "classic_blocky",
+        "body_type": "classic_blocky",
+        "notable": "angry expression"
+      }
+    },
+    "Brown_Hair_Explorer_V2": {
+      "first_cut": 45,
+      "appearance": {
+        "hair_style": "short_brown",
+        "hair_color_name": "brown",
+        "hair_hex": "#4d2e1f",
+        "skin_hex": "#f5c5a0",
+        "top_desc": "blue_jacket_with_grey_vest",
+        "top_color_name": "blue_grey",
+        "top_hex": "#2a4b7a",
+        "top_pattern": "other",
+        "bottom_desc": "blue_jeans",
+        "bottom_color_name": "blue",
+        "bottom_hex": "#2a4b7a",
+        "shoes": "none_visible",
+        "accessories": [
+          "green_orb"
+        ],
+        "face_style": "classic",
+        "body_type": "classic_blocky",
+        "notable": "lying_on_ground"
+      }
+    },
+    "Brown_Hair_Explorer_V3": {
+      "first_cut": 51,
+      "appearance": {
+        "hair_style": "short_brown",
+        "hair_color_name": "brown",
+        "hair_hex": "#5d3a2a",
+        "skin_hex": "#f5c5a0",
+        "top_desc": "navy blue long sleeve shirt with beige tactical vest",
+        "top_color_name": "navy_beige",
+        "top_hex": "#2a3b5e",
+        "top_pattern": "other",
+        "bottom_desc": "blue cargo pants",
+        "bottom_color_name": "blue",
+        "bottom_hex": "#4a6a9a",
+        "shoes": "beige boots",
+        "accessories": [
+          "tactical vest"
+        ],
+        "face_style": "classic",
+        "body_type": "classic_blocky",
+        "notable": "matches Brown_Hair_Explorer_V2 outfit"
+      }
+    },
+    "Explorer_Vest_Boy": {
+      "first_cut": 54,
+      "appearance": {
+        "hair_style": "short_brown",
+        "hair_color_name": "brown",
+        "hair_hex": "#5d3a29",
+        "skin_hex": "#f5c59e",
+        "top_desc": "tan vest over blue long sleeves",
+        "top_color_name": "tan",
+        "top_hex": "#e5d3b3",
+        "top_pattern": "solid",
+        "bottom_desc": "blue cargo pants",
+        "bottom_color_name": "blue",
+        "bottom_hex": "#5a78a3",
+        "shoes": "tan boots",
+        "accessories": [],
+        "face_style": "classic",
+        "body_type": "classic_blocky",
+        "notable": "seen from back"
+      }
+    },
+    "Explorer_Vest_Boy_V2": {
+      "first_cut": 63,
+      "appearance": {
+        "hair_style": "short_brown",
+        "hair_color_name": "brown",
+        "hair_hex": "#5c3a21",
+        "skin_hex": "#f5c6a5",
+        "top_desc": "tan vest over dark blue shirt",
+        "top_color_name": "tan",
+        "top_hex": "#c4a484",
+        "top_pattern": "other",
+        "bottom_desc": "blue jeans",
+        "bottom_color_name": "blue",
+        "bottom_hex": "#3a5a7d",
+        "shoes": "brown boots",
+        "accessories": [
+          "badges on vest"
+        ],
+        "face_style": "classic_blocky",
+        "body_type": "classic_blocky",
+        "notable": "wears a tan utility vest with badges"
+      }
+    },
+    "Giant_Bird_Creature": {
+      "first_cut": 69,
+      "appearance": {
+        "hair_style": "none",
+        "hair_color_name": "none",
+        "hair_hex": "#000000",
+        "skin_hex": "#8f9779",
+        "top_desc": "feathery body with leaves",
+        "top_color_name": "green",
+        "top_hex": "#8f9779",
+        "top_pattern": "other",
+        "bottom_desc": "bird legs",
+        "bottom_color_name": "grey",
+        "bottom_hex": "#c0c0c0",
+        "shoes": "none",
+        "accessories": [
+          "leaves"
+        ],
+        "face_style": "bird",
+        "body_type": "creature",
+        "notable": "large bird creature with leaves"
+      }
+    },
+    "White_Fur_Creature": {
+      "first_cut": 72,
+      "appearance": {
+        "hair_style": "shaggy",
+        "hair_color_name": "white",
+        "hair_hex": "#ffffff",
+        "skin_hex": "#000000",
+        "top_desc": "none",
+        "top_color_name": "none",
+        "top_hex": "#000000",
+        "top_pattern": "other",
+        "bottom_desc": "none",
+        "bottom_color_name": "none",
+        "bottom_hex": "#000000",
+        "shoes": "none",
+        "accessories": [
+          "horns"
+        ],
+        "face_style": "none",
+        "body_type": "creature",
+        "notable": "small white furry creature with horns"
+      }
+    },
+    "Brown_Hair_Explorer_V4": {
+      "first_cut": 75,
+      "appearance": {
+        "hair_style": "short_brown",
+        "hair_color_name": "brown",
+        "hair_hex": "#4b3621",
+        "skin_hex": "#f5c6a5",
+        "top_desc": "dark_blue_shirt_with_vest",
+        "top_color_name": "blue",
+        "top_hex": "#2c3e50",
+        "top_pattern": "solid",
+        "bottom_desc": "blue_jeans",
+        "bottom_color_name": "blue",
+        "bottom_hex": "#34495e",
+        "shoes": "tan_boots",
+        "accessories": [],
+        "face_style": "classic_blocky",
+        "body_type": "classic_blocky",
+        "notable": "holding_glowing_orb"
+      }
+    },
+    "Mossy_Giant_Bird": {
+      "first_cut": 75,
+      "appearance": {
+        "hair_style": "none",
+        "hair_color_name": "none",
+        "hair_hex": "#000000",
+        "skin_hex": "#6b6b6b",
+        "top_desc": "mossy_rock_texture",
+        "top_color_name": "grey",
+        "top_hex": "#6b6b6b",
+        "top_pattern": "other",
+        "bottom_desc": "mechanical_legs",
+        "bottom_color_name": "grey",
+        "bottom_hex": "#808080",
+        "shoes": "none",
+        "accessories": [
+          "goggles"
+        ],
+        "face_style": "creature",
+        "body_type": "creature",
+        "notable": "giant_bird_creature_with_moss"
+      }
+    },
+    "White_Shirt_Boy": {
+      "first_cut": 78,
+      "appearance": {
+        "hair_style": "short_straight",
+        "hair_color_name": "brown",
+        "hair_hex": "#3d2b1f",
+        "skin_hex": "#f5d0a9",
+        "top_desc": "white_shirt",
+        "top_color_name": "white",
+        "top_hex": "#ffffff",
+        "top_pattern": "solid",
+        "bottom_desc": "dark_pants",
+        "bottom_color_name": "dark_grey",
+        "bottom_hex": "#333333",
+        "shoes": "none_visible",
+        "accessories": [],
+        "face_style": "classic",
+        "body_type": "classic_blocky",
+        "notable": "null"
       }
     }
   },
@@ -2549,7 +2796,3574 @@
         "bottom_y": 0.89
       },
       "model_used": "openrouter:openrouter/free"
+    },
+    {
+      "cut_index": 30,
+      "t0": 49.233,
+      "dur": 2.4,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "timbered_house_exterior",
+      "focus_object": "LongBlackHair_Girl",
+      "background": {
+        "place_type": "timbered_house_exterior",
+        "layout": "Timbered houses line a cobblestone street with barrels.",
+        "key_objects": [
+          {
+            "name": "barrel",
+            "box": [
+              395.0,
+              638.0,
+              480.0,
+              750.0
+            ],
+            "color_hex": "#8b5a2b"
+          }
+        ],
+        "floor": "cobblestone",
+        "walls": "timbered_plaster",
+        "lighting": "warm_indoor",
+        "sky_or_ceiling": "overcast",
+        "depth": "medium",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "LongBlackHair_Girl",
+          "box": [
+            605.0,
+            215.0,
+            995.0,
+            795.0
+          ],
+          "face_box": null,
+          "pose": "seen from behind, facing the boy",
+          "holding": "none",
+          "emotion_note": "none",
+          "visible": "partial",
+          "facing": "back",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": null,
+          "brows": null,
+          "action": "idle"
+        },
+        {
+          "label": "Grey_Haired_Villager",
+          "box": [
+            315.0,
+            200.0,
+            570.0,
+            625.0
+          ],
+          "face_box": [
+            315.0,
+            300.0,
+            415.0,
+            465.0
+          ],
+          "pose": "standing still, looking down",
+          "holding": "none",
+          "emotion_note": "looks concerned",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "worried",
+          "mouth": "frown",
+          "eyes": "closed",
+          "brows": "furrowed",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "LongBlackHair_Girl",
+        "height_ratio": 0.39,
+        "center_x": 0.505,
+        "center_y": 0.8,
+        "bottom_y": 0.995
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 31,
+      "t0": 51.633,
+      "dur": 2.234,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "field_fence",
+      "focus_object": "LongBlackHair_Girl",
+      "background": {
+        "place_type": "field_fence",
+        "layout": "Wooden fence in foreground, grassy field with trees and mountains behind.",
+        "key_objects": [
+          {
+            "name": "fence",
+            "box": [
+              550.0,
+              0.0,
+              850.0,
+              1000.0
+            ],
+            "color_hex": "#8b4513"
+          }
+        ],
+        "floor": "grass",
+        "walls": "none",
+        "lighting": "sunset",
+        "sky_or_ceiling": "purple_sky",
+        "depth": "deep",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "LongBlackHair_Girl",
+          "box": [
+            445.0,
+            205.0,
+            995.0,
+            835.0
+          ],
+          "face_box": null,
+          "pose": "leaning on fence, looking at landscape",
+          "holding": "none",
+          "emotion_note": "none",
+          "visible": "upper_body",
+          "facing": "back",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": null,
+          "brows": null,
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "LongBlackHair_Girl",
+        "height_ratio": 0.55,
+        "center_x": 0.52,
+        "center_y": 0.72,
+        "bottom_y": 0.995
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 32,
+      "t0": 53.867,
+      "dur": 3.133,
+      "shot_size": "ws",
+      "camera_angle": "eye",
+      "setting": "cobblestone_street",
+      "focus_object": "Blue_Horned_Beast",
+      "background": {
+        "place_type": "cobblestone_street",
+        "layout": "Street flanked by timbered houses at night.",
+        "key_objects": [
+          {
+            "name": "lamp",
+            "box": [
+              375.0,
+              725.0,
+              600.0,
+              780.0
+            ],
+            "color_hex": "#000000"
+          }
+        ],
+        "floor": "cobblestone",
+        "walls": "timbered_plaster",
+        "lighting": "night",
+        "sky_or_ceiling": "starry_sky",
+        "depth": "deep",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "Blue_Horned_Beast",
+          "box": [
+            430.0,
+            320.0,
+            625.0,
+            650.0
+          ],
+          "face_box": [
+            480.0,
+            430.0,
+            570.0,
+            540.0
+          ],
+          "pose": "standing in middle of street",
+          "holding": "none",
+          "emotion_note": "none",
+          "visible": "full_body",
+          "facing": "front",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "closed",
+          "brows": "none_visible",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "Blue_Horned_Beast",
+        "height_ratio": 0.195,
+        "center_x": 0.485,
+        "center_y": 0.527,
+        "bottom_y": 0.625
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 33,
+      "t0": 57.0,
+      "dur": 1.033,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "indoor_room",
+      "focus_object": "Brown_Vest_Boy",
+      "background": {
+        "place_type": "indoor_room",
+        "layout": "wooden floor, cake on table in background",
+        "key_objects": [
+          {
+            "name": "cake",
+            "box": [
+              75.0,
+              750.0,
+              260.0,
+              980.0
+            ],
+            "color_hex": "#ff88aa"
+          }
+        ],
+        "floor": "dark_wood",
+        "walls": "grey_stone",
+        "lighting": "warm_indoor",
+        "sky_or_ceiling": "none",
+        "depth": "medium",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "Brown_Vest_Boy",
+          "box": [
+            240.0,
+            100.0,
+            780.0,
+            900.0
+          ],
+          "face_box": [
+            130.0,
+            420.0,
+            340.0,
+            720.0
+          ],
+          "pose": "standing, looking down",
+          "holding": "none",
+          "emotion_note": "neutral",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "Brown_Vest_Boy",
+        "height_ratio": 0.54,
+        "center_x": 0.5,
+        "center_y": 0.51,
+        "bottom_y": 0.78
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 34,
+      "t0": 58.033,
+      "dur": 1.8,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "indoor_room",
+      "focus_object": "RedHair_Axe_Boy",
+      "background": {
+        "place_type": "indoor_room",
+        "layout": "table in foreground, stone wall behind",
+        "key_objects": [
+          {
+            "name": "cake",
+            "box": [
+              440.0,
+              750.0,
+              610.0,
+              940.0
+            ],
+            "color_hex": "#ff88aa"
+          }
+        ],
+        "floor": "none",
+        "walls": "grey_stone",
+        "lighting": "warm_indoor",
+        "sky_or_ceiling": "none",
+        "depth": "medium",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "RedHair_Axe_Boy",
+          "box": [
+            280.0,
+            150.0,
+            620.0,
+            480.0
+          ],
+          "face_box": [
+            280.0,
+            150.0,
+            440.0,
+            450.0
+          ],
+          "pose": "sitting at table",
+          "holding": "none",
+          "emotion_note": "neutral",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        },
+        {
+          "label": "Brown_Vest_Boy",
+          "box": [
+            420.0,
+            430.0,
+            950.0,
+            900.0
+          ],
+          "face_box": null,
+          "pose": "sitting, back to camera",
+          "holding": "none",
+          "emotion_note": "neutral",
+          "visible": "upper_body",
+          "facing": "back",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "Brown_Vest_Boy",
+        "height_ratio": 0.53,
+        "center_x": 0.665,
+        "center_y": 0.685,
+        "bottom_y": 0.95
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 35,
+      "t0": 59.833,
+      "dur": 2.134,
+      "shot_size": "mcu",
+      "camera_angle": "eye",
+      "setting": "indoor_room",
+      "focus_object": "RedHair_Axe_Boy",
+      "background": {
+        "place_type": "indoor_room",
+        "layout": "table with candle in foreground, stone wall behind",
+        "key_objects": [
+          {
+            "name": "candle",
+            "box": [
+              660.0,
+              810.0,
+              900.0,
+              970.0
+            ],
+            "color_hex": "#ffffff"
+          }
+        ],
+        "floor": "none",
+        "walls": "grey_stone",
+        "lighting": "warm_indoor",
+        "sky_or_ceiling": "none",
+        "depth": "shallow",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "RedHair_Axe_Boy",
+          "box": [
+            320.0,
+            210.0,
+            850.0,
+            710.0
+          ],
+          "face_box": [
+            320.0,
+            210.0,
+            580.0,
+            710.0
+          ],
+          "pose": "sitting at table",
+          "holding": "none",
+          "emotion_note": "neutral",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "RedHair_Axe_Boy",
+        "height_ratio": 0.53,
+        "center_x": 0.46,
+        "center_y": 0.585,
+        "bottom_y": 0.85
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 36,
+      "t0": 61.967,
+      "dur": 0.733,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "timbered_house_exterior",
+      "focus_object": "Brown_Hair_Explorer",
+      "background": {
+        "place_type": "timbered_house_exterior",
+        "layout": "row of timbered houses with street lamps in front",
+        "key_objects": [
+          {
+            "name": "street_lamp",
+            "box": [
+              215.0,
+              267.0,
+              432.0,
+              311.0
+            ],
+            "color_hex": "#000000"
+          },
+          {
+            "name": "wooden_fence",
+            "box": [
+              338.0,
+              750.0,
+              827.0,
+              999.0
+            ],
+            "color_hex": "#8b4513"
+          }
+        ],
+        "floor": "stone_pavement",
+        "walls": "white_plaster_with_brown_timbers",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "pale_blue_sky",
+        "depth": "medium",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "Brown_Hair_Explorer",
+          "box": [
+            379.0,
+            88.0,
+            632.0,
+            478.0
+          ],
+          "face_box": [
+            379.0,
+            223.0,
+            452.0,
+            345.0
+          ],
+          "pose": "walking forward with arms slightly out",
+          "holding": "none",
+          "emotion_note": "looks annoyed",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "angry",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "furrowed",
+          "action": "walk"
+        }
+      ],
+      "main_subject": {
+        "label": "Brown_Hair_Explorer",
+        "height_ratio": 0.253,
+        "center_x": 0.283,
+        "center_y": 0.505,
+        "bottom_y": 0.632
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 37,
+      "t0": 62.7,
+      "dur": 2.033,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "farm_gate",
+      "focus_object": "Brown_Hair_Explorer",
+      "background": {
+        "place_type": "farm_gate",
+        "layout": "house behind a wooden fence with a tree on the left",
+        "key_objects": [
+          {
+            "name": "wooden_fence",
+            "box": [
+              456.0,
+              0.0,
+              563.0,
+              563.0
+            ],
+            "color_hex": "#d2b48c"
+          },
+          {
+            "name": "tree",
+            "box": [
+              257.0,
+              0.0,
+              471.0,
+              273.0
+            ],
+            "color_hex": "#228b22"
+          }
+        ],
+        "floor": "green_grass",
+        "walls": "white_plaster_house",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "pale_blue_sky",
+        "depth": "medium",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "Brown_Hair_Explorer",
+          "box": [
+            318.0,
+            579.0,
+            597.0,
+            965.0
+          ],
+          "face_box": [
+            318.0,
+            686.0,
+            391.0,
+            808.0
+          ],
+          "pose": "standing on grass",
+          "holding": "none",
+          "emotion_note": "looks annoyed",
+          "visible": "full_body",
+          "facing": "three_quarter_left",
+          "expression": "angry",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "furrowed",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "Brown_Hair_Explorer",
+        "height_ratio": 0.279,
+        "center_x": 0.772,
+        "center_y": 0.458,
+        "bottom_y": 0.597
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 38,
+      "t0": 64.733,
+      "dur": 1.567,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "indoor_room",
+      "focus_object": "LongBlackHair_Girl",
+      "background": {
+        "place_type": "indoor_room",
+        "layout": "white wall with a scoreboard chart",
+        "key_objects": [
+          {
+            "name": "scoreboard",
+            "box": [
+              0.0,
+              760.0,
+              650.0,
+              1000.0
+            ],
+            "color_hex": "#ffffff"
+          }
+        ],
+        "floor": "green_grass",
+        "walls": "white_wall",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "none",
+        "depth": "shallow",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "LongBlackHair_Girl",
+          "box": [
+            387.0,
+            0.0,
+            574.0,
+            250.0
+          ],
+          "face_box": [
+            387.0,
+            45.0,
+            475.0,
+            170.0
+          ],
+          "pose": "standing",
+          "holding": "none",
+          "emotion_note": "smiling",
+          "visible": "upper_body",
+          "facing": "three_quarter_right",
+          "expression": "happy",
+          "mouth": "open_small",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "LongBlackHair_Girl",
+        "height_ratio": 0.187,
+        "center_x": 0.125,
+        "center_y": 0.48,
+        "bottom_y": 0.574
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 39,
+      "t0": 66.3,
+      "dur": 2.3,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "pine_forest",
+      "focus_object": "Brown_Hair_Explorer",
+      "background": {
+        "place_type": "pine_forest",
+        "layout": "character standing in front of a tree in a forest",
+        "key_objects": [
+          {
+            "name": "tree_trunk",
+            "box": [
+              0.0,
+              0.0,
+              1000.0,
+              360.0
+            ],
+            "color_hex": "#8b5a2b"
+          }
+        ],
+        "floor": "dark blue textured ground",
+        "walls": "pine trees in background",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "blue sky",
+        "depth": "medium",
+        "effects": "none"
+      },
+      "effects": [
+        {
+          "type": "glow",
+          "box": [
+            480.0,
+            315.0,
+            660.0,
+            530.0
+          ],
+          "note": "green glowing orb held by character"
+        }
+      ],
+      "characters": [
+        {
+          "label": "Brown_Hair_Explorer",
+          "box": [
+            280.0,
+            410.0,
+            870.0,
+            990.0
+          ],
+          "face_box": [
+            280.0,
+            470.0,
+            450.0,
+            620.0
+          ],
+          "pose": "holding a wooden plank against a tree with glowing orb",
+          "holding": "wooden plank",
+          "emotion_note": "neutral",
+          "visible": "upper_body",
+          "facing": "three_quarter_right",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "hold_item"
+        }
+      ],
+      "main_subject": {
+        "label": "Brown_Hair_Explorer",
+        "height_ratio": 0.59,
+        "center_x": 0.7,
+        "center_y": 0.575,
+        "bottom_y": 0.87
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 40,
+      "t0": 68.6,
+      "dur": 1.433,
+      "shot_size": "cu",
+      "camera_angle": "top_down",
+      "setting": "pine_forest",
+      "focus_object": "Brown_Hair_Explorer",
+      "background": {
+        "place_type": "pine_forest",
+        "layout": "top down view of character holding glowing orb against tree",
+        "key_objects": [
+          {
+            "name": "tree_trunk",
+            "box": [
+              0.0,
+              0.0,
+              1000.0,
+              420.0
+            ],
+            "color_hex": "#8b5a2b"
+          }
+        ],
+        "floor": "dark blue textured ground",
+        "walls": "none",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "none",
+        "depth": "shallow",
+        "effects": "none"
+      },
+      "effects": [
+        {
+          "type": "glow",
+          "box": [
+            430.0,
+            280.0,
+            690.0,
+            550.0
+          ],
+          "note": "green glowing orb"
+        }
+      ],
+      "characters": [
+        {
+          "label": "Brown_Hair_Explorer",
+          "box": [
+            230.0,
+            230.0,
+            740.0,
+            950.0
+          ],
+          "face_box": [
+            230.0,
+            440.0,
+            490.0,
+            730.0
+          ],
+          "pose": "leaning over holding glowing orb",
+          "holding": "glowing orb",
+          "emotion_note": "neutral",
+          "visible": "upper_body",
+          "facing": "back",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": null,
+          "brows": null,
+          "action": "hold_item"
+        }
+      ],
+      "main_subject": {
+        "label": "Brown_Hair_Explorer",
+        "height_ratio": 0.51,
+        "center_x": 0.59,
+        "center_y": 0.485,
+        "bottom_y": 0.74
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 41,
+      "t0": 70.033,
+      "dur": 1.634,
+      "shot_size": "ws",
+      "camera_angle": "eye",
+      "setting": "pine_forest",
+      "focus_object": "Multi_Eyed_Bear",
+      "background": {
+        "place_type": "pine_forest",
+        "layout": "forest clearing with large bear creature on right",
+        "key_objects": [
+          {
+            "name": "pine_tree",
+            "box": [
+              0.0,
+              0.0,
+              750.0,
+              550.0
+            ],
+            "color_hex": "#2f4f4f"
+          }
+        ],
+        "floor": "dark blue ground",
+        "walls": "pine trees",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "blue sky with mountain",
+        "depth": "deep",
+        "effects": "none"
+      },
+      "effects": [
+        {
+          "type": "glow",
+          "box": [
+            660.0,
+            70.0,
+            760.0,
+            180.0
+          ],
+          "note": "green glow from orb"
+        }
+      ],
+      "characters": [
+        {
+          "label": "Brown_Hair_Explorer",
+          "box": [
+            610.0,
+            190.0,
+            890.0,
+            320.0
+          ],
+          "face_box": [
+            610.0,
+            200.0,
+            680.0,
+            260.0
+          ],
+          "pose": "standing near tree",
+          "holding": "glowing orb",
+          "emotion_note": "neutral",
+          "visible": "full_body",
+          "facing": "side_right",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        },
+        {
+          "label": "Multi_Eyed_Bear",
+          "box": [
+            290.0,
+            600.0,
+            770.0,
+            1000.0
+          ],
+          "face_box": null,
+          "pose": "standing in forest",
+          "holding": "",
+          "emotion_note": "neutral",
+          "visible": "upper_body",
+          "facing": "side_left",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": null,
+          "brows": null,
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "Multi_Eyed_Bear",
+        "height_ratio": 0.48,
+        "center_x": 0.8,
+        "center_y": 0.53,
+        "bottom_y": 0.77
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 42,
+      "t0": 71.667,
+      "dur": 1.566,
+      "shot_size": "cu",
+      "camera_angle": "low",
+      "setting": "forest_clearing",
+      "focus_object": "Multi_Eyed_Bear",
+      "background": {
+        "place_type": "forest_clearing",
+        "layout": "Close up on creature face, sky visible above.",
+        "key_objects": [],
+        "floor": "null",
+        "walls": "null",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "clear blue sky",
+        "depth": "shallow",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "Multi_Eyed_Bear",
+          "box": [
+            335.0,
+            153.0,
+            998.0,
+            998.0
+          ],
+          "face_box": [
+            335.0,
+            153.0,
+            998.0,
+            998.0
+          ],
+          "pose": "Close up on face with multiple eyes",
+          "holding": "null",
+          "emotion_note": "neutral",
+          "visible": "partial",
+          "facing": "front",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "none_visible",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "Multi_Eyed_Bear",
+        "height_ratio": 0.663,
+        "center_x": 0.576,
+        "center_y": 0.666,
+        "bottom_y": 0.998
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 43,
+      "t0": 73.233,
+      "dur": 1.4,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "forest_clearing",
+      "focus_object": "Brown_Hair_Explorer",
+      "background": {
+        "place_type": "forest_clearing",
+        "layout": "Character standing in front of a tree in a forest.",
+        "key_objects": [
+          {
+            "name": "tree",
+            "box": [
+              15.0,
+              75.0,
+              685.0,
+              265.0
+            ],
+            "color_hex": "#8b5a2b"
+          }
+        ],
+        "floor": "dark blue ground",
+        "walls": "forest background",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "blue sky",
+        "depth": "medium",
+        "effects": "none"
+      },
+      "effects": [
+        {
+          "type": "glow",
+          "box": [
+            425.0,
+            368.0,
+            540.0,
+            580.0
+          ],
+          "note": "glowing green orb held by character"
+        }
+      ],
+      "characters": [
+        {
+          "label": "Brown_Hair_Explorer",
+          "box": [
+            320.0,
+            320.0,
+            695.0,
+            680.0
+          ],
+          "face_box": [
+            320.0,
+            475.0,
+            420.0,
+            565.0
+          ],
+          "pose": "Standing holding a glowing green orb",
+          "holding": "glowing green orb",
+          "emotion_note": "angry",
+          "visible": "full_body",
+          "facing": "front",
+          "expression": "angry",
+          "mouth": "frown",
+          "eyes": "wide",
+          "brows": "furrowed",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "Brown_Hair_Explorer",
+        "height_ratio": 0.375,
+        "center_x": 0.5,
+        "center_y": 0.507,
+        "bottom_y": 0.695
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 44,
+      "t0": 74.633,
+      "dur": 1.467,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "forest_clearing",
+      "focus_object": "Brown_Hair_Explorer",
+      "background": {
+        "place_type": "forest_clearing",
+        "layout": "Character falling near a tree in a forest.",
+        "key_objects": [
+          {
+            "name": "tree",
+            "box": [
+              190.0,
+              680.0,
+              645.0,
+              810.0
+            ],
+            "color_hex": "#8b5a2b"
+          }
+        ],
+        "floor": "dark blue ground",
+        "walls": "forest background",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "blue sky",
+        "depth": "medium",
+        "effects": "none"
+      },
+      "effects": [
+        {
+          "type": "glow",
+          "box": [
+            565.0,
+            345.0,
+            705.0,
+            585.0
+          ],
+          "note": "glowing green orb"
+        }
+      ],
+      "characters": [
+        {
+          "label": "Brown_Hair_Explorer",
+          "box": [
+            390.0,
+            0.0,
+            685.0,
+            415.0
+          ],
+          "face_box": [
+            390.0,
+            0.0,
+            530.0,
+            180.0
+          ],
+          "pose": "Falling sideways",
+          "holding": "glowing green orb",
+          "emotion_note": "scared",
+          "visible": "full_body",
+          "facing": "side_left",
+          "expression": "scared",
+          "mouth": "open_small",
+          "eyes": "wide",
+          "brows": "furrowed",
+          "action": "stumble"
+        }
+      ],
+      "main_subject": {
+        "label": "Brown_Hair_Explorer",
+        "height_ratio": 0.295,
+        "center_x": 0.207,
+        "center_y": 0.537,
+        "bottom_y": 0.685
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 45,
+      "t0": 76.1,
+      "dur": 0.8,
+      "shot_size": "ms",
+      "camera_angle": "low",
+      "setting": "grassy_ground",
+      "focus_object": "Multi_Eyed_Bear",
+      "background": {
+        "place_type": "grassy_ground",
+        "layout": "large_bear_looming_over_fallen_character",
+        "key_objects": [
+          {
+            "name": "multi_eyed_bear",
+            "box": [
+              0.0,
+              0.0,
+              600.0,
+              1000.0
+            ],
+            "color_hex": "#4d3a2f"
+          }
+        ],
+        "floor": "dark_blue_grass",
+        "walls": "none",
+        "lighting": "overcast",
+        "sky_or_ceiling": "blue_sky",
+        "depth": "medium",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "Multi_Eyed_Bear",
+          "box": [
+            0.0,
+            0.0,
+            600.0,
+            1000.0
+          ],
+          "face_box": [
+            50.0,
+            650.0,
+            170.0,
+            900.0
+          ],
+          "pose": "standing_looming_over_character",
+          "holding": "none",
+          "emotion_note": "imposing",
+          "visible": "upper_body",
+          "facing": "three_quarter_right",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "none_visible",
+          "action": "idle"
+        },
+        {
+          "label": "Brown_Hair_Explorer_V2",
+          "box": [
+            740.0,
+            270.0,
+            970.0,
+            720.0
+          ],
+          "face_box": [
+            830.0,
+            560.0,
+            930.0,
+            710.0
+          ],
+          "pose": "lying_on_back_arms_out",
+          "holding": "green_orb",
+          "emotion_note": "fearful",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "scared",
+          "mouth": "open_small",
+          "eyes": "wide",
+          "brows": "furrowed",
+          "action": "lie_down"
+        }
+      ],
+      "main_subject": {
+        "label": "Multi_Eyed_Bear",
+        "height_ratio": 0.6,
+        "center_x": 0.5,
+        "center_y": 0.3,
+        "bottom_y": 0.6
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 46,
+      "t0": 76.9,
+      "dur": 2.2,
+      "shot_size": "cu",
+      "camera_angle": "eye",
+      "setting": "grassy_ground",
+      "focus_object": "Brown_Hair_Explorer_V2",
+      "background": {
+        "place_type": "grassy_ground",
+        "layout": "close_up_on_fallen_character",
+        "key_objects": [],
+        "floor": "dark_blue_grass",
+        "walls": "none",
+        "lighting": "overcast",
+        "sky_or_ceiling": "none",
+        "depth": "shallow",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "Brown_Hair_Explorer_V2",
+          "box": [
+            590.0,
+            0.0,
+            1000.0,
+            800.0
+          ],
+          "face_box": [
+            750.0,
+            520.0,
+            940.0,
+            790.0
+          ],
+          "pose": "lying_on_back",
+          "holding": "green_orb",
+          "emotion_note": "fearful",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "scared",
+          "mouth": "open_small",
+          "eyes": "wide",
+          "brows": "furrowed",
+          "action": "lie_down"
+        }
+      ],
+      "main_subject": {
+        "label": "Brown_Hair_Explorer_V2",
+        "height_ratio": 0.41,
+        "center_x": 0.4,
+        "center_y": 0.795,
+        "bottom_y": 1.0
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 47,
+      "t0": 79.1,
+      "dur": 3.1,
+      "shot_size": "ws",
+      "camera_angle": "low",
+      "setting": "grassy_ground",
+      "focus_object": "Multi_Eyed_Bear",
+      "background": {
+        "place_type": "grassy_ground",
+        "layout": "bear_in_foreground_looking_at_character_in_distance",
+        "key_objects": [
+          {
+            "name": "multi_eyed_bear",
+            "box": [
+              150.0,
+              0.0,
+              1000.0,
+              600.0
+            ],
+            "color_hex": "#4d3a2f"
+          }
+        ],
+        "floor": "dark_blue_grass",
+        "walls": "none",
+        "lighting": "overcast",
+        "sky_or_ceiling": "blue_sky",
+        "depth": "deep",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "Multi_Eyed_Bear",
+          "box": [
+            150.0,
+            0.0,
+            1000.0,
+            600.0
+          ],
+          "face_box": null,
+          "pose": "standing_facing_right",
+          "holding": "none",
+          "emotion_note": "none",
+          "visible": "full_body",
+          "facing": "side_right",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "none_visible",
+          "action": "idle"
+        },
+        {
+          "label": "Brown_Hair_Explorer_V2",
+          "box": [
+            780.0,
+            570.0,
+            870.0,
+            850.0
+          ],
+          "face_box": null,
+          "pose": "lying_on_ground_in_distance",
+          "holding": "none",
+          "emotion_note": "none",
+          "visible": "partial",
+          "facing": "front",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "lie_down"
+        }
+      ],
+      "main_subject": {
+        "label": "Multi_Eyed_Bear",
+        "height_ratio": 0.85,
+        "center_x": 0.3,
+        "center_y": 0.575,
+        "bottom_y": 1.0
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 48,
+      "t0": 82.2,
+      "dur": 1.567,
+      "shot_size": "mcu",
+      "camera_angle": "eye",
+      "setting": "grassy_field",
+      "focus_object": "Brown_Hair_Explorer_V2",
+      "background": {
+        "place_type": "grassy_field",
+        "layout": "flat grassy field with distant hills and trees",
+        "key_objects": [],
+        "floor": "green grass",
+        "walls": "none",
+        "lighting": "sunset",
+        "sky_or_ceiling": "clear sunset sky",
+        "depth": "deep",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "Brown_Hair_Explorer_V2",
+          "box": [
+            310.0,
+            200.0,
+            1000.0,
+            800.0
+          ],
+          "face_box": [
+            310.0,
+            300.0,
+            580.0,
+            680.0
+          ],
+          "pose": "standing facing camera",
+          "holding": "none",
+          "emotion_note": "frustrated or annoyed",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "angry",
+          "mouth": "frown",
+          "eyes": "wide",
+          "brows": "furrowed",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "Brown_Hair_Explorer_V2",
+        "height_ratio": 0.69,
+        "center_x": 0.5,
+        "center_y": 0.655,
+        "bottom_y": 1.0
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 49,
+      "t0": 83.767,
+      "dur": 1.433,
+      "shot_size": "mcu",
+      "camera_angle": "eye",
+      "setting": "grassy_field",
+      "focus_object": "Brown_Hair_Explorer_V2",
+      "background": {
+        "place_type": "grassy_field",
+        "layout": "flat grassy field with distant hills",
+        "key_objects": [],
+        "floor": "green grass",
+        "walls": "none",
+        "lighting": "sunset",
+        "sky_or_ceiling": "clear sunset sky",
+        "depth": "deep",
+        "effects": "none"
+      },
+      "effects": [
+        {
+          "type": "sparkles",
+          "box": [
+            380.0,
+            450.0,
+            480.0,
+            550.0
+          ],
+          "note": "sparkle eyes effect"
+        }
+      ],
+      "characters": [
+        {
+          "label": "Brown_Hair_Explorer_V2",
+          "box": [
+            320.0,
+            200.0,
+            1000.0,
+            800.0
+          ],
+          "face_box": [
+            320.0,
+            320.0,
+            550.0,
+            680.0
+          ],
+          "pose": "standing with arms slightly out",
+          "holding": "none",
+          "emotion_note": "surprised and excited",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "surprised",
+          "mouth": "o_shape",
+          "eyes": "sparkle",
+          "brows": "raised",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "Brown_Hair_Explorer_V2",
+        "height_ratio": 0.68,
+        "center_x": 0.5,
+        "center_y": 0.66,
+        "bottom_y": 1.0
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 50,
+      "t0": 85.2,
+      "dur": 1.267,
+      "shot_size": "ws",
+      "camera_angle": "eye",
+      "setting": "grassy_field",
+      "focus_object": "Multi_Eyed_Bear",
+      "background": {
+        "place_type": "grassy_field",
+        "layout": "field with a single pine tree on the right",
+        "key_objects": [
+          {
+            "name": "pine_tree",
+            "box": [
+              0.0,
+              700.0,
+              550.0,
+              1000.0
+            ],
+            "color_hex": "#2d5a7a"
+          }
+        ],
+        "floor": "green grass",
+        "walls": "none",
+        "lighting": "sunset",
+        "sky_or_ceiling": "clear sunset sky",
+        "depth": "deep",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "Multi_Eyed_Bear",
+          "box": [
+            50.0,
+            0.0,
+            750.0,
+            650.0
+          ],
+          "face_box": null,
+          "pose": "sitting in foreground",
+          "holding": "none",
+          "emotion_note": "none",
+          "visible": "full_body",
+          "facing": "three_quarter_right",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "other",
+          "brows": "none_visible",
+          "action": "idle"
+        },
+        {
+          "label": "Brown_Hair_Explorer_V2",
+          "box": [
+            390.0,
+            570.0,
+            520.0,
+            750.0
+          ],
+          "face_box": null,
+          "pose": "standing in background",
+          "holding": "none",
+          "emotion_note": "none",
+          "visible": "full_body",
+          "facing": "three_quarter_left",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "Multi_Eyed_Bear",
+        "height_ratio": 0.7,
+        "center_x": 0.325,
+        "center_y": 0.4,
+        "bottom_y": 0.75
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 51,
+      "t0": 86.467,
+      "dur": 0.8,
+      "shot_size": "mcu",
+      "camera_angle": "eye",
+      "setting": "forest_clearing",
+      "focus_object": "Brown_Hair_Explorer_V3",
+      "background": {
+        "place_type": "forest_clearing",
+        "layout": "character standing in front of dark blue stylized trees",
+        "key_objects": [
+          {
+            "name": "stylized_tree",
+            "box": [
+              0.0,
+              0.0,
+              565.0,
+              450.0
+            ],
+            "color_hex": "#1a3a5a"
+          }
+        ],
+        "floor": "dark blue ground",
+        "walls": "none",
+        "lighting": "dim_indoor",
+        "sky_or_ceiling": "none",
+        "depth": "shallow",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "Brown_Hair_Explorer_V3",
+          "box": [
+            268.0,
+            278.0,
+            745.0,
+            710.0
+          ],
+          "face_box": [
+            268.0,
+            405.0,
+            405.0,
+            510.0
+          ],
+          "pose": "standing facing camera",
+          "holding": "none",
+          "emotion_note": "neutral",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "Brown_Hair_Explorer_V3",
+        "height_ratio": 0.477,
+        "center_x": 0.494,
+        "center_y": 0.506,
+        "bottom_y": 0.745
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 52,
+      "t0": 87.267,
+      "dur": 1.066,
+      "shot_size": "ws",
+      "camera_angle": "eye",
+      "setting": "grassy_field",
+      "focus_object": "Brown_Hair_Explorer_V3",
+      "background": {
+        "place_type": "grassy_field",
+        "layout": "character walking away in a field with distant trees",
+        "key_objects": [
+          {
+            "name": "distant_trees",
+            "box": [
+              480.0,
+              840.0,
+              535.0,
+              990.0
+            ],
+            "color_hex": "#a8c870"
+          }
+        ],
+        "floor": "brown dirt ground",
+        "walls": "none",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "clear blue sky",
+        "depth": "deep",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "Brown_Hair_Explorer_V3",
+          "box": [
+            295.0,
+            0.0,
+            995.0,
+            895.0
+          ],
+          "face_box": [
+            295.0,
+            200.0,
+            475.0,
+            525.0
+          ],
+          "pose": "walking away from camera",
+          "holding": "none",
+          "emotion_note": "none",
+          "visible": "full_body",
+          "facing": "back",
+          "expression": "neutral",
+          "mouth": null,
+          "eyes": null,
+          "brows": null,
+          "action": "walk"
+        }
+      ],
+      "main_subject": {
+        "label": "Brown_Hair_Explorer_V3",
+        "height_ratio": 0.7,
+        "center_x": 0.448,
+        "center_y": 0.645,
+        "bottom_y": 0.995
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 53,
+      "t0": 88.333,
+      "dur": 0.634,
+      "shot_size": "ws",
+      "camera_angle": "eye",
+      "setting": "grassy_field",
+      "focus_object": "Brown_Hair_Explorer_V3",
+      "background": {
+        "place_type": "grassy_field",
+        "layout": "character walking away in a field with yellow trees",
+        "key_objects": [
+          {
+            "name": "yellow_trees",
+            "box": [
+              235.0,
+              0.0,
+              530.0,
+              1000.0
+            ],
+            "color_hex": "#e8d850"
+          }
+        ],
+        "floor": "green grass",
+        "walls": "none",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "clear blue sky",
+        "depth": "deep",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "Brown_Hair_Explorer_V3",
+          "box": [
+            295.0,
+            125.0,
+            845.0,
+            875.0
+          ],
+          "face_box": [
+            295.0,
+            350.0,
+            435.0,
+            580.0
+          ],
+          "pose": "walking away from camera",
+          "holding": "none",
+          "emotion_note": "none",
+          "visible": "full_body",
+          "facing": "back",
+          "expression": "neutral",
+          "mouth": null,
+          "eyes": null,
+          "brows": null,
+          "action": "walk"
+        }
+      ],
+      "main_subject": {
+        "label": "Brown_Hair_Explorer_V3",
+        "height_ratio": 0.55,
+        "center_x": 0.5,
+        "center_y": 0.57,
+        "bottom_y": 0.845
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 54,
+      "t0": 88.967,
+      "dur": 0.666,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "forest_clearing",
+      "focus_object": "Explorer_Vest_Boy",
+      "background": {
+        "place_type": "forest_clearing",
+        "layout": "grassy ground with pine trees on left and right, stone wall in distance",
+        "key_objects": [
+          {
+            "name": "pine_tree",
+            "box": [
+              136.0,
+              0.0,
+              492.0,
+              321.0
+            ],
+            "color_hex": "#2d6a4f"
+          }
+        ],
+        "floor": "green grass",
+        "walls": "stone blocks",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "clear blue sky",
+        "depth": "deep",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "Explorer_Vest_Boy",
+          "box": [
+            296.0,
+            81.0,
+            842.0,
+            893.0
+          ],
+          "face_box": null,
+          "pose": "walking away from camera",
+          "holding": "none",
+          "emotion_note": "none",
+          "visible": "full_body",
+          "facing": "back",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "walk"
+        }
+      ],
+      "main_subject": {
+        "label": "Explorer_Vest_Boy",
+        "height_ratio": 0.546,
+        "center_x": 0.487,
+        "center_y": 0.569,
+        "bottom_y": 0.842
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 55,
+      "t0": 89.633,
+      "dur": 0.634,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "forest_clearing",
+      "focus_object": "Explorer_Vest_Boy",
+      "background": {
+        "place_type": "forest_clearing",
+        "layout": "grassy ground with white wall in background",
+        "key_objects": [],
+        "floor": "green grass",
+        "walls": "white stone blocks",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "clear blue sky",
+        "depth": "deep",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "Explorer_Vest_Boy",
+          "box": [
+            257.0,
+            83.0,
+            842.0,
+            893.0
+          ],
+          "face_box": null,
+          "pose": "walking away from camera",
+          "holding": "none",
+          "emotion_note": "none",
+          "visible": "full_body",
+          "facing": "back",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "walk"
+        }
+      ],
+      "main_subject": {
+        "label": "Explorer_Vest_Boy",
+        "height_ratio": 0.585,
+        "center_x": 0.488,
+        "center_y": 0.549,
+        "bottom_y": 0.842
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 56,
+      "t0": 90.267,
+      "dur": 1.4,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "grassy_field",
+      "focus_object": "Explorer_Vest_Boy",
+      "background": {
+        "place_type": "grassy_field",
+        "layout": "flat grassy field with horizon line",
+        "key_objects": [],
+        "floor": "light green grass",
+        "walls": "none",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "gradient blue sky",
+        "depth": "deep",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "Explorer_Vest_Boy",
+          "box": [
+            239.0,
+            21.0,
+            510.0,
+            400.0
+          ],
+          "face_box": null,
+          "pose": "walking away from camera",
+          "holding": "none",
+          "emotion_note": "none",
+          "visible": "full_body",
+          "facing": "back",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "walk"
+        }
+      ],
+      "main_subject": {
+        "label": "Explorer_Vest_Boy",
+        "height_ratio": 0.271,
+        "center_x": 0.21,
+        "center_y": 0.374,
+        "bottom_y": 0.51
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 57,
+      "t0": 91.667,
+      "dur": 1.7,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "underwater_scene",
+      "focus_object": "Explorer_Vest_Boy",
+      "background": {
+        "place_type": "indoor_room",
+        "layout": "underwater environment with glowing spheres and sea grass",
+        "key_objects": [
+          {
+            "name": "glowing_sphere",
+            "box": [
+              330.0,
+              0.0,
+              515.0,
+              260.0
+            ],
+            "color_hex": "#e0f7fa"
+          }
+        ],
+        "floor": "dark_sand",
+        "walls": "water_depth",
+        "lighting": "dim_indoor",
+        "sky_or_ceiling": "water_surface",
+        "depth": "medium",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "Explorer_Vest_Boy",
+          "box": [
+            295.0,
+            140.0,
+            760.0,
+            860.0
+          ],
+          "face_box": [
+            295.0,
+            405.0,
+            415.0,
+            630.0
+          ],
+          "pose": "standing facing away from camera",
+          "holding": "none",
+          "emotion_note": "neutral",
+          "visible": "upper_body",
+          "facing": "back",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "Explorer_Vest_Boy",
+        "height_ratio": 0.465,
+        "center_x": 0.5,
+        "center_y": 0.527,
+        "bottom_y": 0.76
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 58,
+      "t0": 93.367,
+      "dur": 2.033,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "underwater_scene",
+      "focus_object": "Explorer_Vest_Boy",
+      "background": {
+        "place_type": "indoor_room",
+        "layout": "underwater with large blue structure in background",
+        "key_objects": [
+          {
+            "name": "blue_structure",
+            "box": [
+              250.0,
+              0.0,
+              550.0,
+              1000.0
+            ],
+            "color_hex": "#5d9cec"
+          }
+        ],
+        "floor": "dark_sand",
+        "walls": "water_depth",
+        "lighting": "dim_indoor",
+        "sky_or_ceiling": "water_surface",
+        "depth": "medium",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "Explorer_Vest_Boy",
+          "box": [
+            380.0,
+            110.0,
+            690.0,
+            1000.0
+          ],
+          "face_box": [
+            380.0,
+            185.0,
+            485.0,
+            455.0
+          ],
+          "pose": "swimming horizontally to the right",
+          "holding": "none",
+          "emotion_note": "neutral",
+          "visible": "upper_body",
+          "facing": "side_right",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "fly_float"
+        }
+      ],
+      "main_subject": {
+        "label": "Explorer_Vest_Boy",
+        "height_ratio": 0.31,
+        "center_x": 0.555,
+        "center_y": 0.535,
+        "bottom_y": 0.69
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 59,
+      "t0": 95.4,
+      "dur": 2.067,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "underwater_scene",
+      "focus_object": "Explorer_Vest_Boy",
+      "background": {
+        "place_type": "indoor_room",
+        "layout": "underwater with large spiked blue creature",
+        "key_objects": [
+          {
+            "name": "spiked_creature",
+            "box": [
+              400.0,
+              300.0,
+              900.0,
+              1000.0
+            ],
+            "color_hex": "#2c3e50"
+          }
+        ],
+        "floor": "dark_sand",
+        "walls": "water_depth",
+        "lighting": "dim_indoor",
+        "sky_or_ceiling": "water_surface",
+        "depth": "medium",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "Explorer_Vest_Boy",
+          "box": [
+            405.0,
+            0.0,
+            500.0,
+            170.0
+          ],
+          "face_box": [
+            405.0,
+            0.0,
+            480.0,
+            100.0
+          ],
+          "pose": "floating in water",
+          "holding": "none",
+          "emotion_note": "neutral",
+          "visible": "upper_body",
+          "facing": "side_right",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "fly_float"
+        }
+      ],
+      "main_subject": {
+        "label": "Explorer_Vest_Boy",
+        "height_ratio": 0.095,
+        "center_x": 0.085,
+        "center_y": 0.453,
+        "bottom_y": 0.5
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 60,
+      "t0": 97.467,
+      "dur": 3.066,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "desert_town_courtyard",
+      "focus_object": "Explorer_Vest_Boy",
+      "background": {
+        "place_type": "desert_town_courtyard",
+        "layout": "sandy dunes under bright sun",
+        "key_objects": [],
+        "floor": "sand",
+        "walls": "none",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "clear blue sky",
+        "depth": "deep",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "Explorer_Vest_Boy",
+          "box": [
+            288.0,
+            0.0,
+            708.0,
+            497.0
+          ],
+          "face_box": [
+            288.0,
+            187.0,
+            421.0,
+            404.0
+          ],
+          "pose": "standing in desert",
+          "holding": "none",
+          "emotion_note": "neutral",
+          "visible": "upper_body",
+          "facing": "three_quarter_right",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "Explorer_Vest_Boy",
+        "height_ratio": 0.42,
+        "center_x": 0.248,
+        "center_y": 0.498,
+        "bottom_y": 0.708
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 61,
+      "t0": 100.533,
+      "dur": 5.667,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "deep_dark_pit",
+      "focus_object": "Explorer_Vest_Boy",
+      "background": {
+        "place_type": "deep_dark_pit",
+        "layout": "dark rocky ground with glowing lava pits",
+        "key_objects": [
+          {
+            "name": "lava_pit",
+            "box": [
+              833.0,
+              500.0,
+              1000.0,
+              1000.0
+            ],
+            "color_hex": "#ff8c00"
+          }
+        ],
+        "floor": "dark rock",
+        "walls": "none",
+        "lighting": "dim_indoor",
+        "sky_or_ceiling": "dark red sky",
+        "depth": "medium",
+        "effects": "lava glow"
+      },
+      "effects": [
+        {
+          "type": "smoke_dust",
+          "box": null,
+          "note": "glowing embers floating in dark"
+        }
+      ],
+      "characters": [
+        {
+          "label": "Explorer_Vest_Boy",
+          "box": [
+            435.0,
+            230.0,
+            703.0,
+            633.0
+          ],
+          "face_box": [
+            435.0,
+            366.0,
+            513.0,
+            497.0
+          ],
+          "pose": "standing in dark environment",
+          "holding": "none",
+          "emotion_note": "neutral",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "Explorer_Vest_Boy",
+        "height_ratio": 0.268,
+        "center_x": 0.431,
+        "center_y": 0.569,
+        "bottom_y": 0.703
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 62,
+      "t0": 106.2,
+      "dur": 2.467,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "grassland",
+      "focus_object": "giant_egg",
+      "background": {
+        "place_type": "grassland",
+        "layout": "large egg in front of character",
+        "key_objects": [
+          {
+            "name": "giant_egg",
+            "box": [
+              41.0,
+              0.0,
+              905.0,
+              1000.0
+            ],
+            "color_hex": "#f5f5dc"
+          }
+        ],
+        "floor": "grass",
+        "walls": "none",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "blue sky",
+        "depth": "shallow",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "Explorer_Vest_Boy",
+          "box": [
+            731.0,
+            0.0,
+            1000.0,
+            393.0
+          ],
+          "face_box": [
+            731.0,
+            0.0,
+            878.0,
+            160.0
+          ],
+          "pose": "looking at giant egg",
+          "holding": "none",
+          "emotion_note": "neutral",
+          "visible": "partial",
+          "facing": "three_quarter_right",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "Explorer_Vest_Boy",
+        "height_ratio": 0.269,
+        "center_x": 0.197,
+        "center_y": 0.866,
+        "bottom_y": 1.0
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 63,
+      "t0": 108.667,
+      "dur": 3.366,
+      "shot_size": "ws",
+      "camera_angle": "low",
+      "setting": "grassy_field",
+      "focus_object": "large_egg",
+      "background": {
+        "place_type": "grassy_field",
+        "layout": "large egg in foreground, character standing behind it, field with yellow posts",
+        "key_objects": [
+          {
+            "name": "large_egg",
+            "box": [
+              223.0,
+              0.0,
+              998.0,
+              750.0
+            ],
+            "color_hex": "#fdf5b5"
+          }
+        ],
+        "floor": "grassy ground",
+        "walls": "none",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "clear blue sky",
+        "depth": "medium",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "Explorer_Vest_Boy_V2",
+          "box": [
+            815.0,
+            550.0,
+            998.0,
+            815.0
+          ],
+          "face_box": null,
+          "pose": "standing facing away from camera",
+          "holding": "none",
+          "emotion_note": "neutral",
+          "visible": "partial",
+          "facing": "back",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "Explorer_Vest_Boy_V2",
+        "height_ratio": 0.183,
+        "center_x": 0.682,
+        "center_y": 0.906,
+        "bottom_y": 0.998
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 64,
+      "t0": 112.033,
+      "dur": 0.6,
+      "shot_size": "mcu",
+      "camera_angle": "eye",
+      "setting": "grassy_field",
+      "focus_object": "Explorer_Vest_Boy_V2",
+      "background": {
+        "place_type": "grassy_field",
+        "layout": "character in center, yellow posts scattered in background",
+        "key_objects": [],
+        "floor": "grassy ground",
+        "walls": "none",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "none",
+        "depth": "shallow",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "Explorer_Vest_Boy_V2",
+          "box": [
+            180.0,
+            148.0,
+            738.0,
+            998.0
+          ],
+          "face_box": [
+            180.0,
+            388.0,
+            355.0,
+            668.0
+          ],
+          "pose": "standing looking slightly to the side",
+          "holding": "none",
+          "emotion_note": "worried",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "worried",
+          "mouth": "frown",
+          "eyes": "open",
+          "brows": "furrowed",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "Explorer_Vest_Boy_V2",
+        "height_ratio": 0.558,
+        "center_x": 0.573,
+        "center_y": 0.459,
+        "bottom_y": 0.738
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 65,
+      "t0": 112.633,
+      "dur": 1.234,
+      "shot_size": "ms",
+      "camera_angle": "low",
+      "setting": "grassy_field",
+      "focus_object": "Explorer_Vest_Boy_V2",
+      "background": {
+        "place_type": "grassy_field",
+        "layout": "character in center, distant hills in background",
+        "key_objects": [],
+        "floor": "grassy ground",
+        "walls": "none",
+        "lighting": "sunset",
+        "sky_or_ceiling": "sunset sky",
+        "depth": "deep",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "Explorer_Vest_Boy_V2",
+          "box": [
+            200.0,
+            225.0,
+            785.0,
+            865.0
+          ],
+          "face_box": [
+            200.0,
+            385.0,
+            335.0,
+            535.0
+          ],
+          "pose": "leaning back looking up",
+          "holding": "none",
+          "emotion_note": "surprised",
+          "visible": "full_body",
+          "facing": "side_right",
+          "expression": "surprised",
+          "mouth": "open_small",
+          "eyes": "wide",
+          "brows": "raised",
+          "action": "look_around"
+        }
+      ],
+      "main_subject": {
+        "label": "Explorer_Vest_Boy_V2",
+        "height_ratio": 0.585,
+        "center_x": 0.545,
+        "center_y": 0.492,
+        "bottom_y": 0.785
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 66,
+      "t0": 113.867,
+      "dur": 1.366,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "grassy_field",
+      "focus_object": "Brown_Hair_Explorer",
+      "background": {
+        "place_type": "grassy_field",
+        "layout": "Open field with yellow vertical planks in foreground.",
+        "key_objects": [
+          {
+            "name": "yellow_plank",
+            "box": [
+              392.0,
+              804.0,
+              1000.0,
+              984.0
+            ],
+            "color_hex": "#f1c40f"
+          }
+        ],
+        "floor": "grass",
+        "walls": "none",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "clear_blue_sky",
+        "depth": "medium",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "Brown_Hair_Explorer",
+          "box": [
+            408.0,
+            0.0,
+            1000.0,
+            1000.0
+          ],
+          "face_box": [
+            408.0,
+            420.0,
+            568.0,
+            784.0
+          ],
+          "pose": "sitting, head tilted back looking up",
+          "holding": "none",
+          "emotion_note": "relaxed",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "closed",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "Brown_Hair_Explorer",
+        "height_ratio": 0.592,
+        "center_x": 0.5,
+        "center_y": 0.704,
+        "bottom_y": 1.0
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 67,
+      "t0": 115.233,
+      "dur": 1.5,
+      "shot_size": "ws",
+      "camera_angle": "eye",
+      "setting": "grassy_field",
+      "focus_object": "decayed_building",
+      "background": {
+        "place_type": "grassy_field",
+        "layout": "Large stone structure on right, yellow sphere on ground.",
+        "key_objects": [
+          {
+            "name": "stone_structure",
+            "box": [
+              33.0,
+              540.0,
+              583.0,
+              1000.0
+            ],
+            "color_hex": "#95a5a6"
+          },
+          {
+            "name": "yellow_sphere",
+            "box": [
+              839.0,
+              435.0,
+              933.0,
+              564.0
+            ],
+            "color_hex": "#f1c40f"
+          }
+        ],
+        "floor": "grass",
+        "walls": "none",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "clear_blue_sky",
+        "depth": "deep",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [],
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 68,
+      "t0": 116.733,
+      "dur": 2.967,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "grassy_field",
+      "focus_object": "Brown_Hair_Explorer",
+      "background": {
+        "place_type": "grassy_field",
+        "layout": "Open field with yellow vertical planks.",
+        "key_objects": [
+          {
+            "name": "yellow_plank",
+            "box": [
+              167.0,
+              592.0,
+              500.0,
+              764.0
+            ],
+            "color_hex": "#f1c40f"
+          }
+        ],
+        "floor": "grass",
+        "walls": "none",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "clear_blue_sky",
+        "depth": "medium",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "Brown_Hair_Explorer",
+          "box": [
+            92.0,
+            0.0,
+            704.0,
+            988.0
+          ],
+          "face_box": [
+            92.0,
+            210.0,
+            305.0,
+            553.0
+          ],
+          "pose": "sitting, looking forward with wide eyes",
+          "holding": "none",
+          "emotion_note": "shocked",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "surprised",
+          "mouth": "other",
+          "eyes": "wide",
+          "brows": "furrowed",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "Brown_Hair_Explorer",
+        "height_ratio": 0.612,
+        "center_x": 0.494,
+        "center_y": 0.398,
+        "bottom_y": 0.704
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 69,
+      "t0": 119.7,
+      "dur": 2.067,
+      "shot_size": "ws",
+      "camera_angle": "eye",
+      "setting": "forest_clearing",
+      "focus_object": "Giant_Bird_Creature",
+      "background": {
+        "place_type": "forest_clearing",
+        "layout": "large bird in center with trees behind",
+        "key_objects": [
+          {
+            "name": "trees",
+            "box": [
+              280.0,
+              350.0,
+              420.0,
+              550.0
+            ],
+            "color_hex": "#2d5a27"
+          }
+        ],
+        "floor": "grassy",
+        "walls": "none",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "none",
+        "depth": "deep",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "Giant_Bird_Creature",
+          "box": [
+            200.0,
+            50.0,
+            750.0,
+            950.0
+          ],
+          "face_box": [
+            200.0,
+            800.0,
+            300.0,
+            950.0
+          ],
+          "pose": "standing on grass",
+          "holding": "none",
+          "emotion_note": "neutral",
+          "visible": "full_body",
+          "facing": "side_right",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "none_visible",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "Giant_Bird_Creature",
+        "height_ratio": 0.55,
+        "center_x": 0.5,
+        "center_y": 0.475,
+        "bottom_y": 0.75
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 70,
+      "t0": 121.767,
+      "dur": 1.166,
+      "shot_size": "cu",
+      "camera_angle": "eye",
+      "setting": "forest_clearing",
+      "focus_object": "Brown_Hair_Explorer",
+      "background": {
+        "place_type": "forest_clearing",
+        "layout": "close up of character in forest",
+        "key_objects": [
+          {
+            "name": "trees",
+            "box": [
+              0.0,
+              500.0,
+              400.0,
+              1000.0
+            ],
+            "color_hex": "#2d5a27"
+          }
+        ],
+        "floor": "dirt",
+        "walls": "none",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "none",
+        "depth": "shallow",
+        "effects": "none"
+      },
+      "effects": [
+        {
+          "type": "glow",
+          "box": [
+            450.0,
+            250.0,
+            600.0,
+            450.0
+          ],
+          "note": "glowing yellow orb"
+        }
+      ],
+      "characters": [
+        {
+          "label": "Brown_Hair_Explorer",
+          "box": [
+            300.0,
+            100.0,
+            600.0,
+            750.0
+          ],
+          "face_box": [
+            300.0,
+            250.0,
+            450.0,
+            450.0
+          ],
+          "pose": "leaning forward holding glowing orb",
+          "holding": "glowing orb",
+          "emotion_note": "surprised",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "surprised",
+          "mouth": "o_shape",
+          "eyes": "wide",
+          "brows": "furrowed",
+          "action": "hold_item"
+        }
+      ],
+      "main_subject": {
+        "label": "Brown_Hair_Explorer",
+        "height_ratio": 0.3,
+        "center_x": 0.425,
+        "center_y": 0.45,
+        "bottom_y": 0.6
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 71,
+      "t0": 122.933,
+      "dur": 1.1,
+      "shot_size": "ws",
+      "camera_angle": "eye",
+      "setting": "tundra_clearing",
+      "focus_object": "Giant_Bird_Creature",
+      "background": {
+        "place_type": "tundra_clearing",
+        "layout": "bird facing a goat in a flat area",
+        "key_objects": [
+          {
+            "name": "wall",
+            "box": [
+              500.0,
+              0.0,
+              800.0,
+              1000.0
+            ],
+            "color_hex": "#d3d3d3"
+          }
+        ],
+        "floor": "red_ground",
+        "walls": "grey_stone_blocks",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "blue_sky",
+        "depth": "deep",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "Giant_Bird_Creature",
+          "box": [
+            280.0,
+            150.0,
+            850.0,
+            500.0
+          ],
+          "face_box": [
+            280.0,
+            230.0,
+            350.0,
+            350.0
+          ],
+          "pose": "standing",
+          "holding": "none",
+          "emotion_note": "neutral",
+          "visible": "full_body",
+          "facing": "front",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "none_visible",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "Giant_Bird_Creature",
+        "height_ratio": 0.57,
+        "center_x": 0.325,
+        "center_y": 0.565,
+        "bottom_y": 0.85
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 72,
+      "t0": 124.033,
+      "dur": 1.134,
+      "shot_size": "ms",
+      "camera_angle": "low",
+      "setting": "grassland",
+      "focus_object": "White_Fur_Creature",
+      "background": {
+        "place_type": "grassland",
+        "layout": "large creature legs in foreground, small creature in center, forest in distance",
+        "key_objects": [
+          {
+            "name": "large_creature_legs",
+            "box": [
+              0.0,
+              0.0,
+              688.0,
+              500.0
+            ],
+            "color_hex": "#8b7355"
+          },
+          {
+            "name": "pine_tree",
+            "box": [
+              535.0,
+              725.0,
+              625.0,
+              765.0
+            ],
+            "color_hex": "#228b22"
+          }
+        ],
+        "floor": "snowy ground",
+        "walls": "none",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "clear blue sky",
+        "depth": "deep",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "White_Fur_Creature",
+          "box": [
+            530.0,
+            310.0,
+            755.0,
+            735.0
+          ],
+          "face_box": null,
+          "pose": "standing on ground",
+          "holding": "none",
+          "emotion_note": "none",
+          "visible": "full_body",
+          "facing": "back",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "none_visible",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "White_Fur_Creature",
+        "height_ratio": 0.225,
+        "center_x": 0.522,
+        "center_y": 0.642,
+        "bottom_y": 0.755
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 73,
+      "t0": 125.167,
+      "dur": 1.633,
+      "shot_size": "ms",
+      "camera_angle": "low",
+      "setting": "grassland",
+      "focus_object": "Giant_Bird_Creature",
+      "background": {
+        "place_type": "grassland",
+        "layout": "giant bird head in top center, large brown creature in foreground",
+        "key_objects": [
+          {
+            "name": "pine_tree",
+            "box": [
+              325.0,
+              0.0,
+              865.0,
+              245.0
+            ],
+            "color_hex": "#228b22"
+          }
+        ],
+        "floor": "dark ground",
+        "walls": "none",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "clear blue sky",
+        "depth": "deep",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "Giant_Bird_Creature",
+          "box": [
+            135.0,
+            415.0,
+            335.0,
+            710.0
+          ],
+          "face_box": [
+            150.0,
+            415.0,
+            270.0,
+            580.0
+          ],
+          "pose": "head looking left",
+          "holding": "none",
+          "emotion_note": "none",
+          "visible": "upper_body",
+          "facing": "side_left",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "none_visible",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "Giant_Bird_Creature",
+        "height_ratio": 0.2,
+        "center_x": 0.562,
+        "center_y": 0.235,
+        "bottom_y": 0.335
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 74,
+      "t0": 126.8,
+      "dur": 1.267,
+      "shot_size": "ws",
+      "camera_angle": "eye",
+      "setting": "farm_gate",
+      "focus_object": "Brown_Hair_Explorer",
+      "background": {
+        "place_type": "farm_gate",
+        "layout": "gate in center, field behind, mountains in distance",
+        "key_objects": [
+          {
+            "name": "wooden_gate",
+            "box": [
+              555.0,
+              265.0,
+              695.0,
+              445.0
+            ],
+            "color_hex": "#8b4513"
+          },
+          {
+            "name": "fence_post",
+            "box": [
+              520.0,
+              815.0,
+              715.0,
+              860.0
+            ],
+            "color_hex": "#8b4513"
+          }
+        ],
+        "floor": "stone path",
+        "walls": "none",
+        "lighting": "sunset",
+        "sky_or_ceiling": "orange sunset sky",
+        "depth": "deep",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "Brown_Hair_Explorer",
+          "box": [
+            545.0,
+            485.0,
+            675.0,
+            625.0
+          ],
+          "face_box": [
+            545.0,
+            545.0,
+            580.0,
+            585.0
+          ],
+          "pose": "standing facing camera",
+          "holding": "none",
+          "emotion_note": "none",
+          "visible": "full_body",
+          "facing": "front",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "Brown_Hair_Explorer",
+        "height_ratio": 0.13,
+        "center_x": 0.555,
+        "center_y": 0.61,
+        "bottom_y": 0.675
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 75,
+      "t0": 128.067,
+      "dur": 1.9,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "grassland",
+      "focus_object": "Brown_Hair_Explorer_V4",
+      "background": {
+        "place_type": "grassland",
+        "layout": "grassy_field_with_fence_and_mountains_in_distance",
+        "key_objects": [
+          {
+            "name": "wooden_fence",
+            "box": [
+              395.0,
+              0.0,
+              698.0,
+              386.0
+            ],
+            "color_hex": "#8b4513"
+          }
+        ],
+        "floor": "green_grass",
+        "walls": "none",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "clear_blue_sky",
+        "depth": "deep",
+        "effects": "none"
+      },
+      "effects": [
+        {
+          "type": "glow",
+          "box": [
+            498.0,
+            154.0,
+            715.0,
+            567.0
+          ],
+          "note": "glowing_yellow_orb_held_by_character"
+        }
+      ],
+      "characters": [
+        {
+          "label": "Brown_Hair_Explorer_V4",
+          "box": [
+            340.0,
+            154.0,
+            870.0,
+            898.0
+          ],
+          "face_box": [
+            340.0,
+            400.0,
+            500.0,
+            650.0
+          ],
+          "pose": "holding_glowing_orb_with_both_hands",
+          "holding": "glowing_orb",
+          "emotion_note": "cheerful",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "happy",
+          "mouth": "open_small",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "hold_item"
+        }
+      ],
+      "main_subject": {
+        "label": "Brown_Hair_Explorer_V4",
+        "height_ratio": 0.53,
+        "center_x": 0.526,
+        "center_y": 0.605,
+        "bottom_y": 0.87
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 76,
+      "t0": 129.967,
+      "dur": 1.266,
+      "shot_size": "ws",
+      "camera_angle": "low",
+      "setting": "timbered_house_exterior",
+      "focus_object": "Mossy_Giant_Bird",
+      "background": {
+        "place_type": "timbered_house_exterior",
+        "layout": "house_on_left_giant_bird_in_center_field_background",
+        "key_objects": [
+          {
+            "name": "timbered_house",
+            "box": [
+              320.0,
+              0.0,
+              930.0,
+              310.0
+            ],
+            "color_hex": "#ffffff"
+          },
+          {
+            "name": "wooden_barrel",
+            "box": [
+              850.0,
+              280.0,
+              935.0,
+              440.0
+            ],
+            "color_hex": "#d2691e"
+          }
+        ],
+        "floor": "stone_path",
+        "walls": "white_plaster_with_brown_beams",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "clear_blue_sky",
+        "depth": "deep",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "Mossy_Giant_Bird",
+          "box": [
+            250.0,
+            380.0,
+            850.0,
+            750.0
+          ],
+          "face_box": [
+            250.0,
+            450.0,
+            350.0,
+            550.0
+          ],
+          "pose": "standing_tall",
+          "holding": "none",
+          "emotion_note": "none",
+          "visible": "full_body",
+          "facing": "front",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "none_visible",
+          "action": "idle"
+        },
+        {
+          "label": "Brown_Hair_Explorer_V4",
+          "box": [
+            800.0,
+            750.0,
+            950.0,
+            950.0
+          ],
+          "face_box": [
+            800.0,
+            820.0,
+            860.0,
+            880.0
+          ],
+          "pose": "standing_small_in_foreground",
+          "holding": "glowing_orb",
+          "emotion_note": "none",
+          "visible": "full_body",
+          "facing": "front",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "Mossy_Giant_Bird",
+        "height_ratio": 0.6,
+        "center_x": 0.565,
+        "center_y": 0.55,
+        "bottom_y": 0.85
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 77,
+      "t0": 131.233,
+      "dur": 1.967,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "timbered_house_exterior",
+      "focus_object": "wooden_barrel",
+      "background": {
+        "place_type": "timbered_house_exterior",
+        "layout": "house_with_red_door_and_barrel_on_grass",
+        "key_objects": [
+          {
+            "name": "red_door",
+            "box": [
+              120.0,
+              420.0,
+              400.0,
+              680.0
+            ],
+            "color_hex": "#ff0000"
+          },
+          {
+            "name": "wooden_barrel",
+            "box": [
+              320.0,
+              760.0,
+              520.0,
+              990.0
+            ],
+            "color_hex": "#d2691e"
+          }
+        ],
+        "floor": "green_grass",
+        "walls": "stone_texture_with_red_door",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "none",
+        "depth": "medium",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [],
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 78,
+      "t0": 133.2,
+      "dur": 1.633,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "timbered_house_exterior",
+      "focus_object": "White_Shirt_Boy",
+      "background": {
+        "place_type": "timbered_house_exterior",
+        "layout": "house with red door behind, wooden fence in foreground",
+        "key_objects": [
+          {
+            "name": "wooden_fence",
+            "box": [
+              183.0,
+              0.0,
+              1000.0,
+              312.0
+            ],
+            "color_hex": "#8b5a2b"
+          },
+          {
+            "name": "tree_stump",
+            "box": [
+              545.0,
+              311.0,
+              667.0,
+              545.0
+            ],
+            "color_hex": "#654321"
+          }
+        ],
+        "floor": "grass",
+        "walls": "white_plaster_with_timber_beams",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "clear_sky",
+        "depth": "medium",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "White_Shirt_Boy",
+          "box": [
+            316.0,
+            285.0,
+            575.0,
+            645.0
+          ],
+          "face_box": [
+            316.0,
+            321.0,
+            400.0,
+            485.0
+          ],
+          "pose": "sitting on tree stump",
+          "holding": "none",
+          "emotion_note": "neutral",
+          "visible": "upper_body",
+          "facing": "three_quarter_right",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "sit"
+        }
+      ],
+      "main_subject": {
+        "label": "White_Shirt_Boy",
+        "height_ratio": 0.259,
+        "center_x": 0.465,
+        "center_y": 0.446,
+        "bottom_y": 0.575
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 79,
+      "t0": 134.833,
+      "dur": 2.8,
+      "shot_size": "ws",
+      "camera_angle": "eye",
+      "setting": "timbered_house_exterior",
+      "focus_object": "White_Shirt_Boy",
+      "background": {
+        "place_type": "timbered_house_exterior",
+        "layout": "row of timbered houses, street lamps, wooden fence",
+        "key_objects": [
+          {
+            "name": "street_lamp",
+            "box": [
+              308.0,
+              328.0,
+              602.0,
+              393.0
+            ],
+            "color_hex": "#000000"
+          },
+          {
+            "name": "frozen_creature",
+            "box": [
+              394.0,
+              71.0,
+              575.0,
+              353.0
+            ],
+            "color_hex": "#b0c4de"
+          }
+        ],
+        "floor": "wooden_planks",
+        "walls": "timbered_facade",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "clear_sky",
+        "depth": "deep",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "White_Shirt_Boy",
+          "box": [
+            434.0,
+            428.0,
+            688.0,
+            688.0
+          ],
+          "face_box": [
+            434.0,
+            489.0,
+            503.0,
+            617.0
+          ],
+          "pose": "walking along the street",
+          "holding": "none",
+          "emotion_note": "neutral",
+          "visible": "full_body",
+          "facing": "side_right",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "walk"
+        }
+      ],
+      "main_subject": {
+        "label": "White_Shirt_Boy",
+        "height_ratio": 0.254,
+        "center_x": 0.558,
+        "center_y": 0.561,
+        "bottom_y": 0.688
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 80,
+      "t0": 137.633,
+      "dur": 1.43,
+      "shot_size": "mcu",
+      "camera_angle": "eye",
+      "setting": "grassland",
+      "focus_object": "Brown_Hair_Explorer",
+      "background": {
+        "place_type": "grassland",
+        "layout": "grassy field with trees and wooden fence in background",
+        "key_objects": [
+          {
+            "name": "wooden_barrel",
+            "box": [
+              394.0,
+              21.0,
+              558.0,
+              306.0
+            ],
+            "color_hex": "#a0522d"
+          },
+          {
+            "name": "wooden_fence",
+            "box": [
+              358.0,
+              353.0,
+              421.0,
+              999.0
+            ],
+            "color_hex": "#8b5a2b"
+          }
+        ],
+        "floor": "grass",
+        "walls": "none",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "clear_sky",
+        "depth": "medium",
+        "effects": "none"
+      },
+      "effects": [
+        {
+          "type": "glow",
+          "box": [
+            535.0,
+            10.0,
+            835.0,
+            595.0
+          ],
+          "note": "yellow glowing orb held by character"
+        }
+      ],
+      "characters": [
+        {
+          "label": "Brown_Hair_Explorer",
+          "box": [
+            358.0,
+            10.0,
+            1000.0,
+            959.0
+          ],
+          "face_box": [
+            358.0,
+            345.0,
+            553.0,
+            665.0
+          ],
+          "pose": "holding glowing orb with both hands",
+          "holding": "glowing_orb",
+          "emotion_note": "excited",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "happy",
+          "mouth": "open_wide",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "hold_item"
+        }
+      ],
+      "main_subject": {
+        "label": "Brown_Hair_Explorer",
+        "height_ratio": 0.642,
+        "center_x": 0.484,
+        "center_y": 0.679,
+        "bottom_y": 1.0
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
     }
   ],
-  "model_calls": 8
+  "model_calls": 25
 }

@@ -1,139 +1,259 @@
 {
   "reel_id": "DgUhT6NtUcg",
+  "schema": 3,
   "complete": true,
   "roster": {
-    "Girl_white_shirt": {
+    "girl_long_hair": {
       "first_cut": 0,
       "appearance": {
-        "hair_style": "long_black_hair_with_hair_clips",
+        "hair_style": "long_straight",
         "hair_color_name": "black",
-        "hair_hex": "#1b1919",
-        "skin_hex": "#d9a066",
-        "top_desc": "white t-shirt",
-        "top_color_name": "white",
-        "top_hex": "#f5f5f5",
+        "hair_hex": "#000000",
+        "skin_hex": "#f5d0a9",
+        "top_desc": "light beige sweater",
+        "top_color_name": "beige",
+        "top_hex": "#f5f5dc",
         "top_pattern": "solid",
         "bottom_desc": "blue jeans",
         "bottom_color_name": "blue",
-        "bottom_hex": "#6b8296",
+        "bottom_hex": "#87ceeb",
         "shoes": "white sneakers",
         "accessories": [],
-        "face_style": "default",
+        "face_style": "classic",
         "body_type": "classic_blocky",
-        "notable": null
+        "notable": "wearing glasses"
       }
     },
-    "Firefighter_man": {
+    "officer_hat": {
       "first_cut": 0,
       "appearance": {
-        "hair_style": "short_brown_hair",
+        "hair_style": "short_brown",
         "hair_color_name": "brown",
-        "hair_hex": "#5e3c28",
-        "skin_hex": "#d6995e",
-        "top_desc": "firefighter jacket with high-vis stripes and red hat",
-        "top_color_name": "dark_blue",
-        "top_hex": "#2c333b",
-        "top_pattern": "striped",
-        "bottom_desc": "blue jeans",
-        "bottom_color_name": "blue",
-        "bottom_hex": "#3d5570",
+        "hair_hex": "#8b4513",
+        "skin_hex": "#d2b48c",
+        "top_desc": "dark grey uniform jacket",
+        "top_color_name": "grey",
+        "top_hex": "#4a4a4a",
+        "top_pattern": "solid",
+        "bottom_desc": "dark trousers",
+        "bottom_color_name": "black",
+        "bottom_hex": "#000000",
         "shoes": "black shoes",
         "accessories": [
-          "firefighter hat"
+          "police_hat"
         ],
-        "face_style": "default",
+        "face_style": "classic",
         "body_type": "classic_blocky",
-        "notable": null
+        "notable": "wearing a police cap"
       }
     },
-    "Teacher_glasses": {
+    "girl_grey_hair": {
       "first_cut": 0,
       "appearance": {
-        "hair_style": "grey_medium_hair_tied_back",
+        "hair_style": "long_straight",
         "hair_color_name": "grey",
-        "hair_hex": "#9e9e9e",
-        "skin_hex": "#e3b281",
-        "top_desc": "beige long sleeve shirt",
+        "hair_hex": "#a9a9a9",
+        "skin_hex": "#f5d0a9",
+        "top_desc": "light beige long sleeve shirt",
         "top_color_name": "beige",
-        "top_hex": "#e3d2bd",
+        "top_hex": "#f5f5dc",
         "top_pattern": "solid",
-        "bottom_desc": "brown trousers",
+        "bottom_desc": "brown pants",
         "bottom_color_name": "brown",
-        "bottom_hex": "#8c7359",
-        "shoes": "brown shoes",
+        "bottom_hex": "#a0522d",
+        "shoes": "other",
         "accessories": [
           "glasses"
         ],
-        "face_style": "glasses and smile",
+        "face_style": "classic",
         "body_type": "classic_blocky",
-        "notable": null
+        "notable": "wearing glasses"
       }
     },
-    "Coach_whistle": {
-      "first_cut": 0,
+    "firefighter_male": {
+      "first_cut": 3,
       "appearance": {
-        "hair_style": "spiky_red_hair",
-        "hair_color_name": "red",
-        "hair_hex": "#8a1f11",
-        "skin_hex": "#d49a62",
-        "top_desc": "black athletic jacket with white accents",
+        "hair_style": "short_black",
+        "hair_color_name": "black",
+        "hair_hex": "#000000",
+        "skin_hex": "#f5d5b5",
+        "top_desc": "black jacket with yellow reflective stripes",
         "top_color_name": "black",
-        "top_hex": "#1f2226",
-        "top_pattern": "striped",
-        "bottom_desc": "black athletic pants",
+        "top_hex": "#1a1a1a",
+        "top_pattern": "other",
+        "bottom_desc": "blue jeans",
+        "bottom_color_name": "blue",
+        "bottom_hex": "#2e5a8a",
+        "shoes": "unknown",
+        "accessories": [
+          "red firefighter helmet"
+        ],
+        "face_style": "classic",
+        "body_type": "classic_blocky",
+        "notable": "wearing a red helmet"
+      }
+    },
+    "coach_male": {
+      "first_cut": 3,
+      "appearance": {
+        "hair_style": "spiky_red",
+        "hair_color_name": "red",
+        "hair_hex": "#8b0000",
+        "skin_hex": "#f5d5b5",
+        "top_desc": "black athletic shirt with white trim",
+        "top_color_name": "black",
+        "top_hex": "#000000",
+        "top_pattern": "other",
+        "bottom_desc": "black shorts",
         "bottom_color_name": "black",
-        "bottom_hex": "#1c1c1c",
-        "shoes": "black shoes",
+        "bottom_hex": "#000000",
+        "shoes": "unknown",
         "accessories": [
           "whistle"
         ],
-        "face_style": "default",
+        "face_style": "classic",
         "body_type": "classic_blocky",
-        "notable": null
+        "notable": "holding a whistle in mouth"
       }
     },
-    "Boy_blue_hoodie": {
-      "first_cut": 0,
+    "boy_red_cap": {
+      "first_cut": 6,
       "appearance": {
-        "hair_style": "dark_messy_hair_with_red_cap",
+        "hair_style": "short_dark",
         "hair_color_name": "black",
-        "hair_hex": "#211c1c",
-        "skin_hex": "#d69a62",
-        "top_desc": "blue hoodie",
+        "hair_hex": "#222222",
+        "skin_hex": "#f8d9a8",
+        "top_desc": "blue_hoodie",
         "top_color_name": "blue",
-        "top_hex": "#244287",
+        "top_hex": "#2b459c",
         "top_pattern": "solid",
-        "bottom_desc": "brown trousers",
-        "bottom_color_name": "brown",
-        "bottom_hex": "#8c7359",
-        "shoes": "red and white sneakers",
+        "bottom_desc": "dark_pants",
+        "bottom_color_name": "dark",
+        "bottom_hex": "#444444",
+        "shoes": "red_white_sneakers",
         "accessories": [
-          "red cap"
+          "red_cap"
         ],
-        "face_style": "smug expression",
+        "face_style": "classic",
         "body_type": "classic_blocky",
-        "notable": null
+        "notable": "main_character_in_classroom"
       }
     },
-    "Girl_yellow_hoodie": {
+    "elderly_woman": {
+      "first_cut": 15,
+      "appearance": {
+        "hair_style": "bob",
+        "hair_color_name": "white",
+        "hair_hex": "#ffffff",
+        "skin_hex": "#f5d0a9",
+        "top_desc": "long sleeve shirt",
+        "top_color_name": "beige",
+        "top_hex": "#f5f5dc",
+        "top_pattern": "solid",
+        "bottom_desc": "pants",
+        "bottom_color_name": "brown",
+        "bottom_hex": "#a0522d",
+        "shoes": "none_visible",
+        "accessories": [
+          "glasses",
+          "straw_hat"
+        ],
+        "face_style": "classic",
+        "body_type": "classic_blocky",
+        "notable": "elderly appearance"
+      }
+    },
+    "boy_blue_hoodie": {
+      "first_cut": 15,
+      "appearance": {
+        "hair_style": "messy",
+        "hair_color_name": "black",
+        "hair_hex": "#000000",
+        "skin_hex": "#f5d0a9",
+        "top_desc": "hoodie",
+        "top_color_name": "blue",
+        "top_hex": "#0000ff",
+        "top_pattern": "solid",
+        "bottom_desc": "pants",
+        "bottom_color_name": "grey",
+        "bottom_hex": "#808080",
+        "shoes": "red_sneakers",
+        "accessories": [
+          "red_cap"
+        ],
+        "face_style": "classic",
+        "body_type": "classic_blocky",
+        "notable": "null"
+      }
+    },
+    "girl_grey_hair_hat": {
+      "first_cut": 18,
+      "appearance": {
+        "hair_style": "straight_bob",
+        "hair_color_name": "grey",
+        "hair_hex": "#b0b0b0",
+        "skin_hex": "#f5d5c5",
+        "top_desc": "white_long_sleeve",
+        "top_color_name": "white",
+        "top_hex": "#ffffff",
+        "top_pattern": "solid",
+        "bottom_desc": "beige_pants",
+        "bottom_color_name": "beige",
+        "bottom_hex": "#d2b48c",
+        "shoes": "brown_boots",
+        "accessories": [
+          "straw_hat",
+          "glasses"
+        ],
+        "face_style": "classic",
+        "body_type": "classic_blocky",
+        "notable": "wearing_straw_hat"
+      }
+    },
+    "girl_grey_hair_plaid": {
+      "first_cut": 18,
+      "appearance": {
+        "hair_style": "straight_bob",
+        "hair_color_name": "grey",
+        "hair_hex": "#b0b0b0",
+        "skin_hex": "#f5d5c5",
+        "top_desc": "red_white_plaid_shirt",
+        "top_color_name": "red",
+        "top_hex": "#ff0000",
+        "top_pattern": "plaid",
+        "bottom_desc": "brown_pants",
+        "bottom_color_name": "brown",
+        "bottom_hex": "#8b4513",
+        "shoes": "brown_boots",
+        "accessories": [
+          "glasses"
+        ],
+        "face_style": "classic",
+        "body_type": "classic_blocky",
+        "notable": "wearing_plaid_shirt"
+      }
+    },
+    "girl_grey_hair_glasses": {
       "first_cut": 24,
       "appearance": {
-        "hair_style": "long_blonde_hair",
-        "hair_color_name": "blonde",
-        "hair_hex": "#e5c365",
-        "skin_hex": "#f5d1b0",
-        "top_desc": "yellow hoodie jacket",
-        "top_color_name": "yellow",
-        "top_hex": "#e6d538",
+        "hair_style": "straight_bob",
+        "hair_color_name": "grey",
+        "hair_hex": "#808080",
+        "skin_hex": "#f5d5c3",
+        "top_desc": "long_sleeve_sweater",
+        "top_color_name": "beige",
+        "top_hex": "#f5f5dc",
         "top_pattern": "solid",
-        "bottom_desc": "red pants",
-        "bottom_color_name": "red",
-        "bottom_hex": "#c42121",
-        "shoes": "red shoes",
-        "accessories": [],
-        "face_style": "blocky face",
+        "bottom_desc": "loose_pants",
+        "bottom_color_name": "beige",
+        "bottom_hex": "#d2b48c",
+        "shoes": "none",
+        "accessories": [
+          "glasses"
+        ],
+        "face_style": "classic_blocky",
         "body_type": "classic_blocky",
-        "notable": "wearing bright yellow outerwear"
+        "notable": "waving"
       }
     }
   },
@@ -144,42 +264,66 @@
       "dur": 5.233,
       "shot_size": "ms",
       "camera_angle": "eye",
-      "setting": "school exterior doorway",
-      "focus_object": "doorway",
+      "setting": "school_courtyard",
+      "focus_object": "girl_long_hair",
+      "background": {
+        "place_type": "school_courtyard",
+        "layout": "brick wall with door in center, windows on sides, grass in foreground",
+        "key_objects": [
+          {
+            "name": "door",
+            "box": [
+              358.0,
+              382.0,
+              608.0,
+              617.0
+            ],
+            "color_hex": "#ffffff"
+          }
+        ],
+        "floor": "grass",
+        "walls": "red brick",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "none",
+        "depth": "medium",
+        "effects": "none"
+      },
+      "effects": [],
       "characters": [
         {
-          "label": "Girl_white_shirt",
+          "label": "girl_long_hair",
           "box": [
-            468.0,
-            366.0,
-            612.0,
-            554.0
+            467.0,
+            377.0,
+            613.0,
+            597.0
           ],
           "face_box": [
-            468.0,
-            441.0,
-            527.0,
-            534.0
+            478.0,
+            467.0,
+            523.0,
+            524.0
           ],
-          "pose": "Standing in doorway waving with one arm raised",
-          "holding": "",
-          "emotion_note": "",
-          "visible": "upper_body",
+          "pose": "standing in doorway",
+          "holding": "none",
+          "emotion_note": "neutral",
+          "visible": "full_body",
           "facing": "front",
           "expression": "neutral",
-          "mouth": "smile",
+          "mouth": "closed",
           "eyes": "open",
           "brows": "neutral",
-          "action": "wave"
+          "action": "idle"
         }
       ],
       "main_subject": {
-        "label": "Girl_white_shirt",
-        "height_ratio": 0.144,
-        "center_x": 0.46,
+        "label": "girl_long_hair",
+        "height_ratio": 0.146,
+        "center_x": 0.487,
         "center_y": 0.54,
-        "bottom_y": 0.612
-      }
+        "bottom_y": 0.613
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
     },
     {
       "cut_index": 1,
@@ -187,42 +331,66 @@
       "dur": 2.167,
       "shot_size": "ms",
       "camera_angle": "eye",
-      "setting": "school exterior doorway",
-      "focus_object": "doorway",
+      "setting": "school_courtyard",
+      "focus_object": "officer_hat",
+      "background": {
+        "place_type": "school_courtyard",
+        "layout": "brick wall with door in center, windows on sides",
+        "key_objects": [
+          {
+            "name": "door",
+            "box": [
+              373.0,
+              396.0,
+              623.0,
+              612.0
+            ],
+            "color_hex": "#f0e68c"
+          }
+        ],
+        "floor": "pavement",
+        "walls": "red brick",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "none",
+        "depth": "medium",
+        "effects": "none"
+      },
+      "effects": [],
       "characters": [
         {
-          "label": "Firefighter_man",
+          "label": "officer_hat",
           "box": [
-            443.0,
-            325.0,
-            712.0,
-            617.0
+            444.0,
+            335.0,
+            710.0,
+            600.0
           ],
           "face_box": [
-            480.0,
-            386.0,
-            533.0,
-            483.0
+            478.0,
+            388.0,
+            534.0,
+            498.0
           ],
-          "pose": "Standing outside doorway waving hand up",
-          "holding": "",
-          "emotion_note": "",
+          "pose": "waving hand",
+          "holding": "none",
+          "emotion_note": "neutral",
           "visible": "full_body",
-          "facing": "three_quarter_left",
+          "facing": "front",
           "expression": "neutral",
-          "mouth": "smile",
-          "eyes": "open",
+          "mouth": "closed",
+          "eyes": "closed",
           "brows": "neutral",
           "action": "wave"
         }
       ],
       "main_subject": {
-        "label": "Firefighter_man",
-        "height_ratio": 0.269,
-        "center_x": 0.471,
-        "center_y": 0.578,
-        "bottom_y": 0.712
-      }
+        "label": "officer_hat",
+        "height_ratio": 0.266,
+        "center_x": 0.468,
+        "center_y": 0.577,
+        "bottom_y": 0.71
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
     },
     {
       "cut_index": 2,
@@ -230,111 +398,133 @@
       "dur": 3.633,
       "shot_size": "ms",
       "camera_angle": "eye",
-      "setting": "school doorway interior view",
-      "focus_object": "doorway",
+      "setting": "indoor_room",
+      "focus_object": "girl_grey_hair",
+      "background": {
+        "place_type": "indoor_room",
+        "layout": "doorway looking into classroom with bunting",
+        "key_objects": [
+          {
+            "name": "bunting",
+            "box": [
+              287.0,
+              230.0,
+              420.0,
+              768.0
+            ],
+            "color_hex": "#ff0000"
+          }
+        ],
+        "floor": "wood",
+        "walls": "brick",
+        "lighting": "warm_indoor",
+        "sky_or_ceiling": "none",
+        "depth": "medium",
+        "effects": "none"
+      },
+      "effects": [],
       "characters": [
         {
-          "label": "Teacher_glasses",
+          "label": "girl_grey_hair",
           "box": [
-            422.0,
-            180.0,
-            874.0,
-            801.0
+            405.0,
+            183.0,
+            875.0,
+            798.0
           ],
           "face_box": [
-            460.0,
-            229.0,
-            541.0,
-            477.0
+            467.0,
+            226.0,
+            538.0,
+            467.0
           ],
-          "pose": "Leaning through doorway with arm raised",
-          "holding": "",
-          "emotion_note": "",
+          "pose": "waving hand",
+          "holding": "none",
+          "emotion_note": "neutral",
           "visible": "upper_body",
-          "facing": "three_quarter_left",
-          "expression": "happy",
-          "mouth": "smile",
-          "eyes": "open",
+          "facing": "front",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "closed",
           "brows": "neutral",
           "action": "wave"
         }
       ],
       "main_subject": {
-        "label": "Teacher_glasses",
-        "height_ratio": 0.452,
+        "label": "girl_grey_hair",
+        "height_ratio": 0.47,
         "center_x": 0.49,
-        "center_y": 0.648,
-        "bottom_y": 0.874
-      }
+        "center_y": 0.64,
+        "bottom_y": 0.875
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
     },
     {
       "cut_index": 3,
       "t0": 11.1,
       "dur": 10.833,
-      "shot_size": "ms",
-      "camera_angle": "other",
-      "camera_angle_raw": "side_left",
-      "setting": "school interior doorway",
-      "focus_object": "hug",
+      "shot_size": "mcu",
+      "camera_angle": "eye",
+      "setting": "indoor_room",
+      "focus_object": "firefighter_male",
+      "background": {
+        "place_type": "indoor_room",
+        "layout": "classroom with drawings on wall, door frame on right",
+        "key_objects": [
+          {
+            "name": "drawings",
+            "box": [
+              120.0,
+              100.0,
+              320.0,
+              330.0
+            ],
+            "color_hex": "#ffffff"
+          }
+        ],
+        "floor": "white tile",
+        "walls": "grey",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "white ceiling",
+        "depth": "medium",
+        "effects": "none"
+      },
+      "effects": [],
       "characters": [
         {
-          "label": "Firefighter_man",
+          "label": "firefighter_male",
           "box": [
-            294.0,
+            290.0,
             0.0,
-            875.0,
-            415.0
+            870.0,
+            340.0
           ],
           "face_box": [
-            460.0,
-            138.0,
-            507.0,
-            304.0
+            450.0,
+            0.0,
+            580.0,
+            220.0
           ],
-          "pose": "Hugging another character",
-          "holding": "",
-          "emotion_note": "",
+          "pose": "hugging another character",
+          "holding": "none",
+          "emotion_note": "neutral",
           "visible": "upper_body",
           "facing": "three_quarter_right",
           "expression": "neutral",
           "mouth": "closed",
           "eyes": "open",
           "brows": "neutral",
-          "action": "hug"
-        },
-        {
-          "label": "Girl_white_shirt",
-          "box": [
-            408.0,
-            185.0,
-            874.0,
-            537.0
-          ],
-          "face_box": [
-            470.0,
-            252.0,
-            556.0,
-            482.0
-          ],
-          "pose": "Being hugged while raising an arm",
-          "holding": "",
-          "emotion_note": "",
-          "visible": "upper_body",
-          "facing": "three_quarter_left",
-          "expression": "happy",
-          "mouth": "smile",
-          "eyes": "closed",
-          "brows": "neutral",
-          "action": "hug"
+          "action": "idle"
         }
       ],
       "main_subject": {
-        "label": "Firefighter_man",
-        "height_ratio": 0.581,
-        "center_x": 0.207,
-        "center_y": 0.585,
-        "bottom_y": 0.875
-      }
+        "label": "firefighter_male",
+        "height_ratio": 0.58,
+        "center_x": 0.17,
+        "center_y": 0.58,
+        "bottom_y": 0.87
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
     },
     {
       "cut_index": 4,
@@ -342,52 +532,100 @@
       "dur": 2.267,
       "shot_size": "ms",
       "camera_angle": "eye",
-      "setting": "school gymnasium",
-      "focus_object": "coach",
+      "setting": "indoor_room",
+      "focus_object": "coach_male",
+      "background": {
+        "place_type": "indoor_room",
+        "layout": "gymnasium with wooden floor and blue wall panels",
+        "key_objects": [
+          {
+            "name": "basketball_hoop",
+            "box": [
+              330.0,
+              940.0,
+              370.0,
+              1000.0
+            ],
+            "color_hex": "#ffffff"
+          }
+        ],
+        "floor": "polished wood",
+        "walls": "grey with blue panels",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "exposed rafters",
+        "depth": "deep",
+        "effects": "none"
+      },
+      "effects": [],
       "characters": [
         {
-          "label": "Coach_whistle",
+          "label": "coach_male",
           "box": [
-            378.0,
-            115.0,
-            875.0,
-            833.0
+            370.0,
+            150.0,
+            850.0,
+            830.0
           ],
           "face_box": [
-            473.0,
-            241.0,
-            608.0,
-            527.0
+            420.0,
+            250.0,
+            580.0,
+            530.0
           ],
-          "pose": "Holding whistle to mouth in gym",
+          "pose": "standing with whistle in mouth",
           "holding": "whistle",
-          "emotion_note": "",
+          "emotion_note": "focused",
           "visible": "upper_body",
-          "facing": "three_quarter_left",
+          "facing": "three_quarter_right",
           "expression": "neutral",
           "mouth": "closed",
           "eyes": "open",
           "brows": "neutral",
-          "action": "hold_item"
+          "action": "idle"
         }
       ],
       "main_subject": {
-        "label": "Coach_whistle",
-        "height_ratio": 0.497,
-        "center_x": 0.474,
-        "center_y": 0.626,
-        "bottom_y": 0.875
-      }
+        "label": "coach_male",
+        "height_ratio": 0.48,
+        "center_x": 0.49,
+        "center_y": 0.61,
+        "bottom_y": 0.85
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
     },
     {
       "cut_index": 5,
       "t0": 24.2,
       "dur": 1.867,
-      "shot_size": "ws",
+      "shot_size": "ms",
       "camera_angle": "eye",
-      "setting": "classroom with pet cage foreground",
-      "focus_object": "hamster wheel",
-      "characters": []
+      "setting": "indoor_room",
+      "focus_object": "hamster_cage",
+      "background": {
+        "place_type": "indoor_room",
+        "layout": "classroom with cage in foreground, door in background",
+        "key_objects": [
+          {
+            "name": "hamster_cage",
+            "box": [
+              290.0,
+              300.0,
+              600.0,
+              1000.0
+            ],
+            "color_hex": "#a0a0a0"
+          }
+        ],
+        "floor": "white tile",
+        "walls": "beige",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "white ceiling",
+        "depth": "medium",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [],
+      "model_used": "gemini:gemini-3.1-flash-lite"
     },
     {
       "cut_index": 6,
@@ -395,180 +633,111 @@
       "dur": 7.5,
       "shot_size": "ms",
       "camera_angle": "eye",
-      "setting": "classroom doorway",
-      "focus_object": "Boy_blue_hoodie",
+      "setting": "indoor_room",
+      "focus_object": "boy_red_cap",
+      "background": {
+        "place_type": "indoor_room",
+        "layout": "classroom_with_bunting_on_ceiling_and_papers_on_walls",
+        "key_objects": [
+          {
+            "name": "bunting",
+            "box": [
+              280.0,
+              200.0,
+              450.0,
+              800.0
+            ],
+            "color_hex": "#ff0000"
+          }
+        ],
+        "floor": "dark_wood",
+        "walls": "covered_in_papers",
+        "lighting": "warm_indoor",
+        "sky_or_ceiling": "white_tiled_ceiling",
+        "depth": "medium",
+        "effects": "none"
+      },
+      "effects": [],
       "characters": [
         {
-          "label": "Boy_blue_hoodie",
+          "label": "boy_red_cap",
           "box": [
-            426.0,
-            268.0,
-            821.0,
-            721.0
+            425.0,
+            275.0,
+            825.0,
+            725.0
           ],
           "face_box": [
-            471.0,
-            392.0,
-            556.0,
-            500.0
+            425.0,
+            380.0,
+            550.0,
+            570.0
           ],
-          "pose": "Standing in doorway talking with confident expression",
-          "holding": "",
-          "emotion_note": "",
+          "pose": "standing_facing_camera",
+          "holding": "none",
+          "emotion_note": "excited",
           "visible": "upper_body",
           "facing": "front",
-          "expression": "smug",
-          "mouth": "open_small",
-          "eyes": "closed",
+          "expression": "happy",
+          "mouth": "open_wide",
+          "eyes": "open",
           "brows": "neutral",
           "action": "talk"
         }
       ],
       "main_subject": {
-        "label": "Boy_blue_hoodie",
-        "height_ratio": 0.395,
-        "center_x": 0.494,
-        "center_y": 0.624,
-        "bottom_y": 0.821
-      }
+        "label": "boy_red_cap",
+        "height_ratio": 0.4,
+        "center_x": 0.5,
+        "center_y": 0.625,
+        "bottom_y": 0.825
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
     },
     {
       "cut_index": 7,
       "t0": 33.567,
       "dur": 6.6,
-      "shot_size": "ws",
-      "camera_angle": "high",
-      "setting": "crowded classroom",
-      "focus_object": "classroom overview",
-      "characters": [
-        {
-          "label": "Teacher_glasses",
-          "box": [
-            463.0,
-            406.0,
-            519.0,
-            514.0
-          ],
-          "face_box": [
-            475.0,
-            448.0,
-            510.0,
-            512.0
-          ],
-          "pose": "Standing near the back of the classroom",
-          "holding": "",
-          "emotion_note": "",
-          "visible": "upper_body",
-          "facing": "front",
-          "expression": "neutral",
-          "mouth": "smile",
-          "eyes": "open",
-          "brows": "neutral",
-          "action": "idle"
-        }
-      ],
-      "main_subject": {
-        "label": "Teacher_glasses",
-        "height_ratio": 0.056,
-        "center_x": 0.46,
-        "center_y": 0.491,
-        "bottom_y": 0.519
-      }
-    },
-    {
-      "cut_index": 8,
-      "t0": 40.167,
-      "dur": 2.966,
-      "shot_size": "ws",
+      "shot_size": "crowd",
       "camera_angle": "eye",
-      "setting": "classroom",
-      "focus_object": "Teacher_glasses",
+      "setting": "indoor_room",
+      "focus_object": "classroom_students",
+      "background": {
+        "place_type": "indoor_room",
+        "layout": "classroom_with_desks_and_students_facing_front",
+        "key_objects": [
+          {
+            "name": "desk",
+            "box": [
+              550.0,
+              100.0,
+              750.0,
+              350.0
+            ],
+            "color_hex": "#8b4513"
+          }
+        ],
+        "floor": "dark_wood",
+        "walls": "tan_walls",
+        "lighting": "warm_indoor",
+        "sky_or_ceiling": "white_tiled_ceiling",
+        "depth": "deep",
+        "effects": "none"
+      },
+      "effects": [],
       "characters": [
         {
-          "label": "Teacher_glasses",
+          "label": "boy_red_cap",
           "box": [
-            501.0,
-            561.0,
-            632.0,
-            619.0
+            710.0,
+            250.0,
+            875.0,
+            540.0
           ],
-          "face_box": [
-            514.0,
-            573.0,
-            561.0,
-            612.0
-          ],
-          "pose": "standing behind desk facing left",
-          "holding": "",
-          "emotion_note": "",
-          "visible": "upper_body",
-          "facing": "three_quarter_left",
-          "expression": "happy",
-          "mouth": "smile",
-          "eyes": "open",
-          "brows": "neutral",
-          "action": "idle"
-        },
-        {
-          "label": "Boy_blue_hoodie",
-          "box": [
-            534.0,
-            441.0,
-            705.0,
-            600.0
-          ],
-          "face_box": [
-            534.0,
-            482.0,
-            585.0,
-            537.0
-          ],
-          "pose": "standing near desk wearing red cap",
-          "holding": "",
-          "emotion_note": "",
-          "visible": "full_body",
-          "facing": "three_quarter_left",
-          "expression": "happy",
-          "mouth": "smile",
-          "eyes": "open",
-          "brows": "neutral",
-          "action": "idle"
-        }
-      ],
-      "main_subject": {
-        "label": "Boy_blue_hoodie",
-        "height_ratio": 0.171,
-        "center_x": 0.52,
-        "center_y": 0.62,
-        "bottom_y": 0.705
-      }
-    },
-    {
-      "cut_index": 9,
-      "t0": 43.133,
-      "dur": 5.667,
-      "shot_size": "ms",
-      "camera_angle": "eye",
-      "setting": "classroom",
-      "focus_object": "Boy_blue_hoodie",
-      "characters": [
-        {
-          "label": "Boy_blue_hoodie",
-          "box": [
-            456.0,
-            273.0,
-            829.0,
-            484.0
-          ],
-          "face_box": [
-            516.0,
-            303.0,
-            572.0,
-            418.0
-          ],
-          "pose": "standing facing wall of drawings",
-          "holding": "",
-          "emotion_note": "",
+          "face_box": null,
+          "pose": "standing_in_aisle",
+          "holding": "none",
+          "emotion_note": "none",
           "visible": "upper_body",
           "facing": "back",
           "expression": "neutral",
@@ -579,12 +748,142 @@
         }
       ],
       "main_subject": {
-        "label": "Boy_blue_hoodie",
-        "height_ratio": 0.373,
-        "center_x": 0.379,
-        "center_y": 0.642,
-        "bottom_y": 0.829
-      }
+        "label": "boy_red_cap",
+        "height_ratio": 0.165,
+        "center_x": 0.395,
+        "center_y": 0.792,
+        "bottom_y": 0.875
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 8,
+      "t0": 40.167,
+      "dur": 2.966,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "indoor_room",
+      "focus_object": "boy_red_cap",
+      "background": {
+        "place_type": "indoor_room",
+        "layout": "classroom_with_wall_covered_in_drawings",
+        "key_objects": [
+          {
+            "name": "wall_drawings",
+            "box": [
+              350.0,
+              150.0,
+              650.0,
+              850.0
+            ],
+            "color_hex": "#ffffff"
+          }
+        ],
+        "floor": "dark_wood",
+        "walls": "covered_in_drawings",
+        "lighting": "warm_indoor",
+        "sky_or_ceiling": "white_tiled_ceiling",
+        "depth": "medium",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "boy_red_cap",
+          "box": [
+            530.0,
+            440.0,
+            700.0,
+            560.0
+          ],
+          "face_box": null,
+          "pose": "standing_near_desk",
+          "holding": "none",
+          "emotion_note": "none",
+          "visible": "upper_body",
+          "facing": "three_quarter_right",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "talk"
+        }
+      ],
+      "main_subject": {
+        "label": "boy_red_cap",
+        "height_ratio": 0.17,
+        "center_x": 0.5,
+        "center_y": 0.615,
+        "bottom_y": 0.7
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 9,
+      "t0": 43.133,
+      "dur": 5.667,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "indoor_room",
+      "focus_object": "boy_red_cap",
+      "background": {
+        "place_type": "indoor_room",
+        "layout": "Wall covered in many drawings, circular rug on floor.",
+        "key_objects": [
+          {
+            "name": "rug",
+            "box": [
+              668.0,
+              0.0,
+              875.0,
+              350.0
+            ],
+            "color_hex": "#ff0000"
+          }
+        ],
+        "floor": "wooden planks",
+        "walls": "white with many drawings",
+        "lighting": "warm_indoor",
+        "sky_or_ceiling": "white ceiling",
+        "depth": "medium",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "boy_red_cap",
+          "box": [
+            457.0,
+            278.0,
+            831.0,
+            492.0
+          ],
+          "face_box": [
+            514.0,
+            303.0,
+            581.0,
+            461.0
+          ],
+          "pose": "standing, facing wall with drawings",
+          "holding": "none",
+          "emotion_note": "neutral",
+          "visible": "upper_body",
+          "facing": "three_quarter_right",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "boy_red_cap",
+        "height_ratio": 0.374,
+        "center_x": 0.385,
+        "center_y": 0.644,
+        "bottom_y": 0.831
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
     },
     {
       "cut_index": 10,
@@ -592,67 +891,91 @@
       "dur": 3.4,
       "shot_size": "ms",
       "camera_angle": "eye",
-      "setting": "doorway",
-      "focus_object": "Teacher_glasses",
+      "setting": "indoor_room",
+      "focus_object": "boy_red_cap",
+      "background": {
+        "place_type": "indoor_room",
+        "layout": "Doorway looking into room with drawings, brick exterior wall.",
+        "key_objects": [
+          {
+            "name": "doorway",
+            "box": [
+              188.0,
+              188.0,
+              740.0,
+              750.0
+            ],
+            "color_hex": "#006400"
+          }
+        ],
+        "floor": "dark floor",
+        "walls": "red brick exterior",
+        "lighting": "warm_indoor",
+        "sky_or_ceiling": "none",
+        "depth": "medium",
+        "effects": "none"
+      },
+      "effects": [],
       "characters": [
         {
-          "label": "Teacher_glasses",
+          "label": "girl_grey_hair",
           "box": [
-            399.0,
-            304.0,
-            719.0,
-            484.0
+            400.0,
+            305.0,
+            715.0,
+            480.0
           ],
           "face_box": [
-            426.0,
-            414.0,
-            488.0,
-            477.0
+            400.0,
+            315.0,
+            485.0,
+            475.0
           ],
-          "pose": "standing in doorway facing right",
-          "holding": "",
-          "emotion_note": "",
+          "pose": "standing in doorway",
+          "holding": "none",
+          "emotion_note": "neutral",
           "visible": "upper_body",
-          "facing": "side_right",
-          "expression": "happy",
-          "mouth": "smile",
+          "facing": "three_quarter_right",
+          "expression": "neutral",
+          "mouth": "closed",
           "eyes": "open",
           "brows": "neutral",
           "action": "idle"
         },
         {
-          "label": "Boy_blue_hoodie",
+          "label": "boy_red_cap",
           "box": [
-            441.0,
-            525.0,
+            443.0,
+            530.0,
             730.0,
-            690.0
+            695.0
           ],
           "face_box": [
             443.0,
-            528.0,
-            534.0,
-            602.0
+            535.0,
+            520.0,
+            675.0
           ],
-          "pose": "standing in doorway facing left",
-          "holding": "",
-          "emotion_note": "",
+          "pose": "standing in doorway facing girl",
+          "holding": "none",
+          "emotion_note": "neutral",
           "visible": "upper_body",
-          "facing": "side_left",
-          "expression": "happy",
-          "mouth": "smile",
+          "facing": "three_quarter_left",
+          "expression": "neutral",
+          "mouth": "open_small",
           "eyes": "open",
           "brows": "neutral",
-          "action": "idle"
+          "action": "talk"
         }
       ],
       "main_subject": {
-        "label": "Teacher_glasses",
-        "height_ratio": 0.32,
-        "center_x": 0.394,
-        "center_y": 0.559,
-        "bottom_y": 0.719
-      }
+        "label": "girl_grey_hair",
+        "height_ratio": 0.315,
+        "center_x": 0.393,
+        "center_y": 0.557,
+        "bottom_y": 0.715
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
     },
     {
       "cut_index": 11,
@@ -660,26 +983,49 @@
       "dur": 6.6,
       "shot_size": "ws",
       "camera_angle": "low",
-      "setting": "playground",
-      "focus_object": "Boy_blue_hoodie",
+      "setting": "outdoor_meadow",
+      "focus_object": "boy_red_cap",
+      "background": {
+        "place_type": "outdoor_meadow",
+        "layout": "Playground structure in center, grassy hills in background.",
+        "key_objects": [
+          {
+            "name": "playground_structure",
+            "box": [
+              432.0,
+              308.0,
+              725.0,
+              692.0
+            ],
+            "color_hex": "#000000"
+          }
+        ],
+        "floor": "grass",
+        "walls": "none",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "blue sky with clouds",
+        "depth": "deep",
+        "effects": "none"
+      },
+      "effects": [],
       "characters": [
         {
-          "label": "Boy_blue_hoodie",
+          "label": "boy_red_cap",
           "box": [
-            462.0,
-            385.0,
-            640.0,
-            608.0
+            463.0,
+            396.0,
+            635.0,
+            605.0
           ],
           "face_box": [
-            494.0,
-            458.0,
-            534.0,
-            523.0
+            463.0,
+            450.0,
+            525.0,
+            550.0
           ],
-          "pose": "standing on top of playground equipment structure",
-          "holding": "",
-          "emotion_note": "",
+          "pose": "standing on playground structure",
+          "holding": "none",
+          "emotion_note": "neutral",
           "visible": "upper_body",
           "facing": "front",
           "expression": "neutral",
@@ -690,12 +1036,13 @@
         }
       ],
       "main_subject": {
-        "label": "Boy_blue_hoodie",
-        "height_ratio": 0.178,
-        "center_x": 0.496,
-        "center_y": 0.551,
-        "bottom_y": 0.64
-      }
+        "label": "boy_red_cap",
+        "height_ratio": 0.172,
+        "center_x": 0.5,
+        "center_y": 0.549,
+        "bottom_y": 0.635
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
     },
     {
       "cut_index": 12,
@@ -703,52 +1050,130 @@
       "dur": 2.933,
       "shot_size": "ms",
       "camera_angle": "eye",
-      "setting": "kitchen",
-      "focus_object": "Girl_white_shirt",
+      "setting": "indoor_room",
+      "focus_object": "girl_long_hair",
+      "background": {
+        "place_type": "indoor_room",
+        "layout": "Kitchen area with table, cabinets on left, window with curtains on right.",
+        "key_objects": [
+          {
+            "name": "pendant_light",
+            "box": [
+              125.0,
+              155.0,
+              308.0,
+              528.0
+            ],
+            "color_hex": "#ffffff"
+          },
+          {
+            "name": "kitchen_cabinets",
+            "box": [
+              326.0,
+              0.0,
+              485.0,
+              215.0
+            ],
+            "color_hex": "#a3c1ad"
+          },
+          {
+            "name": "dining_table",
+            "box": [
+              675.0,
+              0.0,
+              875.0,
+              850.0
+            ],
+            "color_hex": "#8b5a2b"
+          }
+        ],
+        "floor": "wood_planks",
+        "walls": "plain_beige",
+        "lighting": "warm_indoor",
+        "sky_or_ceiling": "flat_ceiling",
+        "depth": "medium",
+        "effects": "none"
+      },
+      "effects": [],
       "characters": [
         {
-          "label": "Girl_white_shirt",
+          "label": "girl_long_hair",
           "box": [
-            413.0,
-            202.0,
-            722.0,
-            761.0
+            415.0,
+            365.0,
+            715.0,
+            635.0
           ],
           "face_box": [
-            501.0,
-            401.0,
-            572.0,
-            508.0
+            415.0,
+            365.0,
+            550.0,
+            610.0
           ],
-          "pose": "sitting at kitchen table reading a book",
+          "pose": "sitting at table looking down at a book",
           "holding": "book",
-          "emotion_note": "shocked or scared",
+          "emotion_note": "looks concerned",
           "visible": "upper_body",
           "facing": "front",
-          "expression": "scared",
+          "expression": "worried",
           "mouth": "frown",
-          "eyes": "wide",
-          "brows": "worried",
+          "eyes": "open",
+          "brows": "furrowed",
           "action": "idle"
         }
       ],
       "main_subject": {
-        "label": "Girl_white_shirt",
-        "height_ratio": 0.309,
-        "center_x": 0.481,
-        "center_y": 0.568,
-        "bottom_y": 0.722
-      }
+        "label": "girl_long_hair",
+        "height_ratio": 0.3,
+        "center_x": 0.5,
+        "center_y": 0.565,
+        "bottom_y": 0.715
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
     },
     {
       "cut_index": 13,
       "t0": 61.733,
       "dur": 6.634,
-      "shot_size": "cu",
+      "shot_size": "ms",
       "camera_angle": "eye",
-      "setting": "classroom",
-      "focus_object": "other",
-      "characters": []
+      "setting": "indoor_room",
+      "focus_object": "fire_alarm",
+      "background": {
+        "place_type": "indoor_room",
+        "layout": "Wall with fire alarm, window on right, wall covered in children's drawings.",
+        "key_objects": [
+          {
+            "name": "fire_alarm",
+            "box": [
+              433.0,
+              410.0,
+              565.0,
+              588.0
+            ],
+            "color_hex": "#ff0000"
+          },
+          {
+            "name": "wall_drawings",
+            "box": [
+              465.0,
+              805.0,
+              875.0,
+              995.0
+            ],
+            "color_hex": "#ffffff"
+          }
+        ],
+        "floor": "wood_planks",
+        "walls": "textured_beige",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "white_tiled_ceiling",
+        "depth": "medium",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [],
+      "model_used": "gemini:gemini-3.1-flash-lite"
     },
     {
       "cut_index": 14,
@@ -756,71 +1181,138 @@
       "dur": 7.566,
       "shot_size": "ms",
       "camera_angle": "eye",
-      "setting": "classroom",
-      "focus_object": "Boy_blue_hoodie",
+      "setting": "indoor_room",
+      "focus_object": "boy_red_cap",
+      "background": {
+        "place_type": "indoor_room",
+        "layout": "Classroom with wall covered in drawings, desk in foreground.",
+        "key_objects": [
+          {
+            "name": "wall_drawings",
+            "box": [
+              205.0,
+              0.0,
+              600.0,
+              1000.0
+            ],
+            "color_hex": "#ffffff"
+          },
+          {
+            "name": "desk",
+            "box": [
+              515.0,
+              0.0,
+              875.0,
+              275.0
+            ],
+            "color_hex": "#8b5a2b"
+          }
+        ],
+        "floor": "wood_planks",
+        "walls": "white_with_drawings",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "white_tiled_ceiling",
+        "depth": "medium",
+        "effects": "none"
+      },
+      "effects": [],
       "characters": [
         {
-          "label": "Boy_blue_hoodie",
+          "label": "boy_red_cap",
           "box": [
-            376.0,
-            328.0,
-            651.0,
-            671.0
+            375.0,
+            330.0,
+            645.0,
+            670.0
           ],
           "face_box": [
-            413.0,
-            426.0,
-            477.0,
-            578.0
+            375.0,
+            430.0,
+            485.0,
+            570.0
           ],
-          "pose": "walking forward towards camera in classroom",
-          "holding": "",
-          "emotion_note": "",
-          "visible": "full_body",
+          "pose": "running towards camera",
+          "holding": "none",
+          "emotion_note": "serious expression",
+          "visible": "upper_body",
           "facing": "front",
-          "expression": "neutral",
+          "expression": "determined",
           "mouth": "closed",
           "eyes": "open",
-          "brows": "neutral",
-          "action": "walk"
+          "brows": "furrowed",
+          "action": "run"
         }
       ],
       "main_subject": {
-        "label": "Boy_blue_hoodie",
-        "height_ratio": 0.275,
-        "center_x": 0.499,
-        "center_y": 0.513,
-        "bottom_y": 0.651
-      }
+        "label": "boy_red_cap",
+        "height_ratio": 0.27,
+        "center_x": 0.5,
+        "center_y": 0.51,
+        "bottom_y": 0.645
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
     },
     {
       "cut_index": 15,
       "t0": 75.933,
       "dur": 2.867,
-      "shot_size": "ws",
+      "shot_size": "ms",
       "camera_angle": "eye",
-      "setting": "school_exterior",
-      "focus_object": "Teacher_glasses",
+      "setting": "suburban_street",
+      "focus_object": "elderly_woman",
+      "background": {
+        "place_type": "suburban_street",
+        "layout": "brick building on right, hopscotch on ground, bunting overhead",
+        "key_objects": [
+          {
+            "name": "brick_wall",
+            "box": [
+              0.0,
+              350.0,
+              850.0,
+              1000.0
+            ],
+            "color_hex": "#a52a2a"
+          },
+          {
+            "name": "hopscotch",
+            "box": [
+              650.0,
+              0.0,
+              800.0,
+              350.0
+            ],
+            "color_hex": "#ffffff"
+          }
+        ],
+        "floor": "grass and concrete",
+        "walls": "red brick",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "blue sky with clouds",
+        "depth": "medium",
+        "effects": "none"
+      },
+      "effects": [],
       "characters": [
         {
-          "label": "Teacher_glasses",
+          "label": "elderly_woman",
           "box": [
-            432.0,
+            435.0,
             248.0,
-            712.0,
-            441.0
+            715.0,
+            450.0
           ],
           "face_box": [
-            445.0,
-            340.0,
-            514.0,
-            418.0
+            435.0,
+            248.0,
+            515.0,
+            400.0
           ],
-          "pose": "standing outside school entrance facing right",
-          "holding": "",
-          "emotion_note": "",
-          "visible": "full_body",
-          "facing": "side_right",
+          "pose": "standing facing the doorway",
+          "holding": "none",
+          "emotion_note": "neutral",
+          "visible": "upper_body",
+          "facing": "three_quarter_right",
           "expression": "neutral",
           "mouth": "closed",
           "eyes": "open",
@@ -828,38 +1320,39 @@
           "action": "idle"
         },
         {
-          "label": "Boy_blue_hoodie",
+          "label": "boy_blue_hoodie",
           "box": [
-            458.0,
-            525.0,
-            677.0,
-            663.0
+            478.0,
+            545.0,
+            680.0,
+            675.0
           ],
           "face_box": [
-            501.0,
-            575.0,
-            556.0,
-            632.0
+            478.0,
+            545.0,
+            535.0,
+            635.0
           ],
-          "pose": "standing near school doorway facing left",
-          "holding": "",
-          "emotion_note": "",
-          "visible": "full_body",
-          "facing": "side_left",
-          "expression": "happy",
-          "mouth": "smile",
+          "pose": "standing in doorway",
+          "holding": "none",
+          "emotion_note": "neutral",
+          "visible": "upper_body",
+          "facing": "three_quarter_left",
+          "expression": "neutral",
+          "mouth": "closed",
           "eyes": "open",
           "brows": "neutral",
           "action": "idle"
         }
       ],
       "main_subject": {
-        "label": "Teacher_glasses",
+        "label": "elderly_woman",
         "height_ratio": 0.28,
-        "center_x": 0.344,
-        "center_y": 0.572,
-        "bottom_y": 0.712
-      }
+        "center_x": 0.349,
+        "center_y": 0.575,
+        "bottom_y": 0.715
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
     },
     {
       "cut_index": 16,
@@ -867,42 +1360,76 @@
       "dur": 2.733,
       "shot_size": "ms",
       "camera_angle": "eye",
-      "setting": "school_exterior",
-      "focus_object": "Teacher_glasses",
+      "setting": "suburban_street",
+      "focus_object": "elderly_woman",
+      "background": {
+        "place_type": "suburban_street",
+        "layout": "brick building on left, grass field on right",
+        "key_objects": [
+          {
+            "name": "brick_wall",
+            "box": [
+              100.0,
+              0.0,
+              650.0,
+              450.0
+            ],
+            "color_hex": "#a52a2a"
+          },
+          {
+            "name": "bird_bath",
+            "box": [
+              480.0,
+              320.0,
+              580.0,
+              400.0
+            ],
+            "color_hex": "#ffffff"
+          }
+        ],
+        "floor": "grass",
+        "walls": "red brick",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "blue sky",
+        "depth": "deep",
+        "effects": "none"
+      },
+      "effects": [],
       "characters": [
         {
-          "label": "Teacher_glasses",
+          "label": "elderly_woman",
           "box": [
-            456.0,
-            423.0,
+            435.0,
+            420.0,
             615.0,
-            575.0
+            580.0
           ],
           "face_box": [
-            456.0,
-            468.0,
+            435.0,
+            460.0,
             505.0,
-            530.0
+            540.0
           ],
-          "pose": "standing near brick wall, hands at sides",
-          "holding": "",
-          "emotion_note": "cheerful",
+          "pose": "standing on grass",
+          "holding": "none",
+          "emotion_note": "happy",
           "visible": "upper_body",
           "facing": "front",
           "expression": "happy",
-          "mouth": "smile",
+          "mouth": "open_wide",
           "eyes": "open",
           "brows": "neutral",
           "action": "idle"
         }
       ],
       "main_subject": {
-        "label": "Teacher_glasses",
-        "height_ratio": 0.159,
-        "center_x": 0.499,
-        "center_y": 0.535,
+        "label": "elderly_woman",
+        "height_ratio": 0.18,
+        "center_x": 0.5,
+        "center_y": 0.525,
         "bottom_y": 0.615
-      }
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
     },
     {
       "cut_index": 17,
@@ -910,96 +1437,132 @@
       "dur": 0.867,
       "shot_size": "cu",
       "camera_angle": "eye",
-      "setting": "school_exterior",
-      "focus_object": "Teacher_glasses",
+      "setting": "suburban_street",
+      "focus_object": "elderly_woman",
+      "background": {
+        "place_type": "suburban_street",
+        "layout": "grassy hills in background",
+        "key_objects": [],
+        "floor": "grass",
+        "walls": "none",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "blue sky",
+        "depth": "deep",
+        "effects": "none"
+      },
+      "effects": [],
       "characters": [
         {
-          "label": "Teacher_glasses",
+          "label": "elderly_woman",
           "box": [
-            288.0,
-            295.0,
-            875.0,
-            705.0
+            280.0,
+            280.0,
+            870.0,
+            720.0
           ],
           "face_box": [
-            378.0,
-            305.0,
-            545.0,
-            685.0
+            370.0,
+            300.0,
+            550.0,
+            680.0
           ],
-          "pose": "close up on face wearing straw hat and glasses",
-          "holding": "",
-          "emotion_note": "excited",
-          "visible": "head_only",
+          "pose": "close up on face",
+          "holding": "none",
+          "emotion_note": "laughing",
+          "visible": "upper_body",
           "facing": "front",
           "expression": "happy",
           "mouth": "open_wide",
           "eyes": "open",
           "brows": "neutral",
-          "action": "talk"
+          "action": "idle"
         }
       ],
       "main_subject": {
-        "label": "Teacher_glasses",
-        "height_ratio": 0.587,
+        "label": "elderly_woman",
+        "height_ratio": 0.59,
         "center_x": 0.5,
-        "center_y": 0.582,
-        "bottom_y": 0.875
-      }
+        "center_y": 0.575,
+        "bottom_y": 0.87
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
     },
     {
       "cut_index": 18,
       "t0": 82.4,
       "dur": 0.9,
-      "shot_size": "ms",
+      "shot_size": "mcu",
       "camera_angle": "eye",
-      "setting": "school_doorway",
-      "focus_object": "Teacher_glasses",
+      "setting": "school_courtyard",
+      "focus_object": "girl_grey_hair",
+      "background": {
+        "place_type": "school_courtyard",
+        "layout": "brick_wall_on_right_with_open_door_to_classroom",
+        "key_objects": [
+          {
+            "name": "door",
+            "box": [
+              238.0,
+              271.0,
+              690.0,
+              799.0
+            ],
+            "color_hex": "#2e8b57"
+          }
+        ],
+        "floor": "grass",
+        "walls": "red_brick",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "clear_blue",
+        "depth": "medium",
+        "effects": "none"
+      },
+      "effects": [],
       "characters": [
         {
-          "label": "Teacher_glasses",
+          "label": "girl_grey_hair",
           "box": [
             415.0,
-            268.0,
-            770.0,
+            270.0,
+            768.0,
             620.0
           ],
           "face_box": [
             415.0,
-            315.0,
-            520.0,
+            280.0,
+            540.0,
             480.0
           ],
-          "pose": "standing in doorway holding a plate",
-          "holding": "plate",
+          "pose": "standing_facing_open_door",
+          "holding": "none",
           "emotion_note": "neutral",
           "visible": "upper_body",
-          "facing": "side_right",
+          "facing": "back",
           "expression": "neutral",
           "mouth": "closed",
           "eyes": "open",
           "brows": "neutral",
-          "action": "hold_item"
+          "action": "idle"
         },
         {
-          "label": "Boy_blue_hoodie",
+          "label": "boy_blue_hoodie",
           "box": [
             435.0,
-            445.0,
+            505.0,
             665.0,
-            660.0
+            665.0
           ],
           "face_box": [
-            455.0,
-            485.0,
-            500.0,
-            575.0
+            435.0,
+            515.0,
+            495.0,
+            615.0
           ],
-          "pose": "standing in doorway facing teacher",
-          "holding": "",
+          "pose": "standing_inside_doorway",
+          "holding": "none",
           "emotion_note": "neutral",
           "visible": "upper_body",
-          "facing": "side_left",
+          "facing": "front",
           "expression": "neutral",
           "mouth": "closed",
           "eyes": "open",
@@ -1008,40 +1571,64 @@
         }
       ],
       "main_subject": {
-        "label": "Teacher_glasses",
-        "height_ratio": 0.355,
-        "center_x": 0.444,
-        "center_y": 0.593,
-        "bottom_y": 0.77
-      }
+        "label": "girl_grey_hair",
+        "height_ratio": 0.353,
+        "center_x": 0.445,
+        "center_y": 0.592,
+        "bottom_y": 0.768
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
     },
     {
       "cut_index": 19,
       "t0": 83.3,
       "dur": 1.933,
       "shot_size": "ms",
-      "camera_angle": "eye",
-      "setting": "playground",
-      "focus_object": "Teacher_glasses",
+      "camera_angle": "low",
+      "setting": "school_courtyard",
+      "focus_object": "girl_grey_hair_hat",
+      "background": {
+        "place_type": "school_courtyard",
+        "layout": "swing_set_in_foreground_brick_building_in_background",
+        "key_objects": [
+          {
+            "name": "swing",
+            "box": [
+              125.0,
+              260.0,
+              700.0,
+              680.0
+            ],
+            "color_hex": "#2e8b57"
+          }
+        ],
+        "floor": "grass",
+        "walls": "red_brick",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "blue_sky_with_clouds",
+        "depth": "deep",
+        "effects": "none"
+      },
+      "effects": [],
       "characters": [
         {
-          "label": "Teacher_glasses",
+          "label": "girl_grey_hair_hat",
           "box": [
-            395.0,
+            370.0,
             325.0,
-            705.0,
-            675.0
+            695.0,
+            685.0
           ],
           "face_box": [
-            405.0,
-            395.0,
+            370.0,
+            355.0,
             485.0,
             545.0
           ],
-          "pose": "floating on a swing",
-          "holding": "",
+          "pose": "swinging_on_swing",
+          "holding": "swing_ropes",
           "emotion_note": "happy",
-          "visible": "upper_body",
+          "visible": "full_body",
           "facing": "front",
           "expression": "happy",
           "mouth": "smile",
@@ -1051,38 +1638,62 @@
         }
       ],
       "main_subject": {
-        "label": "Teacher_glasses",
-        "height_ratio": 0.31,
-        "center_x": 0.5,
-        "center_y": 0.55,
-        "bottom_y": 0.705
-      }
+        "label": "girl_grey_hair_hat",
+        "height_ratio": 0.325,
+        "center_x": 0.505,
+        "center_y": 0.532,
+        "bottom_y": 0.695
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
     },
     {
       "cut_index": 20,
       "t0": 85.233,
       "dur": 2.034,
-      "shot_size": "ms",
+      "shot_size": "mcu",
       "camera_angle": "eye",
-      "setting": "playground",
-      "focus_object": "Teacher_glasses",
+      "setting": "school_courtyard",
+      "focus_object": "girl_grey_hair_plaid",
+      "background": {
+        "place_type": "school_courtyard",
+        "layout": "trees_in_background_with_sunset_lighting",
+        "key_objects": [
+          {
+            "name": "sandbox",
+            "box": [
+              560.0,
+              680.0,
+              680.0,
+              990.0
+            ],
+            "color_hex": "#deb887"
+          }
+        ],
+        "floor": "grass",
+        "walls": "none",
+        "lighting": "sunset",
+        "sky_or_ceiling": "sunset_sky",
+        "depth": "medium",
+        "effects": "none"
+      },
+      "effects": [],
       "characters": [
         {
-          "label": "Teacher_glasses",
+          "label": "girl_grey_hair_plaid",
           "box": [
             460.0,
-            325.0,
-            775.0,
-            675.0
+            300.0,
+            820.0,
+            770.0
           ],
           "face_box": [
             460.0,
-            375.0,
+            350.0,
             575.0,
-            535.0
+            550.0
           ],
-          "pose": "running through playground",
-          "holding": "",
+          "pose": "running_towards_camera",
+          "holding": "none",
           "emotion_note": "excited",
           "visible": "upper_body",
           "facing": "front",
@@ -1094,12 +1705,13 @@
         }
       ],
       "main_subject": {
-        "label": "Teacher_glasses",
-        "height_ratio": 0.315,
-        "center_x": 0.5,
-        "center_y": 0.618,
-        "bottom_y": 0.775
-      }
+        "label": "girl_grey_hair_plaid",
+        "height_ratio": 0.36,
+        "center_x": 0.535,
+        "center_y": 0.64,
+        "bottom_y": 0.82
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
     },
     {
       "cut_index": 21,
@@ -1107,9 +1719,33 @@
       "dur": 4.0,
       "shot_size": "ws",
       "camera_angle": "eye",
-      "setting": "playground",
-      "focus_object": "playground",
-      "characters": []
+      "setting": "outdoor_meadow",
+      "focus_object": "playground_swing",
+      "background": {
+        "place_type": "outdoor_meadow",
+        "layout": "Night meadow with a swing set in the center and bunting overhead.",
+        "key_objects": [
+          {
+            "name": "swing_set",
+            "box": [
+              564.0,
+              417.0,
+              631.0,
+              583.0
+            ],
+            "color_hex": "#2d5a27"
+          }
+        ],
+        "floor": "green grass",
+        "walls": "none",
+        "lighting": "night",
+        "sky_or_ceiling": "starry night sky",
+        "depth": "deep",
+        "effects": "bunting strings"
+      },
+      "effects": [],
+      "characters": [],
+      "model_used": "gemini:gemini-3.1-flash-lite"
     },
     {
       "cut_index": 22,
@@ -1117,53 +1753,349 @@
       "dur": 3.133,
       "shot_size": "ms",
       "camera_angle": "eye",
-      "setting": "school_doorway",
-      "focus_object": "Teacher_glasses",
+      "setting": "indoor_room",
+      "focus_object": "boy_red_cap",
+      "background": {
+        "place_type": "indoor_room",
+        "layout": "Interior room looking out through a green door frame at a meadow.",
+        "key_objects": [
+          {
+            "name": "door_frame",
+            "box": [
+              243.0,
+              238.0,
+              765.0,
+              761.0
+            ],
+            "color_hex": "#2d5a27"
+          },
+          {
+            "name": "clock",
+            "box": [
+              123.0,
+              440.0,
+              191.0,
+              577.0
+            ],
+            "color_hex": "#000000"
+          }
+        ],
+        "floor": "wooden planks",
+        "walls": "beige plaster",
+        "lighting": "warm_indoor",
+        "sky_or_ceiling": "none",
+        "depth": "medium",
+        "effects": "none"
+      },
+      "effects": [],
       "characters": [
         {
-          "label": "Teacher_glasses",
+          "label": "boy_red_cap",
           "box": [
-            455.0,
-            440.0,
-            580.0,
+            483.0,
+            365.0,
+            757.0,
+            740.0
+          ],
+          "face_box": [
+            483.0,
+            492.0,
+            595.0,
+            663.0
+          ],
+          "pose": "standing facing away, looking through the doorway",
+          "holding": "none",
+          "emotion_note": "neutral",
+          "visible": "upper_body",
+          "facing": "back",
+          "expression": "neutral",
+          "mouth": "closed",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        },
+        {
+          "label": "girl_grey_hair",
+          "box": [
+            435.0,
+            435.0,
+            565.0,
             555.0
           ],
           "face_box": [
-            455.0,
+            435.0,
             445.0,
-            515.0,
-            535.0
+            525.0,
+            545.0
           ],
-          "pose": "standing in doorway",
-          "holding": "",
+          "pose": "head visible through doorway",
+          "holding": "none",
           "emotion_note": "happy",
-          "visible": "upper_body",
+          "visible": "head_only",
           "facing": "front",
           "expression": "happy",
           "mouth": "open_wide",
           "eyes": "open",
           "brows": "neutral",
           "action": "idle"
-        },
+        }
+      ],
+      "main_subject": {
+        "label": "boy_red_cap",
+        "height_ratio": 0.274,
+        "center_x": 0.552,
+        "center_y": 0.62,
+        "bottom_y": 0.757
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 23,
+      "t0": 94.4,
+      "dur": 3.767,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "indoor_room",
+      "focus_object": "boy_red_cap",
+      "background": {
+        "place_type": "indoor_room",
+        "layout": "View from inside looking out through an open green door.",
+        "key_objects": [
+          {
+            "name": "door_frame",
+            "box": [
+              165.0,
+              170.0,
+              850.0,
+              860.0
+            ],
+            "color_hex": "#2d5a27"
+          }
+        ],
+        "floor": "wooden planks",
+        "walls": "brick",
+        "lighting": "warm_indoor",
+        "sky_or_ceiling": "none",
+        "depth": "medium",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [
         {
-          "label": "Boy_blue_hoodie",
+          "label": "boy_red_cap",
           "box": [
-            480.0,
-            365.0,
-            755.0,
-            735.0
+            420.0,
+            250.0,
+            840.0,
+            690.0
           ],
           "face_box": [
-            480.0,
-            475.0,
-            580.0,
-            660.0
+            420.0,
+            300.0,
+            550.0,
+            510.0
           ],
-          "pose": "standing in doorway facing teacher",
-          "holding": "",
-          "emotion_note": "neutral",
+          "pose": "standing, one arm raised in a wave",
+          "holding": "none",
+          "emotion_note": "unhappy",
           "visible": "upper_body",
-          "facing": "side_left",
+          "facing": "front",
+          "expression": "deadpan",
+          "mouth": "frown",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "wave"
+        }
+      ],
+      "main_subject": {
+        "label": "boy_red_cap",
+        "height_ratio": 0.42,
+        "center_x": 0.47,
+        "center_y": 0.63,
+        "bottom_y": 0.84
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 24,
+      "t0": 98.167,
+      "dur": 3.533,
+      "shot_size": "ws",
+      "camera_angle": "eye",
+      "setting": "school_courtyard",
+      "focus_object": "group_of_students",
+      "background": {
+        "place_type": "school_courtyard",
+        "layout": "brick wall building with windows behind a line of students",
+        "key_objects": [
+          {
+            "name": "brick_wall",
+            "box": [
+              250.0,
+              0.0,
+              500.0,
+              1000.0
+            ],
+            "color_hex": "#8b4513"
+          }
+        ],
+        "floor": "grassy_ground",
+        "walls": "brick_wall",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "clear_blue_sky",
+        "depth": "medium",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "girl_long_hair",
+          "box": [
+            450.0,
+            0.0,
+            650.0,
+            50.0
+          ],
+          "face_box": [
+            460.0,
+            5.0,
+            520.0,
+            45.0
+          ],
+          "pose": "standing in line",
+          "holding": "none",
+          "emotion_note": "happy",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "happy",
+          "mouth": "smile",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "idle"
+        }
+      ],
+      "main_subject": {
+        "label": "girl_long_hair",
+        "height_ratio": 0.2,
+        "center_x": 0.025,
+        "center_y": 0.55,
+        "bottom_y": 0.65
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 25,
+      "t0": 101.7,
+      "dur": 1.4,
+      "shot_size": "ms",
+      "camera_angle": "eye",
+      "setting": "school_courtyard",
+      "focus_object": "girl_grey_hair_glasses",
+      "background": {
+        "place_type": "school_courtyard",
+        "layout": "doorway of brick building with green door",
+        "key_objects": [
+          {
+            "name": "green_door",
+            "box": [
+              300.0,
+              0.0,
+              750.0,
+              350.0
+            ],
+            "color_hex": "#2e8b57"
+          }
+        ],
+        "floor": "concrete_mat",
+        "walls": "brick_wall",
+        "lighting": "bright_day",
+        "sky_or_ceiling": "none",
+        "depth": "shallow",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "girl_grey_hair_glasses",
+          "box": [
+            450.0,
+            350.0,
+            750.0,
+            650.0
+          ],
+          "face_box": [
+            460.0,
+            400.0,
+            550.0,
+            550.0
+          ],
+          "pose": "waving hand in doorway",
+          "holding": "none",
+          "emotion_note": "friendly",
+          "visible": "upper_body",
+          "facing": "front",
+          "expression": "happy",
+          "mouth": "smile",
+          "eyes": "open",
+          "brows": "neutral",
+          "action": "wave"
+        }
+      ],
+      "main_subject": {
+        "label": "girl_grey_hair_glasses",
+        "height_ratio": 0.3,
+        "center_x": 0.5,
+        "center_y": 0.6,
+        "bottom_y": 0.75
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
+    },
+    {
+      "cut_index": 26,
+      "t0": 103.1,
+      "dur": 4.662,
+      "shot_size": "ws",
+      "camera_angle": "top_down",
+      "setting": "school_courtyard",
+      "focus_object": "school_courtyard_at_night",
+      "background": {
+        "place_type": "school_courtyard",
+        "layout": "night scene with swingset in foreground and building in background",
+        "key_objects": [
+          {
+            "name": "swingset",
+            "box": [
+              650.0,
+              100.0,
+              950.0,
+              900.0
+            ],
+            "color_hex": "#000000"
+          }
+        ],
+        "floor": "grass",
+        "walls": "brick_wall",
+        "lighting": "night",
+        "sky_or_ceiling": "starry_sky",
+        "depth": "deep",
+        "effects": "none"
+      },
+      "effects": [],
+      "characters": [
+        {
+          "label": "boy_red_cap",
+          "box": [
+            580.0,
+            200.0,
+            680.0,
+            300.0
+          ],
+          "face_box": null,
+          "pose": "standing near sandbox",
+          "holding": "none",
+          "emotion_note": "none",
+          "visible": "full_body",
+          "facing": "back",
           "expression": "neutral",
           "mouth": "closed",
           "eyes": "open",
@@ -1172,86 +2104,14 @@
         }
       ],
       "main_subject": {
-        "label": "Boy_blue_hoodie",
-        "height_ratio": 0.275,
-        "center_x": 0.55,
-        "center_y": 0.618,
-        "bottom_y": 0.755
-      }
-    },
-    {
-      "cut_index": 23,
-      "t0": 94.4,
-      "dur": 3.767,
-      "shot_size": "ms",
-      "camera_angle": "eye",
-      "setting": "school_doorway",
-      "focus_object": "Boy_blue_hoodie",
-      "characters": [
-        {
-          "label": "Boy_blue_hoodie",
-          "box": [
-            420.0,
-            250.0,
-            850.0,
-            750.0
-          ],
-          "face_box": [
-            420.0,
-            300.0,
-            550.0,
-            680.0
-          ],
-          "pose": "standing in doorway waving hand",
-          "holding": "",
-          "emotion_note": "displeased",
-          "visible": "upper_body",
-          "facing": "front",
-          "expression": "annoyed",
-          "mouth": "frown",
-          "eyes": "open",
-          "brows": "furrowed",
-          "action": "wave"
-        }
-      ],
-      "main_subject": {
-        "label": "Boy_blue_hoodie",
-        "height_ratio": 0.43,
-        "center_x": 0.5,
-        "center_y": 0.635,
-        "bottom_y": 0.85
-      }
-    },
-    {
-      "cut_index": 24,
-      "t0": 98.167,
-      "dur": 3.533,
-      "shot_size": "ws",
-      "camera_angle": "eye",
-      "setting": "outdoor schoolyard in front of brick building",
-      "focus_object": "group of students lined up shoulder-to-shoulder",
-      "characters": []
-    },
-    {
-      "cut_index": 25,
-      "t0": 101.7,
-      "dur": 1.4,
-      "shot_size": "mcu",
-      "camera_angle": "eye",
-      "setting": "school doorway entrance",
-      "focus_object": "Girl_white_shirt waving hello from doorway",
-      "characters": []
-    },
-    {
-      "cut_index": 26,
-      "t0": 103.1,
-      "dur": 4.662,
-      "shot_size": "ews",
-      "camera_angle": "high",
-      "setting": "night school courtyard with swings and starry sky",
-      "focus_object": "school building exterior at night",
-      "characters": []
+        "label": "boy_red_cap",
+        "height_ratio": 0.1,
+        "center_x": 0.25,
+        "center_y": 0.63,
+        "bottom_y": 0.68
+      },
+      "model_used": "gemini:gemini-3.1-flash-lite"
     }
   ],
-  "model_calls": 4
+  "model_calls": 9
 }
