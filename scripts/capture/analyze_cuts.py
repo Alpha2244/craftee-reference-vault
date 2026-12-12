@@ -286,7 +286,7 @@ def main():
         print("[Cuts] neither GEMINI_API_KEY nor OPENROUTER_API_KEY is set; nothing analysed (no fake data written).", flush=True)
         return 0
     limit = int(os.environ.get("MAX_REELS_PER_RUN", "6"))
-    per_call = int(os.environ.get("CUTS_PER_CALL", "4"))
+    per_call = int(os.environ.get("CUTS_PER_CALL", "3"))
     cooldown = float(os.environ.get("CALL_COOLDOWN_SEC", "12"))
     failures = 0
     counts: dict = {}
