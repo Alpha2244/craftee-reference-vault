@@ -151,6 +151,12 @@ def analyze_reel(reel: str, frames: list[str], fps: float, source: str) -> dict:
             if r:
                 pairs.append(r)
         entry = {"cut_index": cut["cut_index"], "t0": t0, "t1": t1, "dur": round(t1 - t0, 3), "n_pairs": len(pairs)}
+        if len(idx) >= 3:   # how the cut starts: a white flash or a fade up from dark shows as a brightness jump
+            lum = [float(gray(i).mean()) for i in idx[:4] if gray(i) is not None]
+            if len(lum) >= 3 and np.median(lum[1:]) > 1:
+                ratio = lum[0] / float(np.median(lum[1:]))
+                entry["start_brightness_ratio"] = round(ratio, 2)
+                entry["transition_in"] = "flash" if ratio > 1.35 else ("fade_from_dark" if ratio < 0.6 else "cut")
         if len(pairs) < 1:
             entry["camera"] = "unmeasured"
             out_cuts.append(entry)
@@ -184,6 +190,7 @@ def analyze_reel(reel: str, frames: list[str], fps: float, source: str) -> dict:
         labels[c["camera"]] = labels.get(c["camera"], 0) + 1
     return {
         "reel_id": reel,
+        "version": 2,
         "source": source,
         "fps": round(fps, 2),
         "cuts_total": len(out_cuts),
@@ -229,7 +236,7 @@ def main():
         existing = C.read_json(out_path, None)
         mp4 = os.path.join(C.RAW_DIR, f"{reel}.mp4")
         use_video = args.video and os.path.exists(mp4)
-        if existing and not args.force and not (use_video and existing.get("source") != "video_12fps"):
+        if existing and existing.get("version") == 2 and not args.force and not (use_video and existing.get("source") != "video_12fps"):
             continue
         tmp = None
         try:
