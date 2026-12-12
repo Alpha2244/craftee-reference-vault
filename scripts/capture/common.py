@@ -88,7 +88,7 @@ def blueprint_is_vision(reel: str) -> bool:
 
 # ---------------------------------------------------------------- Gemini
 def extract_json_safely(raw_text: str):
-    cleaned = raw_text.strip()
+    cleaned = (raw_text or "").strip()
     cleaned = re.sub(r"^```(?:json)?\s*", "", cleaned)
     cleaned = re.sub(r"\s*```$", "", cleaned)
     try:
@@ -107,6 +107,7 @@ _TL = threading.local()          # per-thread: preferred provider order + last m
 DEAD: set = set()                # (provider, model) pairs that are out of daily quota / not found: skipped for the whole run
 _OR_CACHE: list | None = None
 OR_URL = "https://openrouter.ai/api/v1"
+UA = {"User-Agent": "craftee-vault-capture/1.0 (+https://github.com/Alpha2244/craftee-reference-vault)", "Accept": "application/json"}
 
 
 def any_key() -> bool:
@@ -139,7 +140,7 @@ def openrouter_models() -> list[str]:
         return _OR_CACHE
     found: list[str] = []
     try:
-        with urllib.request.urlopen(urllib.request.Request(f"{OR_URL}/models"), timeout=30) as resp:
+        with urllib.request.urlopen(urllib.request.Request(f"{OR_URL}/models", headers=UA), timeout=30) as resp:
             data = json.loads(resp.read().decode("utf-8")).get("data", [])
         vision = [m for m in data if str(m.get("id", "")).endswith(":free")
                   and "image" in ((m.get("architecture") or {}).get("input_modalities") or [])]
@@ -172,7 +173,7 @@ def groq_models() -> list[str]:
         return _GROQ_CACHE
     found: list[str] = []
     try:
-        req = urllib.request.Request(f"{GROQ_URL}/models", headers={"Authorization": "Bearer " + os.environ.get("GROQ_API_KEY", "").strip()})
+        req = urllib.request.Request(f"{GROQ_URL}/models", headers={**UA, "Authorization": "Bearer " + os.environ.get("GROQ_API_KEY", "").strip()})
         with urllib.request.urlopen(req, timeout=30) as resp:
             ids = [m.get("id", "") for m in json.loads(resp.read().decode("utf-8")).get("data", [])]
         found = [i for i in ids if _VISION_HINT.search(i) and not _NOT_CHAT.search(i)]
@@ -180,6 +181,8 @@ def groq_models() -> list[str]:
         found = found[:6]
     except (urllib.error.URLError, TimeoutError, json.JSONDecodeError, OSError) as e:
         print(f"[Groq] could not list models: {e}", flush=True)
+    if not found:
+        found = ["meta-llama/llama-4-scout-17b-16e-instruct", "meta-llama/llama-4-maverick-17b-128e-instruct"]
     _GROQ_CACHE = found
     print(f"[Groq] candidate vision models: {found}", flush=True)
     return found
@@ -215,7 +218,7 @@ def _http_fail(provider: str, model: str, e: urllib.error.HTTPError) -> _Fail:
 
 
 def _post(url: str, headers: dict, payload: dict):
-    req = urllib.request.Request(url, data=json.dumps(payload).encode("utf-8"), headers=headers, method="POST")
+    req = urllib.request.Request(url, data=json.dumps(payload).encode("utf-8"), headers={**UA, **headers}, method="POST")
     with urllib.request.urlopen(req, timeout=120) as resp:
         return json.loads(resp.read().decode("utf-8"))
 
@@ -245,7 +248,10 @@ def _try_openai(provider: str, base: str, key: str, model: str, prompt: str, ima
         code = (data["error"] or {}).get("code") if isinstance(data["error"], dict) else None
         raise _Fail(f"{provider}:{model} error {code}: {str(data['error'])[:160]}",
                     retry=10.0 if code in (429, 502, 503) else None, dead=code in (400, 401, 403, 404))
-    return extract_json_safely(data["choices"][0]["message"]["content"])
+    text = ((data.get("choices") or [{}])[0].get("message") or {}).get("content")
+    if not text or not str(text).strip():
+        raise _Fail(f"{provider}:{model} returned an empty answer", retry=None)
+    return extract_json_safely(text)
 
 
 def call_gemini(api_key: str, prompt: str, image_paths: list[str], temperature: float = 0.2):
@@ -290,7 +296,7 @@ def call_gemini(api_key: str, prompt: str, image_paths: list[str], temperature: 
                     f = _http_fail(provider, model, e)
                 except _Fail as f:
                     pass
-                except (KeyError, IndexError, TypeError, json.JSONDecodeError, urllib.error.URLError, TimeoutError, OSError) as e:
+                except Exception as e:  # noqa: BLE001 - any odd reply from one model must only skip that model
                     f = _Fail(f"{provider}:{model} {type(e).__name__}: {e}", retry=3.0)
                 last_err = str(f)
                 if f.dead:
