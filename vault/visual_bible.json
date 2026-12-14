@@ -1,8 +1,8 @@
 {
   "total_reels_trained_on": 105,
-  "vision_verified_reels": 37,
+  "vision_verified_reels": 43,
   "total_unique_cuts_indexed": 7468,
-  "total_cuts_analyzed_by_vision": 18632,
+  "total_cuts_analyzed_by_vision": 16752,
   "canonical_cast_universe": {
     "Leo": {
       "role": "main_character",
@@ -211,6 +211,24 @@
       ],
       "appearances": 1
     },
+    "Backstage_DressingRoom": {
+      "seasons": [
+        "bright_day"
+      ],
+      "weather": [
+        "clear"
+      ],
+      "floor_color": "#b45309",
+      "wall_color": "#d97706",
+      "objects": [
+        "BroadcastVideoCamera",
+        "DirectorChairs",
+        "HollywoodBulbs",
+        "StringFairyLights",
+        "VanityMirrors"
+      ],
+      "appearances": 1
+    },
     "Backyard_BBQ": {
       "seasons": [
         "summer"
@@ -273,6 +291,23 @@
       ],
       "appearances": 1
     },
+    "Bakery_Stall_Day": {
+      "seasons": [
+        "summer"
+      ],
+      "weather": [
+        "sunny"
+      ],
+      "floor_color": "#747065",
+      "wall_color": "#729cc5",
+      "objects": [
+        "BakedLoaves",
+        "BreadCounter",
+        "CanvasAwning",
+        "TimberWallSupport"
+      ],
+      "appearances": 1
+    },
     "Bank_Interior": {
       "seasons": [
         "bright_day"
@@ -289,6 +324,30 @@
         "ServiceDisplaySign",
         "TellerCounter",
         "VelvetRopeStanchion"
+      ],
+      "appearances": 1
+    },
+    "Basketball_Gym": {
+      "seasons": [
+        "bright_day"
+      ],
+      "weather": [
+        "clear"
+      ],
+      "floor_color": "#2563EB",
+      "wall_color": "#C0392B",
+      "objects": [
+        "Backboard",
+        "BasketballBall",
+        "BasketballHoop",
+        "BleachersCrowd",
+        "BlueCourtPaintedZone",
+        "Clipboard",
+        "DigitalScoreboard",
+        "FoldingTable",
+        "HardwoodBasketballFloor",
+        "NetBasket",
+        "SnappedWoodStiltsSplinters"
       ],
       "appearances": 1
     },
@@ -604,10 +663,12 @@
     },
     "Classroom": {
       "seasons": [
+        "autumn",
         "bright_day",
         "summer"
       ],
       "weather": [
+        "clear",
         "sunny"
       ],
       "floor_color": "#d7ccc8",
@@ -616,6 +677,7 @@
         "Backpack",
         "Books",
         "Bookshelf",
+        "CeilingLight",
         "Chair",
         "Chairs",
         "Chalk",
@@ -630,12 +692,14 @@
         "Pencil",
         "Poster",
         "Rope",
+        "SchoolChair",
         "SkeletonMonster",
         "Student",
         "StudentDesk",
-        "Teacher"
+        "Teacher",
+        "Whiteboard"
       ],
-      "appearances": 4
+      "appearances": 5
     },
     "Classroom_Sunset": {
       "seasons": [
@@ -652,6 +716,42 @@
         "SmartPhone",
         "SunsetBackdrop",
         "WoodenStudentDesks"
+      ],
+      "appearances": 1
+    },
+    "ConcertHall_Stage": {
+      "seasons": [
+        "bright_day"
+      ],
+      "weather": [
+        "clear"
+      ],
+      "floor_color": "#fef08a",
+      "wall_color": "#d97706",
+      "objects": [
+        "Cellos",
+        "MusicStands",
+        "PerformanceChairs",
+        "Violins",
+        "WoodenSlattedWall"
+      ],
+      "appearances": 1
+    },
+    "Confessional_Booth": {
+      "seasons": [
+        "bright_day"
+      ],
+      "weather": [
+        "clear"
+      ],
+      "floor_color": "#fef3c7",
+      "wall_color": "#fde047",
+      "objects": [
+        "CameraFrameOverlay",
+        "GreenVelvetBench",
+        "OttomanStool",
+        "StringFairyLights",
+        "YellowCanopyDrapes"
       ],
       "appearances": 1
     },
@@ -688,6 +788,60 @@
         "ControlPanel",
         "HeaterSwitch",
         "IndicatorLight"
+      ],
+      "appearances": 1
+    },
+    "Cottage_Exterior_Day": {
+      "seasons": [
+        "summer"
+      ],
+      "weather": [
+        "sunny"
+      ],
+      "floor_color": "#617d3a",
+      "wall_color": "#6a97c2",
+      "objects": [
+        "CarvedWoodenDoor",
+        "Crossbow",
+        "GraffitiText",
+        "ShingledRoof",
+        "TimberFramedHouse",
+        "WoodenWindowShutters"
+      ],
+      "appearances": 1
+    },
+    "Cottage_LivingRoom_Day": {
+      "seasons": [
+        "summer"
+      ],
+      "weather": [
+        "clear"
+      ],
+      "floor_color": "#5b4028",
+      "wall_color": "#7a6e5b",
+      "objects": [
+        "BreadRoll",
+        "HangingHerbs",
+        "StoneFireplaceMantle",
+        "WoodenChairs",
+        "WoodenDiningTable"
+      ],
+      "appearances": 1
+    },
+    "Cottage_Ruined_Interior_Night": {
+      "seasons": [
+        "summer"
+      ],
+      "weather": [
+        "clear"
+      ],
+      "floor_color": "#3f362a",
+      "wall_color": "#0a0c16",
+      "objects": [
+        "GoldenWeddingRing",
+        "PlasterWallDebris",
+        "ShatteredCeilingBeams",
+        "StrawBedding"
       ],
       "appearances": 1
     },
@@ -728,6 +882,68 @@
         "PorchSteps",
         "RedFrontDoor",
         "StoneColumns"
+      ],
+      "appearances": 1
+    },
+    "Dark_Forest_Night": {
+      "seasons": [
+        "summer"
+      ],
+      "weather": [
+        "night"
+      ],
+      "floor_color": "#343026",
+      "wall_color": "#0d1118",
+      "objects": [
+        "CrossbowBolts",
+        "FoliageBushes",
+        "HuntingDogsShibaInu",
+        "HuntingHorns",
+        "MossyDeciduousTrees",
+        "RiverStream",
+        "SteppingStones",
+        "TallPineTrees",
+        "WaterSparks"
+      ],
+      "appearances": 1
+    },
+    "DatingShow_Stage_Finale": {
+      "seasons": [
+        "bright_day"
+      ],
+      "weather": [
+        "clear"
+      ],
+      "floor_color": "#a855f7",
+      "wall_color": "#f43f5e",
+      "objects": [
+        "AudienceSeats",
+        "BroadcastVideoCamera",
+        "DiamondRing",
+        "GoldenThrone",
+        "PinkHeartCarpet",
+        "RingBox",
+        "RoseHeartArch",
+        "StripedCurtains"
+      ],
+      "appearances": 1
+    },
+    "DatingShow_Stage_Neon": {
+      "seasons": [
+        "bright_day"
+      ],
+      "weather": [
+        "clear"
+      ],
+      "floor_color": "#805ad5",
+      "wall_color": "#1a103c",
+      "objects": [
+        "AudienceBenches",
+        "CurvedTieredStage",
+        "NeonHeartArch",
+        "StageLights",
+        "ThroneChair",
+        "VideoCamera"
       ],
       "appearances": 1
     },
@@ -890,6 +1106,24 @@
         "GiantSunflower",
         "Signboard",
         "WoodFence"
+      ],
+      "appearances": 1
+    },
+    "FastFood_Diner": {
+      "seasons": [
+        "autumn"
+      ],
+      "weather": [
+        "clear"
+      ],
+      "floor_color": "#1C1C1C",
+      "wall_color": "#FFFFFF",
+      "objects": [
+        "BoothSeat",
+        "CheckeredWallTile",
+        "DiningTable",
+        "FrenchFries",
+        "WindowBlinds"
       ],
       "appearances": 1
     },
@@ -1171,6 +1405,26 @@
       ],
       "appearances": 1
     },
+    "Healed_Surface_Coastline": {
+      "seasons": [
+        "summer"
+      ],
+      "weather": [
+        "sunny"
+      ],
+      "floor_color": "#d8aa6b",
+      "wall_color": "#64b5f6",
+      "objects": [
+        "BeachSand",
+        "GreenGrass",
+        "Mountains",
+        "RadioWaveFX",
+        "SeaDaisy",
+        "TallTrees",
+        "WhiteBirds"
+      ],
+      "appearances": 1
+    },
     "Heaven": {
       "seasons": [
         "bright_day"
@@ -1325,6 +1579,7 @@
     },
     "House_Bedroom": {
       "seasons": [
+        "autumn",
         "bright_day",
         "spring",
         "summer",
@@ -1343,6 +1598,7 @@
         "Bed",
         "BedFrame",
         "Blanket",
+        "BlueBedspread",
         "Bookshelf",
         "Calculator",
         "CeilingHole",
@@ -1358,8 +1614,10 @@
         "Laptop",
         "Nightstand",
         "Notebook",
+        "OrangeAccentPillows",
         "OrigamiBird",
         "PaperStack",
+        "PatchworkQuiltBlanket",
         "Phone",
         "Pillow",
         "Pillows",
@@ -1367,19 +1625,47 @@
         "RobloxAvatar",
         "Robot",
         "Roof",
+        "RoughStoneInteriorWall",
         "Rug",
         "ShoppingCart",
         "Smartphone",
         "SunbeamEffect",
         "WallNotes",
+        "WallPictureFrames",
+        "WhiteBedPillow",
         "WindowBlinds",
         "WindowFrame",
+        "WoodenBedFrame",
         "WoodenCeilingBeams",
         "WoodenDesk",
+        "WoodenHeadboardBed",
+        "WoodenWallPanels",
         "WordCounter",
         "YellowDuvet"
       ],
-      "appearances": 41
+      "appearances": 43
+    },
+    "House_Cellar_Dungeon": {
+      "seasons": [
+        "summer"
+      ],
+      "weather": [
+        "night"
+      ],
+      "floor_color": "#3b2c1d",
+      "wall_color": "#5e513d",
+      "objects": [
+        "FatherCloak",
+        "HeavyIronWallChains",
+        "IronManacles",
+        "MetalPadlocks",
+        "RoughStoneWalls",
+        "StrawBeddingLayer",
+        "WallMountedCandles",
+        "WoodenBarrels",
+        "WoodenStaircase"
+      ],
+      "appearances": 1
     },
     "House_Courtyard": {
       "seasons": [
@@ -1396,6 +1682,31 @@
         "GreenDoor",
         "WindowFrame",
         "WoodenChair"
+      ],
+      "appearances": 1
+    },
+    "House_DiningRoom": {
+      "seasons": [
+        "autumn"
+      ],
+      "weather": [
+        "clear"
+      ],
+      "floor_color": "#bc9e73",
+      "wall_color": "#e0cda5",
+      "objects": [
+        "BrassListeningHorn",
+        "CeramicDinnerPlate",
+        "ExposedCeilingTimberBeams",
+        "FramedFamilyPortraitPainting",
+        "GreenInteriorDoor",
+        "LitWhiteTaperCandle",
+        "LongWoodenDiningTable",
+        "MullionedCrossWindow",
+        "StoneFireplaceMantle",
+        "WoodenCandlestickHolder",
+        "WoodenDiningBench",
+        "WoodenDiningChair"
       ],
       "appearances": 1
     },
@@ -1525,16 +1836,20 @@
       "floor_color": "#b8860b",
       "wall_color": "#deb887",
       "objects": [
+        "Backpack",
         "BookStack",
         "Bookshelf",
         "CoffeeMug",
         "Curtain",
+        "Cushion",
+        "FlatScreenTV",
         "FramedPhoto",
         "Sink",
+        "Sofa",
         "Table",
         "Window"
       ],
-      "appearances": 1
+      "appearances": 2
     },
     "House_PorchOverlook": {
       "seasons": [
@@ -1650,6 +1965,27 @@
       ],
       "appearances": 1
     },
+    "Keymaster_Tower_Interior": {
+      "seasons": [
+        "autumn"
+      ],
+      "weather": [
+        "clear"
+      ],
+      "floor_color": "#5b371e",
+      "wall_color": "#baa378",
+      "objects": [
+        "GoldenBrassKeysThousands",
+        "KeymasterChestBandolier",
+        "PaperKeyLabelTags",
+        "SpiralWoodenStaircase",
+        "StoneCylinderWall",
+        "SuspendedKeyStrings",
+        "WoodenRailingBalustrade",
+        "WoodenStep"
+      ],
+      "appearances": 1
+    },
     "Kitchen": {
       "seasons": [
         "bright_day"
@@ -1671,22 +2007,30 @@
     },
     "Library": {
       "seasons": [
+        "bright_day",
         "summer"
       ],
       "weather": [
+        "clear",
         "sunny"
       ],
       "floor_color": "#d2b48c",
       "wall_color": "#8b0000",
       "objects": [
+        "BookStack",
         "Bookshelf",
         "Chandelier",
+        "HangingFilamentBulbs",
         "LibrarianDesk",
+        "LibraryTables",
         "OpenBook",
         "OverdueNotice",
-        "Stamp"
+        "RedBook",
+        "SchoolBackpack",
+        "Stamp",
+        "TallWoodenBookshelves"
       ],
-      "appearances": 1
+      "appearances": 2
     },
     "LockerRoom_Interior": {
       "seasons": [
@@ -1702,6 +2046,31 @@
         "Smartphone",
         "Towel",
         "WoodenFloor"
+      ],
+      "appearances": 1
+    },
+    "Mall_SantaThrone": {
+      "seasons": [
+        "winter"
+      ],
+      "weather": [
+        "clear"
+      ],
+      "floor_color": "#A02B2B",
+      "wall_color": "#FFF8E7",
+      "objects": [
+        "CandyCane",
+        "ChildDrawing",
+        "ChristmasTree",
+        "GiftBox",
+        "GingerbreadHouse",
+        "HangingBell",
+        "PeppermintStanchion",
+        "RedCarpet",
+        "SantaBeard",
+        "SantaThrone",
+        "StringLight",
+        "Wreath"
       ],
       "appearances": 1
     },
@@ -1906,6 +2275,25 @@
       ],
       "appearances": 1
     },
+    "Ocean_Surface_MiddleGround": {
+      "seasons": [
+        "summer"
+      ],
+      "weather": [
+        "sunset"
+      ],
+      "floor_color": "#3fa49e",
+      "wall_color": "#e09d2d",
+      "objects": [
+        "EscapePod",
+        "HatchDoor",
+        "OceanWaves",
+        "SunsetSky",
+        "WaterSplash",
+        "YellowSubmarine"
+      ],
+      "appearances": 1
+    },
     "Olympic_Track": {
       "seasons": [
         "summer"
@@ -1959,6 +2347,25 @@
       ],
       "appearances": 1
     },
+    "Outdoor_Poolside_Night": {
+      "seasons": [
+        "summer"
+      ],
+      "weather": [
+        "night"
+      ],
+      "floor_color": "#d97706",
+      "wall_color": "#050814",
+      "objects": [
+        "Chairs",
+        "DiningTable",
+        "PalmTrees",
+        "StreetLanterns",
+        "SwimmingPool",
+        "Tiger"
+      ],
+      "appearances": 1
+    },
     "OuterSpace_MarsOrbit": {
       "seasons": [
         "winter"
@@ -1973,6 +2380,23 @@
         "RocketExhaustFire",
         "SpaceNebulaClouds",
         "SpaceshipRocket"
+      ],
+      "appearances": 1
+    },
+    "Outside_Gate_MistyPlains": {
+      "seasons": [
+        "autumn"
+      ],
+      "weather": [
+        "foggy"
+      ],
+      "floor_color": "#4e4d41",
+      "wall_color": "#b8bec4",
+      "objects": [
+        "DistantHorizonLandscape",
+        "HeavyGroundFog",
+        "MuddyGrassGround",
+        "OpenMassiveIronGate"
       ],
       "appearances": 1
     },
@@ -2041,8 +2465,25 @@
       ],
       "appearances": 1
     },
+    "Paris_Balcony_Night": {
+      "seasons": [
+        "summer"
+      ],
+      "weather": [
+        "night"
+      ],
+      "floor_color": "#1e293b",
+      "wall_color": "#090d1a",
+      "objects": [
+        "CitySkylineBackdrop",
+        "IlluminatedEiffelTower",
+        "RooftopRailing"
+      ],
+      "appearances": 1
+    },
     "Park_Bench": {
       "seasons": [
+        "autumn",
         "summer"
       ],
       "weather": [
@@ -2052,11 +2493,14 @@
       "wall_color": "#68a9e0",
       "objects": [
         "BrownWig",
+        "GlassShelter",
         "GrassLawn",
         "MountainBackdrop",
+        "Railing",
+        "WoodenBench",
         "WoodenParkBench"
       ],
-      "appearances": 1
+      "appearances": 2
     },
     "Park_Courtyard": {
       "seasons": [
@@ -2127,6 +2571,81 @@
       ],
       "appearances": 1
     },
+    "Past_Surface_Crisis": {
+      "seasons": [
+        "summer"
+      ],
+      "weather": [
+        "clear"
+      ],
+      "floor_color": "#5b8e2b",
+      "wall_color": "#d19e34",
+      "objects": [
+        "BeachSign",
+        "BurningTree",
+        "DestroyedHouse",
+        "LightningBolt",
+        "PurpleFire",
+        "SmokeClouds"
+      ],
+      "appearances": 1
+    },
+    "Past_Surface_Evacuation": {
+      "seasons": [
+        "summer"
+      ],
+      "weather": [
+        "sunset"
+      ],
+      "floor_color": "#5b8e2b",
+      "wall_color": "#e09d2d",
+      "objects": [
+        "ExhaustSmoke",
+        "LaunchTower",
+        "OceanWater",
+        "RocketShip",
+        "Submarine",
+        "WoodenDock"
+      ],
+      "appearances": 1
+    },
+    "Past_Surface_Park": {
+      "seasons": [
+        "summer"
+      ],
+      "weather": [
+        "sunny"
+      ],
+      "floor_color": "#5b8e2b",
+      "wall_color": "#94a3a5",
+      "objects": [
+        "BeachSign",
+        "GreenTree",
+        "Houses",
+        "LaunchPad",
+        "RocketShip",
+        "SwingSet",
+        "YellowFence"
+      ],
+      "appearances": 1
+    },
+    "Playground_Park": {
+      "seasons": [
+        "summer"
+      ],
+      "weather": [
+        "sunny"
+      ],
+      "floor_color": "#c4be9e",
+      "wall_color": "#60a5fa",
+      "objects": [
+        "BluePlaygroundSlide",
+        "Bushes",
+        "HandheldCamera",
+        "Trees"
+      ],
+      "appearances": 1
+    },
     "Pool_Area": {
       "seasons": [
         "summer"
@@ -2140,6 +2659,25 @@
         "Fence",
         "SwimmingPool",
         "Water"
+      ],
+      "appearances": 1
+    },
+    "PostApocalyptic_Surface": {
+      "seasons": [
+        "summer"
+      ],
+      "weather": [
+        "clear"
+      ],
+      "floor_color": "#4a3018",
+      "wall_color": "#d1a13b",
+      "objects": [
+        "BarricadeFence",
+        "CrackedEarth",
+        "DustParticles",
+        "RuinedBuildings",
+        "WarningSign",
+        "WoodenPost"
       ],
       "appearances": 1
     },
@@ -2262,6 +2800,23 @@
         "TestPaper",
         "Window",
         "WoodenDesk"
+      ],
+      "appearances": 1
+    },
+    "Rural_Pasture_Day": {
+      "seasons": [
+        "summer"
+      ],
+      "weather": [
+        "sunny"
+      ],
+      "floor_color": "#627d3b",
+      "wall_color": "#7fa5c9",
+      "objects": [
+        "DirtFootpath",
+        "FlourSackBox",
+        "RollingHills",
+        "WoodenSplitRailFence"
       ],
       "appearances": 1
     },
@@ -2510,6 +3065,25 @@
       ],
       "appearances": 5
     },
+    "School_Entrance": {
+      "seasons": [
+        "bright_day"
+      ],
+      "weather": [
+        "sunny"
+      ],
+      "floor_color": "#9EA3AA",
+      "wall_color": "#D3B79C",
+      "objects": [
+        "BrickWallArch",
+        "CobblestonePavement",
+        "RedEntranceDoor",
+        "SchoolBackpack",
+        "WindowGrille",
+        "YellowMeasurementLine"
+      ],
+      "appearances": 1
+    },
     "School_Exterior": {
       "seasons": [
         "bright_day",
@@ -2625,6 +3199,7 @@
         "CeilingFluorescentLights",
         "CeilingLight",
         "CeilingLights",
+        "ClassroomDoorFrame",
         "Crown",
         "DancePoster",
         "Door",
@@ -2649,9 +3224,10 @@
         "WindowFrame",
         "WitchHat",
         "WitchRobe",
-        "WoodenBench"
+        "WoodenBench",
+        "WoodenPlankFloor"
       ],
-      "appearances": 9
+      "appearances": 10
     },
     "School_LockerRoom": {
       "seasons": [
@@ -2800,6 +3376,28 @@
       ],
       "appearances": 1
     },
+    "Seaside_Cliffs_Sunrise": {
+      "seasons": [
+        "summer"
+      ],
+      "weather": [
+        "sunset"
+      ],
+      "floor_color": "#5a5047",
+      "wall_color": "#ba8e62",
+      "objects": [
+        "CrossbowBolts",
+        "DistantForestTreeline",
+        "JaggedSeaBoulders",
+        "OceanWater",
+        "OverheadVillageView",
+        "RockyCliffEdge",
+        "StoneFragmentsAndDust",
+        "WaveFoam",
+        "WoodenCrossbow"
+      ],
+      "appearances": 1
+    },
     "Shop": {
       "seasons": [
         "bright_day"
@@ -2849,6 +3447,135 @@
         "Counter",
         "PizzaBoxes",
         "Sign"
+      ],
+      "appearances": 1
+    },
+    "Space_Station_Bedroom": {
+      "seasons": [
+        "summer"
+      ],
+      "weather": [
+        "night"
+      ],
+      "floor_color": "#262930",
+      "wall_color": "#4a4e59",
+      "objects": [
+        "BedPod",
+        "GlowingClock",
+        "HandheldRadio",
+        "PhotoFrame",
+        "RadioTransmitter",
+        "SpaceHelmet"
+      ],
+      "appearances": 1
+    },
+    "Space_Station_EscapePod": {
+      "seasons": [
+        "summer"
+      ],
+      "weather": [
+        "clear"
+      ],
+      "floor_color": "#4a4e59",
+      "wall_color": "#e05e26",
+      "objects": [
+        "ControlPanel",
+        "LaunchButton",
+        "ReentryFire",
+        "SeatBelts",
+        "WarningLight"
+      ],
+      "appearances": 1
+    },
+    "Space_Station_Exterior": {
+      "seasons": [
+        "summer"
+      ],
+      "weather": [
+        "clear"
+      ],
+      "floor_color": "#0b0d1b",
+      "wall_color": "#191c38",
+      "objects": [
+        "DockingBay",
+        "EarthGlobe",
+        "PortholeWindow",
+        "SolarPanels",
+        "SpaceStationRing",
+        "WarningLight"
+      ],
+      "appearances": 1
+    },
+    "Space_Station_Greenhouse": {
+      "seasons": [
+        "summer"
+      ],
+      "weather": [
+        "clear"
+      ],
+      "floor_color": "#1d2026",
+      "wall_color": "#303642",
+      "objects": [
+        "DeadPlants",
+        "GlassRoof",
+        "MonitorScreen",
+        "PlantBeds",
+        "UVLighting"
+      ],
+      "appearances": 1
+    },
+    "Space_Station_Interior_Corridor": {
+      "seasons": [
+        "summer"
+      ],
+      "weather": [
+        "clear"
+      ],
+      "floor_color": "#808796",
+      "wall_color": "#ffffff",
+      "objects": [
+        "FoodTube",
+        "Handlebars",
+        "PortholeWindow",
+        "SafetyNetting",
+        "SoccerBall",
+        "TubularHallway"
+      ],
+      "appearances": 1
+    },
+    "Space_Station_Shower": {
+      "seasons": [
+        "summer"
+      ],
+      "weather": [
+        "clear"
+      ],
+      "floor_color": "#e6eef5",
+      "wall_color": "#ffffff",
+      "objects": [
+        "HandRails",
+        "NoShowerSign",
+        "RecessedLights",
+        "WallPanels",
+        "WaterBlob"
+      ],
+      "appearances": 1
+    },
+    "Space_Station_Telescope": {
+      "seasons": [
+        "summer"
+      ],
+      "weather": [
+        "clear"
+      ],
+      "floor_color": "#2b303c",
+      "wall_color": "#ffffff",
+      "objects": [
+        "EarthGlobe",
+        "Eyepiece",
+        "GreenGlowDot",
+        "ObservationWindow",
+        "Telescope"
       ],
       "appearances": 1
     },
@@ -2907,6 +3634,23 @@
         "GlowingFloatingMotes",
         "MetalConstructionFence",
         "StreetLampsLit"
+      ],
+      "appearances": 1
+    },
+    "SplitScreen_Bedrooms": {
+      "seasons": [
+        "summer"
+      ],
+      "weather": [
+        "clear"
+      ],
+      "floor_color": "#191c38",
+      "wall_color": "#1e4b54",
+      "objects": [
+        "DividerLine",
+        "SpaceRoomModule",
+        "UnderwaterRoomModule",
+        "WindowFrames"
       ],
       "appearances": 1
     },
@@ -3221,6 +3965,22 @@
       ],
       "appearances": 1
     },
+    "Street_Snow": {
+      "seasons": [
+        "winter"
+      ],
+      "weather": [
+        "snowing"
+      ],
+      "floor_color": "#D3D3D3",
+      "wall_color": "#6B7D96",
+      "objects": [
+        "Snowball",
+        "SnowyPineTree",
+        "StreetLight"
+      ],
+      "appearances": 1
+    },
     "Street_SplitWorld": {
       "seasons": [
         "summer"
@@ -3311,6 +4071,22 @@
         "WoodenFence"
       ],
       "appearances": 2
+    },
+    "Studio_AudienceFloor": {
+      "seasons": [
+        "bright_day"
+      ],
+      "weather": [
+        "clear"
+      ],
+      "floor_color": "#120e29",
+      "wall_color": "#0d0b1a",
+      "objects": [
+        "AudienceSeats",
+        "BroadcastVideoCamera",
+        "StudioFloorMarkings"
+      ],
+      "appearances": 1
     },
     "SuburbanStreet_Aerial": {
       "seasons": [
@@ -3865,6 +4641,32 @@
       ],
       "appearances": 1
     },
+    "Town_Street_Day": {
+      "seasons": [
+        "autumn"
+      ],
+      "weather": [
+        "clear"
+      ],
+      "floor_color": "#4b4946",
+      "wall_color": "#d2c7aa",
+      "objects": [
+        "ChestDoorKeyhole",
+        "ClotheslineWithTunics",
+        "CobblestoneStreet",
+        "DrainGrate",
+        "HalfTimberedMedievalHouse",
+        "HangingBuntingFlag",
+        "StoneWallArchway",
+        "StreetLantern",
+        "WaxLadle",
+        "WaxPot",
+        "WindowShutter",
+        "WoodenBarrel",
+        "WoodenDoor"
+      ],
+      "appearances": 1
+    },
     "Town_Street_Dock": {
       "seasons": [
         "spring"
@@ -3883,6 +4685,49 @@
         "StillwaterArch",
         "StreetLight",
         "WoodenPier"
+      ],
+      "appearances": 1
+    },
+    "Town_Street_Storm_Night": {
+      "seasons": [
+        "autumn"
+      ],
+      "weather": [
+        "raining"
+      ],
+      "floor_color": "#2c2f38",
+      "wall_color": "#111726",
+      "objects": [
+        "ChestDoorKeyhole",
+        "CobblestoneStreet",
+        "DrainGrate",
+        "HalfTimberedMedievalHouse",
+        "LitHouseWindow",
+        "RainStreaks",
+        "StreetLanternLit",
+        "WoodenBarrel"
+      ],
+      "appearances": 1
+    },
+    "Town_Wall_Gate": {
+      "seasons": [
+        "autumn"
+      ],
+      "weather": [
+        "overcast"
+      ],
+      "floor_color": "#535456",
+      "wall_color": "#33363b",
+      "objects": [
+        "GateKeyhole",
+        "GoldenBrassKey",
+        "GrassClump",
+        "GravelPatch",
+        "MassiveIronGate",
+        "RivetedMetalPlates",
+        "StoneCastleBattlement",
+        "StreetLantern",
+        "WoodenWagonWheel"
       ],
       "appearances": 1
     },
@@ -3949,6 +4794,97 @@
       ],
       "appearances": 1
     },
+    "Underwater_Bedroom": {
+      "seasons": [
+        "summer"
+      ],
+      "weather": [
+        "clear"
+      ],
+      "floor_color": "#1d3637",
+      "wall_color": "#194c4e",
+      "objects": [
+        "CurvedSeat",
+        "HandheldRadio",
+        "PortholeWindow",
+        "TimerScreen",
+        "WallPipes"
+      ],
+      "appearances": 1
+    },
+    "Underwater_Classroom": {
+      "seasons": [
+        "summer"
+      ],
+      "weather": [
+        "clear"
+      ],
+      "floor_color": "#1d3032",
+      "wall_color": "#244b4c",
+      "objects": [
+        "CeilingLights",
+        "Chalkboard",
+        "ClassroomChairs",
+        "PortholeWindow",
+        "StudentDesks",
+        "WallDiagrams"
+      ],
+      "appearances": 1
+    },
+    "Underwater_Dome_City": {
+      "seasons": [
+        "summer"
+      ],
+      "weather": [
+        "clear"
+      ],
+      "floor_color": "#526841",
+      "wall_color": "#1c5253",
+      "objects": [
+        "DomeVent",
+        "GlassDome",
+        "SeafloorSand",
+        "Seaweed",
+        "SupportPillars",
+        "UnderwaterBuildings"
+      ],
+      "appearances": 1
+    },
+    "Underwater_Habitat_Dome": {
+      "seasons": [
+        "summer"
+      ],
+      "weather": [
+        "clear"
+      ],
+      "floor_color": "#526841",
+      "wall_color": "#1c5253",
+      "objects": [
+        "GlassDome",
+        "LightBeams",
+        "UnderwaterCity",
+        "WhiteFeather"
+      ],
+      "appearances": 1
+    },
+    "Underwater_MiniSub": {
+      "seasons": [
+        "summer"
+      ],
+      "weather": [
+        "clear"
+      ],
+      "floor_color": "#526841",
+      "wall_color": "#1c5253",
+      "objects": [
+        "BlueWhale",
+        "ControlLevers",
+        "PortholeWindow",
+        "PressureGauge",
+        "YellowSubmarine"
+      ],
+      "appearances": 1
+    },
     "Village_Blacksmith": {
       "seasons": [
         "bright_day"
@@ -3965,6 +4901,66 @@
         "Sword",
         "WoodenBarrel",
         "WoodenPost"
+      ],
+      "appearances": 1
+    },
+    "Village_Chapel_Interior": {
+      "seasons": [
+        "summer"
+      ],
+      "weather": [
+        "sunny"
+      ],
+      "floor_color": "#7a5135",
+      "wall_color": "#8f9389",
+      "objects": [
+        "CandleHolders",
+        "RedCarpetAisle",
+        "StoneMasonryWalls",
+        "TallArchedWindows",
+        "WoodenChurchPews"
+      ],
+      "appearances": 1
+    },
+    "Village_Destruction_Montage_Night": {
+      "seasons": [
+        "summer"
+      ],
+      "weather": [
+        "clear"
+      ],
+      "floor_color": "#4f6e3c",
+      "wall_color": "#0d1020",
+      "objects": [
+        "ArchedStoneBridge",
+        "BlacksmithForge",
+        "BrassBell",
+        "ChurchBellTower",
+        "FlyingWoodenCartHorse",
+        "MarketStalls",
+        "PalisadeLogWall",
+        "RiverWater",
+        "ShatteringWindowGlass",
+        "StoneAnvilBench",
+        "Windmill"
+      ],
+      "appearances": 1
+    },
+    "Village_Ruins_Morning": {
+      "seasons": [
+        "summer"
+      ],
+      "weather": [
+        "sunny"
+      ],
+      "floor_color": "#63503b",
+      "wall_color": "#a8c0d8",
+      "objects": [
+        "BrokenTimberBeams",
+        "SplinteredWoodRubble",
+        "StrawBales",
+        "VillagerCrowd",
+        "WoodenRailFences"
       ],
       "appearances": 1
     },
@@ -3988,6 +4984,49 @@
       ],
       "appearances": 1
     },
+    "Village_Square_Day": {
+      "seasons": [
+        "summer"
+      ],
+      "weather": [
+        "sunny"
+      ],
+      "floor_color": "#8c8779",
+      "wall_color": "#76a2cb",
+      "objects": [
+        "AppleFruit",
+        "Crates",
+        "MarketAwnings",
+        "MarketProduceBarrels",
+        "PaperGroceryBag",
+        "StonesAndRocks",
+        "UnfinishedTimberHouseFrame",
+        "WoodenPlanks",
+        "WoodenScaffolding"
+      ],
+      "appearances": 1
+    },
+    "Village_Square_Night": {
+      "seasons": [
+        "summer"
+      ],
+      "weather": [
+        "clear"
+      ],
+      "floor_color": "#8c867a",
+      "wall_color": "#111425",
+      "objects": [
+        "CobblestoneRoad",
+        "GlowingRedLavaCracks",
+        "MarketStalls",
+        "StoneGargantuanTitan",
+        "StripedCanopies",
+        "TimberFramedHouses",
+        "VillagerNPCs",
+        "WoodenFences"
+      ],
+      "appearances": 1
+    },
     "Village_Street": {
       "seasons": [
         "bright_day"
@@ -4004,6 +5043,44 @@
         "WoodenBuilding"
       ],
       "appearances": 1
+    },
+    "Village_TownSquare_TorchMob_Night": {
+      "seasons": [
+        "summer"
+      ],
+      "weather": [
+        "night"
+      ],
+      "floor_color": "#695e4e",
+      "wall_color": "#0d0f19",
+      "objects": [
+        "AngryVillagerMob",
+        "BurningWoodenTorches",
+        "CobblestoneSquare",
+        "FireParticles",
+        "MarketAwnings",
+        "TimberHouses"
+      ],
+      "appearances": 1
+    },
+    "Workshop_Room": {
+      "seasons": [
+        "bright_day"
+      ],
+      "weather": [
+        "clear"
+      ],
+      "floor_color": "#C49A6C",
+      "wall_color": "#9E6437",
+      "objects": [
+        "BlackElongatedPants",
+        "HangingPendantLamps",
+        "LeatherStraps",
+        "ToolRack",
+        "WoodenBenchStool",
+        "WoodenStilts"
+      ],
+      "appearances": 1
     }
   },
   "learned_environments": [
@@ -4013,10 +5090,13 @@
     "Apartment_Backyard",
     "Arcade_Room",
     "Auditorium",
+    "Backstage_DressingRoom",
     "Backyard_BBQ",
     "Backyard_RocketLaunchpad",
     "Bakery_Interior",
+    "Bakery_Stall_Day",
     "Bank_Interior",
+    "Basketball_Gym",
     "Beach_Promenade",
     "Boat_Deck",
     "BookWorld_GateInterior",
@@ -4035,10 +5115,18 @@
     "City_Street",
     "Classroom",
     "Classroom_Sunset",
+    "ConcertHall_Stage",
+    "Confessional_Booth",
     "ControlRoom_Auditorium",
     "ControlRoom_Wall",
+    "Cottage_Exterior_Day",
+    "Cottage_LivingRoom_Day",
+    "Cottage_Ruined_Interior_Night",
     "Crush_Backyard_LaunchSite",
     "Crush_House_FrontPorch",
+    "Dark_Forest_Night",
+    "DatingShow_Stage_Finale",
+    "DatingShow_Stage_Neon",
     "Dead_Forest_Riverbank",
     "Dentist_WaitingRoom",
     "Desert_Sunset_Highway",
@@ -4047,6 +5135,7 @@
     "Driveway",
     "Fairground",
     "Farm_SunflowerField",
+    "FastFood_Diner",
     "Festival_Plaza",
     "Flower_Shop",
     "Forest_Snow",
@@ -4061,6 +5150,7 @@
     "Grandma_DiningRoom",
     "GreatWall_Exterior",
     "Gymnasium",
+    "Healed_Surface_Coastline",
     "Heaven",
     "Highway_Rain_Night",
     "Hill_Barren",
@@ -4070,7 +5160,9 @@
     "HotSpring_Spa",
     "House_Backyard",
     "House_Bedroom",
+    "House_Cellar_Dungeon",
     "House_Courtyard",
+    "House_DiningRoom",
     "House_Exterior",
     "House_FrontEntryway",
     "House_FrontPorch",
@@ -4084,9 +5176,11 @@
     "Ice_Cream_Stand_Park",
     "Island_Beach",
     "Jail_Exterior",
+    "Keymaster_Tower_Interior",
     "Kitchen",
     "Library",
     "LockerRoom_Interior",
+    "Mall_SantaThrone",
     "Mansion_CourtyardGate",
     "Mansion_Entrance",
     "Mansion_InteriorFoyer",
@@ -4097,25 +5191,35 @@
     "Mountain_Night_Snow",
     "Mountain_Snow_Cave",
     "Ocean_Raft",
+    "Ocean_Surface_MiddleGround",
     "Olympic_Track",
     "Outdoor_Lawn",
     "Outdoor_Patio",
+    "Outdoor_Poolside_Night",
     "OuterSpace_MarsOrbit",
+    "Outside_Gate_MistyPlains",
     "Palace_Gate_Autumn",
     "Palace_Gate_Courtyard",
     "Palace_Gate_Winter_Night",
+    "Paris_Balcony_Night",
     "Park_Bench",
     "Park_Courtyard",
     "Park_Grass",
     "Park_Sunset",
     "Park_Walkway",
+    "Past_Surface_Crisis",
+    "Past_Surface_Evacuation",
+    "Past_Surface_Park",
+    "Playground_Park",
     "Pool_Area",
+    "PostApocalyptic_Surface",
     "RareSeed_AuctionStage",
     "Restaurant_E_DiningRoom",
     "River_Boundary",
     "RollingHills_Field",
     "Rooftop_Megaphone",
     "Room_Study",
+    "Rural_Pasture_Day",
     "SchoolCafeteria",
     "SchoolExterior",
     "SchoolHallway",
@@ -4125,6 +5229,7 @@
     "School_Cafeteria",
     "School_Classroom",
     "School_Courtyard",
+    "School_Entrance",
     "School_Exterior",
     "School_ExteriorCourtyard",
     "School_FootballStadium",
@@ -4138,11 +5243,20 @@
     "School_Rooftop",
     "School_RunningTrack",
     "Schoolyard_Front",
+    "Seaside_Cliffs_Sunrise",
     "Shop",
     "Shop_DogShelter",
     "Shop_PizzaPalace",
+    "Space_Station_Bedroom",
+    "Space_Station_EscapePod",
+    "Space_Station_Exterior",
+    "Space_Station_Greenhouse",
+    "Space_Station_Interior_Corridor",
+    "Space_Station_Shower",
+    "Space_Station_Telescope",
     "SplitBorder_Street",
     "SplitBorder_SunsetDusk",
+    "SplitScreen_Bedrooms",
     "Stadium_Bleachers",
     "Stadium_ConcessionStand",
     "Stadium_Field",
@@ -4159,10 +5273,12 @@
     "Street_Night",
     "Street_PurpleSide",
     "Street_RobotStand",
+    "Street_Snow",
     "Street_SplitWorld",
     "Street_Storefront",
     "Street_Suburban",
     "Street_Town",
+    "Studio_AudienceFloor",
     "SuburbanStreet_Aerial",
     "Suburban_House_Sunrise",
     "Suburban_Street",
@@ -4189,23 +5305,45 @@
     "Town_Square_Betting_Corner",
     "Town_Square_Feast",
     "Town_Street",
+    "Town_Street_Day",
     "Town_Street_Dock",
+    "Town_Street_Storm_Night",
+    "Town_Wall_Gate",
     "Treehouse",
     "Underground_Foundations_Tunnels",
     "Underground_OriginalGreenhouse",
+    "Underwater_Bedroom",
+    "Underwater_Classroom",
+    "Underwater_Dome_City",
+    "Underwater_Habitat_Dome",
+    "Underwater_MiniSub",
     "Village_Blacksmith",
+    "Village_Chapel_Interior",
+    "Village_Destruction_Montage_Night",
+    "Village_Ruins_Morning",
     "Village_Schoolyard",
-    "Village_Street"
+    "Village_Square_Day",
+    "Village_Square_Night",
+    "Village_Street",
+    "Village_TownSquare_TorchMob_Night",
+    "Workshop_Room"
   ],
   "learned_seasons_and_weather": [
     "autumn",
+    "autumn / clear",
     "autumn foggy",
     "autumn_clear",
+    "autumn_foggy",
+    "autumn_overcast",
+    "autumn_rain_night",
     "bright_day",
+    "bright_day / sunny",
     "clear",
     "clear indoor",
+    "clear_night",
     "cloudy",
     "evening_night",
+    "golden_hour_sunrise",
     "heavy rain",
     "localized thundercloud",
     "night",
@@ -4223,10 +5361,12 @@
     "summer / sunny",
     "summer sunny",
     "summer_and_winter_split",
+    "summer_day",
     "summer_sunny",
     "sunny",
     "sunset",
     "underground_lit",
+    "warm_indoor",
     "winter",
     "winter / clear",
     "winter / night",
@@ -4239,13 +5379,16 @@
     "AdhesiveTape",
     "AlarmClock",
     "AltarTable",
+    "AngryVillagerMob",
     "Anvil",
     "ApartmentBuildingWall",
     "ApartmentDoor",
     "Apple",
+    "AppleFruit",
     "Apples",
     "ArcadeCabinet",
     "ArchedGlassWindow",
+    "ArchedStoneBridge",
     "ArchedWindow",
     "Archway",
     "Ashes",
@@ -4255,14 +5398,18 @@
     "AuctionChairs",
     "AuctionHouseBuilding",
     "Audience",
+    "AudienceBenches",
     "AudienceSeat",
+    "AudienceSeats",
     "Avatar",
     "Awning",
     "AwningSign",
     "BBQGrill",
     "BabyPicture",
+    "Backboard",
     "BackdropBanner",
     "Backpack",
+    "BakedLoaves",
     "BakeryCounter",
     "BakeryTray",
     "Balcony",
@@ -4274,16 +5421,21 @@
     "Banner",
     "Banners",
     "Barrel",
+    "BarricadeFence",
     "BarricadedWindow",
+    "BasketballBall",
     "BasketballCourtFloor",
     "BasketballHoop",
     "Bathrobe",
     "BeachBall",
     "BeachCanopy",
+    "BeachSand",
+    "BeachSign",
     "BearskinHat",
     "Bed",
     "BedBlanket",
     "BedFrame",
+    "BedPod",
     "Beehive",
     "BellCollar",
     "BellTower",
@@ -4298,30 +5450,38 @@
     "BirthdayCake",
     "BirthdayCandle",
     "BlackBear",
+    "BlackElongatedPants",
     "BlackIronGate",
     "BlackLantern",
     "BlackMediaConsoleTable",
     "BlackSeed",
     "BlackWatchTree",
+    "BlackWaxSeal",
+    "BlacksmithForge",
     "Blanket",
     "Bleachers",
     "BleachersBackground",
+    "BleachersCrowd",
     "BlueArrowShield",
     "BlueAwning",
     "BlueBanner",
     "BlueBeanbag",
+    "BlueBedspread",
     "BlueCanopyStand",
     "BlueCap",
     "BlueCar",
+    "BlueCourtPaintedZone",
     "BlueFolder",
     "BlueHouse",
     "BlueKeyFlower",
     "BlueLockers",
     "BlueMattress",
+    "BluePlaygroundSlide",
     "BlueRoofShingles",
     "BlueTank",
     "BlueWagon",
     "BlueWaitingChairs",
+    "BlueWhale",
     "BoardedDoor",
     "BoardingRamp",
     "BoatRailing",
@@ -4332,10 +5492,15 @@
     "Books",
     "Bookshelf",
     "Bookshelves",
+    "BoothSeat",
     "Boulder",
     "Boulders",
+    "BrassBell",
+    "BrassListeningHorn",
     "Bread",
+    "BreadCounter",
     "BreadLoaf",
+    "BreadRoll",
     "BreadShelf",
     "BrickBuilding",
     "BrickBuildingFacade",
@@ -4345,10 +5510,13 @@
     "BrickPavers",
     "BrickSchoolBuilding",
     "BrickWall",
+    "BrickWallArch",
     "Bridge",
     "Briefcase",
     "BroadcastCamera",
+    "BroadcastVideoCamera",
     "BrokenHeartEmojiScreen",
+    "BrokenTimberBeams",
     "BronzeBell",
     "BronzeStatue",
     "Broomstick",
@@ -4361,9 +5529,12 @@
     "BuoyRope",
     "Burger",
     "BurgerBuns",
+    "BurningTree",
+    "BurningWoodenTorches",
     "Bus",
     "BusStop",
     "BusStopSign",
+    "Bushes",
     "Cabinet",
     "CactusPlanters",
     "CafeChair",
@@ -4375,12 +5546,16 @@
     "Cake",
     "Calculator",
     "CameraBoothWindow",
+    "CameraFrameOverlay",
     "CampSignboard",
     "CampfireStones",
     "CanalHouses",
     "Candle",
+    "CandleHolders",
     "Candlesticks",
+    "CandyCane",
     "Canoe",
+    "CanvasAwning",
     "Car",
     "CarHeadlights",
     "CarSeat",
@@ -4388,6 +5563,7 @@
     "CardboardBoxes",
     "CardboardCar",
     "CartoonClouds",
+    "CarvedWoodenDoor",
     "CashBurstParticles",
     "CashParticle",
     "CashSparks",
@@ -4404,7 +5580,9 @@
     "CeilingLights",
     "CeilingSkylight",
     "CeilingSpotlight",
+    "Cellos",
     "CenterGoldenBasin",
+    "CeramicDinnerPlate",
     "CeramicPlates",
     "CerealBox",
     "Chains",
@@ -4418,24 +5596,31 @@
     "CharredBouquet",
     "CheckeredFloorTiles",
     "CheckeredTablecloth",
+    "CheckeredWallTile",
     "ChefHats",
     "CherryBlossomTree",
     "CherryPie",
     "ChessPieces",
     "Chessboard",
+    "ChestDoorKeyhole",
+    "ChildDrawing",
     "Chocolate",
+    "ChristmasTree",
     "ChurchBelfry",
     "ChurchBell",
+    "ChurchBellTower",
     "ChurchPew",
     "CircularBalcony",
     "CityBrickApartments",
     "CityBuildings",
     "CityBus",
     "CityParkWoodSign",
+    "CitySkylineBackdrop",
     "CityWall",
     "ClassicalPillars",
     "ClassroomChairs",
     "ClassroomDesk",
+    "ClassroomDoorFrame",
     "ClassroomWindows",
     "ClawLeg",
     "ClawfootBathtub",
@@ -4445,6 +5630,7 @@
     "ClockTower",
     "ClosedUmbrella",
     "Closet",
+    "ClotheslineWithTunics",
     "CloudPlatform",
     "Clouds",
     "CoasterCar",
@@ -4453,6 +5639,7 @@
     "CobblestonePaving",
     "CobblestonePlaza",
     "CobblestoneRoad",
+    "CobblestoneSquare",
     "CobblestoneStreet",
     "CobblestoneWalkway",
     "CoffeeMug",
@@ -4473,14 +5660,18 @@
     "ConditionerBottle",
     "Confetti",
     "ConfettiParticles",
+    "ControlLevers",
     "ControlPanel",
     "Cookies",
     "CopperPipe",
     "Counter",
     "Countertop",
+    "CrackedEarth",
+    "Crates",
     "Crib",
     "CrossInsignia",
     "Crossbow",
+    "CrossbowBolts",
     "Crosswalk",
     "Crowd",
     "CrowdBarriers",
@@ -4489,6 +5680,9 @@
     "CrownHat",
     "Curtain",
     "Curtains",
+    "CurvedSeat",
+    "CurvedTieredStage",
+    "Cushion",
     "Daisies",
     "DaisyFlower",
     "DancePoster",
@@ -4496,6 +5690,7 @@
     "DarkThundercloud",
     "DarkThundercloudActor",
     "Dashboard",
+    "DeadPlants",
     "DeadTree",
     "DeadTreeForest",
     "DeciduousTree",
@@ -4507,22 +5702,32 @@
     "Desk",
     "DeskLamp",
     "Desks",
+    "DestroyedHouse",
     "DiamondLilyFlower",
     "DiamondLilyPlant",
+    "DiamondRing",
     "DiamondSparks",
     "DigitalCountdownDial",
     "DigitalCountdownSign",
+    "DigitalScoreboard",
     "DinerSign",
     "DiningChair",
     "DiningTable",
+    "DirectorChairs",
+    "DirtFootpath",
     "DirtTunnelWall",
     "DisplayBoxes",
     "DisplayShelf",
+    "DistantForestTreeline",
+    "DistantHorizonLandscape",
+    "DividerLine",
     "Dock",
     "DockPiling",
+    "DockingBay",
     "DoctorLabCoat",
     "DogCage",
     "DogHouse",
+    "DomeVent",
     "Door",
     "DoorHandles",
     "DoorLanterns",
@@ -4532,11 +5737,14 @@
     "Doorway",
     "DoorwayFrame",
     "DoubleMetalEmergencyExitDoors",
+    "DrainGrate",
     "DrawingBoard",
     "DrinkCup",
     "Driveway",
     "DrivewayCurbs",
+    "DustParticles",
     "Earth",
+    "EarthGlobe",
     "Easel",
     "EggLawPaper",
     "Eggplant",
@@ -4544,17 +5752,22 @@
     "Elevator",
     "EmptyCityApartments",
     "EntranceDoor",
+    "EscapePod",
     "EuropeanBuilding",
     "EvidencePhotographs",
+    "ExhaustSmoke",
     "ExplosionEffect",
+    "ExposedCeilingTimberBeams",
     "ExposedTreeRoot",
     "ExteriorWallSconceLamp",
     "ExteriorWindow",
     "EyeTestSnellenChart",
+    "Eyepiece",
     "FakeMustache",
     "FallenAutumnLeaves",
     "FallenLeaves",
     "FarmShed",
+    "FatherCloak",
     "FeatherTickler",
     "Fence",
     "FinishRibbon",
@@ -4562,6 +5775,7 @@
     "FireFx",
     "FireHydrant",
     "FireKid",
+    "FireParticles",
     "FireTruck",
     "Fireworks",
     "FishSculpture",
@@ -4577,6 +5791,7 @@
     "FloorLines",
     "FloralArch",
     "FloralBulbs",
+    "FlourSackBox",
     "FlowerArrangement",
     "FlowerBed",
     "FlowerBouquet",
@@ -4587,13 +5802,19 @@
     "FlowersShopSign",
     "FluorescentCeilingLight",
     "FluorescentLights",
+    "FlyingWoodenCartHorse",
+    "FoldingTable",
+    "FoliageBushes",
     "FoodTray",
+    "FoodTube",
     "FootballJerseys",
     "Forge",
     "Fountain",
     "FourPosterBed",
+    "FramedFamilyPortraitPainting",
     "FramedPhoto",
     "FramedPicture",
+    "FrenchFries",
     "Fridge",
     "FriedEgg",
     "FrontDoor",
@@ -4609,6 +5830,7 @@
     "GarageDoor",
     "GarageSaleSign",
     "Gate",
+    "GateKeyhole",
     "Gatekeeper",
     "GearIcon",
     "GiantClockFace",
@@ -4630,60 +5852,90 @@
     "GiftBox",
     "GiftBoxes",
     "GingerTabbyCat",
+    "GingerbreadHouse",
     "GlassDisplayCase",
     "GlassDisplayDome",
+    "GlassDome",
     "GlassDoor",
     "GlassHouse",
     "GlassOfficeBuildings",
     "GlassPanes",
+    "GlassRoof",
     "GlassSchool",
+    "GlassShelter",
     "GlassWall",
     "GlassWindow",
     "GlassWindows",
     "Glasses",
     "GlowingBorderLine",
+    "GlowingClock",
     "GlowingFloatingMotes",
+    "GlowingRedLavaCracks",
     "GlowingSeeds",
     "GlowingYellowArrow",
     "GlowingYellowCross",
     "GoalPostBanner",
     "GoldBalloons",
     "GoldCoinFlower",
+    "GoldenBrassKey",
+    "GoldenBrassKeysThousands",
     "GoldenCrown",
     "GoldenGates",
     "GoldenRose",
     "GoldenStanchions",
+    "GoldenThrone",
+    "GoldenWeddingRing",
     "Goose",
     "GothicArchedWindows",
     "GradeFSign",
     "GradedPaper",
     "GraduationCap",
     "GraduationGown",
+    "GraffitiText",
     "GrandPiano",
     "Grass",
+    "GrassClump",
     "GrassField",
     "GrassLawn",
     "GrassPatches",
     "GrassTile",
+    "GravelPatch",
     "GreenCar",
     "GreenCheckeredBlanket",
     "GreenDoor",
     "GreenFrontDoor",
+    "GreenGlowDot",
+    "GreenGrass",
     "GreenHills",
     "GreenHouse",
+    "GreenInteriorDoor",
     "GreenSuitcase",
+    "GreenTree",
+    "GreenVelvetBench",
     "Grindstone",
     "GymBenches",
     "HairBraidPile",
+    "HalfTimberedMedievalHouse",
     "HallwayWindows",
     "Halo",
     "Hamburger",
+    "HandRails",
     "Handbag",
     "HandcuffsKeyRing",
+    "HandheldCamera",
+    "HandheldRadio",
+    "Handlebars",
+    "HangingBell",
+    "HangingBuntingFlag",
+    "HangingFilamentBulbs",
+    "HangingHerbs",
+    "HangingPendantLamps",
     "HangingPendantLight",
     "HangingPocketWatches",
     "HangingSphereLight",
     "HappyAmosBanner",
+    "HardwoodBasketballFloor",
+    "HatchDoor",
     "HayBale",
     "HayCart",
     "HeartBreakerGraffiti",
@@ -4691,6 +5943,8 @@
     "HeartEffect",
     "HeartIcons",
     "HeaterSwitch",
+    "HeavyGroundFog",
+    "HeavyIronWallChains",
     "HeavyVaultDoor",
     "Hedge",
     "HedgeBush",
@@ -4698,6 +5952,7 @@
     "Helmet",
     "HighwaySign",
     "HillLandscape",
+    "HollywoodBulbs",
     "Horse",
     "HospitalBed",
     "HospitalSign",
@@ -4707,12 +5962,16 @@
     "HotSpringPool",
     "House",
     "HouseFacade",
+    "Houses",
     "HullPlating",
+    "HuntingDogsShibaInu",
+    "HuntingHorns",
     "HuntingNet",
     "IceCreamCart",
     "IceCreamCone",
     "IcePigeons",
     "Icicle",
+    "IlluminatedEiffelTower",
     "IndicatorLight",
     "IndustrialFogMachine",
     "IndustrialMetalDoors",
@@ -4720,9 +5979,12 @@
     "InformationSign",
     "IronFence",
     "IronGrille",
+    "IronManacles",
+    "JaggedSeaBoulders",
     "JailSign",
     "JuiceBox",
     "KeyholePanel",
+    "KeymasterChestBandolier",
     "KissCamGraphic",
     "Kite",
     "Knife",
@@ -4741,8 +6003,11 @@
     "LargeWoodDoubleDoors",
     "Lasagna",
     "LaserGoggles",
+    "LaunchButton",
+    "LaunchPad",
     "LaunchPadGantry",
     "LaunchPadScorchFire",
+    "LaunchTower",
     "LaunchTowerScaffolding",
     "LawBook",
     "LawDocument",
@@ -4751,6 +6016,7 @@
     "LawnChair",
     "LawnGrass",
     "LeafBlower",
+    "LeatherStraps",
     "Leaves",
     "Lemonade",
     "LetterSignE",
@@ -4760,17 +6026,23 @@
     "LibrarianDesk",
     "LibraryBuilding",
     "LibrarySign",
+    "LibraryTables",
     "LifeRing",
+    "LightBeams",
     "LightGreenConvertibleCar",
     "LightUpSneakers",
+    "LightningBolt",
     "LightningBoltFX",
     "LineRopeBarriers",
+    "LitHouseWindow",
     "LitStreetLamps",
+    "LitWhiteTaperCandle",
     "Locker",
     "Lockers",
     "LogCabinPorch",
     "LongFeastTable",
     "LongHairBraid",
+    "LongWoodenDiningTable",
     "LongWoodenLunchTables",
     "LostCatPoster",
     "LostDogPoster",
@@ -4785,8 +6057,12 @@
     "MarbleTable",
     "Marker",
     "MarkerPole",
+    "MarketAwnings",
+    "MarketProduceBarrels",
     "MarketStall",
+    "MarketStalls",
     "MarsPlanetSphere",
+    "MassiveIronGate",
     "MathExamPaper",
     "MeasurementTape",
     "MeatloafPlate",
@@ -4803,6 +6079,7 @@
     "MetalChainlinkFence",
     "MetalConstructionFence",
     "MetalLockers",
+    "MetalPadlocks",
     "MetalPoles",
     "MetalTrays",
     "MetalVaultDoor",
@@ -4818,45 +6095,64 @@
     "MoneyBriefcase",
     "MoneyFlowerDaisy",
     "MoneyFlowerRed",
+    "MonitorScreen",
     "MonsterFoot",
     "Moon",
     "MoonRock",
+    "MossyDeciduousTrees",
     "MountainBackdrop",
     "MountainRange",
+    "Mountains",
     "MountedAntlers",
+    "MuddyGrassGround",
     "MudslideFX",
+    "MullionedCrossWindow",
+    "MusicStands",
     "NationalFlags",
     "NeckstrapCamera",
+    "NeonHeartArch",
     "Net",
+    "NetBasket",
     "Newspaper",
     "Nightstand",
     "NoCrossingSign",
+    "NoShowerSign",
     "NorenCurtain",
     "Notebook",
     "NovemberCalendar",
     "NumberCandles",
+    "ObservationWindow",
+    "OceanWater",
+    "OceanWaves",
     "OlympicsBackdropSign",
     "OpenBook",
     "OpenDoorway",
+    "OpenMassiveIronGate",
+    "OrangeAccentPillows",
     "OrangeFoodTrays",
     "OrangeSuitcase",
     "OrigamiBird",
     "OrnateIronFence",
     "OrnateIronGate",
+    "OttomanStool",
     "OutdoorLantern",
     "OutdoorParkBench",
     "OutdoorTable",
     "OverdueNotice",
     "OverheadDoorCanopy",
     "OverheadFluorescentLights",
+    "OverheadVillageView",
     "Pajamas",
     "PalaceFacade",
+    "PalisadeLogWall",
     "PalmTree",
     "PalmTrees",
     "PancakeStack",
     "Pancakes",
     "Paper",
     "PaperDrawings",
+    "PaperGroceryBag",
+    "PaperKeyLabelTags",
     "PaperLantern",
     "PaperNote",
     "PaperNoteHandwritten",
@@ -4870,6 +6166,7 @@
     "PartyHats",
     "PassengerAirplane",
     "PastelIceCreamCart",
+    "PatchworkQuiltBlanket",
     "PatternedCarpet",
     "PatternedRug",
     "PavedStoneFloor",
@@ -4880,6 +6177,8 @@
     "PencilMarker",
     "PendantLamp",
     "PendantSphereLight",
+    "PeppermintStanchion",
+    "PerformanceChairs",
     "PerfumeBottle",
     "PerimeterBuoy",
     "Phone",
@@ -4905,6 +6204,7 @@
     "PinkFeather",
     "PinkFogCloud",
     "PinkFogCloudActor",
+    "PinkHeartCarpet",
     "PinkMilkshakeCup",
     "PinkSmokeFX",
     "PinkSuitcase",
@@ -4917,8 +6217,10 @@
     "PizzaSlices",
     "PlaidCoat",
     "PlaidJacket",
+    "PlantBeds",
     "Planters",
     "Plaque",
+    "PlasterWallDebris",
     "PlasticTable",
     "Plate",
     "Playground",
@@ -4932,43 +6234,53 @@
     "PorchColumns",
     "PorchRailings",
     "PorchSteps",
+    "PortholeWindow",
     "Poster",
     "Posters",
     "PottedPlant",
     "PowerCord",
     "PowerLines",
+    "PressureGauge",
     "PrintedText",
     "ProtestSigns",
     "Puppies",
     "Puppy",
     "PuppyPack",
     "PurpleCurtains",
+    "PurpleFire",
     "PurpleHouse",
     "PurpleTank",
     "QuillPen",
     "QuiltedMattress",
     "Radio",
+    "RadioTransmitter",
+    "RadioWaveFX",
     "Railing",
     "RainDrops",
     "RainDropsFX",
     "RainEffect",
     "RainFX",
+    "RainStreaks",
     "RaincloudFX",
     "RaisedGardenBed",
     "RearviewMirror",
     "ReceptionDesk",
+    "RecessedLights",
     "RectangularPlanterBox",
     "RedArmchair",
     "RedBalloon",
     "RedBanner",
+    "RedBook",
     "RedBrickExteriorWall",
     "RedBrickWall",
     "RedCarpet",
+    "RedCarpetAisle",
     "RedCarpetRunner",
     "RedCircularRug",
     "RedCompactCar",
     "RedCrossEmblem",
     "RedCrossIcon",
+    "RedEntranceDoor",
     "RedFlowers",
     "RedFrontDoor",
     "RedHairBow",
@@ -4993,14 +6305,18 @@
     "RedWhiteAwning",
     "RedWhiteBuoy",
     "RedWhiteUmbrella",
+    "ReentryFire",
     "RefereeChair",
     "Refrigerators",
     "ReplayBanner",
     "RestroomSign",
     "RiddleCard",
+    "RingBox",
     "River",
     "RiverRock",
+    "RiverStream",
     "RiverWater",
+    "RivetedMetalPlates",
     "Road",
     "RobloxAvatar",
     "RobloxCharacter",
@@ -5014,12 +6330,19 @@
     "RocketFins",
     "RocketGraphicIllustration",
     "RocketProp",
+    "RocketShip",
     "Rockets",
+    "RockyCliffEdge",
     "RollerCoasterTrack",
     "RollingGreenHills",
+    "RollingHills",
     "Roof",
     "RoofLedge",
+    "RooftopRailing",
     "Rope",
+    "RoseHeartArch",
+    "RoughStoneInteriorWall",
+    "RoughStoneWalls",
     "RoundWoodenTable",
     "RowBoat",
     "RoyalCrown",
@@ -5027,21 +6350,27 @@
     "RoyalMegaphone",
     "RoyalNewsBroadcastGraphic",
     "Rug",
+    "RuinedBuildings",
     "RunningTrack",
     "Runway",
     "RustedIronCage",
     "SafetyHarnesses",
+    "SafetyNetting",
     "SailCloth",
     "SandbagBarricade",
     "Sandwich",
     "SandwichPlatterStack",
+    "SantaBeard",
+    "SantaThrone",
     "Sapling",
+    "SchoolBackpack",
     "SchoolBanner",
     "SchoolBanners",
     "SchoolBuilding",
     "SchoolBuildingBackdrop",
     "SchoolBuildingFacade",
     "SchoolBus",
+    "SchoolChair",
     "SchoolCrossingSign",
     "SchoolDesk",
     "SchoolDesks",
@@ -5052,12 +6381,19 @@
     "SchoolUniform",
     "SchoolZoneSign",
     "ScratchMarksDecal",
+    "SeaDaisy",
+    "SeafloorSand",
+    "SeatBelts",
     "SeatingRows",
+    "Seaweed",
     "SentryBox",
     "ServiceDisplaySign",
     "ServingCounter",
+    "ShatteredCeilingBeams",
+    "ShatteringWindowGlass",
     "Shelves",
     "ShieldRack",
+    "ShingledRoof",
     "ShojiScreen",
     "ShoppingCart",
     "Shovel",
@@ -5091,24 +6427,36 @@
     "Smartphones",
     "SmileyFaceDrawing",
     "SmokeAlarm",
+    "SmokeClouds",
     "SmokeColumn",
     "SmokePlume",
     "SmolderingHairFX",
     "SnackDisplays",
+    "SnappedWoodStiltsSplinters",
     "SnowPatches",
+    "Snowball",
+    "SnowyPineTree",
     "SoccerBall",
     "SoccerGoal",
     "SoccerPitch",
     "SodaBottles",
     "SodaCan",
     "SodaCup",
+    "Sofa",
+    "SolarPanels",
     "SoupBowl",
     "SoupPots",
+    "SpaceHelmet",
     "SpaceNebulaClouds",
+    "SpaceRoomModule",
+    "SpaceStationRing",
     "SpaceshipRocket",
     "SpectatorCrowd",
     "SpellingTestPaper",
     "SpiderWebs",
+    "SpiralWoodenStaircase",
+    "SplinteredWoodRubble",
+    "SplitRailFence",
     "Spoons",
     "Spotlight",
     "StackedHelmets",
@@ -5131,14 +6479,22 @@
     "SteelRailing",
     "SteelTruss",
     "SteeringWheel",
+    "SteppingStones",
     "Stethoscope",
     "StillwaterArch",
+    "StoneAnvilBench",
     "StoneArchway",
     "StoneBenches",
+    "StoneCastleBattlement",
     "StoneChurchArch",
     "StoneColumns",
+    "StoneCylinderWall",
+    "StoneFireplaceMantle",
+    "StoneFragmentsAndDust",
+    "StoneGargantuanTitan",
     "StoneGateway",
     "StoneLedge",
+    "StoneMasonryWalls",
     "StonePath",
     "StonePaverWalkway",
     "StonePillars",
@@ -5148,8 +6504,10 @@
     "StoneTower",
     "StoneWalkway",
     "StoneWall",
+    "StoneWallArchway",
     "StoneWallBlock",
     "StoneWindowFrame",
+    "StonesAndRocks",
     "StopSign",
     "StopSignShield",
     "StoreFront",
@@ -5157,22 +6515,33 @@
     "StorefrontAwning",
     "StorefrontWindow",
     "Straw",
+    "StrawBales",
+    "StrawBedding",
+    "StrawBeddingLayer",
     "StrawHat",
     "StreetLamp",
     "StreetLamps",
     "StreetLampsLit",
     "StreetLantern",
+    "StreetLanternLit",
+    "StreetLanterns",
     "StreetLight",
     "StreetLights",
     "StreetSidewalk",
+    "StringFairyLights",
+    "StringLight",
     "StringLights",
     "StripedAwning",
+    "StripedCanopies",
+    "StripedCurtains",
     "Student",
     "StudentBackpack",
     "StudentChair",
     "StudentDesk",
     "StudentDesks",
+    "StudioFloorMarkings",
     "Stump",
+    "Submarine",
     "SuburbanHouse",
     "SuburbanHouses",
     "SuitTieOutfit",
@@ -5183,12 +6552,19 @@
     "SunUmbrella",
     "SunbeamEffect",
     "SunsetBackdrop",
+    "SunsetSky",
     "SupportPillars",
     "SuspectListPaper",
+    "SuspendedKeyStrings",
     "SwimmingPool",
+    "SwingSet",
     "Sword",
     "Table",
     "TacticalMapDiagram",
+    "TallArchedWindows",
+    "TallPineTrees",
+    "TallTrees",
+    "TallWoodenBookshelves",
     "TallyMarks",
     "TargetBoards",
     "TarpBlanket",
@@ -5196,6 +6572,7 @@
     "Teacher",
     "TealDinerBooth",
     "TelephonePole",
+    "Telescope",
     "TellerCounter",
     "TensionCable",
     "TensionCables",
@@ -5203,6 +6580,7 @@
     "TerracottaPot",
     "TerracottaRoof",
     "TestPaper",
+    "ThroneChair",
     "Tiara",
     "TicketDispenserStand",
     "TicketKioskBooth",
@@ -5210,10 +6588,17 @@
     "TicketsSignboard",
     "TieredCake",
     "TieredSeating",
+    "Tiger",
     "TigerMascotSuit",
     "TillyJuniorSign",
     "TimberFrameHouse",
+    "TimberFramedHouse",
+    "TimberFramedHouses",
+    "TimberHouses",
+    "TimberWallSupport",
+    "TimerScreen",
     "Toaster",
+    "ToolRack",
     "Torch",
     "Towel",
     "TownHouses",
@@ -5230,55 +6615,83 @@
     "Trees",
     "Trophy",
     "TrophyCase",
+    "TubularHallway",
     "TunaSandwich",
     "TurretTower",
     "TwoStorySuburbanHouses",
+    "UVLighting",
     "Umbrella",
+    "UnderwaterBuildings",
+    "UnderwaterCity",
+    "UnderwaterRoomModule",
+    "UnfinishedTimberHouseFrame",
     "ValveWheel",
+    "VanityMirrors",
     "VaultingPole",
     "VelvetCushionRed",
     "VelvetRopeStanchion",
     "VelvetRopes",
+    "VideoCamera",
     "VideoScreen",
+    "VillagerCrowd",
+    "VillagerNPCs",
+    "Violins",
     "VitalSignsChart",
     "Walker",
     "Walkway",
     "WallCalendar",
     "WallClock",
     "WallCrack",
+    "WallDiagrams",
     "WallFrame",
     "WallHangingMap",
     "WallLanterns",
+    "WallMountedCandles",
     "WallNotes",
     "WallOutlet",
+    "WallPanels",
     "WallPhotoCollage",
+    "WallPictureFrames",
+    "WallPipes",
     "WallPlaqueNote",
     "WallSconces",
     "WallSideSign",
     "WantedPoster",
+    "WarningLight",
     "WarningSign",
     "WarningSignboard",
     "Water",
+    "WaterBlob",
+    "WaterSparks",
+    "WaterSplash",
     "WateringCan",
+    "WaveFoam",
+    "WaxLadle",
+    "WaxPot",
     "WeddingArch",
     "Whistle",
+    "WhiteBedPillow",
     "WhiteBench",
+    "WhiteBirds",
     "WhiteBoard",
     "WhiteBowl",
     "WhiteCar",
     "WhiteColumn",
     "WhiteDinerTable",
+    "WhiteFeather",
     "WhiteFence",
     "WhitePicketFence",
     "WhiteRocketTower",
     "WhiteTablecloth",
     "Whiteboard",
     "WhiteboardSign",
+    "Windmill",
     "Window",
     "WindowBlinds",
     "WindowFlowerBox",
     "WindowFrame",
     "WindowFrames",
+    "WindowGrille",
     "WindowPlanterBox",
     "WindowShades",
     "WindowShutter",
@@ -5293,29 +6706,41 @@
     "WoodPlankDoor",
     "WoodSignAptBlock4Foundation",
     "WoodenBarrel",
+    "WoodenBarrels",
     "WoodenBeam",
     "WoodenBed",
     "WoodenBedFrame",
     "WoodenBench",
     "WoodenBenchDesk",
+    "WoodenBenchStool",
     "WoodenBenches",
     "WoodenBridge",
     "WoodenBuilding",
+    "WoodenCandlestickHolder",
     "WoodenCeilingBeams",
     "WoodenChair",
+    "WoodenChairs",
+    "WoodenChurchPews",
     "WoodenCorkboardEasel",
+    "WoodenCrossbow",
     "WoodenDesk",
+    "WoodenDiningBench",
     "WoodenDiningChair",
+    "WoodenDiningTable",
+    "WoodenDock",
     "WoodenDoor",
     "WoodenFence",
+    "WoodenFences",
     "WoodenFloor",
     "WoodenGate",
+    "WoodenHeadboardBed",
     "WoodenHouse",
     "WoodenLadder",
     "WoodenParkBench",
     "WoodenPerimeterFence",
     "WoodenPew",
     "WoodenPier",
+    "WoodenPlankFloor",
     "WoodenPlanks",
     "WoodenPlanterBed",
     "WoodenPlanterBox",
@@ -5324,25 +6749,41 @@
     "WoodenPorchSteps",
     "WoodenPost",
     "WoodenRaft",
+    "WoodenRailFences",
     "WoodenRailing",
+    "WoodenRailingBalustrade",
+    "WoodenScaffolding",
     "WoodenSeats",
     "WoodenShackRailing",
+    "WoodenSlattedWall",
+    "WoodenSplitRailFence",
     "WoodenStage",
     "WoodenStagePodium",
+    "WoodenStaircase",
+    "WoodenStep",
     "WoodenSticks",
+    "WoodenStilts",
     "WoodenStudentDesks",
     "WoodenTable",
     "WoodenTower",
+    "WoodenWagonWheel",
+    "WoodenWallPanels",
+    "WoodenWindowShutters",
     "WordCounter",
+    "Wreath",
     "WrenchTool",
     "WrongWaySign",
     "WroughtIronFence",
     "YellowBus",
+    "YellowCanopyDrapes",
     "YellowCar",
     "YellowConstructionHardhat",
     "YellowCurb",
     "YellowDuvet",
+    "YellowFence",
+    "YellowMeasurementLine",
     "YellowRubberHazmatSuit",
+    "YellowSubmarine",
     "YellowTaxi",
     "Zucchini"
   ],

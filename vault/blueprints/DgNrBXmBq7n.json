@@ -1,230 +1,178 @@
 {
   "reel_id": "DgNrBXmBq7n",
-  "frames_analyzed_count": 149,
-  "analysis_mode": "offline_deterministic_fallback",
-  "hook_formula": "Immediate 0-3s high-stakes action line with crash-in zoom and rapid visual cut",
-  "story_arc": "Fast hook -> rapid escalating micro-beats -> sudden twist -> comedic/dramatic payoff",
+  "hook_formula": "Height insecurity challenge: secretly strapping stilts under pants after crush rejects shorter boys",
+  "story_arc": "A short boy wears hidden stilts under long pants to impress his crush and becomes a school star basketball recruit, but when his stilts snap mid-dunk during the championship final, he realizes his real growth spurt made him legitimately taller anyway, winning his crush's heart.",
   "pacing": {
-    "words_per_sec": 5.12,
-    "avg_cut_sec": 1.07,
+    "words_per_sec": 4.86,
+    "avg_cut_sec": 1.06,
     "total_cuts": 35
   },
-  "visual_style": {
-    "environments_seen": [
-      "MusicRow",
-      "TownPool",
-      "Gym",
-      "Street",
-      "School"
-    ],
-    "camera_patterns": [
-      "mcu -> ins -> ws -> low -> ecu -> two"
-    ],
-    "lighting_moods": [
-      "sunny",
-      "bright_day",
-      "sunset"
-    ],
-    "character_archetypes": [
-      {
-        "role": "protagonist",
-        "gender": "male",
-        "outfit_style": "vibrant streetwear",
-        "primary_colors": [
-          "#1e73f2",
-          "#f5c29b"
-        ]
-      },
-      {
-        "role": "sister_or_friend",
-        "gender": "female",
-        "outfit_style": "colorful casual",
-        "primary_colors": [
-          "#ff4f8b",
-          "#f7c7a3"
-        ]
-      }
-    ],
-    "background_crowd_density": "4-6 background NPCs in wide shots",
-    "visual_gags_and_fx": [
-      "crash_in",
-      "whoosh",
-      "boom",
-      "raincloud",
-      "bolt"
-    ]
-  },
-  "shot_rhythm_template": [
+  "locations_and_objects": [
     {
-      "beat": "hook",
-      "target_sec": 1.2,
-      "cam": "mcu",
-      "move": "crash_in",
-      "energy": "high"
+      "location_name": "School_Entrance",
+      "season": "bright_day",
+      "weather": "sunny",
+      "floor_color": "#9EA3AA",
+      "wall_color": "#D3B79C",
+      "objects": [
+        "BrickWallArch",
+        "RedEntranceDoor",
+        "WindowGrille",
+        "CobblestonePavement",
+        "YellowMeasurementLine",
+        "SchoolBackpack"
+      ]
     },
     {
-      "beat": "hook",
-      "target_sec": 1.2,
-      "cam": "ins",
-      "move": "push",
-      "energy": "high"
+      "location_name": "Workshop_Room",
+      "season": "bright_day",
+      "weather": "clear",
+      "floor_color": "#C49A6C",
+      "wall_color": "#9E6437",
+      "objects": [
+        "WoodenBenchStool",
+        "WoodenStilts",
+        "LeatherStraps",
+        "ToolRack",
+        "HangingPendantLamps",
+        "BlackElongatedPants"
+      ]
     },
     {
-      "beat": "escalation",
-      "target_sec": 1.2,
-      "cam": "ws",
-      "move": "reveal_push",
-      "energy": "high"
+      "location_name": "School_Hallway",
+      "season": "bright_day",
+      "weather": "clear",
+      "floor_color": "#7B4228",
+      "wall_color": "#E6E2D8",
+      "objects": [
+        "CeilingFluorescentLights",
+        "BlueLockers",
+        "ClassroomDoorFrame",
+        "WoodenPlankFloor"
+      ]
     },
     {
-      "beat": "escalation",
-      "target_sec": 1.2,
-      "cam": "low",
-      "move": "creep",
-      "energy": "high"
+      "location_name": "Library",
+      "season": "bright_day",
+      "weather": "clear",
+      "floor_color": "#6E3821",
+      "wall_color": "#B8864E",
+      "objects": [
+        "TallWoodenBookshelves",
+        "HangingFilamentBulbs",
+        "BookStack",
+        "RedBook",
+        "LibraryTables",
+        "SchoolBackpack"
+      ]
     },
     {
-      "beat": "escalation",
-      "target_sec": 1.8,
-      "cam": "ecu",
-      "move": "drift",
-      "energy": "high"
+      "location_name": "House_Bedroom",
+      "season": "bright_day",
+      "weather": "clear",
+      "floor_color": "#3B82F6",
+      "wall_color": "#784728",
+      "objects": [
+        "WoodenHeadboardBed",
+        "OrangeAccentPillows",
+        "BlueBedspread",
+        "WallPictureFrames",
+        "WoodenWallPanels"
+      ]
     },
     {
-      "beat": "escalation",
-      "target_sec": 1.2,
-      "cam": "two",
-      "move": "lock",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.267,
-      "cam": "ms",
-      "move": "crash_in",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.2,
-      "cam": "ots",
-      "move": "push",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.266,
-      "cam": "mcu",
-      "move": "reveal_push",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.2,
-      "cam": "ins",
-      "move": "creep",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.2,
-      "cam": "ws",
-      "move": "drift",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.2,
-      "cam": "low",
-      "move": "lock",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.266,
-      "cam": "ecu",
-      "move": "crash_in",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.2,
-      "cam": "two",
-      "move": "push",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.2,
-      "cam": "ms",
-      "move": "reveal_push",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.3,
-      "cam": "ots",
-      "move": "creep",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.2,
-      "cam": "mcu",
-      "move": "drift",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.266,
-      "cam": "ins",
-      "move": "lock",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.2,
-      "cam": "ws",
-      "move": "crash_in",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.266,
-      "cam": "low",
-      "move": "push",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.2,
-      "cam": "ecu",
-      "move": "reveal_push",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.2,
-      "cam": "two",
-      "move": "creep",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.2,
-      "cam": "ms",
-      "move": "drift",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.2,
-      "cam": "ots",
-      "move": "lock",
-      "energy": "high"
+      "location_name": "Basketball_Gym",
+      "season": "bright_day",
+      "weather": "clear",
+      "floor_color": "#2563EB",
+      "wall_color": "#C0392B",
+      "objects": [
+        "HardwoodBasketballFloor",
+        "BlueCourtPaintedZone",
+        "BasketballHoop",
+        "NetBasket",
+        "Backboard",
+        "DigitalScoreboard",
+        "BleachersCrowd",
+        "FoldingTable",
+        "Clipboard",
+        "BasketballBall",
+        "SnappedWoodStiltsSplinters"
+      ]
     }
   ],
-  "sheets_analyzed_count": 6,
-  "source_transcript": "My crush said she'd never date a boy shorter than her, so I strapped stills under my pants. Overnight I went from the shortest boy in school to the tallest. I told everyone it was a growth spurt. I hit my head on every door. Girls I'd never talked to suddenly needed things from the top shelf. And one day, so did she. And for the first time, my crush had to look up at me. The basketball coach signed me without watching me play. Every week, my pants got shorter, and I blamed the stills. Then came the championship game. It was the last second, and the whole school was screaming. I jumped for the dunk, and both stills snapped in midair. I crashed onto the court, two broken sticks poking out of my pants. The ball rolled in. The gym went silent. My crush walked onto the court, and I stood up, ready to be shorter than her again. I wasn't. I was still an inch taller. The growth spurt had been real for months. She stood on her toes, still looking up and kissed my cheek. Okay, you win.",
-  "source_words_per_sec": 5.12
+  "visual_style": {
+    "environments_seen": [
+      "School_Entrance",
+      "Workshop_Room",
+      "School_Hallway",
+      "Library",
+      "House_Bedroom",
+      "Basketball_Gym"
+    ],
+    "seasons_and_weather": [
+      "bright_day",
+      "sunny",
+      "clear"
+    ],
+    "all_objects_seen": [
+      "BrickWallArch",
+      "RedEntranceDoor",
+      "CobblestonePavement",
+      "YellowMeasurementLine",
+      "WoodenBenchStool",
+      "WoodenStilts",
+      "LeatherStraps",
+      "ToolRack",
+      "HangingPendantLamps",
+      "BlackElongatedPants",
+      "CeilingFluorescentLights",
+      "BlueLockers",
+      "ClassroomDoorFrame",
+      "TallWoodenBookshelves",
+      "HangingFilamentBulbs",
+      "RedBook",
+      "WoodenHeadboardBed",
+      "WallPictureFrames",
+      "HardwoodBasketballFloor",
+      "BasketballHoop",
+      "Backboard",
+      "DigitalScoreboard",
+      "BleachersCrowd",
+      "FoldingTable",
+      "Clipboard",
+      "BasketballBall",
+      "SnappedWoodStiltsSplinters"
+    ],
+    "camera_patterns": [
+      "two_shot",
+      "medium_shot",
+      "low_angle_reveal",
+      "close_up",
+      "wide_shot",
+      "tracking_cut",
+      "crash_in_scoreboard",
+      "high_angle_court",
+      "action_jump_cut",
+      "extreme_close_up_kiss"
+    ],
+    "lighting_moods": [
+      "bright_day",
+      "warm_indoor_workshop",
+      "fluorescent_school_interior",
+      "cozy_library_tungsten",
+      "stadium_sports_arena"
+    ],
+    "visual_gags_and_fx": [
+      "dashed_height_comparison_line",
+      "comedic_head_bump_doorframe",
+      "stilts_snap_wood_particle_burst",
+      "slow_motion_buzzer_beater_roll",
+      "growth_spurt_measurement_ticks",
+      "blushing_cheek_kiss"
+    ]
+  },
+  "model_used": "gemini-3.8-flash",
+  "frames_analyzed_count": 37,
+  "sheets_analyzed_count": 6
 }
