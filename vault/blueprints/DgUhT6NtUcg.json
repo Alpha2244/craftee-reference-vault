@@ -1,230 +1,219 @@
 {
   "reel_id": "DgUhT6NtUcg",
-  "frames_analyzed_count": 430,
-  "analysis_mode": "offline_deterministic_fallback",
-  "hook_formula": "Immediate 0-3s high-stakes action line with crash-in zoom and rapid visual cut",
-  "story_arc": "Fast hook -> rapid escalating micro-beats -> sudden twist -> comedic/dramatic payoff",
+  "hook_formula": "High-concept visual rule hook: 'If you are the last one out of the classroom on the last day, you freeze in the doorway until September.'",
+  "story_arc": "Dex realizes his teacher hasn't had a summer in forty years because she always leaves the classroom last and freezes in the doorway. He convinces his class to carry her out, but Dex stays behind to freeze in her place. Throughout the summer, the teacher brings him back pieces of her summer\u2014ice cream, lake sand, fireworks drawings\u2014until school reopens.",
   "pacing": {
     "words_per_sec": 4.71,
     "avg_cut_sec": 3.99,
     "total_cuts": 27
   },
-  "visual_style": {
-    "environments_seen": [
-      "MusicRow",
-      "TownPool",
-      "Gym",
-      "Street",
-      "School"
-    ],
-    "camera_patterns": [
-      "mcu -> ins -> ws -> low -> ecu -> two"
-    ],
-    "lighting_moods": [
-      "sunny",
-      "bright_day",
-      "sunset"
-    ],
-    "character_archetypes": [
-      {
-        "role": "protagonist",
-        "gender": "male",
-        "outfit_style": "vibrant streetwear",
-        "primary_colors": [
-          "#1e73f2",
-          "#f5c29b"
-        ]
-      },
-      {
-        "role": "sister_or_friend",
-        "gender": "female",
-        "outfit_style": "colorful casual",
-        "primary_colors": [
-          "#ff4f8b",
-          "#f7c7a3"
-        ]
-      }
-    ],
-    "background_crowd_density": "4-6 background NPCs in wide shots",
-    "visual_gags_and_fx": [
-      "crash_in",
-      "whoosh",
-      "boom",
-      "raincloud",
-      "bolt"
-    ]
-  },
-  "shot_rhythm_template": [
+  "locations_and_objects": [
     {
-      "beat": "hook",
-      "target_sec": 2.4,
-      "cam": "mcu",
-      "move": "crash_in",
-      "energy": "high"
+      "location_name": "School_Doorway_Exterior",
+      "season": "summer",
+      "weather": "sunny",
+      "floor_color": "#7a5c37",
+      "wall_color": "#7e392d",
+      "objects": [
+        "BrickWall",
+        "GreenDoorFrame",
+        "WoodenDoor",
+        "HopscotchGrid",
+        "PennantBanners",
+        "WallLamp",
+        "CalendarSign",
+        "ClassroomPlaque"
+      ]
     },
     {
-      "beat": "hook",
-      "target_sec": 2.167,
-      "cam": "ins",
-      "move": "push",
-      "energy": "high"
+      "location_name": "School_Hallway",
+      "season": "summer",
+      "weather": "clear",
+      "floor_color": "#dce3e6",
+      "wall_color": "#f0ede6",
+      "objects": [
+        "BlueLockers",
+        "Room13Sign",
+        "RainbowPoster",
+        "TileFloor",
+        "HangingBanners",
+        "WallClock"
+      ]
     },
     {
-      "beat": "escalation",
-      "target_sec": 2.4,
-      "cam": "ws",
-      "move": "reveal_push",
-      "energy": "high"
+      "location_name": "School_Gym",
+      "season": "summer",
+      "weather": "clear",
+      "floor_color": "#b8703a",
+      "wall_color": "#3f6a8e",
+      "objects": [
+        "RedDoubleDoors",
+        "GymFloor",
+        "Whistle",
+        "BasketballCourtLines"
+      ]
     },
     {
-      "beat": "escalation",
-      "target_sec": 2.4,
-      "cam": "low",
-      "move": "creep",
-      "energy": "high"
+      "location_name": "Classroom_Interior",
+      "season": "summer",
+      "weather": "sunny",
+      "floor_color": "#8c5638",
+      "wall_color": "#e8d7b7",
+      "objects": [
+        "HamsterCage",
+        "HamsterWheel",
+        "StudentDesks",
+        "StudentChairs",
+        "TeacherDesk",
+        "Globe",
+        "DeskLamp",
+        "AttendanceBinder",
+        "DrawingsWall",
+        "WallClock",
+        "Window",
+        "PaperTrees",
+        "WallBell"
+      ]
     },
     {
-      "beat": "escalation",
-      "target_sec": 2.267,
-      "cam": "ecu",
-      "move": "drift",
-      "energy": "high"
+      "location_name": "Playground_Exterior",
+      "season": "summer",
+      "weather": "sunny",
+      "floor_color": "#5b7e28",
+      "wall_color": "#7bb3df",
+      "objects": [
+        "SwingSet",
+        "WoodBench",
+        "WireFence",
+        "HopscotchGrid",
+        "PennantBanners",
+        "GrassyHill",
+        "WoodenPlatform"
+      ]
     },
     {
-      "beat": "escalation",
-      "target_sec": 1.867,
-      "cam": "two",
-      "move": "lock",
-      "energy": "high"
+      "location_name": "House_DiningRoom",
+      "season": "summer",
+      "weather": "night",
+      "floor_color": "#5c3c21",
+      "wall_color": "#7c684d",
+      "objects": [
+        "DiningTable",
+        "DiningChair",
+        "PendantLight",
+        "WindowCurtains",
+        "DinnerPlate",
+        "FoodCarrot",
+        "PaperSheet",
+        "Crayon"
+      ]
     },
     {
-      "beat": "escalation",
-      "target_sec": 2.4,
-      "cam": "ms",
-      "move": "crash_in",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 2.4,
-      "cam": "ots",
-      "move": "push",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 2.4,
-      "cam": "mcu",
-      "move": "reveal_push",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 2.4,
-      "cam": "ins",
-      "move": "creep",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 2.4,
-      "cam": "ws",
-      "move": "drift",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 2.4,
-      "cam": "low",
-      "move": "lock",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 2.4,
-      "cam": "ecu",
-      "move": "crash_in",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 2.4,
-      "cam": "two",
-      "move": "push",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 2.4,
-      "cam": "ms",
-      "move": "reveal_push",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 2.4,
-      "cam": "ots",
-      "move": "creep",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 2.4,
-      "cam": "mcu",
-      "move": "drift",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.2,
-      "cam": "ins",
-      "move": "lock",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.2,
-      "cam": "ws",
-      "move": "crash_in",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.933,
-      "cam": "low",
-      "move": "push",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 2.034,
-      "cam": "ecu",
-      "move": "reveal_push",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 2.4,
-      "cam": "two",
-      "move": "creep",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 2.4,
-      "cam": "ms",
-      "move": "drift",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 2.4,
-      "cam": "ots",
-      "move": "lock",
-      "energy": "high"
+      "location_name": "School_Exterior_Night",
+      "season": "summer",
+      "weather": "night",
+      "floor_color": "#3a4a29",
+      "wall_color": "#182035",
+      "objects": [
+        "StarrySky",
+        "Sparklers",
+        "WallLamps",
+        "PennantBanners",
+        "BrickWall",
+        "GreenDoorFrame"
+      ]
     }
   ],
-  "sheets_analyzed_count": 18,
-  "source_transcript": "In my school, if you're the last one out of the classroom on the last day, you freeze in the doorway until the first bell in September. Teachers always go last, so no kid has to. And my teacher hadn't had a summer in 40 years. This year, I decided to give her one. Frozen, you can still see and hear, but you don't get hungry or older, and nobody can move you. So all summer, every doorway at school has a teacher in it, waving. The Miller Twins walked outside by side, and both froze, holding hands. Coach Briggs froze mid-whistle, so every September, the first bell comes with the rest of it. And the class hamster doesn't count, we chat. I'm deaf, the fastest kid at Birch Street. First out the door, every last day, since kindergarten. I can't sit still, so Mrs. Callaway made me her runner, racing the attendants to the office. On the last day, she waves us out one by one. Have a summer for me, Dex. Room 9's door faces the playground, and the fireworks go up behind the hill. So every September, she asks what they look like, and pins our drawings up. On the second to last day of fourth grade, I counted 40 years of drawings. When did you last see them? The summer before I started teaching, she said. She'd never leave before a kid, and if we walked out together, we'd both freeze. So I asked the class to carry her out at tomorrow's last bell. Ruby said, Dex, you'd lose your whole summer. She lost 40, I said, then 23 hands went up. That night, Mom cried, then said, she was my teacher too. At the last bell, 23 kids lifted Mrs. Callaway, and ran her out onto the playground. They set her down, and she ran for the door. Dex, no, but I'm the fastest kid at Birch Street. I beat her to the doorway, and for once, I was last. Have a summer for me, Mrs. Callaway. I froze in the doorway, midway, then she couldn't get back in. She stood there a long time, then wiped her eyes and said, one summer. Every day, she came back to show me an ice cream cone, dripping. A sunburn nose, a jar of lake sand, her on the swings, screaming all the way up. On the fourth, she ran past at dusk with a blanket. I couldn't see over the hill, but I heard every boom. And the sky glowed pink, green, gold. The next morning, she held up her first drawing of the fireworks. It was terrible. At the first bell in September, I finished my wave, and she pinned it in the middle of the wall. Everybody grew over the summer but me, and I'm still one summer shorter than my whole grade. She still goes last every June, so every fourth Mom and I ride to room nine, and light sparklers in front of her. She waves the whole time.",
-  "source_words_per_sec": 4.71
+  "visual_style": {
+    "environments_seen": [
+      "School_Doorway_Exterior",
+      "School_Hallway",
+      "School_Gym",
+      "Classroom_Interior",
+      "Playground_Exterior",
+      "House_DiningRoom",
+      "School_Exterior_Night"
+    ],
+    "seasons_and_weather": [
+      "summer",
+      "sunny",
+      "sunset",
+      "dusk",
+      "night",
+      "clear"
+    ],
+    "all_objects_seen": [
+      "BrickWall",
+      "GreenDoorFrame",
+      "WoodenDoor",
+      "HopscotchGrid",
+      "PennantBanners",
+      "WallLamp",
+      "CalendarSign",
+      "ClassroomPlaque",
+      "BlueLockers",
+      "Room13Sign",
+      "RainbowPoster",
+      "TileFloor",
+      "HangingBanners",
+      "WallClock",
+      "RedDoubleDoors",
+      "GymFloor",
+      "Whistle",
+      "BasketballCourtLines",
+      "HamsterCage",
+      "HamsterWheel",
+      "StudentDesks",
+      "StudentChairs",
+      "TeacherDesk",
+      "Globe",
+      "DeskLamp",
+      "AttendanceBinder",
+      "DrawingsWall",
+      "Window",
+      "PaperTrees",
+      "WallBell",
+      "SwingSet",
+      "WoodBench",
+      "WireFence",
+      "GrassyHill",
+      "WoodenPlatform",
+      "DiningTable",
+      "DiningChair",
+      "PendantLight",
+      "WindowCurtains",
+      "DinnerPlate",
+      "FoodCarrot",
+      "PaperSheet",
+      "Crayon",
+      "StarrySky",
+      "Sparklers"
+    ],
+    "camera_patterns": [
+      "medium_shot",
+      "tracking_run_shot",
+      "close_up_character",
+      "wide_classroom_shot",
+      "wide_playground_shot",
+      "low_angle_freeze_pose",
+      "dramatic_pan"
+    ],
+    "lighting_moods": [
+      "bright_day",
+      "sunny_gold",
+      "warm_indoor",
+      "sunset_glow",
+      "dark_night_sparkler_illumination"
+    ],
+    "visual_gags_and_fx": [
+      "doorway_time_freeze",
+      "rapid_running_blur",
+      "sparkler_light_glow",
+      "drawing_wall_montage",
+      "fireworks_sky_flash"
+    ]
+  },
+  "model_used": "gemini-3.6-flash",
+  "frames_analyzed_count": 27,
+  "sheets_analyzed_count": 18
 }
