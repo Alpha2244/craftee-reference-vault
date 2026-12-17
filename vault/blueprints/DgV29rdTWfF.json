@@ -1,230 +1,198 @@
 {
   "reel_id": "DgV29rdTWfF",
-  "frames_analyzed_count": 142,
-  "analysis_mode": "offline_deterministic_fallback",
-  "hook_formula": "Immediate 0-3s high-stakes action line with crash-in zoom and rapid visual cut",
-  "story_arc": "Fast hook -> rapid escalating micro-beats -> sudden twist -> comedic/dramatic payoff",
+  "hook_formula": "K knelt down to tie my shoe in front of my crush, leading to a cascading misunderstanding that escalates to an engagement party.",
+  "story_arc": "The protagonist accidentally ties their shoelace around their crush's wrist like a bow, sparking an awkward relationship simulation involving matching sweaters, a news feature, proud parents, and an engagement party before the truth finally comes out in front of 200 guests.",
   "pacing": {
-    "words_per_sec": 5.2,
+    "words_per_sec": 4.8,
     "avg_cut_sec": 1.05,
     "total_cuts": 34
   },
-  "visual_style": {
-    "environments_seen": [
-      "MusicRow",
-      "TownPool",
-      "Gym",
-      "Street",
-      "School"
-    ],
-    "camera_patterns": [
-      "mcu -> ins -> ws -> low -> ecu -> two"
-    ],
-    "lighting_moods": [
-      "sunny",
-      "bright_day",
-      "sunset"
-    ],
-    "character_archetypes": [
-      {
-        "role": "protagonist",
-        "gender": "male",
-        "outfit_style": "vibrant streetwear",
-        "primary_colors": [
-          "#1e73f2",
-          "#f5c29b"
-        ]
-      },
-      {
-        "role": "sister_or_friend",
-        "gender": "female",
-        "outfit_style": "colorful casual",
-        "primary_colors": [
-          "#ff4f8b",
-          "#f7c7a3"
-        ]
-      }
-    ],
-    "background_crowd_density": "4-6 background NPCs in wide shots",
-    "visual_gags_and_fx": [
-      "crash_in",
-      "whoosh",
-      "boom",
-      "raincloud",
-      "bolt"
-    ]
-  },
-  "shot_rhythm_template": [
+  "locations_and_objects": [
     {
-      "beat": "hook",
-      "target_sec": 1.2,
-      "cam": "mcu",
-      "move": "crash_in",
-      "energy": "high"
+      "location_name": "Mall_MainFloor",
+      "season": "bright_day",
+      "weather": "sunny",
+      "floor_color": "#E6D5C3",
+      "wall_color": "#FDFBF7",
+      "objects": [
+        "Escalator",
+        "PottedPlant",
+        "MallCrowd",
+        "Bench",
+        "Shoelace",
+        "ArchwayDecorations",
+        "HeartBanners",
+        "EngagementCake",
+        "Piano",
+        "Stage",
+        "Microphone",
+        "GiftBox"
+      ]
     },
     {
-      "beat": "hook",
-      "target_sec": 1.2,
-      "cam": "ins",
-      "move": "push",
-      "energy": "high"
+      "location_name": "MusicShop",
+      "season": "bright_day",
+      "weather": "sunny",
+      "floor_color": "#C8AD93",
+      "wall_color": "#7B2CBF",
+      "objects": [
+        "Violin",
+        "Guitar",
+        "SheetMusic",
+        "InstrumentStand",
+        "DisplayShelf"
+      ]
     },
     {
-      "beat": "escalation",
-      "target_sec": 1.2,
-      "cam": "ws",
-      "move": "reveal_push",
-      "energy": "high"
+      "location_name": "Street_Day",
+      "season": "summer",
+      "weather": "sunny",
+      "floor_color": "#7BC96F",
+      "wall_color": "#FFFFFF",
+      "objects": [
+        "HouseFacade",
+        "Doorway",
+        "FlowerPot",
+        "Sidewalk",
+        "Window",
+        "Mailbox"
+      ]
     },
     {
-      "beat": "escalation",
-      "target_sec": 1.2,
-      "cam": "low",
-      "move": "creep",
-      "energy": "high"
+      "location_name": "House_LivingRoom",
+      "season": "winter",
+      "weather": "clear",
+      "floor_color": "#8B4513",
+      "wall_color": "#FFE4C4",
+      "objects": [
+        "FloralWallpaper",
+        "Armchair",
+        "PictureFrame",
+        "MatchingSweaters",
+        "Fireplace",
+        "Rug"
+      ]
     },
     {
-      "beat": "escalation",
-      "target_sec": 1.2,
-      "cam": "ecu",
-      "move": "drift",
-      "energy": "high"
+      "location_name": "NewsStudio",
+      "season": "bright_day",
+      "weather": "sunny",
+      "floor_color": "#333333",
+      "wall_color": "#1A1A1A",
+      "objects": [
+        "Desk",
+        "Laptop",
+        "NewsScreen",
+        "Microphone"
+      ]
     },
     {
-      "beat": "escalation",
-      "target_sec": 1.2,
-      "cam": "two",
-      "move": "lock",
-      "energy": "high"
+      "location_name": "Cafe_Interior",
+      "season": "bright_day",
+      "weather": "sunny",
+      "floor_color": "#F0E6D2",
+      "wall_color": "#2A6F97",
+      "objects": [
+        "Table",
+        "Chair",
+        "CoffeeCup",
+        "CakeDisplay",
+        "PendantLight",
+        "Window"
+      ]
     },
     {
-      "beat": "escalation",
-      "target_sec": 1.333,
-      "cam": "ms",
-      "move": "crash_in",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.467,
-      "cam": "ots",
-      "move": "push",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.2,
-      "cam": "mcu",
-      "move": "reveal_push",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.2,
-      "cam": "ins",
-      "move": "creep",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.2,
-      "cam": "ws",
-      "move": "drift",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.2,
-      "cam": "low",
-      "move": "lock",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.2,
-      "cam": "ecu",
-      "move": "crash_in",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.2,
-      "cam": "two",
-      "move": "push",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.233,
-      "cam": "ms",
-      "move": "reveal_push",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.334,
-      "cam": "ots",
-      "move": "creep",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.2,
-      "cam": "mcu",
-      "move": "drift",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.2,
-      "cam": "ins",
-      "move": "lock",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.2,
-      "cam": "ws",
-      "move": "crash_in",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.234,
-      "cam": "low",
-      "move": "push",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.2,
-      "cam": "ecu",
-      "move": "reveal_push",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.2,
-      "cam": "two",
-      "move": "creep",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.2,
-      "cam": "ms",
-      "move": "drift",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.2,
-      "cam": "ots",
-      "move": "lock",
-      "energy": "high"
+      "location_name": "School_Hallway",
+      "season": "bright_day",
+      "weather": "sunny",
+      "floor_color": "#D3D3D3",
+      "wall_color": "#4A90E2",
+      "objects": [
+        "Lockers",
+        "Backpack",
+        "Shoelaces"
+      ]
     }
   ],
-  "sheets_analyzed_count": 6,
-  "source_transcript": "I knelt down to tie my shoe in front of my crush. She screamed, YES! We were in the middle of the mall. Her shoelace was on tie too, but before I could say anything, the whole mall started clapping. A man with a violin started playing. Her mom burst into tears and hugged me. I was too scared to say it was just my shoe, so I pulled out my shoelace and tied it around her wrist in a little bow. For a whole week I played along. Her dad shook my hand every morning. Her grandma knitted us matching sweaters. The news called us the youngest couple in town. Every time someone asked to see the ring, she proudly showed them my shoelace. On Saturday, her mom threw us an engagement party in the same spot in the mall with 200 guests. I couldn't take it anymore. I wasn't proposing. I was tying my shoe. 200 people gasped. She stared at the bow on her wrist for a long time. Then she knelt down in front of me. My shoe's on tie too.",
-  "source_words_per_sec": 5.2
+  "visual_style": {
+    "environments_seen": [
+      "Mall_MainFloor",
+      "MusicShop",
+      "Street_Day",
+      "House_LivingRoom",
+      "NewsStudio",
+      "Cafe_Interior",
+      "School_Hallway"
+    ],
+    "seasons_and_weather": [
+      "bright_day",
+      "sunny",
+      "summer",
+      "winter",
+      "clear"
+    ],
+    "all_objects_seen": [
+      "Escalator",
+      "PottedPlant",
+      "MallCrowd",
+      "Bench",
+      "Shoelace",
+      "ArchwayDecorations",
+      "HeartBanners",
+      "EngagementCake",
+      "Piano",
+      "Stage",
+      "Microphone",
+      "GiftBox",
+      "Violin",
+      "Guitar",
+      "SheetMusic",
+      "InstrumentStand",
+      "DisplayShelf",
+      "HouseFacade",
+      "Doorway",
+      "FlowerPot",
+      "Sidewalk",
+      "Window",
+      "Mailbox",
+      "FloralWallpaper",
+      "Armchair",
+      "PictureFrame",
+      "MatchingSweaters",
+      "Fireplace",
+      "Rug",
+      "Desk",
+      "Laptop",
+      "NewsScreen",
+      "Table",
+      "Chair",
+      "CoffeeCup",
+      "CakeDisplay",
+      "PendantLight",
+      "Lockers",
+      "Backpack"
+    ],
+    "camera_patterns": [
+      "mcu -> ins -> ws -> low -> ecu -> two -> close_up"
+    ],
+    "lighting_moods": [
+      "bright_day",
+      "sunny",
+      "winter_snow",
+      "sunset",
+      "night"
+    ],
+    "visual_gags_and_fx": [
+      "crash_in",
+      "crown_zoom",
+      "lightning",
+      "raincloud",
+      "smoke",
+      "heart_particles",
+      "crying_animation"
+    ]
+  },
+  "model_used": "gemini-3.5-flash-lite",
+  "frames_analyzed_count": 35,
+  "sheets_analyzed_count": 6
 }
