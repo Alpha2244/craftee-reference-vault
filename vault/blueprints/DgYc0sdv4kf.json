@@ -1,230 +1,176 @@
 {
   "reel_id": "DgYc0sdv4kf",
-  "frames_analyzed_count": 150,
-  "analysis_mode": "offline_deterministic_fallback",
-  "hook_formula": "Immediate 0-3s high-stakes action line with crash-in zoom and rapid visual cut",
-  "story_arc": "Fast hook -> rapid escalating micro-beats -> sudden twist -> comedic/dramatic payoff",
+  "hook_formula": "I told my crush my uncle is the president.",
+  "story_arc": "The protagonist claims the President of the United States is his uncle, leading his crush and classmates to doubt him until the President actually visits his school with a news crew, creating viral fame and resulting in comedic family drama at the White House.",
   "pacing": {
     "words_per_sec": 5.02,
     "avg_cut_sec": 1.18,
     "total_cuts": 32
   },
-  "visual_style": {
-    "environments_seen": [
-      "MusicRow",
-      "TownPool",
-      "Gym",
-      "Street",
-      "School"
-    ],
-    "camera_patterns": [
-      "mcu -> ins -> ws -> low -> ecu -> two"
-    ],
-    "lighting_moods": [
-      "sunny",
-      "bright_day",
-      "sunset"
-    ],
-    "character_archetypes": [
-      {
-        "role": "protagonist",
-        "gender": "male",
-        "outfit_style": "vibrant streetwear",
-        "primary_colors": [
-          "#1e73f2",
-          "#f5c29b"
-        ]
-      },
-      {
-        "role": "sister_or_friend",
-        "gender": "female",
-        "outfit_style": "colorful casual",
-        "primary_colors": [
-          "#ff4f8b",
-          "#f7c7a3"
-        ]
-      }
-    ],
-    "background_crowd_density": "4-6 background NPCs in wide shots",
-    "visual_gags_and_fx": [
-      "crash_in",
-      "whoosh",
-      "boom",
-      "raincloud",
-      "bolt"
-    ]
-  },
-  "shot_rhythm_template": [
+  "locations_and_objects": [
     {
-      "beat": "hook",
-      "target_sec": 1.634,
-      "cam": "mcu",
-      "move": "crash_in",
-      "energy": "high"
+      "location_name": "Classroom",
+      "season": "bright_day",
+      "weather": "sunny",
+      "floor_color": "#d9b38c",
+      "wall_color": "#ffffff",
+      "objects": [
+        "StudentDesk",
+        "Chair",
+        "Whiteboard",
+        "GlobePoster",
+        "Bookshelf",
+        "Notebook",
+        "Camera",
+        "Microphone",
+        "TVMonitor"
+      ]
     },
     {
-      "beat": "hook",
-      "target_sec": 1.7,
-      "cam": "ins",
-      "move": "push",
-      "energy": "high"
+      "location_name": "SchoolHallway",
+      "season": "bright_day",
+      "weather": "sunny",
+      "floor_color": "#e0e0e0",
+      "wall_color": "#ffffff",
+      "objects": [
+        "BlueLocker",
+        "Doorway",
+        "Clock"
+      ]
     },
     {
-      "beat": "escalation",
-      "target_sec": 1.2,
-      "cam": "ws",
-      "move": "reveal_push",
-      "energy": "high"
+      "location_name": "House_Kitchen",
+      "season": "bright_day",
+      "weather": "sunny",
+      "floor_color": "#c2a278",
+      "wall_color": "#d1a16b",
+      "objects": [
+        "KitchenTable",
+        "WoodenChair",
+        "Cabinet",
+        "Telephone",
+        "CuttingBoard"
+      ]
     },
     {
-      "beat": "escalation",
-      "target_sec": 1.2,
-      "cam": "low",
-      "move": "creep",
-      "energy": "high"
+      "location_name": "PrisonCell",
+      "season": "bright_day",
+      "weather": "clear",
+      "floor_color": "#a0a0a0",
+      "wall_color": "#b0b8c0",
+      "objects": [
+        "IronBars",
+        "ConcreteWall"
+      ]
     },
     {
-      "beat": "escalation",
-      "target_sec": 1.2,
-      "cam": "ecu",
-      "move": "drift",
-      "energy": "high"
+      "location_name": "WhiteHouse_Exterior",
+      "season": "bright_day",
+      "weather": "sunny",
+      "floor_color": "#e5e8ec",
+      "wall_color": "#ffffff",
+      "objects": [
+        "WhiteHousePillars",
+        "Crowd",
+        "AmericanFlag",
+        "CameraScreen",
+        "Stage"
+      ]
     },
     {
-      "beat": "escalation",
-      "target_sec": 1.667,
-      "cam": "two",
-      "move": "lock",
-      "energy": "high"
+      "location_name": "WhiteHouse_Library",
+      "season": "bright_day",
+      "weather": "sunny",
+      "floor_color": "#8b5a2b",
+      "wall_color": "#5c3a21",
+      "objects": [
+        "FamilyTreeEasel",
+        "Bookshelf",
+        "AmericanFlag",
+        "Desk"
+      ]
     },
     {
-      "beat": "escalation",
-      "target_sec": 1.2,
-      "cam": "ms",
-      "move": "crash_in",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.2,
-      "cam": "ots",
-      "move": "push",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.867,
-      "cam": "mcu",
-      "move": "reveal_push",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.2,
-      "cam": "ins",
-      "move": "creep",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.2,
-      "cam": "ws",
-      "move": "drift",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.7,
-      "cam": "low",
-      "move": "lock",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.2,
-      "cam": "ecu",
-      "move": "crash_in",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.2,
-      "cam": "two",
-      "move": "push",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.6,
-      "cam": "ms",
-      "move": "reveal_push",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.6,
-      "cam": "ots",
-      "move": "creep",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.633,
-      "cam": "mcu",
-      "move": "drift",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.2,
-      "cam": "ins",
-      "move": "lock",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.2,
-      "cam": "ws",
-      "move": "crash_in",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.2,
-      "cam": "low",
-      "move": "push",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.2,
-      "cam": "ecu",
-      "move": "reveal_push",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.367,
-      "cam": "two",
-      "move": "creep",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.2,
-      "cam": "ms",
-      "move": "drift",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.2,
-      "cam": "ots",
-      "move": "lock",
-      "energy": "high"
+      "location_name": "WhiteHouse_OvalOffice",
+      "season": "bright_day",
+      "weather": "sunny",
+      "floor_color": "#122345",
+      "wall_color": "#f4f1ea",
+      "objects": [
+        "ResoluteDesk",
+        "PresidentialChair",
+        "YellowArmchair",
+        "Window",
+        "Painting",
+        "AmericanFlag",
+        "Sofa"
+      ]
     }
   ],
-  "sheets_analyzed_count": 6,
-  "source_transcript": "I told my crush my uncle is the president. The next day the president walked into our classroom. I only set it to get her attention. She told me to prove it. I'd never met my uncle. My mom said he'd moved into a big White House and never called. I figured he was in jail. The president was visiting schools with a news crew. And my crush pushed me forward and said I was his nephew. Thirty kids and three cameras stared. He looked at the cameras and smiled. There's my favorite nephew. He was just being nice on live TV. By dinner the whole country believed it. Secret service tasted my chicken nuggets. My math teacher gave me an A just in case. For the press the White House checked my family tree. The president read it and went pale. My mom was his little sister. The next morning mom stormed into the Oval Office. Twelve years and not one phone call. The most powerful man in the world hit behind me. He spotted my crush who tagged along and asked who she was. I'm his girlfriend.",
-  "source_words_per_sec": 5.02
+  "visual_style": {
+    "environments_seen": [
+      "Classroom",
+      "SchoolHallway",
+      "House_Kitchen",
+      "PrisonCell",
+      "WhiteHouse_Exterior",
+      "WhiteHouse_Library",
+      "WhiteHouse_OvalOffice"
+    ],
+    "seasons_and_weather": [
+      "bright_day",
+      "sunny",
+      "clear"
+    ],
+    "all_objects_seen": [
+      "StudentDesk",
+      "Chair",
+      "Whiteboard",
+      "GlobePoster",
+      "Bookshelf",
+      "Notebook",
+      "Camera",
+      "Microphone",
+      "TVMonitor",
+      "BlueLocker",
+      "Doorway",
+      "Clock",
+      "KitchenTable",
+      "WoodenChair",
+      "Cabinet",
+      "Telephone",
+      "CuttingBoard",
+      "IronBars",
+      "ConcreteWall",
+      "WhiteHousePillars",
+      "Crowd",
+      "AmericanFlag",
+      "CameraScreen",
+      "Stage",
+      "FamilyTreeEasel",
+      "Desk",
+      "ResoluteDesk",
+      "PresidentialChair",
+      "YellowArmchair",
+      "Window",
+      "Painting",
+      "Sofa"
+    ],
+    "camera_patterns": [
+      "ws -> mcu -> cu -> ecu -> two -> over_the_shoulder"
+    ],
+    "lighting_moods": [
+      "bright_day",
+      "sunny"
+    ],
+    "visual_gags_and_fx": [
+      "news_broadcast_overlay",
+      "family_tree_zoom",
+      "prison_bars_gag",
+      "graded_exam_paper"
+    ]
+  },
+  "model_used": "gemini-3.5-flash-lite",
+  "frames_analyzed_count": 33,
+  "sheets_analyzed_count": 6
 }
