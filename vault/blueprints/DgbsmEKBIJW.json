@@ -1,230 +1,180 @@
 {
   "reel_id": "DgbsmEKBIJW",
-  "frames_analyzed_count": 147,
-  "analysis_mode": "offline_deterministic_fallback",
-  "hook_formula": "Immediate 0-3s high-stakes action line with crash-in zoom and rapid visual cut",
-  "story_arc": "Fast hook -> rapid escalating micro-beats -> sudden twist -> comedic/dramatic payoff",
+  "hook_formula": "Nerdy protagonist tries to transform into a bad boy after crush rejects him for bikers",
+  "story_arc": "A nerdy boy transforms his style and behavior to impress his crush who likes 'bad boys', but hilariously fails at being truly rebellious and loses her to another nerd wearing his old vest.",
   "pacing": {
-    "words_per_sec": 5.21,
-    "avg_cut_sec": 1.12,
+    "words_per_sec": 4.35,
+    "avg_cut_sec": 1.11,
     "total_cuts": 33
   },
-  "visual_style": {
-    "environments_seen": [
-      "MusicRow",
-      "TownPool",
-      "Gym",
-      "Street",
-      "School"
-    ],
-    "camera_patterns": [
-      "mcu -> ins -> ws -> low -> ecu -> two"
-    ],
-    "lighting_moods": [
-      "sunny",
-      "bright_day",
-      "sunset"
-    ],
-    "character_archetypes": [
-      {
-        "role": "protagonist",
-        "gender": "male",
-        "outfit_style": "vibrant streetwear",
-        "primary_colors": [
-          "#1e73f2",
-          "#f5c29b"
-        ]
-      },
-      {
-        "role": "sister_or_friend",
-        "gender": "female",
-        "outfit_style": "colorful casual",
-        "primary_colors": [
-          "#ff4f8b",
-          "#f7c7a3"
-        ]
-      }
-    ],
-    "background_crowd_density": "4-6 background NPCs in wide shots",
-    "visual_gags_and_fx": [
-      "crash_in",
-      "whoosh",
-      "boom",
-      "raincloud",
-      "bolt"
-    ]
-  },
-  "shot_rhythm_template": [
+  "locations_and_objects": [
     {
-      "beat": "hook",
-      "target_sec": 1.2,
-      "cam": "mcu",
-      "move": "crash_in",
-      "energy": "high"
+      "location_name": "School_Courtyard",
+      "season": "summer",
+      "weather": "sunny",
+      "floor_color": "#9EA8B5",
+      "wall_color": "#C3B199",
+      "objects": [
+        "Motorcycles",
+        "SchoolBuilding",
+        "Windows",
+        "Doors",
+        "Flagpole",
+        "Flag"
+      ]
     },
     {
-      "beat": "hook",
-      "target_sec": 1.2,
-      "cam": "ins",
-      "move": "push",
-      "energy": "high"
+      "location_name": "Classroom",
+      "season": "bright_day",
+      "weather": "clear",
+      "floor_color": "#C29A6B",
+      "wall_color": "#E5E5E5",
+      "objects": [
+        "Desks",
+        "Chairs",
+        "Chalkboard",
+        "WallPosters",
+        "TrashCan",
+        "PaperStacks",
+        "CeilingLights",
+        "Windows"
+      ]
     },
     {
-      "beat": "escalation",
-      "target_sec": 1.7,
-      "cam": "ws",
-      "move": "reveal_push",
-      "energy": "high"
+      "location_name": "House_Bedroom",
+      "season": "summer",
+      "weather": "sunny",
+      "floor_color": "#D3B79C",
+      "wall_color": "#F4E4C1",
+      "objects": [
+        "WallCalendar",
+        "MotorcyclePoster",
+        "ClothesRack",
+        "HangingClothes"
+      ]
     },
     {
-      "beat": "escalation",
-      "target_sec": 1.2,
-      "cam": "low",
-      "move": "creep",
-      "energy": "high"
+      "location_name": "Tattoo_Parlor",
+      "season": "bright_day",
+      "weather": "clear",
+      "floor_color": "#C49A6C",
+      "wall_color": "#63271D",
+      "objects": [
+        "RecliningTattooChair",
+        "Stool",
+        "TattooArmrest",
+        "Lamps",
+        "BrickWallPattern",
+        "MomSticker"
+      ]
     },
     {
-      "beat": "escalation",
-      "target_sec": 1.834,
-      "cam": "ecu",
-      "move": "drift",
-      "energy": "high"
+      "location_name": "Street_Sidewalk",
+      "season": "summer",
+      "weather": "sunny",
+      "floor_color": "#9EACB8",
+      "wall_color": "#5C94D6",
+      "objects": [
+        "Scooter",
+        "PlayingCard",
+        "Trees",
+        "Pavement"
+      ]
     },
     {
-      "beat": "escalation",
-      "target_sec": 1.2,
-      "cam": "two",
-      "move": "lock",
-      "energy": "high"
+      "location_name": "School_Hallway",
+      "season": "bright_day",
+      "weather": "clear",
+      "floor_color": "#E4E2DC",
+      "wall_color": "#F0EFEA",
+      "objects": [
+        "Lockers",
+        "ClassroomDoorways",
+        "CeilingLights",
+        "Banners",
+        "RedCarpet",
+        "HeartStickers",
+        "Sunglasses",
+        "LeatherJacket"
+      ]
     },
     {
-      "beat": "escalation",
-      "target_sec": 1.2,
-      "cam": "ms",
-      "move": "crash_in",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.334,
-      "cam": "ots",
-      "move": "push",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.2,
-      "cam": "mcu",
-      "move": "reveal_push",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.2,
-      "cam": "ins",
-      "move": "creep",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.567,
-      "cam": "ws",
-      "move": "drift",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.2,
-      "cam": "low",
-      "move": "lock",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.2,
-      "cam": "ecu",
-      "move": "crash_in",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.2,
-      "cam": "two",
-      "move": "push",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.2,
-      "cam": "ms",
-      "move": "reveal_push",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.2,
-      "cam": "ots",
-      "move": "creep",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.2,
-      "cam": "mcu",
-      "move": "drift",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.2,
-      "cam": "ins",
-      "move": "lock",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.233,
-      "cam": "ws",
-      "move": "crash_in",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.234,
-      "cam": "low",
-      "move": "push",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.2,
-      "cam": "ecu",
-      "move": "reveal_push",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.2,
-      "cam": "two",
-      "move": "creep",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.3,
-      "cam": "ms",
-      "move": "drift",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.4,
-      "cam": "ots",
-      "move": "lock",
-      "energy": "high"
+      "location_name": "School_Library",
+      "season": "bright_day",
+      "weather": "clear",
+      "floor_color": "#C69666",
+      "wall_color": "#DFDCDB",
+      "objects": [
+        "Bookshelves",
+        "WoodenTables",
+        "PencilCup",
+        "Pencils",
+        "Books",
+        "SorryNote",
+        "PendantLights",
+        "Posters"
+      ]
     }
   ],
-  "sheets_analyzed_count": 6,
-  "source_transcript": "My crush said she only likes bad boys. I'm the kid who reminds the teacher about homework, so I gave myself one week to become the baddest boy in school. First, I gave my sweater vest, my calculator, and my chest trophy to the new kid. I figured he needed the more, then I got a tattoo. It was a sticker, and it said, Mom. I rode to school on a motorcycle. It was my scooter with a playing card in the wheel. I wore sunglasses inside and walked straight into the principal. I skipped class and went to the library. I stole a pencil, felt terrible, and gave it back with a sir note. When I finally got detention, I asked for extra homework. The whole school was talking about it. My crush kept staring at the new kid. I figured she felt sorry for him, sitting next to a bad boy like me. On the last day, I leaned on her locker in my mom's leather jacket. It had shoulder pads. She walked right past me, holding hands with the new kid in my sweater vest. I like nerds now.",
-  "source_words_per_sec": 5.21
+  "visual_style": {
+    "environments_seen": [
+      "School_Courtyard",
+      "Classroom",
+      "House_Bedroom",
+      "Tattoo_Parlor",
+      "Street_Sidewalk",
+      "School_Hallway",
+      "School_Library"
+    ],
+    "seasons_and_weather": [
+      "summer",
+      "bright_day",
+      "sunny",
+      "clear"
+    ],
+    "all_objects_seen": [
+      "Motorcycle",
+      "Scooter",
+      "PlayingCard",
+      "Desk",
+      "Chair",
+      "Chalkboard",
+      "Bookshelf",
+      "Book",
+      "PencilCup",
+      "Pencil",
+      "SorryNote",
+      "Calculator",
+      "ChessTrophy",
+      "MomSticker",
+      "WallCalendar",
+      "Poster",
+      "ClothesRack",
+      "Locker",
+      "Banner",
+      "RedCarpet",
+      "LeatherJacket",
+      "Sunglasses",
+      "PaperStack",
+      "TrashCan"
+    ],
+    "camera_patterns": [
+      "two -> ws -> cu -> mcu -> low -> mcu -> cu -> mcu -> close -> low -> mcu -> ws"
+    ],
+    "lighting_moods": [
+      "bright_day",
+      "sunny"
+    ],
+    "visual_gags_and_fx": [
+      "motorcycle_cut_to_scooter",
+      "playing_card_spoke_noise",
+      "tattoo_reveal_mom_sticker",
+      "stealing_pencil_guilt_note",
+      "asking_detention_for_homework",
+      "crush_dating_nerd_in_old_clothes"
+    ]
+  },
+  "model_used": "gemini-3.8-flash",
+  "frames_analyzed_count": 34,
+  "sheets_analyzed_count": 6
 }

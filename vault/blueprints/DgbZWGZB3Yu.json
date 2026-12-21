@@ -1,230 +1,178 @@
 {
   "reel_id": "DgbZWGZB3Yu",
-  "frames_analyzed_count": 139,
-  "analysis_mode": "offline_deterministic_fallback",
-  "hook_formula": "Immediate 0-3s high-stakes action line with crash-in zoom and rapid visual cut",
-  "story_arc": "Fast hook -> rapid escalating micro-beats -> sudden twist -> comedic/dramatic payoff",
+  "hook_formula": "Protagonist claims to be a millionaire in front of crush, sparking a chain of escalating wealth flexes.",
+  "story_arc": "The protagonist tries to impress his crush by pretending to be rich, rents a mansion above a laundromat, gets help from a butler, throws a massive pool party, gets exposed by the crush's wealthy father arriving in a helicopter, but ultimately wins her over anyway.",
   "pacing": {
     "words_per_sec": 5.38,
     "avg_cut_sec": 1.09,
     "total_cuts": 32
   },
+  "locations_and_objects": [
+    {
+      "location_name": "Street_Day",
+      "season": "summer",
+      "weather": "sunny",
+      "floor_color": "#d4d4d4",
+      "wall_color": "#c85a32",
+      "objects": [
+        "CashStack",
+        "BrickBuilding",
+        "Pavement",
+        "GreenBush"
+      ]
+    },
+    {
+      "location_name": "LaundromatExterior",
+      "season": "summer",
+      "weather": "sunny",
+      "floor_color": "#d4d4d4",
+      "wall_color": "#8c7355",
+      "objects": [
+        "WashingMachine",
+        "ColorfulBalls",
+        "Awning",
+        "WoodenBeam",
+        "Signage"
+      ]
+    },
+    {
+      "location_name": "MansionGate",
+      "season": "summer",
+      "weather": "sunny",
+      "floor_color": "#d4d4d4",
+      "wall_color": "#e6e6e6",
+      "objects": [
+        "WroughtIronGate",
+        "Keypad",
+        "StoneWall",
+        "PalmTree",
+        "Pillar"
+      ]
+    },
+    {
+      "location_name": "MansionInterior",
+      "season": "summer",
+      "weather": "bright_day",
+      "floor_color": "#c8a064",
+      "wall_color": "#f0e6d2",
+      "objects": [
+        "RedCarpet",
+        "Pillar",
+        "Bookshelf",
+        "Painting",
+        "OrnateRug",
+        "DoubleDoors"
+      ]
+    },
+    {
+      "location_name": "Street_Limo",
+      "season": "summer",
+      "weather": "sunny",
+      "floor_color": "#d4d4d4",
+      "wall_color": "#c85a32",
+      "objects": [
+        "Limousine",
+        "CarDoor",
+        "BrickBuilding"
+      ]
+    },
+    {
+      "location_name": "PoolParty",
+      "season": "summer",
+      "weather": "sunny",
+      "floor_color": "#78b464",
+      "wall_color": "#e6e6e6",
+      "objects": [
+        "SwimmingPool",
+        "InflatableFloat",
+        "FlamingoFloat",
+        "StringLights",
+        "PalmTree",
+        "Helicopter",
+        "Hedge",
+        "FlowerBed"
+      ]
+    },
+    {
+      "location_name": "JailCell",
+      "season": "summer",
+      "weather": "night",
+      "floor_color": "#323232",
+      "wall_color": "#505050",
+      "objects": [
+        "IronBars",
+        "StoneWall"
+      ]
+    }
+  ],
   "visual_style": {
     "environments_seen": [
-      "MusicRow",
-      "TownPool",
-      "Gym",
-      "Street",
-      "School"
+      "Street_Day",
+      "LaundromatExterior",
+      "MansionGate",
+      "MansionInterior",
+      "Street_Limo",
+      "PoolParty",
+      "JailCell"
+    ],
+    "seasons_and_weather": [
+      "summer",
+      "sunny",
+      "bright_day",
+      "night"
+    ],
+    "all_objects_seen": [
+      "CashStack",
+      "BrickBuilding",
+      "Pavement",
+      "GreenBush",
+      "WashingMachine",
+      "ColorfulBalls",
+      "Awning",
+      "WoodenBeam",
+      "Signage",
+      "WroughtIronGate",
+      "Keypad",
+      "StoneWall",
+      "PalmTree",
+      "Pillar",
+      "RedCarpet",
+      "Bookshelf",
+      "Painting",
+      "OrnateRug",
+      "DoubleDoors",
+      "Limousine",
+      "CarDoor",
+      "Iron",
+      "HomeworkPaper",
+      "SwimmingPool",
+      "InflatableFloat",
+      "FlamingoFloat",
+      "StringLights",
+      "Helicopter",
+      "Hedge",
+      "FlowerBed",
+      "IronBars"
     ],
     "camera_patterns": [
       "mcu -> ins -> ws -> low -> ecu -> two"
     ],
     "lighting_moods": [
-      "sunny",
       "bright_day",
-      "sunset"
+      "sunny",
+      "sunset",
+      "night"
     ],
-    "character_archetypes": [
-      {
-        "role": "protagonist",
-        "gender": "male",
-        "outfit_style": "vibrant streetwear",
-        "primary_colors": [
-          "#1e73f2",
-          "#f5c29b"
-        ]
-      },
-      {
-        "role": "sister_or_friend",
-        "gender": "female",
-        "outfit_style": "colorful casual",
-        "primary_colors": [
-          "#ff4f8b",
-          "#f7c7a3"
-        ]
-      }
-    ],
-    "background_crowd_density": "4-6 background NPCs in wide shots",
     "visual_gags_and_fx": [
-      "crash_in",
-      "whoosh",
-      "boom",
-      "raincloud",
-      "bolt"
+      "cash_falling",
+      "keypad_typing",
+      "butler_bowing",
+      "ironing_homework",
+      "helicopter_landing",
+      "jail_bars"
     ]
   },
-  "shot_rhythm_template": [
-    {
-      "beat": "hook",
-      "target_sec": 1.2,
-      "cam": "mcu",
-      "move": "crash_in",
-      "energy": "high"
-    },
-    {
-      "beat": "hook",
-      "target_sec": 1.2,
-      "cam": "ins",
-      "move": "push",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.2,
-      "cam": "ws",
-      "move": "reveal_push",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.2,
-      "cam": "low",
-      "move": "creep",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.2,
-      "cam": "ecu",
-      "move": "drift",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.466,
-      "cam": "two",
-      "move": "lock",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.2,
-      "cam": "ms",
-      "move": "crash_in",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.2,
-      "cam": "ots",
-      "move": "push",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.6,
-      "cam": "mcu",
-      "move": "reveal_push",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.2,
-      "cam": "ins",
-      "move": "creep",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.667,
-      "cam": "ws",
-      "move": "drift",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.2,
-      "cam": "low",
-      "move": "lock",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.2,
-      "cam": "ecu",
-      "move": "crash_in",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.366,
-      "cam": "two",
-      "move": "push",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.2,
-      "cam": "ms",
-      "move": "reveal_push",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.2,
-      "cam": "ots",
-      "move": "creep",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.233,
-      "cam": "mcu",
-      "move": "drift",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.2,
-      "cam": "ins",
-      "move": "lock",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.2,
-      "cam": "ws",
-      "move": "crash_in",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.433,
-      "cam": "low",
-      "move": "push",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.2,
-      "cam": "ecu",
-      "move": "reveal_push",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.2,
-      "cam": "two",
-      "move": "creep",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.234,
-      "cam": "ms",
-      "move": "drift",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.366,
-      "cam": "ots",
-      "move": "lock",
-      "energy": "high"
-    }
-  ],
-  "sheets_analyzed_count": 6,
-  "source_transcript": "I told my crush I'm a millionaire. The next day she brought the whole class to see my mansion. I live above a laundromat, so I walked 30 kids to the biggest house in town and prayed. The gate had a keypad. I typed in her birthday because it's the only number I know by heart, and the gate opened. I figured rich people have terrible passwords. A butler opened the door, looked at her, then bowed to me. Welcome home sir, so I kept going. A limo drove me to school. The butler ironed my homework. The principal asked me for a loan. My crush loved every second of it. Every night I climbed out the back window and walked home to the laundromat. By Friday I was throwing a pool party for the whole school. Then a helicopter landed on the lawn. And a man in a suit asked who's party this was. 300 kids turned to me. I was going to jail. My crush walked over and hugged him. Hi dad. He asked who I was. She smiled. My boyfriend. He says he lives here.",
-  "source_words_per_sec": 5.38
+  "model_used": "gemini-3.5-flash-lite",
+  "frames_analyzed_count": 33,
+  "sheets_analyzed_count": 6
 }
