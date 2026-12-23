@@ -1,9 +1,7 @@
 {
   "reel_id": "DggexXWSJaI",
-  "frames_analyzed_count": 37,
-  "analysis_mode": "offline_deterministic_fallback",
-  "hook_formula": "Immediate 0-3s high-stakes visual hook with crash-in zoom",
-  "story_arc": "Fast hook -> escalating micro-beats -> sudden twist -> payoff",
+  "hook_formula": "Visual hook in 0-3s",
+  "story_arc": "A student attempts to confess their feelings to a crush at school using a magical book, navigating social pressure, school settings, and a climactic public reveal.",
   "pacing": {
     "words_per_sec": 3.1,
     "avg_cut_sec": 0.92,
@@ -11,65 +9,121 @@
   },
   "locations_and_objects": [
     {
-      "location_name": "House_Bedroom",
+      "location_name": "School_Exterior",
       "season": "bright_day",
-      "weather": "clear",
-      "floor_color": "#ebcaa0",
-      "wall_color": "#fff4d6",
+      "weather": "sunny",
+      "floor_color": "#A55C4D",
+      "wall_color": "#FFFFFF",
       "objects": [
-        "Bed",
-        "Desk",
-        "Closet",
-        "Rug",
-        "Lamp",
-        "Phone"
+        "SchoolBuilding",
+        "ClockTower",
+        "BrickPath",
+        "Banner",
+        "StudentNPCs"
       ]
     },
     {
-      "location_name": "Street_Day",
-      "season": "summer",
+      "location_name": "School_Classroom",
+      "season": "bright_day",
       "weather": "sunny",
-      "floor_color": "#414652",
-      "wall_color": "#ffa07a",
+      "floor_color": "#E5D3A1",
+      "wall_color": "#FFFFFF",
       "objects": [
-        "Car",
-        "Bench",
-        "TrashCan",
-        "StreetLight",
-        "Crosswalk"
+        "Desk",
+        "Chair",
+        "Chalkboard",
+        "TeacherNPC",
+        "StudentNPCs"
+      ]
+    },
+    {
+      "location_name": "School_Hallway",
+      "season": "bright_day",
+      "weather": "sunny",
+      "floor_color": "#FFFFFF",
+      "wall_color": "#FFFFFF",
+      "objects": [
+        "Locker",
+        "BulletinBoard",
+        "Pillar"
+      ]
+    },
+    {
+      "location_name": "School_Cafeteria",
+      "season": "bright_day",
+      "weather": "sunny",
+      "floor_color": "#FFFFFF",
+      "wall_color": "#FFFFFF",
+      "objects": [
+        "LunchCounter",
+        "ServingTray",
+        "Clock"
+      ]
+    },
+    {
+      "location_name": "School_Auditorium",
+      "season": "bright_day",
+      "weather": "sunny",
+      "floor_color": "#A55C4D",
+      "wall_color": "#FFFFFF",
+      "objects": [
+        "Stage",
+        "RedCurtain",
+        "Podium",
+        "Banner",
+        "Seating"
       ]
     }
   ],
   "visual_style": {
     "environments_seen": [
-      "House_Bedroom",
-      "Street_Day",
-      "Classroom"
+      "School_Exterior",
+      "School_Classroom",
+      "School_Hallway",
+      "School_Cafeteria",
+      "School_Auditorium"
     ],
     "seasons_and_weather": [
       "bright_day",
-      "summer_sunny"
+      "sunny"
     ],
     "all_objects_seen": [
-      "Bed",
+      "SchoolBuilding",
+      "ClockTower",
+      "BrickPath",
+      "Banner",
+      "StudentNPCs",
       "Desk",
-      "Closet",
-      "Car",
-      "Bench",
+      "Chair",
       "Chalkboard",
-      "Backpack"
+      "TeacherNPC",
+      "Locker",
+      "BulletinBoard",
+      "Pillar",
+      "LunchCounter",
+      "ServingTray",
+      "Clock",
+      "Stage",
+      "RedCurtain",
+      "Podium",
+      "Seating",
+      "MagicBook",
+      "Crown"
     ],
     "camera_patterns": [
-      "mcu -> ins -> ws -> low -> ecu -> two"
+      "mcu -> ws -> low -> ecu -> two -> pov"
     ],
     "lighting_moods": [
-      "sunny",
-      "bright_day"
+      "bright_day",
+      "sunny"
     ],
     "visual_gags_and_fx": [
-      "crash_in",
-      "whoosh",
-      "boom"
+      "magic_particles",
+      "face_color_change",
+      "zoom_on_book"
     ]
-  }
+  },
+  "model_used": "gemini-3.1-flash-lite",
+  "frames_analyzed_count": 37,
+  "sheets_analyzed_count": 3
 }

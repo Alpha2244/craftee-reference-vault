@@ -1,9 +1,7 @@
 {
   "reel_id": "DgglwS_S4Rk",
-  "frames_analyzed_count": 92,
-  "analysis_mode": "offline_deterministic_fallback",
-  "hook_formula": "Immediate 0-3s high-stakes visual hook with crash-in zoom",
-  "story_arc": "Fast hook -> escalating micro-beats -> sudden twist -> payoff",
+  "hook_formula": "Rapid zooming book text intro transitioning into character reading spooky story in bedroom",
+  "story_arc": "Characters reading a scary story book about a monster made of wood that haunts stairs and houses, building suspense through daily routines, discovering pages inside stairs, and culminating in a night encounter",
   "pacing": {
     "words_per_sec": 3.1,
     "avg_cut_sec": 1.46,
@@ -12,31 +10,103 @@
   "locations_and_objects": [
     {
       "location_name": "House_Bedroom",
-      "season": "bright_day",
-      "weather": "clear",
-      "floor_color": "#ebcaa0",
-      "wall_color": "#fff4d6",
+      "season": "summer",
+      "weather": "night",
+      "floor_color": "#8B5A2B",
+      "wall_color": "#4682B4",
       "objects": [
         "Bed",
-        "Desk",
-        "Closet",
+        "Pillow",
+        "Blanket",
         "Rug",
+        "Bookshelf",
+        "Books",
+        "Flashlight",
+        "Painting",
         "Lamp",
-        "Phone"
+        "Window",
+        "Curtains",
+        "RobloxAvatar",
+        "Pajamas"
       ]
     },
     {
       "location_name": "Street_Day",
       "season": "summer",
       "weather": "sunny",
-      "floor_color": "#414652",
-      "wall_color": "#ffa07a",
+      "floor_color": "#708090",
+      "wall_color": "#FFFFFF",
       "objects": [
-        "Car",
         "Bench",
         "TrashCan",
+        "House",
+        "WhiteFence",
+        "Mailbox",
+        "Sidewalk",
+        "Bushes",
+        "Greenery"
+      ]
+    },
+    {
+      "location_name": "Shop",
+      "season": "summer",
+      "weather": "sunny",
+      "floor_color": "#FFFFFF",
+      "wall_color": "#FFF8DC",
+      "objects": [
+        "BargainBin",
+        "Books",
+        "Counter",
+        "Clock",
+        "FruitDisplay",
+        "Crates",
+        "Window"
+      ]
+    },
+    {
+      "location_name": "House_Stairs",
+      "season": "summer",
+      "weather": "night",
+      "floor_color": "#8B5A2B",
+      "wall_color": "#F5F5DC",
+      "objects": [
+        "Staircase",
+        "WoodMonster",
+        "BookPages",
+        "Door",
+        "Rug"
+      ]
+    },
+    {
+      "location_name": "Classroom",
+      "season": "summer",
+      "weather": "sunny",
+      "floor_color": "#DEB887",
+      "wall_color": "#2E8B57",
+      "objects": [
+        "Desk",
+        "Chair",
+        "Chalkboard",
+        "Bookshelf",
+        "Clock",
+        "Papers",
+        "Posters"
+      ]
+    },
+    {
+      "location_name": "Outdoor_Yard",
+      "season": "summer",
+      "weather": "night",
+      "floor_color": "#228B22",
+      "wall_color": "#191970",
+      "objects": [
+        "Grass",
+        "Trees",
+        "WoodMonster",
         "StreetLight",
-        "Crosswalk"
+        "HouseExterior",
+        "GarbageBins",
+        "WhiteFence"
       ]
     }
   ],
@@ -44,32 +114,74 @@
     "environments_seen": [
       "House_Bedroom",
       "Street_Day",
-      "Classroom"
+      "Shop",
+      "House_Stairs",
+      "Classroom",
+      "Outdoor_Yard"
     ],
     "seasons_and_weather": [
-      "bright_day",
-      "summer_sunny"
+      "summer",
+      "sunny",
+      "night"
     ],
     "all_objects_seen": [
       "Bed",
-      "Desk",
-      "Closet",
-      "Car",
+      "Pillow",
+      "Blanket",
+      "Rug",
+      "Bookshelf",
+      "Books",
+      "Flashlight",
+      "Painting",
+      "Lamp",
+      "Window",
+      "Curtains",
+      "RobloxAvatar",
+      "Pajamas",
       "Bench",
+      "TrashCan",
+      "House",
+      "WhiteFence",
+      "Mailbox",
+      "Sidewalk",
+      "Bushes",
+      "BargainBin",
+      "Counter",
+      "Clock",
+      "FruitDisplay",
+      "Crates",
+      "Staircase",
+      "WoodMonster",
+      "BookPages",
+      "Door",
+      "Desk",
+      "Chair",
       "Chalkboard",
-      "Backpack"
+      "Papers",
+      "Posters",
+      "Grass",
+      "Trees",
+      "StreetLight",
+      "HouseExterior",
+      "GarbageBins"
     ],
     "camera_patterns": [
-      "mcu -> ins -> ws -> low -> ecu -> two"
+      "mcu -> ins -> ws -> low -> ecu -> two -> cu"
     ],
     "lighting_moods": [
+      "bright_day",
       "sunny",
-      "bright_day"
+      "night",
+      "indoor_lamp"
     ],
     "visual_gags_and_fx": [
-      "crash_in",
-      "whoosh",
-      "boom"
+      "book_zoom",
+      "creak_effect",
+      "monster_jump",
+      "flashlight_beam"
     ]
-  }
+  },
+  "model_used": "gemini-3.5-flash-lite",
+  "frames_analyzed_count": 92,
+  "sheets_analyzed_count": 6
 }

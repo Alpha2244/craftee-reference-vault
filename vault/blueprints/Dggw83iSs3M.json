@@ -1,9 +1,7 @@
 {
   "reel_id": "Dggw83iSs3M",
-  "frames_analyzed_count": 81,
-  "analysis_mode": "offline_deterministic_fallback",
-  "hook_formula": "Immediate 0-3s high-stakes visual hook with crash-in zoom",
-  "story_arc": "Fast hook -> escalating micro-beats -> sudden twist -> payoff",
+  "hook_formula": "Dynamic fast-paced 3D Roblox adventure showcasing glowing magical eggs and fantasy creatures in various biomes from 0 to 3s",
+  "story_arc": "A Roblox adventurer discovers various glowing magical eggs across different environments, encounters wild fantasy beasts like giant multi-eyed bears, giant birds, boars, and foxes, collects eggs, hatches them, and returns triumphantly to the village square.",
   "pacing": {
     "words_per_sec": 3.1,
     "avg_cut_sec": 1.72,
@@ -11,65 +9,178 @@
   },
   "locations_and_objects": [
     {
-      "location_name": "House_Bedroom",
-      "season": "bright_day",
-      "weather": "clear",
-      "floor_color": "#ebcaa0",
-      "wall_color": "#fff4d6",
+      "location_name": "Village_Square",
+      "season": "summer",
+      "weather": "bright_day",
+      "floor_color": "#d4b08c",
+      "wall_color": "#87ceeb",
       "objects": [
-        "Bed",
-        "Desk",
-        "Closet",
-        "Rug",
-        "Lamp",
-        "Phone"
+        "WoodenFence",
+        "HalfTimberedHouse",
+        "StreetLight",
+        "LeaderboardSign",
+        "Statue",
+        "WoodenCrate",
+        "Barrel",
+        "Chicken",
+        "LogStump",
+        "Axe",
+        "Cake",
+        "Candle"
       ]
     },
     {
-      "location_name": "Street_Day",
+      "location_name": "Grassland_Field",
       "season": "summer",
       "weather": "sunny",
-      "floor_color": "#414652",
-      "wall_color": "#ffa07a",
+      "floor_color": "#4caf50",
+      "wall_color": "#87ceeb",
       "objects": [
-        "Car",
-        "Bench",
-        "TrashCan",
-        "StreetLight",
-        "Crosswalk"
+        "GlowingEgg",
+        "Nest",
+        "WoodenGate",
+        "PineTree",
+        "DeciduousTree",
+        "WildFox",
+        "WildBoar",
+        "GiantBird",
+        "Yeti",
+        "MountianBackdrop"
+      ]
+    },
+    {
+      "location_name": "Volcanic_Biome",
+      "season": "summer",
+      "weather": "night",
+      "floor_color": "#2c1d11",
+      "wall_color": "#191970",
+      "objects": [
+        "LavaPool",
+        "ObsidianRock",
+        "GlowingEgg",
+        "MonsterStatue",
+        "SpikeTree"
+      ]
+    },
+    {
+      "location_name": "Underwater_Ocean",
+      "season": "summer",
+      "weather": "clear",
+      "floor_color": "#1e90ff",
+      "wall_color": "#4682b4",
+      "objects": [
+        "Coral",
+        "Seaweed",
+        "GlowingEgg",
+        "UnderwaterMonster",
+        "RockFormation"
+      ]
+    },
+    {
+      "location_name": "Desert_Biome",
+      "season": "summer",
+      "weather": "bright_day",
+      "floor_color": "#f4a460",
+      "wall_color": "#ffdab9",
+      "objects": [
+        "SandDune",
+        "GlowingEgg",
+        "Cactus"
+      ]
+    },
+    {
+      "location_name": "Snowy_Mountain",
+      "season": "winter",
+      "weather": "snowing",
+      "floor_color": "#ffffff",
+      "wall_color": "#b0c4de",
+      "objects": [
+        "SnowBlock",
+        "IceCrystal",
+        "GlowingEgg",
+        "Goat"
       ]
     }
   ],
   "visual_style": {
     "environments_seen": [
-      "House_Bedroom",
-      "Street_Day",
-      "Classroom"
+      "Village_Square",
+      "Grassland_Field",
+      "Volcanic_Biome",
+      "Underwater_Ocean",
+      "Desert_Biome",
+      "Snowy_Mountain"
     ],
     "seasons_and_weather": [
+      "summer",
+      "winter",
       "bright_day",
-      "summer_sunny"
+      "sunny",
+      "night",
+      "clear",
+      "snowing"
     ],
     "all_objects_seen": [
-      "Bed",
-      "Desk",
-      "Closet",
-      "Car",
-      "Bench",
-      "Chalkboard",
-      "Backpack"
+      "WoodenFence",
+      "HalfTimberedHouse",
+      "StreetLight",
+      "LeaderboardSign",
+      "Statue",
+      "WoodenCrate",
+      "Barrel",
+      "Chicken",
+      "LogStump",
+      "Axe",
+      "Cake",
+      "Candle",
+      "GlowingEgg",
+      "Nest",
+      "WoodenGate",
+      "PineTree",
+      "DeciduousTree",
+      "WildFox",
+      "WildBoar",
+      "GiantBird",
+      "Yeti",
+      "MountainBackdrop",
+      "LavaPool",
+      "ObsidianRock",
+      "MonsterStatue",
+      "SpikeTree",
+      "Coral",
+      "Seaweed",
+      "UnderwaterMonster",
+      "RockFormation",
+      "SandDune",
+      "Cactus",
+      "SnowBlock",
+      "IceCrystal",
+      "Goat",
+      "MultiEyedBear",
+      "Backpack",
+      "Helmet",
+      "Table",
+      "Chair"
     ],
     "camera_patterns": [
-      "mcu -> ins -> ws -> low -> ecu -> two"
+      "ws -> mcu -> ins -> cu -> low -> tracking -> over_shoulder -> two"
     ],
     "lighting_moods": [
+      "bright_day",
       "sunny",
-      "bright_day"
+      "winter_snow",
+      "sunset",
+      "night"
     ],
     "visual_gags_and_fx": [
-      "crash_in",
-      "whoosh",
-      "boom"
+      "egg_glow",
+      "screen_shake",
+      "monster_roar",
+      "hatch_flash",
+      "trip_fall"
     ]
-  }
+  },
+  "model_used": "gemini-3.5-flash-lite",
+  "frames_analyzed_count": 81,
+  "sheets_analyzed_count": 6
 }

@@ -1,230 +1,234 @@
 {
   "reel_id": "DgcCPiyJ8Zt",
-  "frames_analyzed_count": 557,
-  "analysis_mode": "offline_deterministic_fallback",
-  "hook_formula": "Immediate 0-3s high-stakes action line with crash-in zoom and rapid visual cut",
-  "story_arc": "Fast hook -> rapid escalating micro-beats -> sudden twist -> comedic/dramatic payoff",
+  "hook_formula": "Fast-paced Roblox kids lined up at the glowing Rank-O-Matic machine on Rank Day before protagonist steps up.",
+  "story_arc": "Boy gets mysterious Z rank from Rank-O-Matic machine, accidentally breaks it, unleashes a giant monster from the basement, defeats it with a super punch, befriends old Z-rank janitor Mr. Pell, and discovers his raccoon also gets Z.",
   "pacing": {
     "words_per_sec": 3.87,
     "avg_cut_sec": 1.1,
     "total_cuts": 127
   },
-  "visual_style": {
-    "environments_seen": [
-      "MusicRow",
-      "TownPool",
-      "Gym",
-      "Street",
-      "School"
-    ],
-    "camera_patterns": [
-      "mcu -> ins -> ws -> low -> ecu -> two"
-    ],
-    "lighting_moods": [
-      "sunny",
-      "bright_day",
-      "sunset"
-    ],
-    "character_archetypes": [
-      {
-        "role": "protagonist",
-        "gender": "male",
-        "outfit_style": "vibrant streetwear",
-        "primary_colors": [
-          "#1e73f2",
-          "#f5c29b"
-        ]
-      },
-      {
-        "role": "sister_or_friend",
-        "gender": "female",
-        "outfit_style": "colorful casual",
-        "primary_colors": [
-          "#ff4f8b",
-          "#f7c7a3"
-        ]
-      }
-    ],
-    "background_crowd_density": "4-6 background NPCs in wide shots",
-    "visual_gags_and_fx": [
-      "crash_in",
-      "whoosh",
-      "boom",
-      "raincloud",
-      "bolt"
-    ]
-  },
-  "shot_rhythm_template": [
+  "locations_and_objects": [
     {
-      "beat": "hook",
-      "target_sec": 1.2,
-      "cam": "mcu",
-      "move": "crash_in",
-      "energy": "high"
+      "location_name": "School_Gym",
+      "season": "bright_day",
+      "weather": "clear",
+      "floor_color": "#D6A66B",
+      "wall_color": "#EAE0C8",
+      "objects": [
+        "RankOMaticMachine",
+        "PunchingPad",
+        "Bleachers",
+        "RankBanner",
+        "RankManualBook",
+        "RankCard_S",
+        "RankCard_A",
+        "RankCard_B",
+        "RankCard_F",
+        "RankCard_Z",
+        "BirthdayCakeHat",
+        "BrokenFloorPlanks",
+        "DustCloud"
+      ]
     },
     {
-      "beat": "hook",
-      "target_sec": 1.2,
-      "cam": "ins",
-      "move": "push",
-      "energy": "high"
+      "location_name": "School_Cafeteria",
+      "season": "bright_day",
+      "weather": "clear",
+      "floor_color": "#E2E2DA",
+      "wall_color": "#EAE0C8",
+      "objects": [
+        "RedCouch",
+        "RedRug",
+        "LunchTable",
+        "LunchChair",
+        "Chalkboard",
+        "Crown",
+        "VIPSign",
+        "LikeSubscribePhoneSign",
+        "TrashCan",
+        "Broom",
+        "BrokenChairDebris",
+        "PinkPillow",
+        "WainscotWall"
+      ]
     },
     {
-      "beat": "escalation",
-      "target_sec": 1.6,
-      "cam": "ws",
-      "move": "reveal_push",
-      "energy": "high"
+      "location_name": "School_Alley",
+      "season": "autumn",
+      "weather": "clear",
+      "floor_color": "#B5ACA0",
+      "wall_color": "#1D4B1D",
+      "objects": [
+        "Dumpster",
+        "BrickWall",
+        "CheeseSandwich",
+        "Raccoon"
+      ]
     },
     {
-      "beat": "escalation",
-      "target_sec": 1.2,
-      "cam": "low",
-      "move": "creep",
-      "energy": "high"
+      "location_name": "School_HallwayDoor",
+      "season": "bright_day",
+      "weather": "clear",
+      "floor_color": "#D6A66B",
+      "wall_color": "#EAE0C8",
+      "objects": [
+        "WoodenDoor",
+        "BrassDoorknob"
+      ]
     },
     {
-      "beat": "escalation",
-      "target_sec": 1.2,
-      "cam": "ecu",
-      "move": "drift",
-      "energy": "high"
+      "location_name": "Town_Street_Evening",
+      "season": "autumn",
+      "weather": "sunset",
+      "floor_color": "#333333",
+      "wall_color": "#6B4C7A",
+      "objects": [
+        "AsphaltRoad",
+        "SuburbanHouse",
+        "AutumnTree",
+        "StreetLamp"
+      ]
     },
     {
-      "beat": "escalation",
-      "target_sec": 1.2,
-      "cam": "two",
-      "move": "lock",
-      "energy": "high"
+      "location_name": "School_Basement",
+      "season": "bright_day",
+      "weather": "clear",
+      "floor_color": "#9E9389",
+      "wall_color": "#9A5B42",
+      "objects": [
+        "SteelVaultDoor",
+        "RedButton",
+        "BrickWall",
+        "Broom",
+        "YellowBucket",
+        "WoodenCrate",
+        "RankOMaticMachine",
+        "CardboardBoxes",
+        "RubbleDebris",
+        "DustCloud"
+      ]
     },
     {
-      "beat": "escalation",
-      "target_sec": 1.233,
-      "cam": "ms",
-      "move": "crash_in",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.2,
-      "cam": "ots",
-      "move": "push",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.2,
-      "cam": "mcu",
-      "move": "reveal_push",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.666,
-      "cam": "ins",
-      "move": "creep",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.2,
-      "cam": "ws",
-      "move": "drift",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.2,
-      "cam": "low",
-      "move": "lock",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.4,
-      "cam": "ecu",
-      "move": "crash_in",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.2,
-      "cam": "two",
-      "move": "push",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.2,
-      "cam": "ms",
-      "move": "reveal_push",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 2.0,
-      "cam": "ots",
-      "move": "creep",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.2,
-      "cam": "mcu",
-      "move": "drift",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.2,
-      "cam": "ins",
-      "move": "lock",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.467,
-      "cam": "ws",
-      "move": "crash_in",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.467,
-      "cam": "low",
-      "move": "push",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.266,
-      "cam": "ecu",
-      "move": "reveal_push",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.2,
-      "cam": "two",
-      "move": "creep",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.2,
-      "cam": "ms",
-      "move": "drift",
-      "energy": "high"
-    },
-    {
-      "beat": "escalation",
-      "target_sec": 1.2,
-      "cam": "ots",
-      "move": "lock",
-      "energy": "high"
+      "location_name": "School_Exterior_Yard",
+      "season": "autumn",
+      "weather": "sunny",
+      "floor_color": "#6D8C45",
+      "wall_color": "#4CA3DD",
+      "objects": [
+        "SchoolBuilding",
+        "MapleCreekSchoolSign",
+        "AutumnTree",
+        "AsphaltRoad",
+        "Sidewalk",
+        "SchoolBus",
+        "RedCouch",
+        "BrickDebris",
+        "RankManualBook",
+        "PurpleMonster",
+        "Lake",
+        "PixelClouds",
+        "SuburbanHouse",
+        "WhitePicketFence",
+        "Pumpkin",
+        "Porch",
+        "ShatteredGlass",
+        "ShockwaveRing"
+      ]
     }
   ],
-  "sheets_analyzed_count": 23,
-  "source_transcript": "In my town, when you turn 10, a machine gives you a rank. S is the best, then A, then B, and it goes down to F. I got Z. They didn't even know it had a Z. They went to get the manual, and the last page was stuck shut with gum. So everybody figured Z was the worst one. Your rank decides everything here. S ranks get a couch at lunch. B ranks get chairs. F ranks share a chair. I eat outside by the dumpster with a raccoon. And the raccoon is a C. Or there's VIP rank. That's for people who like, subscribe, and share this video. You sit anywhere you want, and the raccoon has to call you Sir. The test is just punching a pad. Brock Carter punched it so hard it rang, and he got S. I only tapped it because I break stuff. I've always broken stuff. Doorknobs come off in my hand. I haven't high-fived anybody since first grade. I tapped it with one finger, and every light in town went out, and it printed a Z. They said I broke the machine. The only other Z is Mr. Pel, the janitor. He's about 90. He spends all day in the basement leaning on this big steel door. I asked him why he never goes home, and he said, somebody's got to get the door. I thought it was stuck. Then in May, he sneezed. That's all it was. He let go for one second, and the door flew off, and something came up through the gym floor. It was taller than the school. All the S ranks ran right at it. They had capes and everything. It flicked Brock into a tree. There were S ranks in every tree on Maple Street. Then it picked up the lunch couch, and it picked up a school bus, and it looked down at my raccoon. I didn't know what to do. Mr. Pel was sitting in all the bricks with his hat crooked, and he said, kid, you know how you're always careful? I said, yeah, he said, don't be. So I walked up to it. My hands were shaking. Everybody was yelling, he's a Z! Get him out of there! And I hid it one time, for real. I'd never done that before. It went over the school. It went over the lake. The clouds had a hole in them, and it was the shape of meat punching. Nobody said anything. The bus came down, and I caught it, and I was really gentle with it. Then the manual landed at my feet, and the last page had come open. It said, Z, stop testing. There isn't anything higher. Mr. Pel started to cry. He said, I've been waiting 60 years for another one. I asked him what he wanted, and he stuck his hand up. He hadn't high-fived anybody in 60 years either. We broke every window in town. So now he gets the whole couch, and I eat by the basement door with my raccoon. They tested him again, too, since the machine's fixed. He put his paw on it, and all the lights went out.",
-  "source_words_per_sec": 3.87
+  "visual_style": {
+    "environments_seen": [
+      "School_Gym",
+      "School_Cafeteria",
+      "School_Alley",
+      "School_HallwayDoor",
+      "Town_Street_Evening",
+      "School_Basement",
+      "School_Exterior_Yard"
+    ],
+    "seasons_and_weather": [
+      "bright_day_clear",
+      "autumn_sunny",
+      "autumn_sunset"
+    ],
+    "all_objects_seen": [
+      "RankOMaticMachine",
+      "PunchingPad",
+      "Bleachers",
+      "RankBanner",
+      "RankManualBook",
+      "RankCard_S",
+      "RankCard_A",
+      "RankCard_B",
+      "RankCard_F",
+      "RankCard_Z",
+      "BirthdayCakeHat",
+      "BrokenFloorPlanks",
+      "DustCloud",
+      "RedCouch",
+      "RedRug",
+      "LunchTable",
+      "LunchChair",
+      "Chalkboard",
+      "Crown",
+      "VIPSign",
+      "LikeSubscribePhoneSign",
+      "TrashCan",
+      "Broom",
+      "BrokenChairDebris",
+      "PinkPillow",
+      "WainscotWall",
+      "Dumpster",
+      "BrickWall",
+      "CheeseSandwich",
+      "Raccoon",
+      "WoodenDoor",
+      "BrassDoorknob",
+      "AsphaltRoad",
+      "SuburbanHouse",
+      "AutumnTree",
+      "StreetLamp",
+      "SteelVaultDoor",
+      "RedButton",
+      "YellowBucket",
+      "WoodenCrate",
+      "CardboardBoxes",
+      "RubbleDebris",
+      "SchoolBuilding",
+      "MapleCreekSchoolSign",
+      "Sidewalk",
+      "SchoolBus",
+      "BrickDebris",
+      "PurpleMonster",
+      "Lake",
+      "PixelClouds",
+      "WhitePicketFence",
+      "Pumpkin",
+      "Porch",
+      "ShatteredGlass",
+      "ShockwaveRing"
+    ],
+    "camera_patterns": [
+      "ws -> mcu -> ins -> cu -> ws -> low -> ecu -> two -> high_aerial"
+    ],
+    "lighting_moods": [
+      "bright_day",
+      "sunny",
+      "sunset_blackout",
+      "dim_basement"
+    ],
+    "visual_gags_and_fx": [
+      "shockwave_ring",
+      "cloud_punch_silhouette",
+      "floor_shatter",
+      "window_shatter",
+      "dust_puffs",
+      "power_blackout",
+      "vault_door_explosion",
+      "gum_stuck_manual"
+    ]
+  },
+  "model_used": "gemini-4-hydrogen",
+  "frames_analyzed_count": 131,
+  "sheets_analyzed_count": 23
 }

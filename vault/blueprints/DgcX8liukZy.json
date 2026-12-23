@@ -1,9 +1,7 @@
 {
   "reel_id": "DgcX8liukZy",
-  "frames_analyzed_count": 77,
-  "analysis_mode": "offline_deterministic_fallback",
-  "hook_formula": "Immediate 0-3s high-stakes visual hook with crash-in zoom",
-  "story_arc": "Fast hook -> escalating micro-beats -> sudden twist -> payoff",
+  "hook_formula": "Glowing blue navigation arrows suddenly appear on the ground in a busy shopping mall.",
+  "story_arc": "A boy and his dad follow mysterious glowing floor arrows through a mall into a massive multi-level parking structure filled with identical clone men before escaping outside.",
   "pacing": {
     "words_per_sec": 3.1,
     "avg_cut_sec": 1.22,
@@ -11,65 +9,168 @@
   },
   "locations_and_objects": [
     {
-      "location_name": "House_Bedroom",
-      "season": "bright_day",
+      "location_name": "Mall_MainConcourse",
+      "season": "summer",
       "weather": "clear",
-      "floor_color": "#ebcaa0",
-      "wall_color": "#fff4d6",
+      "floor_color": "#d6cebe",
+      "wall_color": "#f0ede6",
       "objects": [
-        "Bed",
-        "Desk",
-        "Closet",
-        "Rug",
-        "Lamp",
-        "Phone"
+        "GlowingFloorArrow",
+        "Escalator",
+        "StorefrontSign",
+        "MetalRollerShutter",
+        "PropellerHat",
+        "Glasses",
+        "PaperNotice",
+        "GlassRailing",
+        "AdvertisingPoster",
+        "TrashCan",
+        "MallBench"
       ]
     },
     {
-      "location_name": "Street_Day",
+      "location_name": "Mall_FoodCourtAndCorridor",
+      "season": "summer",
+      "weather": "clear",
+      "floor_color": "#cfbda8",
+      "wall_color": "#4a2a22",
+      "objects": [
+        "GlowingFloorArrow",
+        "SodaCup",
+        "MenuBoard",
+        "DinerCounter",
+        "BarStool",
+        "PlanterBox",
+        "CeilingLight",
+        "StorefrontSign"
+      ]
+    },
+    {
+      "location_name": "Mall_ParkingGarage",
+      "season": "summer",
+      "weather": "clear",
+      "floor_color": "#8c8275",
+      "wall_color": "#63584c",
+      "objects": [
+        "LongEscalator",
+        "LevelSignP1",
+        "LevelSignP2",
+        "LevelSignP3",
+        "LevelSignP4",
+        "LevelSignP5",
+        "LevelSignP6",
+        "HazardStripes",
+        "ParkedCar",
+        "MetalRailing",
+        "ConcretePillar",
+        "ShoppingBasket",
+        "RedShoppingCart",
+        "GreenShoppingCart",
+        "ExitSign",
+        "FireAlarmPullBox",
+        "YellowPedestrianStripe",
+        "GlowingFloorArrow"
+      ]
+    },
+    {
+      "location_name": "Mall_ExteriorExit",
       "season": "summer",
       "weather": "sunny",
-      "floor_color": "#414652",
-      "wall_color": "#ffa07a",
+      "floor_color": "#66635f",
+      "wall_color": "#2c6b4f",
       "objects": [
-        "Car",
-        "Bench",
-        "TrashCan",
-        "StreetLight",
-        "Crosswalk"
+        "ParkingExitSign",
+        "BrickWall",
+        "GlassDoorFrame",
+        "StreetCurb",
+        "PineTree",
+        "Van",
+        "AsphaltRoad",
+        "ExteriorWallLamp"
       ]
     }
   ],
   "visual_style": {
     "environments_seen": [
-      "House_Bedroom",
-      "Street_Day",
-      "Classroom"
+      "Mall_MainConcourse",
+      "Mall_FoodCourtAndCorridor",
+      "Mall_ParkingGarage",
+      "Mall_ExteriorExit"
     ],
     "seasons_and_weather": [
-      "bright_day",
-      "summer_sunny"
+      "summer",
+      "clear",
+      "sunny"
     ],
     "all_objects_seen": [
-      "Bed",
-      "Desk",
-      "Closet",
-      "Car",
-      "Bench",
-      "Chalkboard",
-      "Backpack"
+      "GlowingFloorArrow",
+      "Escalator",
+      "LongEscalator",
+      "StorefrontSign",
+      "MetalRollerShutter",
+      "PropellerHat",
+      "Glasses",
+      "PaperNotice",
+      "GlassRailing",
+      "AdvertisingPoster",
+      "TrashCan",
+      "MallBench",
+      "SodaCup",
+      "MenuBoard",
+      "DinerCounter",
+      "BarStool",
+      "PlanterBox",
+      "CeilingLight",
+      "LevelSignP1",
+      "LevelSignP2",
+      "LevelSignP3",
+      "LevelSignP4",
+      "LevelSignP5",
+      "LevelSignP6",
+      "HazardStripes",
+      "ParkedCar",
+      "MetalRailing",
+      "ConcretePillar",
+      "ShoppingBasket",
+      "RedShoppingCart",
+      "GreenShoppingCart",
+      "ExitSign",
+      "FireAlarmPullBox",
+      "YellowPedestrianStripe",
+      "ParkingExitSign",
+      "BrickWall",
+      "GlassDoorFrame",
+      "StreetCurb",
+      "PineTree",
+      "Van",
+      "AsphaltRoad",
+      "ExteriorWallLamp"
     ],
     "camera_patterns": [
-      "mcu -> ins -> ws -> low -> ecu -> two"
+      "wide_establishing",
+      "medium_two_shot",
+      "low_angle_floor_insert",
+      "point_of_view",
+      "over_the_shoulder",
+      "dutch_escalator_tilt",
+      "high_angle_chasm",
+      "close_up_reaction",
+      "rapid_profile_cuts",
+      "tracking_run"
     ],
     "lighting_moods": [
-      "sunny",
-      "bright_day"
+      "bright_commercial_day",
+      "dim_subterranean_fluorescent",
+      "warm_golden_hour_exterior"
     ],
     "visual_gags_and_fx": [
-      "crash_in",
-      "whoosh",
-      "boom"
+      "glowing_neon_blue_floor_arrows",
+      "unsettling_identical_npc_swarm",
+      "dramatic_escalator_descent",
+      "sudden_cart_reveal"
     ]
-  }
+  },
+  "model_used": "gemini-3.8-flash",
+  "frames_analyzed_count": 77,
+  "sheets_analyzed_count": 5
 }
