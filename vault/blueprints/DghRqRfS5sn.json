@@ -1,9 +1,7 @@
 {
   "reel_id": "DghRqRfS5sn",
-  "frames_analyzed_count": 38,
-  "analysis_mode": "offline_deterministic_fallback",
-  "hook_formula": "Immediate 0-3s high-stakes visual hook with crash-in zoom",
-  "story_arc": "Fast hook -> escalating micro-beats -> sudden twist -> payoff",
+  "hook_formula": "Visual hook featuring a rich princess on a elevated throne offering a 3 Billion reward in a massive arena",
+  "story_arc": "A wealthy princess holds a last-man-standing contest in a massive stadium for a 3 Billion prize. Contenders including boxers, billionaires with robot armies, and sumo wrestlers battle chaotic fights while the main character hides inside a warm metal trash can. The trash can rolls across the arena like a bowling ball, knocking out all opponents. Days later, the trash can comes to a stop right at the princess's feet, winning her heart.",
   "pacing": {
     "words_per_sec": 3.1,
     "avg_cut_sec": 1.03,
@@ -11,65 +9,138 @@
   },
   "locations_and_objects": [
     {
-      "location_name": "House_Bedroom",
-      "season": "bright_day",
-      "weather": "clear",
-      "floor_color": "#ebcaa0",
-      "wall_color": "#fff4d6",
+      "location_name": "Arena_Throne",
+      "season": "summer",
+      "weather": "sunny",
+      "floor_color": "#dcd2b2",
+      "wall_color": "#ffb6c1",
       "objects": [
-        "Bed",
-        "Desk",
-        "Closet",
-        "Rug",
-        "Lamp",
-        "Phone"
+        "GoldenThrone",
+        "Crown",
+        "PinkDress",
+        "YellowPodium",
+        "CrownBanner",
+        "ArenaSeating",
+        "StadiumFlag"
       ]
     },
     {
-      "location_name": "Street_Day",
-      "season": "summer",
-      "weather": "sunny",
-      "floor_color": "#414652",
-      "wall_color": "#ffa07a",
+      "location_name": "Arena_Stadium",
+      "season": "bright_day",
+      "weather": "clear",
+      "floor_color": "#d9cdb0",
+      "wall_color": "#87ceeb",
       "objects": [
-        "Car",
-        "Bench",
-        "TrashCan",
-        "StreetLight",
-        "Crosswalk"
+        "MetalTrashCan",
+        "BoxingGloves",
+        "Robot",
+        "BellStand",
+        "Gavel",
+        "Microphone",
+        "CrownBanner",
+        "StadiumWall",
+        "ArenaSeating",
+        "Flags"
+      ]
+    },
+    {
+      "location_name": "House_Bedroom",
+      "season": "bright_day",
+      "weather": "clear",
+      "floor_color": "#8b5a2b",
+      "wall_color": "#ffffff",
+      "objects": [
+        "WhitePillow",
+        "Matress",
+        "WindowBlinds",
+        "CityBackdrop"
+      ]
+    },
+    {
+      "location_name": "TrashCan_Interior",
+      "season": "summer",
+      "weather": "clear",
+      "floor_color": "#c0c0c0",
+      "wall_color": "#3b1e54",
+      "objects": [
+        "MetalTrashCan",
+        "Pillow",
+        "ZzzIcon"
+      ]
+    },
+    {
+      "location_name": "Bowling_Alley",
+      "season": "summer",
+      "weather": "clear",
+      "floor_color": "#d2a679",
+      "wall_color": "#1a0033",
+      "objects": [
+        "BowlingPins",
+        "MetalTrashCan",
+        "NeonLines"
       ]
     }
   ],
   "visual_style": {
     "environments_seen": [
+      "Arena_Throne",
+      "Arena_Stadium",
       "House_Bedroom",
-      "Street_Day",
-      "Classroom"
+      "TrashCan_Interior",
+      "Bowling_Alley"
     ],
     "seasons_and_weather": [
+      "summer",
       "bright_day",
-      "summer_sunny"
+      "clear",
+      "sunny"
     ],
     "all_objects_seen": [
-      "Bed",
-      "Desk",
-      "Closet",
-      "Car",
-      "Bench",
-      "Chalkboard",
-      "Backpack"
+      "GoldenThrone",
+      "Crown",
+      "PinkDress",
+      "YellowPodium",
+      "CrownBanner",
+      "ArenaSeating",
+      "StadiumFlag",
+      "MetalTrashCan",
+      "BoxingGloves",
+      "Robot",
+      "BellStand",
+      "Gavel",
+      "Microphone",
+      "StadiumWall",
+      "WhitePillow",
+      "Matress",
+      "WindowBlinds",
+      "CityBackdrop",
+      "ZzzIcon",
+      "BowlingPins",
+      "NeonLines"
     ],
     "camera_patterns": [
-      "mcu -> ins -> ws -> low -> ecu -> two"
+      "mcu",
+      "ws",
+      "cu",
+      "low",
+      "high",
+      "ecu",
+      "two"
     ],
     "lighting_moods": [
+      "bright_day",
       "sunny",
-      "bright_day"
+      "vibrant"
     ],
     "visual_gags_and_fx": [
-      "crash_in",
-      "whoosh",
-      "boom"
+      "trash_can_bowling_strike",
+      "robot_army_march",
+      "pillow_fight_chaos",
+      "sleeping_inside_trashcan",
+      "announcer_dramatic_reveal"
     ]
-  }
+  },
+  "model_used": "gemini-3.6-flash",
+  "frames_analyzed_count": 38,
+  "sheets_analyzed_count": 3
 }

@@ -1,9 +1,7 @@
 {
   "reel_id": "DghQ9UfypAb",
-  "frames_analyzed_count": 43,
-  "analysis_mode": "offline_deterministic_fallback",
-  "hook_formula": "Immediate 0-3s high-stakes visual hook with crash-in zoom",
-  "story_arc": "Fast hook -> escalating micro-beats -> sudden twist -> payoff",
+  "hook_formula": "Visual hook in 0-3s: boy accidentally kicks a soccer ball through the living room window, shattering glass everywhere.",
+  "story_arc": "After breaking the house window with a soccer ball, siblings panic expecting their massive muscular dad to punish them, but the dad apologizes and clumsily patches the glass with tape and stickers before the mom/daughter chases him out the window with a slipper.",
   "pacing": {
     "words_per_sec": 3.1,
     "avg_cut_sec": 1.11,
@@ -11,65 +9,191 @@
   },
   "locations_and_objects": [
     {
-      "location_name": "House_Bedroom",
-      "season": "bright_day",
-      "weather": "clear",
-      "floor_color": "#ebcaa0",
-      "wall_color": "#fff4d6",
+      "location_name": "House_LivingRoom",
+      "season": "summer",
+      "weather": "sunny",
+      "floor_color": "#8c562e",
+      "wall_color": "#76a5af",
       "objects": [
-        "Bed",
-        "Desk",
-        "Closet",
-        "Rug",
-        "Lamp",
-        "Phone"
+        "SoccerBall",
+        "RedCouch",
+        "WoodenStaircase",
+        "WallClock",
+        "PictureFrame",
+        "Window",
+        "Curtains",
+        "GlassShards",
+        "StickyNotes",
+        "RedAreaRug",
+        "PottedPlant",
+        "FrontDoor",
+        "HandheldSign",
+        "Slipper"
       ]
     },
     {
-      "location_name": "Street_Day",
+      "location_name": "House_Hallway",
+      "season": "summer",
+      "weather": "clear",
+      "floor_color": "#d9b382",
+      "wall_color": "#3d64c8",
+      "objects": [
+        "RollingSuitcase",
+        "RoundCyanRug",
+        "InteriorDoor",
+        "TVMonitor"
+      ]
+    },
+    {
+      "location_name": "House_Yard_Exterior",
       "season": "summer",
       "weather": "sunny",
-      "floor_color": "#414652",
-      "wall_color": "#ffa07a",
+      "floor_color": "#4d8033",
+      "wall_color": "#c4baa3",
       "objects": [
-        "Car",
-        "Bench",
-        "TrashCan",
-        "StreetLight",
-        "Crosswalk"
+        "ExteriorWall",
+        "OpenWindow",
+        "SoccerBall",
+        "BushPlant",
+        "GrassLawn"
+      ]
+    },
+    {
+      "location_name": "House_Bedroom_Dad",
+      "season": "summer",
+      "weather": "sunny",
+      "floor_color": "#d5b895",
+      "wall_color": "#4169e1",
+      "objects": [
+        "WoodenBedFrame",
+        "CheckeredBlanket",
+        "WhitePillow",
+        "OpenWindow",
+        "RoundRug",
+        "WallDecal"
+      ]
+    },
+    {
+      "location_name": "House_Bedroom_Boy",
+      "season": "summer",
+      "weather": "night",
+      "floor_color": "#8b5a2b",
+      "wall_color": "#e2ebd8",
+      "objects": [
+        "WoodenBed",
+        "WhitePillows",
+        "BlueBedspread",
+        "Window"
       ]
     }
   ],
   "visual_style": {
     "environments_seen": [
-      "House_Bedroom",
-      "Street_Day",
-      "Classroom"
+      "House_LivingRoom",
+      "House_Hallway",
+      "House_Yard_Exterior",
+      "House_Bedroom_Dad",
+      "House_Bedroom_Boy"
     ],
     "seasons_and_weather": [
-      "bright_day",
-      "summer_sunny"
+      "summer",
+      "sunny",
+      "clear",
+      "night"
     ],
     "all_objects_seen": [
-      "Bed",
-      "Desk",
-      "Closet",
-      "Car",
-      "Bench",
-      "Chalkboard",
-      "Backpack"
+      "SoccerBall",
+      "RedCouch",
+      "WoodenStaircase",
+      "WallClock",
+      "PictureFrame",
+      "Window",
+      "Curtains",
+      "GlassShards",
+      "StickyNotes",
+      "RedAreaRug",
+      "PottedPlant",
+      "FrontDoor",
+      "RollingSuitcase",
+      "RoundCyanRug",
+      "InteriorDoor",
+      "TVMonitor",
+      "ExteriorWall",
+      "OpenWindow",
+      "BushPlant",
+      "GrassLawn",
+      "HandheldSign",
+      "Slipper",
+      "WoodenBedFrame",
+      "CheckeredBlanket",
+      "WhitePillow",
+      "RoundRug",
+      "WallDecal",
+      "WoodenBed",
+      "BlueBedspread"
     ],
     "camera_patterns": [
-      "mcu -> ins -> ws -> low -> ecu -> two"
+      "mcu",
+      "two",
+      "ins",
+      "cu",
+      "two",
+      "mcu",
+      "ms",
+      "cu",
+      "ins",
+      "mcu",
+      "fs",
+      "cu",
+      "mcu",
+      "mcu",
+      "ws",
+      "low",
+      "two",
+      "ins",
+      "ws",
+      "cu",
+      "ws",
+      "two",
+      "cu",
+      "ws",
+      "cu",
+      "ms",
+      "two",
+      "mcu",
+      "two",
+      "ins",
+      "ms",
+      "mcu",
+      "ins",
+      "two",
+      "two",
+      "two",
+      "cu",
+      "two",
+      "high",
+      "ext",
+      "top",
+      "mcu",
+      "ws"
     ],
     "lighting_moods": [
+      "bright_day",
       "sunny",
-      "bright_day"
+      "indoor_daylight",
+      "night_ambient"
     ],
     "visual_gags_and_fx": [
-      "crash_in",
-      "whoosh",
-      "boom"
+      "glass_break_particles",
+      "door_shaking_rumble",
+      "hyper_muscular_dad_reveal",
+      "comic_apology_signboards",
+      "tape_sticky_note_window_repair",
+      "angry_teeth_slipper_chase",
+      "dive_out_the_window_escape"
     ]
-  }
+  },
+  "model_used": "gemini-3.8-flash",
+  "frames_analyzed_count": 43,
+  "sheets_analyzed_count": 3
 }

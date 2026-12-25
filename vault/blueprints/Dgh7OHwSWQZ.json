@@ -1,75 +1,248 @@
 {
   "reel_id": "Dgh7OHwSWQZ",
-  "frames_analyzed_count": 123,
-  "analysis_mode": "offline_deterministic_fallback",
-  "hook_formula": "Immediate 0-3s high-stakes visual hook with crash-in zoom",
-  "story_arc": "Fast hook -> escalating micro-beats -> sudden twist -> payoff",
+  "hook_formula": "A boy attempts to sneak into a strictly girls-only sleepover party, setting off a comedic chain of desperate attempts to fit in.",
+  "story_arc": "The protagonist tries to infiltrate a girls-only sleepover, gets rejected, uses AI chat for advice, attempts awkward integration at school, gets invited to a pool party only to discover it's girls-only again, gets invited to a sleepover via plot twists, plays Truth or Dare, and ends up in a surprise romantic dinner setup with another boy.",
   "pacing": {
     "words_per_sec": 3.1,
-    "avg_cut_sec": 1.15,
+    "avg_cut_sec": 1.13,
     "total_cuts": 123
   },
   "locations_and_objects": [
     {
+      "location_name": "Street_Day",
+      "season": "summer",
+      "weather": "bright_day",
+      "floor_color": "#8cbf75",
+      "wall_color": "#fbf2d5",
+      "objects": [
+        "House",
+        "DoorMat",
+        "StreetLight",
+        "Sidewalk",
+        "Bush",
+        "Car"
+      ]
+    },
+    {
+      "location_name": "House_Hallway",
+      "season": "summer",
+      "weather": "bright_day",
+      "floor_color": "#d7b899",
+      "wall_color": "#f2f2f2",
+      "objects": [
+        "PinkDoor",
+        "DoorKnob",
+        "NoticeBoard",
+        "Flyer",
+        "Stairs",
+        "Handrail"
+      ]
+    },
+    {
+      "location_name": "School_Hallway",
+      "season": "summer",
+      "weather": "bright_day",
+      "floor_color": "#62c4b6",
+      "wall_color": "#e6f8f7",
+      "objects": [
+        "Lockers",
+        "CafeteriaSign",
+        "BeKindSign",
+        "Clock",
+        "Backpack",
+        "Books"
+      ]
+    },
+    {
       "location_name": "House_Bedroom",
-      "season": "bright_day",
-      "weather": "clear",
-      "floor_color": "#ebcaa0",
-      "wall_color": "#fff4d6",
+      "season": "summer",
+      "weather": "bright_day",
+      "floor_color": "#f0c2d3",
+      "wall_color": "#fdf6f9",
       "objects": [
         "Bed",
+        "Pillow",
+        "Blanket",
+        "RaccoonPlush",
+        "Computer",
         "Desk",
-        "Closet",
-        "Rug",
-        "Lamp",
+        "Chair",
+        "NoticeBoard",
+        "PhotoFrame",
+        "Calendar",
+        "Pouf",
+        "ToyBlocks",
+        "PizzaBox",
+        "TruthOrDareBottle",
+        "TruthOrDareCards",
+        "Dresser",
+        "Plant"
+      ]
+    },
+    {
+      "location_name": "School_Cafeteria",
+      "season": "summer",
+      "weather": "bright_day",
+      "floor_color": "#62c4b6",
+      "wall_color": "#fffbc2",
+      "objects": [
+        "Table",
+        "Bench",
+        "FoodTray",
+        "JuiceBox",
+        "SaladBowl",
+        "PizzaSlice",
+        "MagnifyingGlass",
+        "EatYourVeggiesSign"
+      ]
+    },
+    {
+      "location_name": "Clothing_Shop",
+      "season": "summer",
+      "weather": "bright_day",
+      "floor_color": "#d4d8db",
+      "wall_color": "#fce6ed",
+      "objects": [
+        "ClothingRack",
+        "Dress",
+        "ShoeShelf",
+        "SneakersBox",
+        "Mirror"
+      ]
+    },
+    {
+      "location_name": "Outdoor_Pool",
+      "season": "summer",
+      "weather": "sunny",
+      "floor_color": "#62c4b6",
+      "wall_color": "#81d8d0",
+      "objects": [
+        "SwimmingPool",
+        "InflatableFlamingo",
+        "PoolFloat",
+        "BuntingBanner",
+        "LoungeChair",
         "Phone"
       ]
     },
     {
-      "location_name": "Street_Day",
+      "location_name": "House_DiningRoom",
       "season": "summer",
-      "weather": "sunny",
-      "floor_color": "#414652",
-      "wall_color": "#ffa07a",
+      "weather": "night",
+      "floor_color": "#d7b899",
+      "wall_color": "#fdf8f0",
       "objects": [
-        "Car",
-        "Bench",
-        "TrashCan",
-        "StreetLight",
-        "Crosswalk"
+        "DiningTable",
+        "Chair",
+        "HeartPizza",
+        "Candles",
+        "Vase",
+        "Roses",
+        "RedTableRunner"
       ]
     }
   ],
   "visual_style": {
     "environments_seen": [
-      "House_Bedroom",
       "Street_Day",
-      "Classroom"
+      "House_Hallway",
+      "School_Hallway",
+      "House_Bedroom",
+      "School_Cafeteria",
+      "Clothing_Shop",
+      "Outdoor_Pool",
+      "House_DiningRoom"
     ],
     "seasons_and_weather": [
+      "summer",
       "bright_day",
-      "summer_sunny"
+      "sunny",
+      "night"
     ],
     "all_objects_seen": [
-      "Bed",
-      "Desk",
-      "Closet",
+      "House",
+      "DoorMat",
+      "StreetLight",
+      "Sidewalk",
+      "Bush",
       "Car",
+      "PinkDoor",
+      "DoorKnob",
+      "NoticeBoard",
+      "Flyer",
+      "Stairs",
+      "Handrail",
+      "Lockers",
+      "CafeteriaSign",
+      "BeKindSign",
+      "Clock",
+      "Backpack",
+      "Books",
+      "Bed",
+      "Pillow",
+      "Blanket",
+      "RaccoonPlush",
+      "Computer",
+      "Desk",
+      "Chair",
+      "PhotoFrame",
+      "Calendar",
+      "Pouf",
+      "ToyBlocks",
+      "PizzaBox",
+      "TruthOrDareBottle",
+      "TruthOrDareCards",
+      "Dresser",
+      "Plant",
+      "Table",
       "Bench",
-      "Chalkboard",
-      "Backpack"
+      "FoodTray",
+      "JuiceBox",
+      "SaladBowl",
+      "PizzaSlice",
+      "MagnifyingGlass",
+      "EatYourVeggiesSign",
+      "ClothingRack",
+      "Dress",
+      "ShoeShelf",
+      "SneakersBox",
+      "Mirror",
+      "SwimmingPool",
+      "InflatableFlamingo",
+      "PoolFloat",
+      "BuntingBanner",
+      "LoungeChair",
+      "Phone",
+      "DiningTable",
+      "HeartPizza",
+      "Candles",
+      "Vase",
+      "Roses",
+      "RedTableRunner"
     ],
     "camera_patterns": [
-      "mcu -> ins -> ws -> low -> ecu -> two"
+      "mcu",
+      "ws",
+      "ecu",
+      "ins",
+      "two",
+      "low"
     ],
     "lighting_moods": [
+      "bright_day",
       "sunny",
-      "bright_day"
+      "night"
     ],
     "visual_gags_and_fx": [
-      "crash_in",
-      "whoosh",
-      "boom"
+      "heart_eyes",
+      "angry_eyes",
+      "shocked_face",
+      "text_overlays",
+      "ai_chat_screen",
+      "calendar_zoom"
     ]
-  }
+  },
+  "model_used": "gemini-3.5-flash-lite",
+  "frames_analyzed_count": 123,
+  "sheets_analyzed_count": 8
 }

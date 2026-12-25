@@ -1,9 +1,7 @@
 {
   "reel_id": "DghPTh9yWjH",
-  "frames_analyzed_count": 84,
-  "analysis_mode": "offline_deterministic_fallback",
-  "hook_formula": "Immediate 0-3s high-stakes visual hook with crash-in zoom",
-  "story_arc": "Fast hook -> escalating micro-beats -> sudden twist -> payoff",
+  "hook_formula": "Character holding package in bright day transitioning immediately into delivery truck loading dock sequence in 0-3s.",
+  "story_arc": "A character wants to deliver a package to their mom in Chicago across a snowy winter landscape, gets lost in a massive postal sorting facility, fixes the address, gets sorted into mail bags, travels via mail plane and postal truck, and finally arrives at the hotel lobby to successfully deliver the package.",
   "pacing": {
     "words_per_sec": 3.1,
     "avg_cut_sec": 1.88,
@@ -11,65 +9,151 @@
   },
   "locations_and_objects": [
     {
-      "location_name": "House_Bedroom",
+      "location_name": "Street_Day",
       "season": "bright_day",
-      "weather": "clear",
-      "floor_color": "#ebcaa0",
-      "wall_color": "#fff4d6",
+      "sunny": "sunny",
+      "floor_color": "#4caf50",
+      "wall_color": "#87ceeb",
       "objects": [
-        "Bed",
-        "Desk",
-        "Closet",
-        "Rug",
-        "Lamp",
-        "Phone"
+        "Package",
+        "Truck",
+        "Road"
       ]
     },
     {
-      "location_name": "Street_Day",
-      "season": "summer",
-      "weather": "sunny",
-      "floor_color": "#414652",
-      "wall_color": "#ffa07a",
+      "location_name": "Warehouse_Interior",
+      "season": "winter",
+      "weather": "clear",
+      "floor_color": "#dcdcdc",
+      "wall_color": "#483d8b",
       "objects": [
-        "Car",
-        "Bench",
-        "TrashCan",
+        "CardboardBox",
+        "Shelf",
+        "Ladder",
+        "ConveyorBelt",
+        "MailBag",
+        "Forklift",
+        "Stamp",
+        "Desk",
+        "Pen",
+        "Computer",
+        "RobotArm",
+        "TrashBin",
+        "CargoPlane",
+        "DeliveryTruck"
+      ]
+    },
+    {
+      "location_name": "House_LivingRoom",
+      "season": "winter",
+      "weather": "snowing",
+      "floor_color": "#8b4513",
+      "wall_color": "#9400d3",
+      "objects": [
+        "Bed",
+        "PhotoFrame",
+        "Cake",
+        "Phone",
+        "Table",
+        "Chair"
+      ]
+    },
+    {
+      "location_name": "Street_Snow",
+      "season": "winter",
+      "weather": "snowing",
+      "floor_color": "#ffffff",
+      "wall_color": "#191970",
+      "objects": [
+        "Mailbox",
         "StreetLight",
-        "Crosswalk"
+        "Sign",
+        "Cart",
+        "Snow"
+      ]
+    },
+    {
+      "location_name": "Hotel_Lobby",
+      "season": "winter",
+      "weather": "snowing",
+      "floor_color": "#dda0dd",
+      "wall_color": "#ff4500",
+      "objects": [
+        "RevolvingDoor",
+        "FrontDesk",
+        "Bell",
+        "DeliveryClipBoard",
+        "HotelSign"
       ]
     }
   ],
   "visual_style": {
     "environments_seen": [
-      "House_Bedroom",
       "Street_Day",
-      "Classroom"
+      "Warehouse_Interior",
+      "House_LivingRoom",
+      "Street_Snow",
+      "Hotel_Lobby"
     ],
     "seasons_and_weather": [
       "bright_day",
-      "summer_sunny"
+      "winter",
+      "snowing",
+      "clear"
     ],
     "all_objects_seen": [
-      "Bed",
+      "Package",
+      "Truck",
+      "CardboardBox",
+      "Shelf",
+      "Ladder",
+      "ConveyorBelt",
+      "MailBag",
+      "Forklift",
+      "Stamp",
       "Desk",
-      "Closet",
-      "Car",
-      "Bench",
-      "Chalkboard",
-      "Backpack"
+      "Pen",
+      "Computer",
+      "RobotArm",
+      "TrashBin",
+      "CargoPlane",
+      "DeliveryTruck",
+      "PhotoFrame",
+      "Cake",
+      "Phone",
+      "Table",
+      "Chair",
+      "Mailbox",
+      "StreetLight",
+      "Sign",
+      "Cart",
+      "Snow",
+      "RevolvingDoor",
+      "FrontDesk",
+      "Bell",
+      "DeliveryClipBoard",
+      "HotelSign",
+      "Bed"
     ],
     "camera_patterns": [
       "mcu -> ins -> ws -> low -> ecu -> two"
     ],
     "lighting_moods": [
+      "bright_day",
       "sunny",
-      "bright_day"
+      "winter_snow",
+      "sunset",
+      "night"
     ],
     "visual_gags_and_fx": [
       "crash_in",
-      "whoosh",
-      "boom"
+      "crown_zoom",
+      "lightning",
+      "raincloud",
+      "smoke"
     ]
-  }
+  },
+  "model_used": "gemini-3.5-flash-lite",
+  "frames_analyzed_count": 84,
+  "sheets_analyzed_count": 6
 }

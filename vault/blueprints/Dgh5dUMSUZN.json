@@ -1,75 +1,285 @@
 {
   "reel_id": "Dgh5dUMSUZN",
-  "frames_analyzed_count": 101,
-  "analysis_mode": "offline_deterministic_fallback",
-  "hook_formula": "Immediate 0-3s high-stakes visual hook with crash-in zoom",
-  "story_arc": "Fast hook -> escalating micro-beats -> sudden twist -> payoff",
+  "hook_formula": "High-concept hair color caste system introduction with a top-down aerial sorting yard",
+  "story_arc": "In a society segregated by hair color, a blonde boy turns into a rare red-head on his birthday and is sent away to a fortified snowy mountain haven, where he learns of an impending shadowy predator haunting his younger sister back home.",
   "pacing": {
-    "words_per_sec": 3.1,
-    "avg_cut_sec": 1.77,
+    "words_per_sec": 2.8,
+    "avg_cut_sec": 1.74,
     "total_cuts": 101
   },
   "locations_and_objects": [
     {
-      "location_name": "House_Bedroom",
-      "season": "bright_day",
-      "weather": "clear",
-      "floor_color": "#ebcaa0",
-      "wall_color": "#fff4d6",
+      "location_name": "School_Sorting_Courtyard",
+      "season": "summer",
+      "weather": "sunny",
+      "floor_color": "#9ca3af",
+      "wall_color": "#4682b4",
       "objects": [
-        "Bed",
-        "Desk",
-        "Closet",
-        "Rug",
-        "Lamp",
-        "Phone"
+        "FourColoredSortingGrid",
+        "SchoolBuilding",
+        "FlagPole",
+        "ParkBench",
+        "Tree",
+        "ConcreteStairs"
       ]
     },
     {
-      "location_name": "Street_Day",
+      "location_name": "BrownHair_Labor_Village",
+      "season": "summer",
+      "weather": "clear",
+      "floor_color": "#786551",
+      "wall_color": "#4a90e2",
+      "objects": [
+        "Minecart",
+        "Pickaxe",
+        "WoodenShack",
+        "DirtRoad",
+        "HorseCart",
+        "WoodenFence"
+      ]
+    },
+    {
+      "location_name": "Blonde_Mansion_Lawn",
       "season": "summer",
       "weather": "sunny",
-      "floor_color": "#414652",
-      "wall_color": "#ffa07a",
+      "floor_color": "#5b8c43",
+      "wall_color": "#3b82f6",
       "objects": [
-        "Car",
-        "Bench",
-        "TrashCan",
-        "StreetLight",
-        "Crosswalk"
+        "WhiteMansionPillars",
+        "BrickPathway",
+        "InflatablePoolRing",
+        "WhitePicketFence",
+        "PatioChair",
+        "BirthdayCakeTable",
+        "TieredBirthdayCake",
+        "Suitcase"
+      ]
+    },
+    {
+      "location_name": "HighSchool_Lockers_Hallway",
+      "season": "bright_day",
+      "weather": "clear",
+      "floor_color": "#dbeafe",
+      "wall_color": "#ffffff",
+      "objects": [
+        "BlueLockers",
+        "OrangeLockers",
+        "FluorescentCeilingLight",
+        "ExitDoor",
+        "MotivationalPoster",
+        "TrashCan"
+      ]
+    },
+    {
+      "location_name": "House_Hallway_And_Stairs",
+      "season": "bright_day",
+      "weather": "clear",
+      "floor_color": "#a16207",
+      "wall_color": "#fef08a",
+      "objects": [
+        "StripedWallpaper",
+        "Dog",
+        "WhiteInteriorDoor",
+        "CornerCobweb",
+        "CarpetRunner"
+      ]
+    },
+    {
+      "location_name": "House_Dad_Storage_Room",
+      "season": "bright_day",
+      "weather": "clear",
+      "floor_color": "#9a3412",
+      "wall_color": "#fde047",
+      "objects": [
+        "StorageCabinet",
+        "ToolDrawers",
+        "GiantCobweb",
+        "TallClosetMonster"
+      ]
+    },
+    {
+      "location_name": "House_Sister_Bedroom",
+      "season": "bright_day",
+      "weather": "clear",
+      "floor_color": "#ca8a04",
+      "wall_color": "#f472b6",
+      "objects": [
+        "PinkStripedWallpaper",
+        "WoodenBedFrame",
+        "PinkBedSheet",
+        "WhitePillows",
+        "Nightstand",
+        "TableLamp",
+        "ToyChest",
+        "PinkCircularRug",
+        "OpenWardrobeCloset",
+        "HangingDresses",
+        "TallClosetMonster",
+        "WindowCurtain"
+      ]
+    },
+    {
+      "location_name": "House_Eli_Bedroom",
+      "season": "bright_day",
+      "weather": "clear",
+      "floor_color": "#78350f",
+      "wall_color": "#60a5fa",
+      "objects": [
+        "RedCarpetRug",
+        "Bed",
+        "HappyBirthdayBanner",
+        "PartyBalloonsBunch",
+        "DresserMirror",
+        "Doorway"
+      ]
+    },
+    {
+      "location_name": "Snowy_RedHair_Castle_Courtyard",
+      "season": "winter",
+      "weather": "clear",
+      "floor_color": "#e2e8f0",
+      "wall_color": "#38bdf8",
+      "objects": [
+        "CobblestonePlaza",
+        "StoneCastleWalls",
+        "Watchtower",
+        "IronPortcullisGate",
+        "RedGuildBanners",
+        "SnowPineTrees",
+        "StoneBench",
+        "HorseCarriage",
+        "MountainPeaks"
+      ]
+    },
+    {
+      "location_name": "Castle_Library_Study",
+      "season": "winter",
+      "weather": "clear",
+      "floor_color": "#b45309",
+      "wall_color": "#d6d3d1",
+      "objects": [
+        "StoneFireplaceWall",
+        "ExposedCeilingBeams",
+        "WheelChandelier",
+        "LargeWoodenDesk",
+        "WoodenChair",
+        "TallBookshelves",
+        "Chalkboard",
+        "HangingRedBanner",
+        "IronBarredDoor",
+        "ArchedStoneWindow",
+        "PaperNotesWithSpiderDrawings"
+      ]
+    },
+    {
+      "location_name": "Snowy_Canal_Bridge_Alley",
+      "season": "winter",
+      "weather": "night",
+      "floor_color": "#64748b",
+      "wall_color": "#1e293b",
+      "objects": [
+        "StoneArchBridge",
+        "CanalWater",
+        "GiantCrawlingSpiders",
+        "CobblestoneStreet",
+        "BrickWall",
+        "StreetLantern"
       ]
     }
   ],
   "visual_style": {
     "environments_seen": [
-      "House_Bedroom",
-      "Street_Day",
-      "Classroom"
+      "School_Sorting_Courtyard",
+      "BrownHair_Labor_Village",
+      "Blonde_Mansion_Lawn",
+      "HighSchool_Lockers_Hallway",
+      "House_Hallway_And_Stairs",
+      "House_Dad_Storage_Room",
+      "House_Sister_Bedroom",
+      "House_Eli_Bedroom",
+      "Snowy_RedHair_Castle_Courtyard",
+      "Castle_Library_Study",
+      "Snowy_Canal_Bridge_Alley"
     ],
     "seasons_and_weather": [
-      "bright_day",
-      "summer_sunny"
+      "summer / sunny",
+      "bright_day / clear",
+      "winter / clear snow",
+      "winter / night"
     ],
     "all_objects_seen": [
-      "Bed",
-      "Desk",
-      "Closet",
-      "Car",
-      "Bench",
-      "Chalkboard",
-      "Backpack"
+      "FourColoredSortingGrid",
+      "SchoolBuilding",
+      "FlagPole",
+      "ParkBench",
+      "Minecart",
+      "Pickaxe",
+      "HorseCart",
+      "WhiteMansionPillars",
+      "BrickPathway",
+      "InflatablePoolRing",
+      "WhitePicketFence",
+      "PatioChair",
+      "BirthdayCakeTable",
+      "TieredBirthdayCake",
+      "Suitcase",
+      "BlueLockers",
+      "OrangeLockers",
+      "MotivationalPoster",
+      "Dog",
+      "StorageCabinet",
+      "ToolDrawers",
+      "GiantCobweb",
+      "TallClosetMonster",
+      "WoodenBedFrame",
+      "PinkBedSheet",
+      "Nightstand",
+      "ToyChest",
+      "PinkCircularRug",
+      "OpenWardrobeCloset",
+      "HangingDresses",
+      "HappyBirthdayBanner",
+      "PartyBalloonsBunch",
+      "StoneCastleWalls",
+      "Watchtower",
+      "IronPortcullisGate",
+      "RedGuildBanners",
+      "SnowPineTrees",
+      "StoneBench",
+      "WheelChandelier",
+      "LargeWoodenDesk",
+      "TallBookshelves",
+      "PaperNotesWithSpiderDrawings",
+      "GiantCrawlingSpiders",
+      "StoneArchBridge"
     ],
     "camera_patterns": [
-      "mcu -> ins -> ws -> low -> ecu -> two"
+      "aerial_high_angle",
+      "low_angle_hero_shot",
+      "close_up_reaction",
+      "two_shot_dialogue",
+      "medium_tracking_hallway",
+      "doorway_frame_reveal",
+      "dutch_angle_horror_reveal",
+      "high_angle_bedroom_bed_shot"
     ],
     "lighting_moods": [
-      "sunny",
-      "bright_day"
+      "bright_day",
+      "sunny_suburban",
+      "cozy_warm_indoor",
+      "eerie_pale_pink",
+      "cold_wintry_day",
+      "ominous_dark_night"
     ],
     "visual_gags_and_fx": [
-      "crash_in",
-      "whoosh",
-      "boom"
+      "color_coded_society_intro",
+      "sudden_hair_color_shift",
+      "creepy_slenderman_closet_lurk",
+      "paper_crumple_and_scatter",
+      "creeping_shadowy_spiders"
     ]
-  }
+  },
+  "model_used": "gemini-3.8-flash",
+  "frames_analyzed_count": 101,
+  "sheets_analyzed_count": 7
 }

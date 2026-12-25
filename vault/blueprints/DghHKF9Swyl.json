@@ -1,9 +1,7 @@
 {
   "reel_id": "DghHKF9Swyl",
-  "frames_analyzed_count": 50,
-  "analysis_mode": "offline_deterministic_fallback",
-  "hook_formula": "Immediate 0-3s high-stakes visual hook with crash-in zoom",
-  "story_arc": "Fast hook -> escalating micro-beats -> sudden twist -> payoff",
+  "hook_formula": "A strict drill sergeant with a megaphone marches through a suburban neighborhood yelling orders to wake up a baby.",
+  "story_arc": "A military drill sergeant marches down a suburban street yelling into a megaphone. He tries to wake up a sleeping baby in a crib using extreme methods, including jumping in a pool and screaming directly into the crib. Despite loud yelling, banana eating, and family commotion, the baby stays asleep. Frustrated, the sergeant takes off his hat, leaves his megaphone in the crib, and gets thrown out the window.",
   "pacing": {
     "words_per_sec": 3.1,
     "avg_cut_sec": 1.04,
@@ -11,65 +9,98 @@
   },
   "locations_and_objects": [
     {
-      "location_name": "House_Bedroom",
+      "location_name": "Street_Day",
       "season": "bright_day",
-      "weather": "clear",
-      "floor_color": "#ebcaa0",
-      "wall_color": "#fff4d6",
+      "weather": "sunny",
+      "floor_color": "#4A4E53",
+      "wall_color": "#7DA7D9",
       "objects": [
-        "Bed",
-        "Desk",
-        "Closet",
-        "Rug",
-        "Lamp",
-        "Phone"
+        "AsphaltRoad",
+        "WhitePicketFence",
+        "GreenLawn",
+        "SuburbanHouse",
+        "InflatablePool",
+        "Megaphone",
+        "DogsOnLeash",
+        "PineTrees",
+        "Mailbox",
+        "SchoolBuilding",
+        "StreetLight",
+        "WoodenPorch"
       ]
     },
     {
-      "location_name": "Street_Day",
-      "season": "summer",
-      "weather": "sunny",
-      "floor_color": "#414652",
-      "wall_color": "#ffa07a",
+      "location_name": "House_Nursery",
+      "season": "bright_day",
+      "weather": "clear",
+      "floor_color": "#C68B59",
+      "wall_color": "#A2E8DD",
       "objects": [
-        "Car",
-        "Bench",
-        "TrashCan",
-        "StreetLight",
-        "Crosswalk"
+        "BabyCrib",
+        "GiantTeddyBear",
+        "PinkRoundRug",
+        "TealRunnerRug",
+        "FramedWallPicture",
+        "Megaphone",
+        "CoffeeMug",
+        "Banana",
+        "BrokenGlass"
       ]
     }
   ],
   "visual_style": {
     "environments_seen": [
-      "House_Bedroom",
       "Street_Day",
-      "Classroom"
+      "House_Nursery"
     ],
     "seasons_and_weather": [
       "bright_day",
-      "summer_sunny"
+      "sunny",
+      "clear"
     ],
     "all_objects_seen": [
-      "Bed",
-      "Desk",
-      "Closet",
-      "Car",
-      "Bench",
-      "Chalkboard",
-      "Backpack"
+      "AsphaltRoad",
+      "WhitePicketFence",
+      "GreenLawn",
+      "SuburbanHouse",
+      "InflatablePool",
+      "Megaphone",
+      "DogsOnLeash",
+      "PineTrees",
+      "Mailbox",
+      "SchoolBuilding",
+      "StreetLight",
+      "WoodenPorch",
+      "BabyCrib",
+      "GiantTeddyBear",
+      "PinkRoundRug",
+      "TealRunnerRug",
+      "FramedWallPicture",
+      "CoffeeMug",
+      "Banana",
+      "BrokenGlass"
     ],
     "camera_patterns": [
-      "mcu -> ins -> ws -> low -> ecu -> two"
+      "medium_shot",
+      "tracking_shot",
+      "close_up",
+      "high_angle",
+      "low_angle",
+      "over_the_shoulder"
     ],
     "lighting_moods": [
-      "sunny",
-      "bright_day"
+      "bright_day",
+      "sunny"
     ],
     "visual_gags_and_fx": [
-      "crash_in",
-      "whoosh",
-      "boom"
+      "pool_splash_bubbles",
+      "window_shatter_glass",
+      "exaggerated_screaming",
+      "flying_character_out_window",
+      "bright_flash_explosion"
     ]
-  }
+  },
+  "model_used": "gemini-3.6-flash",
+  "frames_analyzed_count": 50,
+  "sheets_analyzed_count": 4
 }
