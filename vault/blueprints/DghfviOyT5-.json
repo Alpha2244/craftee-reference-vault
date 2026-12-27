@@ -1,9 +1,7 @@
 {
   "reel_id": "DghfviOyT5-",
-  "frames_analyzed_count": 62,
-  "analysis_mode": "offline_deterministic_fallback",
-  "hook_formula": "Immediate 0-3s high-stakes visual hook with crash-in zoom",
-  "story_arc": "Fast hook -> escalating micro-beats -> sudden twist -> payoff",
+  "hook_formula": "Character yelling into voice volume monitor with dynamic UI text overlay in 0-3s",
+  "story_arc": "A loud-voice competition at school where a character unexpectedly shatters the loudness meter, gets sent flying into a basketball hoop, trends globally on social media, and ultimately learns to whisper.",
   "pacing": {
     "words_per_sec": 3.1,
     "avg_cut_sec": 1.29,
@@ -11,65 +9,143 @@
   },
   "locations_and_objects": [
     {
-      "location_name": "House_Bedroom",
-      "season": "bright_day",
-      "weather": "clear",
-      "floor_color": "#ebcaa0",
-      "wall_color": "#fff4d6",
+      "location_name": "School_Exterior",
+      "season": "summer",
+      "weather": "sunny",
+      "floor_color": "#d0d8e8",
+      "wall_color": "#8cb8e4",
       "objects": [
-        "Bed",
-        "Desk",
-        "Closet",
-        "Rug",
-        "Lamp",
-        "Phone"
+        "Bush",
+        "Door",
+        "SchoolBuilding",
+        "VoiceVolumeUI"
       ]
     },
     {
-      "location_name": "Street_Day",
+      "location_name": "School_Hallway",
       "season": "summer",
       "weather": "sunny",
-      "floor_color": "#414652",
-      "wall_color": "#ffa07a",
+      "floor_color": "#f8f8f8",
+      "wall_color": "#ffffff",
       "objects": [
-        "Car",
-        "Bench",
-        "TrashCan",
-        "StreetLight",
-        "Crosswalk"
+        "Locker",
+        "Shelf",
+        "Book",
+        "Signboard",
+        "Candy"
+      ]
+    },
+    {
+      "location_name": "School_Bathroom",
+      "season": "summer",
+      "weather": "sunny",
+      "floor_color": "#ffffff",
+      "wall_color": "#e8f4f8",
+      "objects": [
+        "Toilet",
+        "Toy",
+        "Candy"
+      ]
+    },
+    {
+      "location_name": "School_GamingRoom",
+      "season": "summer",
+      "weather": "sunny",
+      "floor_color": "#ffc0cb",
+      "wall_color": "#ffffff",
+      "objects": [
+        "GamingChair",
+        "GamingPC",
+        "Keyboard",
+        "Headset",
+        "VictorySign",
+        "LevelUpSign"
+      ]
+    },
+    {
+      "location_name": "School_Gymnasium",
+      "season": "summer",
+      "weather": "sunny",
+      "floor_color": "#c88444",
+      "wall_color": "#2c68c8",
+      "objects": [
+        "Microphone",
+        "MicrophoneStand",
+        "BasketballHoop",
+        "Bleachers",
+        "BlueChairs",
+        "StageCurtain",
+        "LoudnessMeterUI",
+        "Scoreboard",
+        "Banner",
+        "SignPost"
       ]
     }
   ],
   "visual_style": {
     "environments_seen": [
-      "House_Bedroom",
-      "Street_Day",
-      "Classroom"
+      "School_Exterior",
+      "School_Hallway",
+      "School_Bathroom",
+      "School_GamingRoom",
+      "School_Gymnasium"
     ],
     "seasons_and_weather": [
-      "bright_day",
-      "summer_sunny"
+      "summer",
+      "sunny"
     ],
     "all_objects_seen": [
-      "Bed",
-      "Desk",
-      "Closet",
-      "Car",
-      "Bench",
-      "Chalkboard",
-      "Backpack"
+      "Bush",
+      "Door",
+      "SchoolBuilding",
+      "VoiceVolumeUI",
+      "Locker",
+      "Shelf",
+      "Book",
+      "Signboard",
+      "Candy",
+      "Toilet",
+      "Toy",
+      "GamingChair",
+      "GamingPC",
+      "Keyboard",
+      "Headset",
+      "VictorySign",
+      "LevelUpSign",
+      "Microphone",
+      "MicrophoneStand",
+      "BasketballHoop",
+      "Bleachers",
+      "BlueChairs",
+      "StageCurtain",
+      "LoudnessMeterUI",
+      "Scoreboard",
+      "Banner",
+      "SignPost",
+      "Phone",
+      "SoundFrequencyUI"
     ],
     "camera_patterns": [
-      "mcu -> ins -> ws -> low -> ecu -> two"
+      "mcu",
+      "ins",
+      "ws",
+      "low",
+      "ecu",
+      "two"
     ],
     "lighting_moods": [
-      "sunny",
-      "bright_day"
+      "bright_day",
+      "sunny"
     ],
     "visual_gags_and_fx": [
-      "crash_in",
-      "whoosh",
-      "boom"
+      "voice_volume_bar",
+      "sound_frequency_wave",
+      "loudness_max_circle",
+      "trending_social_overlay",
+      "character_launched_into_hoop"
     ]
-  }
+  },
+  "model_used": "gemini-3.5-flash-lite",
+  "frames_analyzed_count": 62,
+  "sheets_analyzed_count": 4
 }

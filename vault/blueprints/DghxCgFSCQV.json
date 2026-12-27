@@ -1,9 +1,7 @@
 {
   "reel_id": "DghxCgFSCQV",
-  "frames_analyzed_count": 142,
-  "analysis_mode": "offline_deterministic_fallback",
-  "hook_formula": "Immediate 0-3s high-stakes visual hook with crash-in zoom",
-  "story_arc": "Fast hook -> escalating micro-beats -> sudden twist -> payoff",
+  "hook_formula": "Dynamic multi-legged spider character introduction with fast pacing in a snowy forest village web arena within the first 3 seconds",
+  "story_arc": "The video starts in a snowy spider web village where characters with spider bodies interact and face off against a tyrannical King spider. It cuts to an indoor wooden workshop where wooden spider toys are crafted, painted, and polished. A storm hits, breaking webs and causing chaos. The spiders unite, stage a rebellion, attack the King's throne, break his mechanical spider legs, overthrow his guards, and finally crown a new leader.",
   "pacing": {
     "words_per_sec": 3.1,
     "avg_cut_sec": 1.09,
@@ -11,65 +9,106 @@
   },
   "locations_and_objects": [
     {
-      "location_name": "House_Bedroom",
-      "season": "bright_day",
-      "weather": "clear",
-      "floor_color": "#ebcaa0",
-      "wall_color": "#fff4d6",
+      "location_name": "Street_Snow",
+      "season": "winter",
+      "weather": "snowing",
+      "floor_color": "#e2ecf4",
+      "wall_color": "#4a709c",
       "objects": [
-        "Bed",
-        "Desk",
-        "Closet",
-        "Rug",
-        "Lamp",
-        "Phone"
+        "SpiderWebPlatform",
+        "PineTree",
+        "WoodenHouse",
+        "Banner",
+        "Throne",
+        "Crown",
+        "KingSpider",
+        "GuardSpider",
+        "SpiderRobot",
+        "StreetLight",
+        "Snowflake"
       ]
     },
     {
-      "location_name": "Street_Day",
-      "season": "summer",
-      "weather": "sunny",
-      "floor_color": "#414652",
-      "wall_color": "#ffa07a",
+      "location_name": "House_Workshop",
+      "season": "winter",
+      "weather": "clear",
+      "floor_color": "#8b5a2b",
+      "wall_color": "#6e4219",
       "objects": [
-        "Car",
-        "Bench",
-        "TrashCan",
-        "StreetLight",
-        "Crosswalk"
+        "WoodenChair",
+        "Table",
+        "WoodenSpiderToy",
+        "PaintCan",
+        "Brush",
+        "Shelf",
+        "Calendar",
+        "Propeller",
+        "Hammock",
+        "Candle",
+        "SpoonDecor",
+        "ToolRack"
       ]
     }
   ],
   "visual_style": {
     "environments_seen": [
-      "House_Bedroom",
-      "Street_Day",
-      "Classroom"
+      "Street_Snow",
+      "House_Workshop"
     ],
     "seasons_and_weather": [
-      "bright_day",
-      "summer_sunny"
+      "winter",
+      "snowing",
+      "clear",
+      "sunset"
     ],
     "all_objects_seen": [
-      "Bed",
-      "Desk",
-      "Closet",
-      "Car",
-      "Bench",
-      "Chalkboard",
-      "Backpack"
+      "SpiderWebPlatform",
+      "PineTree",
+      "WoodenHouse",
+      "Banner",
+      "Throne",
+      "Crown",
+      "KingSpider",
+      "GuardSpider",
+      "SpiderRobot",
+      "StreetLight",
+      "Snowflake",
+      "WoodenChair",
+      "Table",
+      "WoodenSpiderToy",
+      "PaintCan",
+      "Brush",
+      "Shelf",
+      "Calendar",
+      "Propeller",
+      "Hammock",
+      "Candle",
+      "SpoonDecor",
+      "ToolRack"
     ],
     "camera_patterns": [
-      "mcu -> ins -> ws -> low -> ecu -> two"
+      "mcu",
+      "ins",
+      "ws",
+      "low",
+      "ecu",
+      "two"
     ],
     "lighting_moods": [
-      "sunny",
-      "bright_day"
+      "winter_snow",
+      "bright_day",
+      "sunset",
+      "workshop_warm"
     ],
     "visual_gags_and_fx": [
-      "crash_in",
-      "whoosh",
-      "boom"
+      "web_snap",
+      "crown_zoom",
+      "leg_break",
+      "snowfall",
+      "spark_fx"
     ]
-  }
+  },
+  "model_used": "gemini-3.5-flash-lite",
+  "frames_analyzed_count": 142,
+  "sheets_analyzed_count": 9
 }

@@ -1,75 +1,128 @@
 {
   "reel_id": "DgiFnp5yHSS",
-  "frames_analyzed_count": 67,
-  "analysis_mode": "offline_deterministic_fallback",
-  "hook_formula": "Immediate 0-3s high-stakes visual hook with crash-in zoom",
-  "story_arc": "Fast hook -> escalating micro-beats -> sudden twist -> payoff",
+  "hook_formula": "An aerial reveal of a continuous global line where people live, grow, and move in an infinite queue.",
+  "story_arc": "A narrator observes that everyone in the world is born into a continuous single-file line that curves around the planet. After walking through life milestones\u2014school, marriage, aging\u2014he discovers the line is actually a closed circle passing back to birth, forcing him to decide whether to follow the cycle again.",
   "pacing": {
     "words_per_sec": 3.1,
-    "avg_cut_sec": 2.16,
+    "avg_cut_sec": 2.1,
     "total_cuts": 67
   },
   "locations_and_objects": [
     {
-      "location_name": "House_Bedroom",
+      "location_name": "Street_Day",
       "season": "bright_day",
-      "weather": "clear",
-      "floor_color": "#ebcaa0",
-      "wall_color": "#fff4d6",
+      "weather": "sunny",
+      "floor_color": "#4a7c32",
+      "wall_color": "#3a88e9",
       "objects": [
-        "Bed",
-        "Desk",
-        "Closet",
-        "Rug",
-        "Lamp",
-        "Phone"
+        "WoodenDoor",
+        "Bell",
+        "House",
+        "WoodenCart",
+        "Wheel",
+        "Caravan",
+        "SignPost",
+        "BirthdayHat",
+        "DonutBox",
+        "BabyCarriage",
+        "Baby",
+        "PineTree",
+        "GrassTuft"
       ]
     },
     {
-      "location_name": "Street_Day",
-      "season": "summer",
-      "weather": "sunny",
-      "floor_color": "#414652",
-      "wall_color": "#ffa07a",
+      "location_name": "Street_Night",
+      "season": "winter",
+      "weather": "night",
+      "floor_color": "#2c4c1e",
+      "wall_color": "#0d1b2a",
       "objects": [
-        "Car",
-        "Bench",
-        "TrashCan",
+        "WoodenDoor",
+        "Bell",
+        "House",
+        "WoodenCart",
         "StreetLight",
-        "Crosswalk"
+        "PineTree"
+      ]
+    },
+    {
+      "location_name": "Street_Sunrise",
+      "season": "summer",
+      "weather": "sunset",
+      "floor_color": "#537936",
+      "wall_color": "#f7931e",
+      "objects": [
+        "WoodenDoor",
+        "Bell",
+        "House",
+        "WoodenCart",
+        "Sun"
+      ]
+    },
+    {
+      "location_name": "Space",
+      "season": "bright_day",
+      "weather": "clear",
+      "floor_color": "#1c3d72",
+      "wall_color": "#050b14",
+      "objects": [
+        "PlanetEarth",
+        "GlobalLine"
       ]
     }
   ],
   "visual_style": {
     "environments_seen": [
-      "House_Bedroom",
       "Street_Day",
-      "Classroom"
+      "Street_Night",
+      "Street_Sunrise",
+      "Space"
     ],
     "seasons_and_weather": [
       "bright_day",
-      "summer_sunny"
+      "sunny",
+      "night",
+      "sunset",
+      "clear"
     ],
     "all_objects_seen": [
-      "Bed",
-      "Desk",
-      "Closet",
-      "Car",
-      "Bench",
-      "Chalkboard",
-      "Backpack"
+      "WoodenDoor",
+      "Bell",
+      "House",
+      "WoodenCart",
+      "Wheel",
+      "Caravan",
+      "SignPost",
+      "BirthdayHat",
+      "DonutBox",
+      "BabyCarriage",
+      "Baby",
+      "PineTree",
+      "GrassTuft",
+      "StreetLight",
+      "Sun",
+      "PlanetEarth",
+      "GlobalLine"
     ],
     "camera_patterns": [
-      "mcu -> ins -> ws -> low -> ecu -> two"
+      "ws -> mcu -> ins -> low -> ecu -> two -> tracking"
     ],
     "lighting_moods": [
+      "bright_day",
       "sunny",
-      "bright_day"
+      "night",
+      "sunset",
+      "clear"
     ],
     "visual_gags_and_fx": [
-      "crash_in",
-      "whoosh",
-      "boom"
+      "door_opening",
+      "world_map_zoom",
+      "sunrise_flare",
+      "crying_animation",
+      "wink_expression"
     ]
-  }
+  },
+  "model_used": "gemini-3.5-flash-lite",
+  "frames_analyzed_count": 67,
+  "sheets_analyzed_count": 5
 }

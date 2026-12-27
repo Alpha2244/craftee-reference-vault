@@ -1,9 +1,7 @@
 {
   "reel_id": "DghwuokS7sB",
-  "frames_analyzed_count": 82,
-  "analysis_mode": "offline_deterministic_fallback",
-  "hook_formula": "Immediate 0-3s high-stakes visual hook with crash-in zoom",
-  "story_arc": "Fast hook -> escalating micro-beats -> sudden twist -> payoff",
+  "hook_formula": "Dramatic flashback hook showing a village under attack by a giant monster before cutting to floating magical realm combat.",
+  "story_arc": "Kael recalls a monster attack on his village, then uses laser eyes to slay giant Morgath on floating islands to save the princess; afterwards, he arrives at the Cloud Palace throne room to confront rival magic masters.",
   "pacing": {
     "words_per_sec": 3.1,
     "avg_cut_sec": 1.46,
@@ -11,65 +9,135 @@
   },
   "locations_and_objects": [
     {
-      "location_name": "House_Bedroom",
-      "season": "bright_day",
+      "location_name": "Village_Flashback",
+      "season": "winter",
       "weather": "clear",
-      "floor_color": "#ebcaa0",
-      "wall_color": "#fff4d6",
+      "floor_color": "#CCCCCC",
+      "wall_color": "#1A1A1A",
       "objects": [
-        "Bed",
-        "Desk",
-        "Closet",
-        "Rug",
-        "Lamp",
-        "Phone"
+        "MedievalHouse",
+        "StoneWall",
+        "GiantMonster",
+        "PortalVortex",
+        "VillagerNPC",
+        "TownSquare"
       ]
     },
     {
-      "location_name": "Street_Day",
+      "location_name": "FloatingIslands_Day",
       "season": "summer",
-      "weather": "sunny",
-      "floor_color": "#414652",
-      "wall_color": "#ffa07a",
+      "weather": "clear",
+      "floor_color": "#7BC657",
+      "wall_color": "#A071B8",
       "objects": [
-        "Car",
-        "Bench",
-        "TrashCan",
-        "StreetLight",
-        "Crosswalk"
+        "FloatingIsland",
+        "CubicTree",
+        "PurpleCrystal",
+        "WizardStaff",
+        "GoldenCrown",
+        "GiantMorgath",
+        "LaserBeam",
+        "FullMoon"
+      ]
+    },
+    {
+      "location_name": "Palace_Exterior",
+      "season": "summer",
+      "weather": "sunset",
+      "floor_color": "#FFFFFF",
+      "wall_color": "#4A3267",
+      "objects": [
+        "PalaceTower",
+        "GoldenSpire",
+        "GoldenDome",
+        "WhiteStoneWall",
+        "EntranceDoor",
+        "BlueCarpet"
+      ]
+    },
+    {
+      "location_name": "Palace_ThroneHall",
+      "season": "summer",
+      "weather": "clear",
+      "floor_color": "#FFFFFF",
+      "wall_color": "#E5E5E5",
+      "objects": [
+        "BlueCarpetRunner",
+        "WhitePillar",
+        "GoldenDoubleDoor",
+        "IceThrone",
+        "SpikeCrown",
+        "MagicSignboards",
+        "PurpleSorcererOutfit",
+        "RedSorcererOutfit",
+        "GreenSorcererOutfit",
+        "GoldLaserEyes",
+        "GlowingStarAura"
       ]
     }
   ],
   "visual_style": {
     "environments_seen": [
-      "House_Bedroom",
-      "Street_Day",
-      "Classroom"
+      "Village_Flashback",
+      "FloatingIslands_Day",
+      "Palace_Exterior",
+      "Palace_ThroneHall"
     ],
     "seasons_and_weather": [
-      "bright_day",
-      "summer_sunny"
+      "winter",
+      "summer",
+      "clear",
+      "sunset"
     ],
     "all_objects_seen": [
-      "Bed",
-      "Desk",
-      "Closet",
-      "Car",
-      "Bench",
-      "Chalkboard",
-      "Backpack"
+      "MedievalHouse",
+      "StoneWall",
+      "GiantMonster",
+      "PortalVortex",
+      "VillagerNPC",
+      "TownSquare",
+      "FloatingIsland",
+      "CubicTree",
+      "PurpleCrystal",
+      "WizardStaff",
+      "GoldenCrown",
+      "GiantMorgath",
+      "LaserBeam",
+      "FullMoon",
+      "PalaceTower",
+      "GoldenSpire",
+      "GoldenDome",
+      "WhiteStoneWall",
+      "EntranceDoor",
+      "BlueCarpetRunner",
+      "WhitePillar",
+      "GoldenDoubleDoor",
+      "IceThrone",
+      "SpikeCrown",
+      "MagicSignboards",
+      "PurpleSorcererOutfit",
+      "RedSorcererOutfit",
+      "GreenSorcererOutfit",
+      "GoldLaserEyes",
+      "GlowingStarAura"
     ],
     "camera_patterns": [
-      "mcu -> ins -> ws -> low -> ecu -> two"
+      "ecu -> low -> cu -> ws -> mcu -> low -> ecu -> overhead -> high -> ws"
     ],
     "lighting_moods": [
-      "sunny",
-      "bright_day"
+      "monochrome_flashback",
+      "twilight_purple",
+      "bright_palace_interior"
     ],
     "visual_gags_and_fx": [
-      "crash_in",
-      "whoosh",
-      "boom"
+      "laser_eyes_beam",
+      "swirling_vortex_portal",
+      "glowing_aura_crosses",
+      "dramatic_crash_in_zoom",
+      "floating_text_titles"
     ]
-  }
+  },
+  "model_used": "gemini-3.6-flash",
+  "frames_analyzed_count": 82,
+  "sheets_analyzed_count": 6
 }

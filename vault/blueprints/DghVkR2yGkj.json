@@ -1,9 +1,7 @@
 {
   "reel_id": "DghVkR2yGkj",
-  "frames_analyzed_count": 130,
-  "analysis_mode": "offline_deterministic_fallback",
-  "hook_formula": "Immediate 0-3s high-stakes visual hook with crash-in zoom",
-  "story_arc": "Fast hook -> escalating micro-beats -> sudden twist -> payoff",
+  "hook_formula": "Dramatic cinematic zoom out revealing two opposing cosmic realms (Sun and Moon) connected by a glowing celestial bridge",
+  "story_arc": "In a world split between a blazing Sun Realm and a frozen Moon Realm, a half-sun half-moon child navigates strict segregation enforced by the Sun King. When the child's father is captured and frozen for crossing boundaries, the protagonist uses a glowing Sun Lantern to bridge both worlds, melting the icy barrier and reuniting their family in harmony.",
   "pacing": {
     "words_per_sec": 3.1,
     "avg_cut_sec": 1.22,
@@ -11,65 +9,145 @@
   },
   "locations_and_objects": [
     {
-      "location_name": "House_Bedroom",
+      "location_name": "Celestial_Space_Overview",
       "season": "bright_day",
       "weather": "clear",
-      "floor_color": "#ebcaa0",
-      "wall_color": "#fff4d6",
+      "floor_color": "#120a2a",
+      "wall_color": "#060312",
       "objects": [
-        "Bed",
-        "Desk",
-        "Closet",
-        "Rug",
-        "Lamp",
-        "Phone"
+        "SunSphere",
+        "MoonSphere",
+        "CelestialBridge",
+        "PlanetSaturn",
+        "StarsBackdrop"
       ]
     },
     {
-      "location_name": "Street_Day",
+      "location_name": "Sun_City",
       "season": "summer",
       "weather": "sunny",
-      "floor_color": "#414652",
-      "wall_color": "#ffa07a",
+      "floor_color": "#e6a122",
+      "wall_color": "#ffd24d",
       "objects": [
-        "Car",
-        "Bench",
-        "TrashCan",
-        "StreetLight",
-        "Crosswalk"
+        "CobblestoneStreet",
+        "GoldenBuildings",
+        "GoldenArches",
+        "SunLantern",
+        "StreetLights",
+        "HangingGarlands",
+        "SunCrown",
+        "RedCape"
+      ]
+    },
+    {
+      "location_name": "Moon_Village",
+      "season": "winter",
+      "weather": "snowing",
+      "floor_color": "#c8dcf0",
+      "wall_color": "#0b1226",
+      "objects": [
+        "SnowGround",
+        "SnowPineTrees",
+        "SnowIgloos",
+        "StringLights",
+        "IcySpikes",
+        "MoonSphereBackdrop"
+      ]
+    },
+    {
+      "location_name": "Celestial_Bridge",
+      "season": "bright_day",
+      "weather": "clear",
+      "floor_color": "#f3c242",
+      "wall_color": "#1a0d33",
+      "objects": [
+        "WoodenPlankBridge",
+        "GlowingGoldenArches",
+        "LanternPosts",
+        "StoneBalustrade",
+        "YellowEnvelope",
+        "IceSpikes"
+      ]
+    },
+    {
+      "location_name": "Celestial_Dual_Platform",
+      "season": "bright_day",
+      "weather": "clear",
+      "floor_color": "#d9ab36",
+      "wall_color": "#090514",
+      "objects": [
+        "DualSymbolRingPlatform",
+        "Pillars",
+        "PlanetaryRings",
+        "SunLantern",
+        "IceCrystals"
       ]
     }
   ],
   "visual_style": {
     "environments_seen": [
-      "House_Bedroom",
-      "Street_Day",
-      "Classroom"
+      "Celestial_Space_Overview",
+      "Sun_City",
+      "Moon_Village",
+      "Celestial_Bridge",
+      "Celestial_Dual_Platform"
     ],
     "seasons_and_weather": [
-      "bright_day",
-      "summer_sunny"
-    ],
-    "all_objects_seen": [
-      "Bed",
-      "Desk",
-      "Closet",
-      "Car",
-      "Bench",
-      "Chalkboard",
-      "Backpack"
-    ],
-    "camera_patterns": [
-      "mcu -> ins -> ws -> low -> ecu -> two"
-    ],
-    "lighting_moods": [
+      "summer",
+      "winter",
       "sunny",
+      "snowing",
+      "clear",
       "bright_day"
     ],
+    "all_objects_seen": [
+      "SunSphere",
+      "MoonSphere",
+      "CelestialBridge",
+      "PlanetSaturn",
+      "StarsBackdrop",
+      "CobblestoneStreet",
+      "GoldenBuildings",
+      "GoldenArches",
+      "SunLantern",
+      "StreetLights",
+      "HangingGarlands",
+      "SunCrown",
+      "RedCape",
+      "SnowGround",
+      "SnowPineTrees",
+      "SnowIgloos",
+      "StringLights",
+      "IcySpikes",
+      "WoodenPlankBridge",
+      "GlowingGoldenArches",
+      "LanternPosts",
+      "StoneBalustrade",
+      "YellowEnvelope",
+      "DualSymbolRingPlatform",
+      "Pillars",
+      "PlanetaryRings",
+      "IceCrystals"
+    ],
+    "camera_patterns": [
+      "ws -> mcu -> cu -> ins -> low -> straight -> ecu -> tracking"
+    ],
+    "lighting_moods": [
+      "bright_day",
+      "sunny",
+      "winter_snow",
+      "night"
+    ],
     "visual_gags_and_fx": [
-      "crash_in",
-      "whoosh",
-      "boom"
+      "steam_puff",
+      "ice_freeze_burst",
+      "lantern_glow_aura",
+      "sun_flame_sparks",
+      "frost_shatter",
+      "floating_heart_particles"
     ]
-  }
+  },
+  "model_used": "gemini-3.6-flash",
+  "frames_analyzed_count": 130,
+  "sheets_analyzed_count": 9
 }
