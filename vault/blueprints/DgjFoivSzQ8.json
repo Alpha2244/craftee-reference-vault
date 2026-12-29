@@ -1,9 +1,7 @@
 {
   "reel_id": "DgjFoivSzQ8",
-  "frames_analyzed_count": 33,
-  "analysis_mode": "offline_deterministic_fallback",
-  "hook_formula": "Immediate 0-3s high-stakes visual hook with crash-in zoom",
-  "story_arc": "Fast hook -> escalating micro-beats -> sudden twist -> payoff",
+  "hook_formula": "Introducing the princess and the richest prince in a dramatic castle setting within the first 3 seconds.",
+  "story_arc": "A rebellious princess hides a stranger in her house while a royal army searches everywhere, leading to a comedic series of hiding spots, singing, dogs, and a surprising family reveal at the end.",
   "pacing": {
     "words_per_sec": 3.1,
     "avg_cut_sec": 1.09,
@@ -11,65 +9,121 @@
   },
   "locations_and_objects": [
     {
-      "location_name": "House_Bedroom",
-      "season": "bright_day",
-      "weather": "clear",
-      "floor_color": "#ebcaa0",
-      "wall_color": "#fff4d6",
+      "location_name": "Castle_ThroneRoom",
+      "season": "summer",
+      "weather": "sunny",
+      "floor_color": "#8B0000",
+      "wall_color": "#DAA520",
+      "objects": [
+        "Crown",
+        "GoldCoins",
+        "TreasurePile",
+        "StainedGlass",
+        "Throne",
+        "Pillar"
+      ]
+    },
+    {
+      "location_name": "House_Interior",
+      "season": "summer",
+      "weather": "sunny",
+      "floor_color": "#8B4513",
+      "wall_color": "#FFF8DC",
       "objects": [
         "Bed",
-        "Desk",
-        "Closet",
+        "Bowl",
+        "Spoon",
+        "Window",
+        "PictureFrame",
+        "Bathtub",
+        "RubberDuck",
         "Rug",
-        "Lamp",
-        "Phone"
+        "Wardrobe",
+        "ToyBlock"
       ]
     },
     {
       "location_name": "Street_Day",
       "season": "summer",
       "weather": "sunny",
-      "floor_color": "#414652",
-      "wall_color": "#ffa07a",
+      "floor_color": "#708090",
+      "wall_color": "#87CEEB",
       "objects": [
-        "Car",
-        "Bench",
-        "TrashCan",
+        "Castle",
+        "StonePath",
+        "GuardsArmy",
+        "Armor",
+        "Helmet",
+        "Spear",
+        "Door",
+        "Fence",
         "StreetLight",
-        "Crosswalk"
+        "Puppy",
+        "Bush",
+        "ToyBall"
       ]
     }
   ],
   "visual_style": {
     "environments_seen": [
-      "House_Bedroom",
-      "Street_Day",
-      "Classroom"
+      "Castle_ThroneRoom",
+      "House_Interior",
+      "Street_Day"
     ],
     "seasons_and_weather": [
-      "bright_day",
-      "summer_sunny"
+      "summer",
+      "sunny"
     ],
     "all_objects_seen": [
+      "Crown",
+      "GoldCoins",
+      "TreasurePile",
+      "StainedGlass",
+      "Throne",
+      "Pillar",
       "Bed",
-      "Desk",
-      "Closet",
-      "Car",
-      "Bench",
-      "Chalkboard",
-      "Backpack"
+      "Bowl",
+      "Spoon",
+      "Window",
+      "PictureFrame",
+      "Bathtub",
+      "RubberDuck",
+      "Rug",
+      "Wardrobe",
+      "ToyBlock",
+      "Castle",
+      "StonePath",
+      "GuardsArmy",
+      "Armor",
+      "Helmet",
+      "Spear",
+      "Door",
+      "Fence",
+      "StreetLight",
+      "Puppy",
+      "Bush",
+      "ToyBall"
     ],
     "camera_patterns": [
-      "mcu -> ins -> ws -> low -> ecu -> two"
+      "ws",
+      "mcu",
+      "cu",
+      "ecu",
+      "two_shot",
+      "low_angle"
     ],
     "lighting_moods": [
-      "sunny",
-      "bright_day"
+      "bright_day",
+      "sunny"
     ],
     "visual_gags_and_fx": [
-      "crash_in",
-      "whoosh",
-      "boom"
+      "hiding_under_bed",
+      "singing_in_bathtub",
+      "puppy_mob",
+      "army_search"
     ]
-  }
+  },
+  "model_used": "gemini-3.5-flash-lite",
+  "frames_analyzed_count": 33,
+  "sheets_analyzed_count": 3
 }

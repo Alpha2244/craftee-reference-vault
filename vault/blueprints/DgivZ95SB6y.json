@@ -1,9 +1,7 @@
 {
   "reel_id": "DgivZ95SB6y",
-  "frames_analyzed_count": 33,
-  "analysis_mode": "offline_deterministic_fallback",
-  "hook_formula": "Immediate 0-3s high-stakes visual hook with crash-in zoom",
-  "story_arc": "Fast hook -> escalating micro-beats -> sudden twist -> payoff",
+  "hook_formula": "Character makes a magical wish about their crush at night, cutting straight into a dramatic obsessive stalking/poster campaign across the city.",
+  "story_arc": "The protagonist wishes on a magical sign, causing their crush to constantly appear everywhere they go\u2014from school to foreign countries, plastered on walls, buses, and water towers. After decades of relentless obsession and aging together, they sit side-by-side as elderly partners still smiling.",
   "pacing": {
     "words_per_sec": 3.1,
     "avg_cut_sec": 0.97,
@@ -11,65 +9,326 @@
   },
   "locations_and_objects": [
     {
-      "location_name": "House_Bedroom",
-      "season": "bright_day",
-      "weather": "clear",
-      "floor_color": "#ebcaa0",
-      "wall_color": "#fff4d6",
+      "location_name": "NightStreet",
+      "season": "summer",
+      "weather": "night",
+      "floor_color": "#2c2c38",
+      "wall_color": "#0d0d1a",
       "objects": [
-        "Bed",
-        "Desk",
-        "Closet",
-        "Rug",
-        "Lamp",
-        "Phone"
+        "OneWishWillowSign",
+        "AvatarGreenHair",
+        "SignBoard"
+      ]
+    },
+    {
+      "location_name": "House_LivingRoom",
+      "season": "summer",
+      "weather": "bright_day",
+      "floor_color": "#c4a482",
+      "wall_color": "#ffffff",
+      "objects": [
+        "AvatarBlackHair",
+        "WindowBlinds",
+        "RoundPlantPot",
+        "Sofa"
       ]
     },
     {
       "location_name": "Street_Day",
       "season": "summer",
       "weather": "sunny",
-      "floor_color": "#414652",
-      "wall_color": "#ffa07a",
+      "floor_color": "#808080",
+      "wall_color": "#87ceeb",
       "objects": [
-        "Car",
-        "Bench",
-        "TrashCan",
         "StreetLight",
-        "Crosswalk"
+        "Mailbox",
+        "Car",
+        "Sidewalk"
+      ]
+    },
+    {
+      "location_name": "Classroom",
+      "season": "summer",
+      "weather": "bright_day",
+      "floor_color": "#d2b48c",
+      "wall_color": "#f5f5f5",
+      "objects": [
+        "SchoolDesk",
+        "SchoolChair",
+        "Clock",
+        "Whiteboard",
+        "Books"
+      ]
+    },
+    {
+      "location_name": "SchoolHallway",
+      "season": "summer",
+      "weather": "bright_day",
+      "floor_color": "#e0e0e0",
+      "wall_color": "#add8e6",
+      "objects": [
+        "Lockers",
+        "BathroomSign",
+        "Door"
+      ]
+    },
+    {
+      "location_name": "Street_FireStation",
+      "season": "summer",
+      "weather": "sunny",
+      "floor_color": "#a9a9a9",
+      "wall_color": "#b0c4de",
+      "objects": [
+        "FireTruck",
+        "BrickBuilding",
+        "Sidewalk",
+        "Bushes"
+      ]
+    },
+    {
+      "location_name": "Airport_Sky",
+      "season": "summer",
+      "weather": "sunny",
+      "floor_color": "#87ceeb",
+      "wall_color": "#ffffff",
+      "objects": [
+        "Airplane",
+        "Clouds"
+      ]
+    },
+    {
+      "location_name": "City_Abroad",
+      "season": "summer",
+      "weather": "sunny",
+      "floor_color": "#d3d3d3",
+      "wall_color": "#ffffff",
+      "objects": [
+        "ModernArchitecture",
+        "WaterfrontRailing",
+        "GlassWindows"
+      ]
+    },
+    {
+      "location_name": "House_Kitchen",
+      "season": "summer",
+      "weather": "bright_day",
+      "floor_color": "#e60000",
+      "wall_color": "#f4a460",
+      "objects": [
+        "Countertop",
+        "FryingPan",
+        "KitchenCabinets",
+        "Spatula",
+        "Stove"
+      ]
+    },
+    {
+      "location_name": "PosterRoom",
+      "season": "summer",
+      "weather": "bright_day",
+      "floor_color": "#8b0000",
+      "wall_color": "#b22222",
+      "objects": [
+        "BrickWall",
+        "HeartPosters",
+        "Flyers"
+      ]
+    },
+    {
+      "location_name": "City_Square",
+      "season": "summer",
+      "weather": "sunny",
+      "floor_color": "#555555",
+      "wall_color": "#87ceeb",
+      "objects": [
+        "YellowLineStreet",
+        "PostersOnFloor",
+        "CityBuildings",
+        "StreetLight"
+      ]
+    },
+    {
+      "location_name": "WaterTowerStreet",
+      "season": "summer",
+      "weather": "sunny",
+      "floor_color": "#a9a9a9",
+      "wall_color": "#87ceeb",
+      "objects": [
+        "WaterTower",
+        "CitySkyscraper",
+        "Trees",
+        "StreetLight"
+      ]
+    },
+    {
+      "location_name": "PrintingShop",
+      "season": "summer",
+      "weather": "bright_day",
+      "floor_color": "#f5f5f5",
+      "wall_color": "#fff0f5",
+      "objects": [
+        "PosterPrinter",
+        "StacksOfPaper",
+        "HangingPosters"
+      ]
+    },
+    {
+      "location_name": "Rooftop_Sunset",
+      "season": "summer",
+      "weather": "sunset",
+      "floor_color": "#8b4513",
+      "wall_color": "#ff7f50",
+      "objects": [
+        "StringLights",
+        "CitySkyline",
+        "WoodenDeck",
+        "OneWishWillowSign"
+      ]
+    },
+    {
+      "location_name": "GlassGreenhouse",
+      "season": "summer",
+      "weather": "sunny",
+      "floor_color": "#ffffff",
+      "wall_color": "#e0ffff",
+      "objects": [
+        "GlassRoof",
+        "PinkMagicVortex",
+        "MetalFraming"
+      ]
+    },
+    {
+      "location_name": "Porch_Day",
+      "season": "summer",
+      "weather": "sunny",
+      "floor_color": "#ffffff",
+      "wall_color": "#ffffff",
+      "objects": [
+        "WhiteDoor",
+        "PorchColumns",
+        "Sidewalk",
+        "Bushes"
+      ]
+    },
+    {
+      "location_name": "Porch_Elderly",
+      "season": "autumn",
+      "weather": "sunset",
+      "floor_color": "#8b4513",
+      "wall_color": "#d2b48c",
+      "objects": [
+        "RockingChairs",
+        "ElderlyAvatars",
+        "Glasses",
+        "WoodenPorchRail"
       ]
     }
   ],
   "visual_style": {
     "environments_seen": [
-      "House_Bedroom",
+      "NightStreet",
+      "House_LivingRoom",
       "Street_Day",
-      "Classroom"
+      "Classroom",
+      "SchoolHallway",
+      "Street_FireStation",
+      "Airport_Sky",
+      "City_Abroad",
+      "House_Kitchen",
+      "PosterRoom",
+      "City_Square",
+      "WaterTowerStreet",
+      "PrintingShop",
+      "Rooftop_Sunset",
+      "GlassGreenhouse",
+      "Porch_Day",
+      "Porch_Elderly"
     ],
     "seasons_and_weather": [
+      "summer",
+      "autumn",
       "bright_day",
-      "summer_sunny"
+      "sunny",
+      "sunset",
+      "night"
     ],
     "all_objects_seen": [
-      "Bed",
-      "Desk",
-      "Closet",
+      "OneWishWillowSign",
+      "AvatarGreenHair",
+      "AvatarBlackHair",
+      "SignBoard",
+      "WindowBlinds",
+      "RoundPlantPot",
+      "Sofa",
+      "StreetLight",
+      "Mailbox",
       "Car",
-      "Bench",
-      "Chalkboard",
-      "Backpack"
+      "Sidewalk",
+      "SchoolDesk",
+      "SchoolChair",
+      "Clock",
+      "Whiteboard",
+      "Books",
+      "Lockers",
+      "BathroomSign",
+      "Door",
+      "FireTruck",
+      "BrickBuilding",
+      "Bushes",
+      "Airplane",
+      "Clouds",
+      "ModernArchitecture",
+      "WaterfrontRailing",
+      "GlassWindows",
+      "Countertop",
+      "FryingPan",
+      "KitchenCabinets",
+      "Spatula",
+      "Stove",
+      "BrickWall",
+      "HeartPosters",
+      "Flyers",
+      "YellowLineStreet",
+      "PostersOnFloor",
+      "CityBuildings",
+      "WaterTower",
+      "CitySkyscraper",
+      "Trees",
+      "PosterPrinter",
+      "StacksOfPaper",
+      "HangingPosters",
+      "StringLights",
+      "CitySkyline",
+      "WoodenDeck",
+      "GlassRoof",
+      "PinkMagicVortex",
+      "MetalFraming",
+      "WhiteDoor",
+      "PorchColumns",
+      "RockingChairs",
+      "ElderlyAvatars",
+      "Glasses",
+      "WoodenPorchRail"
     ],
     "camera_patterns": [
-      "mcu -> ins -> ws -> low -> ecu -> two"
+      "ws -> mcu -> cu -> msu -> ws -> mcu -> two -> ins -> msu -> cu -> mcu -> ws -> mcu -> ws -> mcu -> cu -> mcu -> ws -> mcu -> cu -> ws -> mcu -> cu -> mcu -> two -> cu -> two -> cu -> msu -> mcu -> mcu -> two"
     ],
     "lighting_moods": [
+      "night",
+      "bright_day",
       "sunny",
-      "bright_day"
+      "sunset"
     ],
     "visual_gags_and_fx": [
-      "crash_in",
-      "whoosh",
-      "boom"
+      "magical_sign_wish",
+      "obsessive_poster_spam",
+      "fire_department_cameo",
+      "airplane_flight",
+      "pink_magic_footprints",
+      "aging_70_years_time_jump"
     ]
-  }
+  },
+  "model_used": "gemini-3.5-flash-lite",
+  "frames_analyzed_count": 33,
+  "sheets_analyzed_count": 3
 }

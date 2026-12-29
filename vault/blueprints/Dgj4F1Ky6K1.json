@@ -1,9 +1,7 @@
 {
   "reel_id": "Dgj4F1Ky6K1",
-  "frames_analyzed_count": 127,
-  "analysis_mode": "offline_deterministic_fallback",
-  "hook_formula": "Immediate 0-3s high-stakes visual hook with crash-in zoom",
-  "story_arc": "Fast hook -> escalating micro-beats -> sudden twist -> payoff",
+  "hook_formula": "Visual hook in 0-3s",
+  "story_arc": "A narrative sequence involving characters in a town setting, transitioning into a mine-themed challenge where they must work together to push a giant boulder, followed by a return to the town environment.",
   "pacing": {
     "words_per_sec": 3.1,
     "avg_cut_sec": 1.09,
@@ -11,65 +9,116 @@
   },
   "locations_and_objects": [
     {
-      "location_name": "House_Bedroom",
-      "season": "bright_day",
-      "weather": "clear",
-      "floor_color": "#ebcaa0",
-      "wall_color": "#fff4d6",
+      "location_name": "Town_Street",
+      "season": "summer",
+      "weather": "sunny",
+      "floor_color": "#d32f2f",
+      "wall_color": "#87ceeb",
       "objects": [
-        "Bed",
-        "Desk",
-        "Closet",
-        "Rug",
-        "Lamp",
-        "Phone"
+        "StreetLight",
+        "TrashCan",
+        "GillysFlowersSign",
+        "Bench",
+        "ClockTower",
+        "FlowerPot"
       ]
     },
     {
-      "location_name": "Street_Day",
+      "location_name": "House_Interior",
       "season": "summer",
       "weather": "sunny",
-      "floor_color": "#414652",
-      "wall_color": "#ffa07a",
+      "floor_color": "#000000",
+      "wall_color": "#deb887",
       "objects": [
-        "Car",
-        "Bench",
-        "TrashCan",
-        "StreetLight",
-        "Crosswalk"
+        "Table",
+        "Chair",
+        "Calendar",
+        "Jar",
+        "FoodItem",
+        "Cabinet"
+      ]
+    },
+    {
+      "location_name": "Classroom",
+      "season": "summer",
+      "weather": "sunny",
+      "floor_color": "#a0522d",
+      "wall_color": "#ffffff",
+      "objects": [
+        "Desk",
+        "Chair",
+        "Chalkboard",
+        "Poster"
+      ]
+    },
+    {
+      "location_name": "Mine_Tunnel",
+      "season": "summer",
+      "weather": "night",
+      "floor_color": "#ff4500",
+      "wall_color": "#8b4513",
+      "objects": [
+        "MineCart",
+        "RailTrack",
+        "Boulder",
+        "HangingLantern",
+        "WoodenSupportBeam"
       ]
     }
   ],
   "visual_style": {
     "environments_seen": [
-      "House_Bedroom",
-      "Street_Day",
-      "Classroom"
+      "Town_Street",
+      "House_Interior",
+      "Classroom",
+      "Mine_Tunnel"
     ],
     "seasons_and_weather": [
-      "bright_day",
-      "summer_sunny"
+      "summer",
+      "sunny",
+      "night"
     ],
     "all_objects_seen": [
-      "Bed",
-      "Desk",
-      "Closet",
-      "Car",
+      "StreetLight",
+      "TrashCan",
+      "GillysFlowersSign",
       "Bench",
+      "ClockTower",
+      "FlowerPot",
+      "Table",
+      "Chair",
+      "Calendar",
+      "Jar",
+      "FoodItem",
+      "Cabinet",
+      "Desk",
       "Chalkboard",
-      "Backpack"
+      "Poster",
+      "MineCart",
+      "RailTrack",
+      "Boulder",
+      "HangingLantern",
+      "WoodenSupportBeam",
+      "HardHat",
+      "Backpack",
+      "Ball"
     ],
     "camera_patterns": [
-      "mcu -> ins -> ws -> low -> ecu -> two"
+      "mcu -> ws -> ins -> low -> ecu -> two"
     ],
     "lighting_moods": [
+      "bright_day",
       "sunny",
-      "bright_day"
+      "night"
     ],
     "visual_gags_and_fx": [
-      "crash_in",
-      "whoosh",
-      "boom"
+      "percentage_ui",
+      "boulder_crush",
+      "dust_particles",
+      "glowing_hard_hat"
     ]
-  }
+  },
+  "model_used": "gemini-3.1-flash-lite",
+  "frames_analyzed_count": 127,
+  "sheets_analyzed_count": 8
 }

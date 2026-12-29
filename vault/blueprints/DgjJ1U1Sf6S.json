@@ -1,9 +1,7 @@
 {
   "reel_id": "DgjJ1U1Sf6S",
-  "frames_analyzed_count": 10,
-  "analysis_mode": "offline_deterministic_fallback",
-  "hook_formula": "Immediate 0-3s high-stakes visual hook with crash-in zoom",
-  "story_arc": "Fast hook -> escalating micro-beats -> sudden twist -> payoff",
+  "hook_formula": "Dramatic underwater whale swimming beneath frozen ice race track",
+  "story_arc": "A novice skater joins a high-stakes 10-mile winter race across a dangerous frozen lake",
   "pacing": {
     "words_per_sec": 3.1,
     "avg_cut_sec": 13.97,
@@ -11,65 +9,136 @@
   },
   "locations_and_objects": [
     {
-      "location_name": "House_Bedroom",
-      "season": "bright_day",
+      "location_name": "FrozenLake_RaceTrack",
+      "season": "winter",
       "weather": "clear",
-      "floor_color": "#ebcaa0",
-      "wall_color": "#fff4d6",
+      "floor_color": "#2c4a5e",
+      "wall_color": "#87b2db",
       "objects": [
-        "Bed",
-        "Desk",
-        "Closet",
-        "Rug",
-        "Lamp",
-        "Phone"
+        "IceSheet",
+        "SubmergedWhale",
+        "IceSkates",
+        "RaceBib",
+        "RaceBanner",
+        "StartGate",
+        "WoodDock",
+        "DockPiling",
+        "TrafficBarrier",
+        "LanternPole",
+        "SnowyVillageHouse"
       ]
     },
     {
-      "location_name": "Street_Day",
-      "season": "summer",
-      "weather": "sunny",
-      "floor_color": "#414652",
-      "wall_color": "#ffa07a",
+      "location_name": "SnowyVillage_Day",
+      "season": "winter",
+      "weather": "snowing",
+      "floor_color": "#dce6ed",
+      "wall_color": "#769ecb",
       "objects": [
-        "Car",
-        "Bench",
-        "TrashCan",
-        "StreetLight",
-        "Crosswalk"
+        "WoodenBellPost",
+        "BrassBell",
+        "ParkBench",
+        "SnowyHouse",
+        "PineTree",
+        "SnowDrift"
+      ]
+    },
+    {
+      "location_name": "SnowyVillage_Night",
+      "season": "winter",
+      "weather": "night",
+      "floor_color": "#4a5359",
+      "wall_color": "#1b232a",
+      "objects": [
+        "IlluminatedHouse",
+        "StreetLamp",
+        "SnowyRoof",
+        "AuroraEffect",
+        "HandLantern"
+      ]
+    },
+    {
+      "location_name": "Harbor_Festival",
+      "season": "winter",
+      "weather": "sunset",
+      "floor_color": "#334149",
+      "wall_color": "#c49275",
+      "objects": [
+        "WoodenWatchtower",
+        "CheckeredBanner",
+        "FestivalFlag",
+        "HarborBuilding",
+        "RaceBarrier",
+        "SpectatorStand"
       ]
     }
   ],
   "visual_style": {
     "environments_seen": [
-      "House_Bedroom",
-      "Street_Day",
-      "Classroom"
+      "FrozenLake_RaceTrack",
+      "SnowyVillage_Day",
+      "SnowyVillage_Night",
+      "Harbor_Festival"
     ],
     "seasons_and_weather": [
-      "bright_day",
-      "summer_sunny"
+      "winter / clear",
+      "winter / snowing",
+      "winter / night",
+      "winter / sunset"
     ],
     "all_objects_seen": [
-      "Bed",
-      "Desk",
-      "Closet",
-      "Car",
-      "Bench",
-      "Chalkboard",
-      "Backpack"
+      "IceSheet",
+      "SubmergedWhale",
+      "IceSkates",
+      "RaceBib",
+      "RaceBanner",
+      "StartGate",
+      "WoodDock",
+      "DockPiling",
+      "TrafficBarrier",
+      "LanternPole",
+      "SnowyVillageHouse",
+      "WoodenBellPost",
+      "BrassBell",
+      "ParkBench",
+      "PineTree",
+      "SnowDrift",
+      "IlluminatedHouse",
+      "StreetLamp",
+      "SnowyRoof",
+      "AuroraEffect",
+      "HandLantern",
+      "WoodenWatchtower",
+      "CheckeredBanner",
+      "FestivalFlag",
+      "HarborBuilding",
+      "SpectatorStand"
     ],
     "camera_patterns": [
-      "mcu -> ins -> ws -> low -> ecu -> two"
+      "overhead_tracking",
+      "low_angle_ms",
+      "high_aerial_ls",
+      "tracking_fs",
+      "ws_establishing",
+      "tracking_ms",
+      "mcu_tracking",
+      "low_angle_crowd",
+      "mcu_ensemble",
+      "low_angle_hero"
     ],
     "lighting_moods": [
-      "sunny",
-      "bright_day"
+      "clear_winter_day",
+      "cozy_night_glow",
+      "warm_golden_sunset"
     ],
     "visual_gags_and_fx": [
-      "crash_in",
-      "whoosh",
-      "boom"
+      "whale_shadow_reveal",
+      "ice_scratch_particles",
+      "aurora_sky",
+      "snow_sparkle"
     ]
-  }
+  },
+  "model_used": "gemini-3.8-flash",
+  "frames_analyzed_count": 10,
+  "sheets_analyzed_count": 1
 }

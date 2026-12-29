@@ -1,9 +1,7 @@
 {
   "reel_id": "Dgiy2eLS8u_",
-  "frames_analyzed_count": 113,
-  "analysis_mode": "offline_deterministic_fallback",
-  "hook_formula": "Immediate 0-3s high-stakes visual hook with crash-in zoom",
-  "story_arc": "Fast hook -> escalating micro-beats -> sudden twist -> payoff",
+  "hook_formula": "Visual hook introducing police officer, bodyguard, and mafia boss dynamics in the first 3 seconds",
+  "story_arc": "Leo gets called into the principal's classroom after a note prank goes wrong, leading him to face the powerful mafia boss father at the family mansion.",
   "pacing": {
     "words_per_sec": 3.1,
     "avg_cut_sec": 1.04,
@@ -11,65 +9,137 @@
   },
   "locations_and_objects": [
     {
-      "location_name": "House_Bedroom",
+      "location_name": "Street_Town",
       "season": "bright_day",
-      "weather": "clear",
-      "floor_color": "#ebcaa0",
-      "wall_color": "#fff4d6",
+      "weather": "sunny",
+      "floor_color": "#555555",
+      "wall_color": "#87CEEB",
       "objects": [
-        "Bed",
-        "Desk",
-        "Closet",
-        "Rug",
-        "Lamp",
-        "Phone"
+        "StreetLight",
+        "ParkingTicket",
+        "Car",
+        "TownBanner",
+        "Sidewalk",
+        "BarberShopSign",
+        "BuildingFacade"
       ]
     },
     {
-      "location_name": "Street_Day",
-      "season": "summer",
-      "weather": "sunny",
-      "floor_color": "#414652",
-      "wall_color": "#ffa07a",
+      "location_name": "Classroom",
+      "season": "bright_day",
+      "weather": "clear",
+      "floor_color": "#C4A484",
+      "wall_color": "#E0EEEE",
       "objects": [
-        "Car",
-        "Bench",
-        "TrashCan",
-        "StreetLight",
-        "Crosswalk"
+        "Desk",
+        "Chair",
+        "WallClock",
+        "Lockers",
+        "Whiteboard",
+        "PaperNote",
+        "Marker",
+        "Backpack",
+        "TeacherDesk"
+      ]
+    },
+    {
+      "location_name": "Mafia_Mansion_Exterior",
+      "season": "bright_day",
+      "weather": "sunny",
+      "floor_color": "#808080",
+      "wall_color": "#87CEEB",
+      "objects": [
+        "IronGate",
+        "WaterFountain",
+        "DogBed",
+        "BlackSUV"
+      ]
+    },
+    {
+      "location_name": "Mafia_Mansion_Office",
+      "season": "bright_day",
+      "weather": "clear",
+      "floor_color": "#5A2A2A",
+      "wall_color": "#FFF8DC",
+      "objects": [
+        "BossThrone",
+        "RedCarpet",
+        "BossDesk",
+        "LieDetectorMachine",
+        "Bookshelf",
+        "Globe",
+        "Chandelier",
+        "FamilyBanner",
+        "MassageChair",
+        "ReportCard",
+        "GoldChain"
       ]
     }
   ],
   "visual_style": {
     "environments_seen": [
-      "House_Bedroom",
-      "Street_Day",
-      "Classroom"
+      "Street_Town",
+      "Classroom",
+      "Mafia_Mansion_Exterior",
+      "Mafia_Mansion_Office"
     ],
     "seasons_and_weather": [
       "bright_day",
-      "summer_sunny"
+      "sunny",
+      "clear"
     ],
     "all_objects_seen": [
-      "Bed",
-      "Desk",
-      "Closet",
+      "StreetLight",
+      "ParkingTicket",
       "Car",
-      "Bench",
-      "Chalkboard",
-      "Backpack"
+      "TownBanner",
+      "Sidewalk",
+      "BarberShopSign",
+      "BuildingFacade",
+      "Desk",
+      "Chair",
+      "WallClock",
+      "Lockers",
+      "Whiteboard",
+      "PaperNote",
+      "Marker",
+      "Backpack",
+      "TeacherDesk",
+      "IronGate",
+      "WaterFountain",
+      "DogBed",
+      "BlackSUV",
+      "BossThrone",
+      "RedCarpet",
+      "BossDesk",
+      "LieDetectorMachine",
+      "Bookshelf",
+      "Globe",
+      "Chandelier",
+      "FamilyBanner",
+      "MassageChair",
+      "ReportCard",
+      "GoldChain"
     ],
     "camera_patterns": [
-      "mcu -> ins -> ws -> low -> ecu -> two"
+      "mcu",
+      "ins",
+      "ws",
+      "low",
+      "ecu",
+      "two"
     ],
     "lighting_moods": [
-      "sunny",
-      "bright_day"
+      "bright_day",
+      "sunny"
     ],
     "visual_gags_and_fx": [
       "crash_in",
-      "whoosh",
-      "boom"
+      "lie_detector_beep",
+      "muscle_transformation"
     ]
-  }
+  },
+  "model_used": "gemini-3.6-flash",
+  "frames_analyzed_count": 113,
+  "sheets_analyzed_count": 8
 }
