@@ -1,9 +1,7 @@
 {
   "reel_id": "DgjfGvbSAXP",
-  "frames_analyzed_count": 109,
-  "analysis_mode": "offline_deterministic_fallback",
-  "hook_formula": "Immediate 0-3s high-stakes visual hook with crash-in zoom",
-  "story_arc": "Fast hook -> escalating micro-beats -> sudden twist -> payoff",
+  "hook_formula": "Dynamic high-angle character zoom-in with atmospheric narration setup in the first 3 seconds",
+  "story_arc": "A narrative journey following characters through a stylized Roblox medieval town, farming fields, night skies, cliffs, and grand temple structures, detailing a mysterious quest and interpersonal conflicts.",
   "pacing": {
     "words_per_sec": 3.1,
     "avg_cut_sec": 1.53,
@@ -11,65 +9,187 @@
   },
   "locations_and_objects": [
     {
-      "location_name": "House_Bedroom",
+      "location_name": "House_Barn",
       "season": "bright_day",
-      "weather": "clear",
-      "floor_color": "#ebcaa0",
-      "wall_color": "#fff4d6",
+      "weather": "sunny",
+      "floor_color": "#8b5a2b",
+      "wall_color": "#8b0000",
       "objects": [
-        "Bed",
-        "Desk",
-        "Closet",
-        "Rug",
-        "Lamp",
-        "Phone"
+        "WoodenCart",
+        "HayBale",
+        "BarnDoor",
+        "WoodenFence"
       ]
     },
     {
-      "location_name": "Street_Day",
+      "location_name": "Park_Autumn",
+      "season": "autumn",
+      "weather": "clear",
+      "floor_color": "#556b2f",
+      "wall_color": "#d2b48c",
+      "objects": [
+        "PineTree",
+        "WoodenPost",
+        "Apple",
+        "Character",
+        "GrassPatch"
+      ]
+    },
+    {
+      "location_name": "Street_Night",
+      "season": "winter",
+      "weather": "night",
+      "floor_color": "#2f4f4f",
+      "wall_color": "#191970",
+      "objects": [
+        "StreetLight",
+        "TallPillar",
+        "HouseRooftop",
+        "Character",
+        "StarParticle"
+      ]
+    },
+    {
+      "location_name": "Farm_WheatField",
       "season": "summer",
       "weather": "sunny",
-      "floor_color": "#414652",
-      "wall_color": "#ffa07a",
+      "floor_color": "#3cb371",
+      "wall_color": "#deb887",
       "objects": [
-        "Car",
-        "Bench",
-        "TrashCan",
-        "StreetLight",
-        "Crosswalk"
+        "CornStalk",
+        "DarkHole",
+        "WoodenFence",
+        "Character",
+        "Rope"
+      ]
+    },
+    {
+      "location_name": "House_Interior",
+      "season": "bright_day",
+      "weather": "sunny",
+      "floor_color": "#d2b48c",
+      "wall_color": "#f5deb3",
+      "objects": [
+        "Candle",
+        "WoodenTable",
+        "WoodenBlock",
+        "Character"
+      ]
+    },
+    {
+      "location_name": "Town_Square",
+      "season": "summer",
+      "weather": "sunny",
+      "floor_color": "#ffffff",
+      "wall_color": "#dcdcdc",
+      "objects": [
+        "Pillar",
+        "Stall",
+        "ClockTower",
+        "Character",
+        "WoodenBench",
+        "Rope"
+      ]
+    },
+    {
+      "location_name": "Mountain_Cliff",
+      "season": "summer",
+      "weather": "sunset",
+      "floor_color": "#cd853f",
+      "wall_color": "#ff8c00",
+      "objects": [
+        "RockPlateau",
+        "MountainBackdrop",
+        "Character",
+        "EnergyRing"
+      ]
+    },
+    {
+      "location_name": "Temple_Interior",
+      "season": "bright_day",
+      "weather": "clear",
+      "floor_color": "#daa520",
+      "wall_color": "#b8860b",
+      "objects": [
+        "GoldenThrone",
+        "GlowingPanel",
+        "StonePillar",
+        "Character"
       ]
     }
   ],
   "visual_style": {
     "environments_seen": [
-      "House_Bedroom",
-      "Street_Day",
-      "Classroom"
+      "House_Barn",
+      "Park_Autumn",
+      "Street_Night",
+      "Farm_WheatField",
+      "House_Interior",
+      "Town_Square",
+      "Mountain_Cliff",
+      "Temple_Interior"
     ],
     "seasons_and_weather": [
       "bright_day",
-      "summer_sunny"
+      "autumn",
+      "winter",
+      "summer",
+      "sunny",
+      "clear",
+      "night",
+      "sunset"
     ],
     "all_objects_seen": [
-      "Bed",
-      "Desk",
-      "Closet",
-      "Car",
-      "Bench",
-      "Chalkboard",
-      "Backpack"
+      "WoodenCart",
+      "HayBale",
+      "BarnDoor",
+      "WoodenFence",
+      "PineTree",
+      "WoodenPost",
+      "Apple",
+      "Character",
+      "GrassPatch",
+      "StreetLight",
+      "TallPillar",
+      "HouseRooftop",
+      "StarParticle",
+      "CornStalk",
+      "DarkHole",
+      "Rope",
+      "Candle",
+      "WoodenTable",
+      "WoodenBlock",
+      "Pillar",
+      "Stall",
+      "ClockTower",
+      "WoodenBench",
+      "RockPlateau",
+      "MountainBackdrop",
+      "EnergyRing",
+      "GoldenThrone",
+      "GlowingPanel",
+      "StonePillar"
     ],
     "camera_patterns": [
-      "mcu -> ins -> ws -> low -> ecu -> two"
+      "mcu -> ins -> ws -> low -> ecu -> two",
+      "ecu -> mcu -> ws -> close_up -> wide_shot"
     ],
     "lighting_moods": [
+      "bright_day",
       "sunny",
-      "bright_day"
+      "night",
+      "sunset",
+      "winter_snow"
     ],
     "visual_gags_and_fx": [
-      "crash_in",
-      "whoosh",
-      "boom"
+      "energy_ring",
+      "glowing_panels",
+      "star_particles",
+      "dark_hole",
+      "floating_text"
     ]
-  }
+  },
+  "model_used": "gemini-3.5-flash-lite",
+  "frames_analyzed_count": 109,
+  "sheets_analyzed_count": 7
 }

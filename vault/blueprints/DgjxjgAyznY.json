@@ -1,9 +1,7 @@
 {
   "reel_id": "DgjxjgAyznY",
-  "frames_analyzed_count": 22,
-  "analysis_mode": "offline_deterministic_fallback",
-  "hook_formula": "Immediate 0-3s high-stakes visual hook with crash-in zoom",
-  "story_arc": "Fast hook -> escalating micro-beats -> sudden twist -> payoff",
+  "hook_formula": "Shocking reveal of a massive giant rising from underground beside a suburban house",
+  "story_arc": "A buff character uncovers a giant subterranean being who grows to immense scale, lifts the family house onto its shoulder, and relocates them across the landscape while the family eats dinner inside.",
   "pacing": {
     "words_per_sec": 3.1,
     "avg_cut_sec": 2.26,
@@ -11,65 +9,162 @@
   },
   "locations_and_objects": [
     {
-      "location_name": "House_Bedroom",
-      "season": "bright_day",
-      "weather": "clear",
-      "floor_color": "#ebcaa0",
-      "wall_color": "#fff4d6",
+      "location_name": "Forest_ExcavationPit",
+      "season": "summer",
+      "weather": "sunny",
+      "floor_color": "#8C6239",
+      "wall_color": "#5B8CA5",
       "objects": [
-        "Bed",
-        "Desk",
-        "Closet",
-        "Rug",
-        "Lamp",
-        "Phone"
+        "PineTree",
+        "DirtCliff",
+        "StoneBlock",
+        "WoodPlank",
+        "DustCloud"
       ]
     },
     {
-      "location_name": "Street_Day",
+      "location_name": "Suburban_Backyard",
       "season": "summer",
       "weather": "sunny",
-      "floor_color": "#414652",
-      "wall_color": "#ffa07a",
+      "floor_color": "#567D34",
+      "wall_color": "#4A90E2",
       "objects": [
-        "Car",
-        "Bench",
-        "TrashCan",
-        "StreetLight",
-        "Crosswalk"
+        "SuburbanHouse",
+        "RedBrickChimney",
+        "WoodenFence",
+        "LawnGrassTufts",
+        "PavedWalkway",
+        "PatioUmbrella",
+        "PorchColumn",
+        "RockBoulder",
+        "PineTree",
+        "GiantBody",
+        "GiantHand"
+      ]
+    },
+    {
+      "location_name": "Mountain_Landscape",
+      "season": "summer",
+      "weather": "cloudy",
+      "floor_color": "#7AA34B",
+      "wall_color": "#87CEEB",
+      "objects": [
+        "SuburbanHouse",
+        "PineTree",
+        "RollingHills",
+        "MountainPeak",
+        "PavedRoad",
+        "StreetLamp",
+        "CloudMist"
+      ]
+    },
+    {
+      "location_name": "House_LivingDiningRoom",
+      "season": "summer",
+      "weather": "clear",
+      "floor_color": "#A89F91",
+      "wall_color": "#C5D1D9",
+      "objects": [
+        "DiningTable",
+        "DiningChair",
+        "PendantLight",
+        "KitchenCabinet",
+        "KitchenCounter",
+        "KitchenSink",
+        "CookingPot",
+        "WindowCurtain",
+        "Sofa",
+        "PatternedCushion",
+        "FlatScreenTV",
+        "TVConsole",
+        "CoffeeMug",
+        "DoorFrame",
+        "BananaPeel"
       ]
     }
   ],
   "visual_style": {
     "environments_seen": [
-      "House_Bedroom",
-      "Street_Day",
-      "Classroom"
+      "Forest_ExcavationPit",
+      "Suburban_Backyard",
+      "Mountain_Landscape",
+      "House_LivingDiningRoom"
     ],
     "seasons_and_weather": [
-      "bright_day",
-      "summer_sunny"
+      "summer",
+      "sunny",
+      "cloudy",
+      "clear"
     ],
     "all_objects_seen": [
-      "Bed",
-      "Desk",
-      "Closet",
-      "Car",
-      "Bench",
-      "Chalkboard",
-      "Backpack"
+      "SuburbanHouse",
+      "RedBrickChimney",
+      "WoodenFence",
+      "LawnGrassTufts",
+      "PavedWalkway",
+      "PatioUmbrella",
+      "PorchColumn",
+      "RockBoulder",
+      "PineTree",
+      "DirtCliff",
+      "StoneBlock",
+      "WoodPlank",
+      "DustCloud",
+      "GiantBody",
+      "GiantHand",
+      "RollingHills",
+      "MountainPeak",
+      "PavedRoad",
+      "StreetLamp",
+      "CloudMist",
+      "DiningTable",
+      "DiningChair",
+      "PendantLight",
+      "KitchenCabinet",
+      "KitchenCounter",
+      "CookingPot",
+      "WindowCurtain",
+      "Sofa",
+      "PatternedCushion",
+      "FlatScreenTV",
+      "TVConsole",
+      "CoffeeMug",
+      "DoorFrame",
+      "BananaPeel"
     ],
     "camera_patterns": [
-      "mcu -> ins -> ws -> low -> ecu -> two"
+      "mcu",
+      "high_angle",
+      "text_card",
+      "low_angle",
+      "worm_eye",
+      "wide_shot",
+      "low_angle_follow",
+      "dutch_exterior",
+      "fog_reveal",
+      "extreme_low_angle",
+      "interior_medium",
+      "aerial_extreme_wide",
+      "over_shoulder",
+      "interior_wide_high",
+      "close_up",
+      "exterior_pan"
     ],
     "lighting_moods": [
+      "bright_day",
       "sunny",
-      "bright_day"
+      "interior_warm_lamp",
+      "overcast_foggy"
     ],
     "visual_gags_and_fx": [
-      "crash_in",
-      "whoosh",
-      "boom"
+      "extreme_size_contrast",
+      "house_carried_on_shoulder",
+      "giant_head_in_clouds",
+      "banana_peel_held",
+      "rapid_scale_pop"
     ]
-  }
+  },
+  "model_used": "gemini-3.8-flash",
+  "frames_analyzed_count": 22,
+  "sheets_analyzed_count": 2
 }

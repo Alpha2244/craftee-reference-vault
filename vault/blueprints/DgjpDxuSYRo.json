@@ -1,9 +1,7 @@
 {
   "reel_id": "DgjpDxuSYRo",
-  "frames_analyzed_count": 66,
-  "analysis_mode": "offline_deterministic_fallback",
-  "hook_formula": "Immediate 0-3s high-stakes visual hook with crash-in zoom",
-  "story_arc": "Fast hook -> escalating micro-beats -> sudden twist -> payoff",
+  "hook_formula": "Visual hook in 0-3s",
+  "story_arc": "Visual plot progression from start to finish",
   "pacing": {
     "words_per_sec": 3.1,
     "avg_cut_sec": 1.37,
@@ -11,65 +9,202 @@
   },
   "locations_and_objects": [
     {
-      "location_name": "House_Bedroom",
-      "season": "bright_day",
-      "weather": "clear",
-      "floor_color": "#ebcaa0",
-      "wall_color": "#fff4d6",
+      "location_name": "House_Exterior",
+      "season": "summer",
+      "weather": "sunny",
+      "floor_color": "#7EC850",
+      "wall_color": "#87CEEB",
       "objects": [
-        "Bed",
-        "Desk",
-        "Closet",
-        "Rug",
-        "Lamp",
-        "Phone"
+        "Porch",
+        "WhitePillar",
+        "RedDoor",
+        "Sidewalk",
+        "Grass",
+        "GiantThermometer"
       ]
     },
     {
-      "location_name": "Street_Day",
+      "location_name": "School_Exterior",
       "season": "summer",
       "weather": "sunny",
-      "floor_color": "#414652",
-      "wall_color": "#ffa07a",
+      "floor_color": "#A0A0A0",
+      "wall_color": "#87CEEB",
       "objects": [
-        "Car",
+        "BrickSchoolBuilding",
+        "SchoolSign",
+        "WallClock",
+        "BlueDoubleDoors",
+        "Sidewalk"
+      ]
+    },
+    {
+      "location_name": "Street_BusStop",
+      "season": "summer",
+      "weather": "sunny",
+      "floor_color": "#A0A0A0",
+      "wall_color": "#87CEEB",
+      "objects": [
+        "Sidewalk",
+        "BusStopShelter",
         "Bench",
         "TrashCan",
         "StreetLight",
-        "Crosswalk"
+        "SchoolBus"
+      ]
+    },
+    {
+      "location_name": "House_Bedroom",
+      "season": "summer",
+      "weather": "bright_day",
+      "floor_color": "#C4A484",
+      "wall_color": "#FFFDD0",
+      "objects": [
+        "Bed",
+        "TeddyBear",
+        "Rug",
+        "Window"
+      ]
+    },
+    {
+      "location_name": "School_Hallway",
+      "season": "bright_day",
+      "weather": "clear",
+      "floor_color": "#D2B48C",
+      "wall_color": "#E0F7FA",
+      "objects": [
+        "MathTestSign",
+        "Easel",
+        "WhiteDoor",
+        "NamePlate",
+        "BlueRug"
+      ]
+    },
+    {
+      "location_name": "House_GamingRoom",
+      "season": "bright_day",
+      "weather": "clear",
+      "floor_color": "#C4A484",
+      "wall_color": "#E0F7FA",
+      "objects": [
+        "GamingChair",
+        "NeonSign",
+        "TV",
+        "Speakers",
+        "Desk"
+      ]
+    },
+    {
+      "location_name": "House_LivingRoom",
+      "season": "summer",
+      "weather": "bright_day",
+      "floor_color": "#CC3333",
+      "wall_color": "#E0F2F1",
+      "objects": [
+        "BlueSofa",
+        "RedCarpet",
+        "CoffeeTable",
+        "TV",
+        "TVStand",
+        "PottedPlant",
+        "PictureFrame",
+        "BreakfastTray",
+        "Pancakes",
+        "RemoteControl",
+        "GiantThermometer"
+      ]
+    },
+    {
+      "location_name": "House_Kitchen",
+      "season": "summer",
+      "weather": "bright_day",
+      "floor_color": "#CC0000",
+      "wall_color": "#F5F5DC",
+      "objects": [
+        "CheckeredFloor",
+        "DiningTable",
+        "Pancakes",
+        "Butter",
+        "Placemat"
       ]
     }
   ],
   "visual_style": {
     "environments_seen": [
+      "House_Exterior",
+      "School_Exterior",
+      "Street_BusStop",
       "House_Bedroom",
-      "Street_Day",
-      "Classroom"
+      "School_Hallway",
+      "House_GamingRoom",
+      "House_LivingRoom",
+      "House_Kitchen"
     ],
     "seasons_and_weather": [
+      "summer",
+      "sunny",
       "bright_day",
-      "summer_sunny"
+      "clear"
     ],
     "all_objects_seen": [
-      "Bed",
-      "Desk",
-      "Closet",
-      "Car",
+      "Porch",
+      "WhitePillar",
+      "RedDoor",
+      "Sidewalk",
+      "Grass",
+      "GiantThermometer",
+      "BrickSchoolBuilding",
+      "SchoolSign",
+      "WallClock",
+      "BlueDoubleDoors",
+      "BusStopShelter",
       "Bench",
-      "Chalkboard",
-      "Backpack"
+      "TrashCan",
+      "StreetLight",
+      "SchoolBus",
+      "Bed",
+      "TeddyBear",
+      "Rug",
+      "Window",
+      "MathTestSign",
+      "Easel",
+      "WhiteDoor",
+      "NamePlate",
+      "BlueRug",
+      "GamingChair",
+      "NeonSign",
+      "TV",
+      "Speakers",
+      "Desk",
+      "BlueSofa",
+      "RedCarpet",
+      "CoffeeTable",
+      "TVStand",
+      "PottedPlant",
+      "PictureFrame",
+      "BreakfastTray",
+      "Pancakes",
+      "RemoteControl",
+      "CheckeredFloor",
+      "DiningTable",
+      "Butter",
+      "Placemat"
     ],
     "camera_patterns": [
       "mcu -> ins -> ws -> low -> ecu -> two"
     ],
     "lighting_moods": [
+      "bright_day",
       "sunny",
-      "bright_day"
+      "clear"
     ],
     "visual_gags_and_fx": [
       "crash_in",
-      "whoosh",
-      "boom"
+      "giant_prop_reveal",
+      "sofa_lift_flex",
+      "sign_flip"
     ]
-  }
+  },
+  "model_used": "gemini-3.6-flash",
+  "frames_analyzed_count": 66,
+  "sheets_analyzed_count": 5
 }

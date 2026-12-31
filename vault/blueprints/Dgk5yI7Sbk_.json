@@ -1,9 +1,7 @@
 {
   "reel_id": "Dgk5yI7Sbk_",
-  "frames_analyzed_count": 96,
-  "analysis_mode": "offline_deterministic_fallback",
-  "hook_formula": "Immediate 0-3s high-stakes visual hook with crash-in zoom",
-  "story_arc": "Fast hook -> escalating micro-beats -> sudden twist -> payoff",
+  "hook_formula": "A character discovers their pet dog is missing, leading to an investigation at a pet shop and a mysterious school yard at night.",
+  "story_arc": "The protagonist notices their puppy is missing -> Visits a pet adoption center and reviews security footage -> Investigates the school playground at night -> Encounters a giant shadow creature and uncovers a mystery involving other pets.",
   "pacing": {
     "words_per_sec": 3.1,
     "avg_cut_sec": 1.25,
@@ -11,65 +9,160 @@
   },
   "locations_and_objects": [
     {
-      "location_name": "House_Bedroom",
+      "location_name": "Street_Day",
       "season": "bright_day",
-      "weather": "clear",
-      "floor_color": "#ebcaa0",
-      "wall_color": "#fff4d6",
+      "weather": "sunny",
+      "floor_color": "#A0A0A0",
+      "wall_color": "#E5E5E5",
       "objects": [
-        "Bed",
-        "Desk",
-        "Closet",
+        "MissingPoster",
+        "StreetLight",
+        "Sidewalk",
+        "House",
+        "Tree",
+        "Leash",
+        "Collar"
+      ]
+    },
+    {
+      "location_name": "House_LivingRoom",
+      "season": "bright_day",
+      "weather": "sunny",
+      "floor_color": "#8B5A2B",
+      "wall_color": "#F0F0F0",
+      "objects": [
+        "Sofa",
         "Rug",
-        "Lamp",
+        "TV",
+        "Phone",
+        "ToyDog",
+        "Table",
+        "CardboardBox"
+      ]
+    },
+    {
+      "location_name": "PetShop",
+      "season": "bright_day",
+      "weather": "sunny",
+      "floor_color": "#E0F8F8",
+      "wall_color": "#FFFFFF",
+      "objects": [
+        "Counter",
+        "CashRegister",
+        "Button",
+        "DogCrate",
+        "ToyBall",
+        "Mirror",
+        "Sign",
+        "Collar",
+        "PawPrintDecal",
+        "Computer",
         "Phone"
       ]
     },
     {
-      "location_name": "Street_Day",
-      "season": "summer",
+      "location_name": "Street_Town",
+      "season": "bright_day",
       "weather": "sunny",
-      "floor_color": "#414652",
-      "wall_color": "#ffa07a",
+      "floor_color": "#808080",
+      "wall_color": "#87CEEB",
       "objects": [
-        "Car",
-        "Bench",
-        "TrashCan",
+        "Sign",
+        "Road",
+        "Sidewalk",
+        "Bike",
+        "Trees"
+      ]
+    },
+    {
+      "location_name": "SchoolYard_Night",
+      "season": "night",
+      "weather": "clear",
+      "floor_color": "#2E8B57",
+      "wall_color": "#191970",
+      "objects": [
+        "SchoolBuilding",
+        "ChainLinkFence",
+        "SoccerBall",
+        "ShadowMonster",
+        "Bleachers",
         "StreetLight",
-        "Crosswalk"
+        "Sign",
+        "Bicycle",
+        "Crate",
+        "DogCage",
+        "GlowEyes"
       ]
     }
   ],
   "visual_style": {
     "environments_seen": [
-      "House_Bedroom",
       "Street_Day",
-      "Classroom"
+      "House_LivingRoom",
+      "PetShop",
+      "Street_Town",
+      "SchoolYard_Night"
     ],
     "seasons_and_weather": [
       "bright_day",
-      "summer_sunny"
+      "sunny",
+      "night",
+      "clear"
     ],
     "all_objects_seen": [
-      "Bed",
-      "Desk",
-      "Closet",
-      "Car",
-      "Bench",
-      "Chalkboard",
-      "Backpack"
+      "MissingPoster",
+      "StreetLight",
+      "Sidewalk",
+      "House",
+      "Tree",
+      "Leash",
+      "Collar",
+      "Sofa",
+      "Rug",
+      "TV",
+      "Phone",
+      "ToyDog",
+      "Table",
+      "CardboardBox",
+      "Counter",
+      "CashRegister",
+      "Button",
+      "DogCrate",
+      "ToyBall",
+      "Mirror",
+      "Sign",
+      "PawPrintDecal",
+      "Computer",
+      "Road",
+      "Bike",
+      "SchoolBuilding",
+      "ChainLinkFence",
+      "SoccerBall",
+      "ShadowMonster",
+      "Bleachers",
+      "Bicycle",
+      "Crate",
+      "DogCage",
+      "GlowEyes",
+      "Bicycle"
     ],
     "camera_patterns": [
-      "mcu -> ins -> ws -> low -> ecu -> two"
+      "ws -> mcu -> ins -> ecu -> two -> low -> high"
     ],
     "lighting_moods": [
+      "bright_day",
       "sunny",
-      "bright_day"
+      "night",
+      "clear"
     ],
     "visual_gags_and_fx": [
-      "crash_in",
-      "whoosh",
-      "boom"
+      "phone_call_ui",
+      "video_playback_ui",
+      "glowing_eyes",
+      "giant_shadow_creature"
     ]
-  }
+  },
+  "model_used": "gemini-3.5-flash-lite",
+  "frames_analyzed_count": 96,
+  "sheets_analyzed_count": 6
 }

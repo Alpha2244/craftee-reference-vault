@@ -1,9 +1,7 @@
 {
   "reel_id": "DgjNujsyBCA",
-  "frames_analyzed_count": 107,
-  "analysis_mode": "offline_deterministic_fallback",
-  "hook_formula": "Immediate 0-3s high-stakes visual hook with crash-in zoom",
-  "story_arc": "Fast hook -> escalating micro-beats -> sudden twist -> payoff",
+  "hook_formula": "A character holding cash and showing frustration in front of a house, instantly setting up a high-stakes monetary dilemma.",
+  "story_arc": "A boy attempts to buy expensive Christmas gifts and flowers for his crush by raising money through various absurd means, only to have his friends and rivals repeatedly out-maneuver him, culminating in a chaotic climax at the front door.",
   "pacing": {
     "words_per_sec": 3.1,
     "avg_cut_sec": 1.05,
@@ -11,65 +9,210 @@
   },
   "locations_and_objects": [
     {
-      "location_name": "House_Bedroom",
-      "season": "bright_day",
-      "weather": "clear",
-      "floor_color": "#ebcaa0",
-      "wall_color": "#fff4d6",
+      "location_name": "Street_Day",
+      "season": "winter",
+      "weather": "sunny",
+      "floor_color": "#8cce8c",
+      "wall_color": "#a0e0ff",
       "objects": [
-        "Bed",
-        "Desk",
-        "Closet",
-        "Rug",
-        "Lamp",
-        "Phone"
+        "Cash",
+        "DollarBill",
+        "Sidewalk",
+        "Grass",
+        "Tree",
+        "Bush",
+        "StreetLight",
+        "Mailbox",
+        "WhiteFence"
       ]
     },
     {
-      "location_name": "Street_Day",
-      "season": "summer",
+      "location_name": "Shop_Clothing",
+      "season": "winter",
       "weather": "sunny",
-      "floor_color": "#414652",
-      "wall_color": "#ffa07a",
+      "floor_color": "#f0c0d0",
+      "wall_color": "#ffffff",
       "objects": [
-        "Car",
-        "Bench",
+        "ShoppingBags",
+        "Curtains",
+        "Mannequin",
+        "ClothingRack",
+        "FittingRoomSign",
+        "Pillows",
+        "CashStack",
+        "CardboardBox"
+      ]
+    },
+    {
+      "location_name": "Classroom",
+      "season": "winter",
+      "weather": "sunny",
+      "floor_color": "#c8a268",
+      "wall_color": "#e0f0f8",
+      "objects": [
+        "Chalkboard",
+        "Desk",
+        "Chair",
+        "Bookshelf",
+        "Calendar",
+        "Poster",
+        "StarStudentsBoard",
+        "NoteCards",
+        "Backpack",
+        "DetentionSign"
+      ]
+    },
+    {
+      "location_name": "School_Hallway",
+      "season": "winter",
+      "weather": "sunny",
+      "floor_color": "#ffffff",
+      "wall_color": "#ffff00",
+      "objects": [
+        "Lockers",
+        "GoMaplesSign",
+        "PrincipalBadge",
+        "Cash",
+        "Backpack"
+      ]
+    },
+    {
+      "location_name": "Park",
+      "season": "winter",
+      "weather": "sunny",
+      "floor_color": "#8cce8c",
+      "wall_color": "#a0e0ff",
+      "objects": [
         "TrashCan",
-        "StreetLight",
-        "Crosswalk"
+        "Bench",
+        "Fountain",
+        "Path",
+        "Tree",
+        "DadsCardSign"
+      ]
+    },
+    {
+      "location_name": "Bakery",
+      "season": "winter",
+      "weather": "sunny",
+      "floor_color": "#ffffff",
+      "wall_color": "#ffb6c1",
+      "objects": [
+        "Cake",
+        "RoseBouquet",
+        "ChefHat",
+        "Counter",
+        "DisplayTable",
+        "GiftBox"
+      ]
+    },
+    {
+      "location_name": "House_LivingRoom",
+      "season": "winter",
+      "weather": "sunny",
+      "floor_color": "#f0c0d0",
+      "wall_color": "#ffffff",
+      "objects": [
+        "WelcomeMat",
+        "Wreath",
+        "ChristmasLights",
+        "HomeSweetHomeSign",
+        "Door",
+        "Table",
+        "Pillows",
+        "RoseBouquet",
+        "Cake",
+        "Slipper",
+        "Calendar"
       ]
     }
   ],
   "visual_style": {
     "environments_seen": [
-      "House_Bedroom",
       "Street_Day",
-      "Classroom"
+      "Shop_Clothing",
+      "Classroom",
+      "School_Hallway",
+      "Park",
+      "Bakery",
+      "House_LivingRoom"
     ],
     "seasons_and_weather": [
-      "bright_day",
-      "summer_sunny"
+      "winter",
+      "sunny"
     ],
     "all_objects_seen": [
-      "Bed",
-      "Desk",
-      "Closet",
-      "Car",
-      "Bench",
+      "Cash",
+      "DollarBill",
+      "Sidewalk",
+      "Grass",
+      "Tree",
+      "Bush",
+      "StreetLight",
+      "Mailbox",
+      "WhiteFence",
+      "ShoppingBags",
+      "Curtains",
+      "Mannequin",
+      "ClothingRack",
+      "FittingRoomSign",
+      "Pillows",
+      "CashStack",
+      "CardboardBox",
       "Chalkboard",
-      "Backpack"
+      "Desk",
+      "Chair",
+      "Bookshelf",
+      "Calendar",
+      "Poster",
+      "StarStudentsBoard",
+      "NoteCards",
+      "Backpack",
+      "DetentionSign",
+      "Lockers",
+      "GoMaplesSign",
+      "PrincipalBadge",
+      "TrashCan",
+      "Bench",
+      "Fountain",
+      "Path",
+      "DadsCardSign",
+      "Cake",
+      "RoseBouquet",
+      "ChefHat",
+      "Counter",
+      "DisplayTable",
+      "GiftBox",
+      "WelcomeMat",
+      "Wreath",
+      "ChristmasLights",
+      "HomeSweetHomeSign",
+      "Door",
+      "Table",
+      "Slipper"
     ],
     "camera_patterns": [
-      "mcu -> ins -> ws -> low -> ecu -> two"
+      "mcu",
+      "cu",
+      "ws",
+      "ecu",
+      "two-shot",
+      "over-the-shoulder"
     ],
     "lighting_moods": [
+      "bright_day",
       "sunny",
-      "bright_day"
+      "winter_snow"
     ],
     "visual_gags_and_fx": [
-      "crash_in",
-      "whoosh",
-      "boom"
+      "cash_flash",
+      "heart_eyes",
+      "shocked_face",
+      "slap",
+      "running_animation"
     ]
-  }
+  },
+  "model_used": "gemini-3.5-flash-lite",
+  "frames_analyzed_count": 107,
+  "sheets_analyzed_count": 7
 }

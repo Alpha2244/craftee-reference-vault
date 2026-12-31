@@ -1,9 +1,7 @@
 {
   "reel_id": "DgkEhBTSK_2",
-  "frames_analyzed_count": 81,
-  "analysis_mode": "offline_deterministic_fallback",
-  "hook_formula": "Immediate 0-3s high-stakes visual hook with crash-in zoom",
-  "story_arc": "Fast hook -> escalating micro-beats -> sudden twist -> payoff",
+  "hook_formula": "High-stakes competition reveal with giant scale rules and instant visual comedy",
+  "story_arc": "A high school principal announces a giant hide-and-seek contest with a GTA 6 prize. Contestants resize using height stations, hide in absurd spots (including as a janitor robot and under a giant cake), and the seeker searches the school floor by floor before discovering the winner disguised as the school giraffe mascot.",
   "pacing": {
     "words_per_sec": 3.1,
     "avg_cut_sec": 1.22,
@@ -11,65 +9,194 @@
   },
   "locations_and_objects": [
     {
-      "location_name": "House_Bedroom",
+      "location_name": "Gymnasium_HeightStation",
       "season": "bright_day",
       "weather": "clear",
-      "floor_color": "#ebcaa0",
-      "wall_color": "#fff4d6",
+      "floor_color": "#C68B59",
+      "wall_color": "#00A896",
       "objects": [
-        "Bed",
-        "Desk",
-        "Closet",
-        "Rug",
-        "Lamp",
-        "Phone"
+        "HeightStationBooth",
+        "HeightMeasuringScale",
+        "DigitalDisplayScreen",
+        "ButtonPanel",
+        "SeekerBadge"
       ]
     },
     {
-      "location_name": "Street_Day",
+      "location_name": "Gymnasium_Stage",
+      "season": "bright_day",
+      "weather": "clear",
+      "floor_color": "#C68B59",
+      "wall_color": "#B80000",
+      "objects": [
+        "RedStageCurtain",
+        "WoodenPodium",
+        "Microphone",
+        "PrizeWheel",
+        "GameConsoleBox",
+        "Gta6GameBox",
+        "DisplayStand",
+        "CurtainBoard"
+      ]
+    },
+    {
+      "location_name": "Gymnasium_Court",
+      "season": "bright_day",
+      "weather": "clear",
+      "floor_color": "#D29054",
+      "wall_color": "#00A896",
+      "objects": [
+        "BasketballCourtFloor",
+        "WoodenBleachers",
+        "ChampionshipBanner",
+        "TrafficCones",
+        "RobotVacuum",
+        "CautionWetFloorSign",
+        "ChargingStation",
+        "CeilingLights",
+        "OverheadBeams",
+        "GiantCakeProp"
+      ]
+    },
+    {
+      "location_name": "School_Hallway",
+      "season": "bright_day",
+      "weather": "clear",
+      "floor_color": "#999999",
+      "wall_color": "#EFEFEF",
+      "objects": [
+        "BlueLockers",
+        "DigitalCountdownTimer",
+        "RedAlarmLight",
+        "TealDoubleDoors",
+        "YellowStaircase",
+        "GiraffeMascotSuit",
+        "GiraffeHead"
+      ]
+    },
+    {
+      "location_name": "School_Library",
+      "season": "bright_day",
+      "weather": "clear",
+      "floor_color": "#1E50A2",
+      "wall_color": "#FFFFFF",
+      "objects": [
+        "WoodenBookshelf",
+        "Books",
+        "WoodenStudyDesk",
+        "WoodenChair",
+        "GiraffePlush"
+      ]
+    },
+    {
+      "location_name": "School_Rooftop",
+      "season": "bright_day",
+      "weather": "clear",
+      "floor_color": "#888888",
+      "wall_color": "#87CEEB",
+      "objects": [
+        "BrickWallBuilding",
+        "RoofExitDoor",
+        "MetalSafetyFence",
+        "PineTree"
+      ]
+    },
+    {
+      "location_name": "Outdoor_SoccerField",
       "season": "summer",
       "weather": "sunny",
-      "floor_color": "#414652",
-      "wall_color": "#ffa07a",
+      "floor_color": "#4EA64D",
+      "wall_color": "#87CEEB",
       "objects": [
-        "Car",
-        "Bench",
-        "TrashCan",
-        "StreetLight",
-        "Crosswalk"
+        "SoccerNet",
+        "SoccerFieldMarkings",
+        "GrassField",
+        "PineTree"
       ]
     }
   ],
   "visual_style": {
     "environments_seen": [
-      "House_Bedroom",
-      "Street_Day",
-      "Classroom"
+      "Gymnasium_HeightStation",
+      "Gymnasium_Stage",
+      "Gymnasium_Court",
+      "School_Hallway",
+      "School_Library",
+      "School_Rooftop",
+      "Outdoor_SoccerField"
     ],
     "seasons_and_weather": [
       "bright_day",
-      "summer_sunny"
+      "clear",
+      "summer",
+      "sunny"
     ],
     "all_objects_seen": [
-      "Bed",
-      "Desk",
-      "Closet",
-      "Car",
-      "Bench",
-      "Chalkboard",
-      "Backpack"
+      "HeightStationBooth",
+      "HeightMeasuringScale",
+      "DigitalDisplayScreen",
+      "ButtonPanel",
+      "SeekerBadge",
+      "RedStageCurtain",
+      "WoodenPodium",
+      "Microphone",
+      "PrizeWheel",
+      "GameConsoleBox",
+      "Gta6GameBox",
+      "DisplayStand",
+      "CurtainBoard",
+      "BasketballCourtFloor",
+      "WoodenBleachers",
+      "ChampionshipBanner",
+      "TrafficCones",
+      "RobotVacuum",
+      "CautionWetFloorSign",
+      "ChargingStation",
+      "CeilingLights",
+      "OverheadBeams",
+      "GiantCakeProp",
+      "BlueLockers",
+      "DigitalCountdownTimer",
+      "RedAlarmLight",
+      "TealDoubleDoors",
+      "YellowStaircase",
+      "GiraffeMascotSuit",
+      "GiraffeHead",
+      "WoodenBookshelf",
+      "Books",
+      "WoodenStudyDesk",
+      "WoodenChair",
+      "GiraffePlush",
+      "BrickWallBuilding",
+      "RoofExitDoor",
+      "MetalSafetyFence",
+      "PineTree",
+      "SoccerNet",
+      "SoccerFieldMarkings",
+      "GrassField"
     ],
     "camera_patterns": [
-      "mcu -> ins -> ws -> low -> ecu -> two"
+      "mcu",
+      "ws",
+      "ecu",
+      "low",
+      "ins",
+      "two"
     ],
     "lighting_moods": [
+      "bright_day",
       "sunny",
-      "bright_day"
+      "clear"
     ],
     "visual_gags_and_fx": [
       "crash_in",
-      "whoosh",
-      "boom"
+      "height_scaling_shrink_grow",
+      "robot_vacuum_mount",
+      "giant_cake_hiding",
+      "mascot_disguise_reveal"
     ]
-  }
+  },
+  "model_used": "gemini-3.6-flash",
+  "frames_analyzed_count": 81,
+  "sheets_analyzed_count": 6
 }
