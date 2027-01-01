@@ -1,75 +1,293 @@
 {
   "reel_id": "DgkgC3Lybxr",
-  "frames_analyzed_count": 120,
-  "analysis_mode": "offline_deterministic_fallback",
-  "hook_formula": "Immediate 0-3s high-stakes visual hook with crash-in zoom",
-  "story_arc": "Fast hook -> escalating micro-beats -> sudden twist -> payoff",
+  "hook_formula": "Rapid montage showing that birthday wishes in this world always come true immediately, leading into the protagonist blowing out his candle.",
+  "story_arc": "After seeing everyone get their exact birthday wish granted, Peter wishes to restart life, only to wake up reborn as a newborn baby whose parents are his high school bully Ash and his crush Rose. He endures baby life, attempts to text his best friend, roasts Ash on his 1st birthday, blows out another candle, and wakes up as an adult holding baby Ash as his own son.",
   "pacing": {
-    "words_per_sec": 3.1,
-    "avg_cut_sec": 1.19,
+    "words_per_sec": 2.8,
+    "avg_cut_sec": 1.18,
     "total_cuts": 120
   },
   "locations_and_objects": [
     {
-      "location_name": "House_Bedroom",
-      "season": "bright_day",
+      "location_name": "DiningRoom_Birthday",
+      "season": "summer",
       "weather": "clear",
-      "floor_color": "#ebcaa0",
-      "wall_color": "#fff4d6",
+      "floor_color": "#d6be96",
+      "wall_color": "#b8ddb0",
       "objects": [
-        "Bed",
-        "Desk",
-        "Closet",
-        "Rug",
-        "Lamp",
-        "Phone"
+        "DiningTable",
+        "PinkTablecloth",
+        "BirthdayCake",
+        "LitCandles",
+        "CakeNumber8",
+        "CakeNumber7",
+        "PaperPlate",
+        "BlueCup",
+        "PinkCup",
+        "PartyHat",
+        "GiftBox",
+        "RibbonBow",
+        "WishBubble"
       ]
     },
     {
-      "location_name": "Street_Day",
+      "location_name": "School_PrincipalsOffice",
+      "season": "bright_day",
+      "weather": "sunny",
+      "floor_color": "#5c3a21",
+      "wall_color": "#7bb57b",
+      "objects": [
+        "PrincipalDesk",
+        "DeskNameplate",
+        "MiniBirthdayCake",
+        "Candle50",
+        "PaperStack",
+        "IDBadgeLanyard",
+        "OfficeChair",
+        "WindowFrame"
+      ]
+    },
+    {
+      "location_name": "Boy_Bedroom",
+      "season": "bright_day",
+      "weather": "clear",
+      "floor_color": "#8c6239",
+      "wall_color": "#ffe875",
+      "objects": [
+        "StudyDesk",
+        "BlueTableRunner",
+        "HomeworkPaperTowers",
+        "ChocolateBirthdayCake",
+        "Candle6",
+        "Candle7",
+        "PinkCup",
+        "DeskChair"
+      ]
+    },
+    {
+      "location_name": "School_Classroom",
+      "season": "bright_day",
+      "weather": "sunny",
+      "floor_color": "#c2a677",
+      "wall_color": "#3da89c",
+      "objects": [
+        "StudentDesk",
+        "DeskDividerBlue",
+        "WoodenChair",
+        "Chalkboard",
+        "ChalkTextHappyBPeter",
+        "MathRocksPoster",
+        "NoticeBoardPins",
+        "BirthdayCupcake",
+        "CandleSingle",
+        "StrawberryTopper",
+        "WindowPane"
+      ]
+    },
+    {
+      "location_name": "Hospital_Room",
+      "season": "bright_day",
+      "weather": "clear",
+      "floor_color": "#f0f2f5",
+      "wall_color": "#ffffff",
+      "objects": [
+        "HospitalBed",
+        "WhiteMattress",
+        "BlueHospitalBlanket",
+        "HeartRateMonitor",
+        "IVPoleLine",
+        "PatientGown",
+        "BabyFeedingBottle",
+        "Number1DadBalloon",
+        "WoodenDoor",
+        "DoorHandleSilver",
+        "BurpCuddleWallSign",
+        "BedsideTable",
+        "FlowerVase"
+      ]
+    },
+    {
+      "location_name": "Street_Suburban",
       "season": "summer",
       "weather": "sunny",
-      "floor_color": "#414652",
-      "wall_color": "#ffa07a",
+      "floor_color": "#a8a8a8",
+      "wall_color": "#90caf9",
       "objects": [
-        "Car",
-        "Bench",
-        "TrashCan",
-        "StreetLight",
-        "Crosswalk"
+        "SuburbanHouse",
+        "ConcreteDriveway",
+        "SedanCarPinkRed",
+        "GreenLawn",
+        "WoodenFencePost",
+        "RoadAsphalt",
+        "YellowStreetLine"
+      ]
+    },
+    {
+      "location_name": "House_Kitchen",
+      "season": "bright_day",
+      "weather": "clear",
+      "floor_color": "#e0f2fe",
+      "wall_color": "#fffde7",
+      "objects": [
+        "CheckeredTileFloor",
+        "WoodenDiningTable",
+        "DiningChair",
+        "BabyHighChair",
+        "Cheeseburger",
+        "SodaCupStraw",
+        "PaperTakeoutBag",
+        "ElectricityBillDocument",
+        "KitchenCabinetCounter",
+        "BirthdayCakeNumber1",
+        "LitBirthdayCandles",
+        "BalloonBouquet",
+        "YellowPendantLamp"
+      ]
+    },
+    {
+      "location_name": "School_Hallway",
+      "season": "bright_day",
+      "weather": "clear",
+      "floor_color": "#dbeafe",
+      "wall_color": "#f8fafc",
+      "objects": [
+        "CheckeredTileFloor",
+        "BlueLockers",
+        "SchoolExitDoor",
+        "CashStackMoney"
+      ]
+    },
+    {
+      "location_name": "House_Nursery",
+      "season": "bright_day",
+      "weather": "clear",
+      "floor_color": "#c2a677",
+      "wall_color": "#f0fdf4",
+      "objects": [
+        "BabyCribCot",
+        "PinkBabyMattress",
+        "TealRug",
+        "RedDoor",
+        "BrassDoorknob",
+        "Doormat",
+        "JanuaryWallCalendar",
+        "Bookshelf",
+        "Smartphone",
+        "TextChatBubble"
+      ]
+    },
+    {
+      "location_name": "House_LivingRoom",
+      "season": "bright_day",
+      "weather": "clear",
+      "floor_color": "#5eead4",
+      "wall_color": "#f0fdf4",
+      "objects": [
+        "FoamPlayMatAlphabet",
+        "BuildingBlocksAlphabet",
+        "BabyWipesBox",
+        "ChalkboardWhiteboard",
+        "TealAreaRug"
       ]
     }
   ],
   "visual_style": {
     "environments_seen": [
-      "House_Bedroom",
-      "Street_Day",
-      "Classroom"
+      "DiningRoom_Birthday",
+      "School_PrincipalsOffice",
+      "Boy_Bedroom",
+      "School_Classroom",
+      "Hospital_Room",
+      "Street_Suburban",
+      "House_Kitchen",
+      "School_Hallway",
+      "House_Nursery",
+      "House_LivingRoom"
     ],
     "seasons_and_weather": [
+      "summer",
       "bright_day",
-      "summer_sunny"
+      "sunny",
+      "clear"
     ],
     "all_objects_seen": [
-      "Bed",
-      "Desk",
-      "Closet",
-      "Car",
-      "Bench",
+      "DiningTable",
+      "PinkTablecloth",
+      "BirthdayCake",
+      "LitCandles",
+      "CakeNumber8",
+      "CakeNumber7",
+      "CakeNumber6",
+      "CakeNumber1",
+      "PaperPlate",
+      "BlueCup",
+      "PinkCup",
+      "PartyHat",
+      "GiftBox",
+      "RibbonBow",
+      "WishBubble",
+      "PrincipalDesk",
+      "DeskNameplate",
+      "MiniBirthdayCake",
+      "Candle50",
+      "PaperStack",
+      "IDBadgeLanyard",
+      "HomeworkPaperTowers",
+      "StudentDesk",
+      "DeskDividerBlue",
       "Chalkboard",
-      "Backpack"
+      "MathRocksPoster",
+      "BirthdayCupcake",
+      "StrawberryTopper",
+      "HospitalBed",
+      "WhiteMattress",
+      "BlueHospitalBlanket",
+      "HeartRateMonitor",
+      "PatientGown",
+      "BabyFeedingBottle",
+      "Number1DadBalloon",
+      "BurpCuddleWallSign",
+      "SuburbanHouse",
+      "SedanCarPinkRed",
+      "CheckeredTileFloor",
+      "BabyHighChair",
+      "Cheeseburger",
+      "SodaCupStraw",
+      "PaperTakeoutBag",
+      "ElectricityBillDocument",
+      "BlueLockers",
+      "CashStackMoney",
+      "BabyCribCot",
+      "TealRug",
+      "RedDoor",
+      "JanuaryWallCalendar",
+      "Smartphone",
+      "FoamPlayMatAlphabet",
+      "BuildingBlocksAlphabet",
+      "BabyWipesBox",
+      "BalloonBouquet"
     ],
     "camera_patterns": [
-      "mcu -> ins -> ws -> low -> ecu -> two"
+      "cu -> mcu -> ecu -> cut_away -> pov -> two_shot -> reaction -> crash_zoom"
     ],
     "lighting_moods": [
+      "bright_day",
       "sunny",
-      "bright_day"
+      "hospital_clinical_white",
+      "warm_indoor",
+      "fade_to_black"
     ],
     "visual_gags_and_fx": [
-      "crash_in",
-      "whoosh",
-      "boom"
+      "speech_wish_popup",
+      "blowing_candle_smoke",
+      "fade_to_black_transition",
+      "tears_crying_stream_fx",
+      "phone_screen_ui_overlay",
+      "paper_bill_ui_card_overlay",
+      "sparkle_diamond_eyes"
     ]
-  }
+  },
+  "model_used": "gemini-3.8-flash",
+  "frames_analyzed_count": 120,
+  "sheets_analyzed_count": 8
 }

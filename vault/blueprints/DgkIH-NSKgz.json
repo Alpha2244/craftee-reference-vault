@@ -1,9 +1,7 @@
 {
   "reel_id": "DgkIH-NSKgz",
-  "frames_analyzed_count": 146,
-  "analysis_mode": "offline_deterministic_fallback",
-  "hook_formula": "Immediate 0-3s high-stakes visual hook with crash-in zoom",
-  "story_arc": "Fast hook -> escalating micro-beats -> sudden twist -> payoff",
+  "hook_formula": "Dramatic opening showing a boy confined to a wheelchair by a sinister doctor who claims he is too sick to walk.",
+  "story_arc": "Gneef is kept trapped in a wheelchair by Dr. Finch under the guise of an illness. Upon sneaking into the doctor's study, Gneef discovers secret patient files revealing he is being raised as an unsuspecting heart donor for Eli. Gneef secretly trains his legs, sneaks down into the underground surgical lab, tricking the doctor into slipping on spilled coffee and pills, successfully freeing himself and standing up.",
   "pacing": {
     "words_per_sec": 3.1,
     "avg_cut_sec": 1.14,
@@ -11,65 +9,250 @@
   },
   "locations_and_objects": [
     {
-      "location_name": "House_Bedroom",
+      "location_name": "Hospital_Room",
       "season": "bright_day",
       "weather": "clear",
-      "floor_color": "#ebcaa0",
-      "wall_color": "#fff4d6",
+      "floor_color": "#D9D5C7",
+      "wall_color": "#EBE5D8",
       "objects": [
-        "Bed",
-        "Desk",
-        "Closet",
-        "Rug",
-        "Lamp",
-        "Phone"
+        "HospitalBed",
+        "HeartMonitor",
+        "Balloon",
+        "IVPole",
+        "Stethoscope",
+        "BabyCrib",
+        "Blanket"
       ]
     },
     {
-      "location_name": "Street_Day",
-      "season": "summer",
-      "weather": "sunny",
-      "floor_color": "#414652",
-      "wall_color": "#ffa07a",
+      "location_name": "House_LivingRoom",
+      "season": "winter",
+      "weather": "snowing",
+      "floor_color": "#8B5A2B",
+      "wall_color": "#F5E6D3",
       "objects": [
-        "Car",
-        "Bench",
-        "TrashCan",
-        "StreetLight",
-        "Crosswalk"
+        "Wheelchair",
+        "ChristmasTree",
+        "Wreath",
+        "Sofa",
+        "CoffeeTable",
+        "Clock",
+        "WallArt",
+        "Lamp",
+        "CoatRack",
+        "Door",
+        "PillBottle"
+      ]
+    },
+    {
+      "location_name": "House_Exterior",
+      "season": "winter",
+      "weather": "snowing",
+      "floor_color": "#7A695B",
+      "wall_color": "#2C3E50",
+      "objects": [
+        "PorchRailing",
+        "HouseDoor",
+        "WallLantern",
+        "Stairs",
+        "Wheelchair",
+        "Ramp",
+        "GardenPlants",
+        "Window",
+        "HouseFacade"
+      ]
+    },
+    {
+      "location_name": "House_Kitchen",
+      "season": "winter",
+      "weather": "clear",
+      "floor_color": "#5C3A21",
+      "wall_color": "#839973",
+      "objects": [
+        "Refrigerator",
+        "CoffeeMaker",
+        "CoffeeMug",
+        "KitchenCounter",
+        "FruitBowl",
+        "PillJar",
+        "SpilledLiquid",
+        "Sink"
+      ]
+    },
+    {
+      "location_name": "House_Bathroom",
+      "season": "bright_day",
+      "weather": "clear",
+      "floor_color": "#D4CFCA",
+      "wall_color": "#EADFC9",
+      "objects": [
+        "BathroomSink",
+        "Faucet",
+        "Mirror",
+        "PillJar",
+        "SoapDispenser",
+        "Countertop"
+      ]
+    },
+    {
+      "location_name": "Gneef_Bedroom",
+      "season": "autumn",
+      "weather": "clear",
+      "floor_color": "#7A3B2E",
+      "wall_color": "#E6CDA3",
+      "objects": [
+        "Calendar",
+        "Bed",
+        "PillBottle",
+        "SpaceExplorersPoster",
+        "ChampionsPoster",
+        "Wheelchair",
+        "Nightstand",
+        "DeskLamp",
+        "LevelUpSign",
+        "Socks"
+      ]
+    },
+    {
+      "location_name": "Doctor_Office_Study",
+      "season": "winter",
+      "weather": "night",
+      "floor_color": "#6A3E26",
+      "wall_color": "#3A4C68",
+      "objects": [
+        "Desk",
+        "DeskLamp",
+        "PatientFile",
+        "Calendar",
+        "Blinds",
+        "Window",
+        "Bookshelf",
+        "CoolerBox",
+        "Wheelchair"
+      ]
+    },
+    {
+      "location_name": "Secret_Lab_Basement",
+      "season": "winter",
+      "weather": "clear",
+      "floor_color": "#4D7C75",
+      "wall_color": "#5C8D85",
+      "objects": [
+        "OperatingTable",
+        "OverheadSurgicalLight",
+        "Wheelchair",
+        "MedicalCabinet",
+        "CoffeeMug",
+        "Scalpel",
+        "Syringe",
+        "Tray",
+        "StorageBins",
+        "FloorDrain",
+        "PillBottle"
       ]
     }
   ],
   "visual_style": {
     "environments_seen": [
-      "House_Bedroom",
-      "Street_Day",
-      "Classroom"
+      "Hospital_Room",
+      "House_LivingRoom",
+      "House_Exterior",
+      "House_Kitchen",
+      "House_Bathroom",
+      "Gneef_Bedroom",
+      "Doctor_Office_Study",
+      "Secret_Lab_Basement"
     ],
     "seasons_and_weather": [
+      "winter",
+      "autumn",
       "bright_day",
-      "summer_sunny"
+      "snowing",
+      "clear",
+      "night"
     ],
     "all_objects_seen": [
+      "HospitalBed",
+      "HeartMonitor",
+      "Balloon",
+      "IVPole",
+      "Stethoscope",
+      "BabyCrib",
+      "Blanket",
+      "Wheelchair",
+      "ChristmasTree",
+      "Wreath",
+      "Sofa",
+      "CoffeeTable",
+      "Clock",
+      "WallArt",
+      "Lamp",
+      "CoatRack",
+      "Door",
+      "PillBottle",
+      "PorchRailing",
+      "HouseDoor",
+      "WallLantern",
+      "Stairs",
+      "Ramp",
+      "GardenPlants",
+      "Window",
+      "HouseFacade",
+      "Refrigerator",
+      "CoffeeMaker",
+      "CoffeeMug",
+      "KitchenCounter",
+      "FruitBowl",
+      "PillJar",
+      "SpilledLiquid",
+      "Sink",
+      "BathroomSink",
+      "Faucet",
+      "Mirror",
+      "SoapDispenser",
+      "Countertop",
+      "Calendar",
       "Bed",
+      "SpaceExplorersPoster",
+      "ChampionsPoster",
+      "Nightstand",
+      "DeskLamp",
+      "LevelUpSign",
+      "Socks",
       "Desk",
-      "Closet",
-      "Car",
-      "Bench",
-      "Chalkboard",
-      "Backpack"
+      "PatientFile",
+      "Blinds",
+      "Bookshelf",
+      "CoolerBox",
+      "OperatingTable",
+      "OverheadSurgicalLight",
+      "MedicalCabinet",
+      "Scalpel",
+      "Syringe",
+      "Tray",
+      "StorageBins",
+      "FloorDrain"
     ],
     "camera_patterns": [
-      "mcu -> ins -> ws -> low -> ecu -> two"
+      "mcu -> ins -> ws -> low -> ecu -> two -> close_up -> top_down"
     ],
     "lighting_moods": [
+      "bright_day",
       "sunny",
-      "bright_day"
+      "winter_snow",
+      "sunset",
+      "night",
+      "eerie_teal"
     ],
     "visual_gags_and_fx": [
-      "crash_in",
-      "whoosh",
-      "boom"
+      "red_rage_glow",
+      "calendar_date_circle",
+      "level_up_banner",
+      "slip_and_fall_thud",
+      "heart_monitor_flatline"
     ]
-  }
+  },
+  "model_used": "gemini-3.6-flash",
+  "frames_analyzed_count": 146,
+  "sheets_analyzed_count": 10
 }

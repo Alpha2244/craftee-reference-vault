@@ -1,75 +1,93 @@
 {
   "reel_id": "DgkqVKlyNAH",
-  "frames_analyzed_count": 79,
-  "analysis_mode": "offline_deterministic_fallback",
-  "hook_formula": "Immediate 0-3s high-stakes visual hook with crash-in zoom",
-  "story_arc": "Fast hook -> escalating micro-beats -> sudden twist -> payoff",
+  "hook_formula": "Sentient vending machine reveals a horrifying gray hand living beneath its coin tray",
+  "story_arc": "A sentient vending machine befriends a girl named Sami, protects her when a monster hand grabs her, and helps her crush it under pretzel bags before it mysteriously returns",
   "pacing": {
-    "words_per_sec": 3.1,
-    "avg_cut_sec": 1.75,
+    "words_per_sec": 3.0,
+    "avg_cut_sec": 1.7,
     "total_cuts": 79
   },
   "locations_and_objects": [
     {
-      "location_name": "House_Bedroom",
+      "location_name": "Hospital_WaitingRoom",
       "season": "bright_day",
       "weather": "clear",
-      "floor_color": "#ebcaa0",
-      "wall_color": "#fff4d6",
+      "floor_color": "#e6ebed",
+      "wall_color": "#d9d5c7",
       "objects": [
-        "Bed",
-        "Desk",
-        "Closet",
-        "Rug",
-        "Lamp",
-        "Phone"
-      ]
-    },
-    {
-      "location_name": "Street_Day",
-      "season": "summer",
-      "weather": "sunny",
-      "floor_color": "#414652",
-      "wall_color": "#ffa07a",
-      "objects": [
-        "Car",
-        "Bench",
+        "VendingMachine",
+        "WallClock",
+        "WaitingChairs",
+        "ReceptionDesk",
+        "OfficeChair",
+        "Wheelchair",
+        "PottedPlant",
+        "FramedArt",
+        "WallPoster",
+        "FluorescentCeilingLight",
         "TrashCan",
-        "StreetLight",
-        "Crosswalk"
+        "PretzelBag",
+        "SnackBag",
+        "SodaCan",
+        "CoinStack",
+        "SilverCoin",
+        "MonsterHand",
+        "YellowCoinBox",
+        "Notebook"
       ]
     }
   ],
   "visual_style": {
     "environments_seen": [
-      "House_Bedroom",
-      "Street_Day",
-      "Classroom"
+      "Hospital_WaitingRoom"
     ],
     "seasons_and_weather": [
-      "bright_day",
-      "summer_sunny"
-    ],
-    "all_objects_seen": [
-      "Bed",
-      "Desk",
-      "Closet",
-      "Car",
-      "Bench",
-      "Chalkboard",
-      "Backpack"
-    ],
-    "camera_patterns": [
-      "mcu -> ins -> ws -> low -> ecu -> two"
-    ],
-    "lighting_moods": [
-      "sunny",
+      "indoor",
+      "night",
       "bright_day"
     ],
+    "all_objects_seen": [
+      "VendingMachine",
+      "WallClock",
+      "WaitingChairs",
+      "ReceptionDesk",
+      "OfficeChair",
+      "Wheelchair",
+      "PottedPlant",
+      "FramedArt",
+      "WallPoster",
+      "FluorescentCeilingLight",
+      "TrashCan",
+      "PretzelBag",
+      "SnackBag",
+      "SodaCan",
+      "CoinStack",
+      "SilverCoin",
+      "MonsterHand",
+      "YellowCoinBox",
+      "Notebook"
+    ],
+    "camera_patterns": [
+      "low_angle_dutch",
+      "worm_eye_view",
+      "medium_close_up",
+      "extreme_close_up",
+      "wide_establishing",
+      "high_angle_tilt"
+    ],
+    "lighting_moods": [
+      "dim_hospital_night",
+      "harsh_fluorescent_indoor",
+      "bright_day_interior"
+    ],
     "visual_gags_and_fx": [
-      "crash_in",
-      "whoosh",
-      "boom"
+      "vending_face_expression_morph",
+      "creepy_stretching_hand_rig",
+      "coin_slot_drop_fx",
+      "tumbling_snack_avalanche"
     ]
-  }
+  },
+  "model_used": "gemini-3.8-flash",
+  "frames_analyzed_count": 79,
+  "sheets_analyzed_count": 5
 }

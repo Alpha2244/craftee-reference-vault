@@ -1,9 +1,7 @@
 {
   "reel_id": "DgkRD8KSWaZ",
-  "frames_analyzed_count": 168,
-  "analysis_mode": "offline_deterministic_fallback",
-  "hook_formula": "Immediate 0-3s high-stakes visual hook with crash-in zoom",
-  "story_arc": "Fast hook -> escalating micro-beats -> sudden twist -> payoff",
+  "hook_formula": "A spinning globe with a face and blue hair sits in a classroom on the last day of school, capturing immediate attention.",
+  "story_arc": "The students in a classroom examine a vintage globe, imagining different locations around the world. A girl visits her grandmother in a tropical beach house, and later contemplates traveling, before returning to the classroom adventure.",
   "pacing": {
     "words_per_sec": 3.1,
     "avg_cut_sec": 0.88,
@@ -11,65 +9,153 @@
   },
   "locations_and_objects": [
     {
-      "location_name": "House_Bedroom",
-      "season": "bright_day",
-      "weather": "clear",
-      "floor_color": "#ebcaa0",
-      "wall_color": "#fff4d6",
+      "location_name": "Classroom",
+      "season": "winter",
+      "weather": "snowing",
+      "floor_color": "#d4a373",
+      "wall_color": "#fefae0",
       "objects": [
-        "Bed",
+        "Globe",
         "Desk",
-        "Closet",
-        "Rug",
-        "Lamp",
-        "Phone"
+        "Chair",
+        "Chalkboard",
+        "Lockers",
+        "PencilSharpener",
+        "Bookshelf",
+        "StorageBin",
+        "Laptop",
+        "Pencil",
+        "Backpack"
       ]
     },
     {
-      "location_name": "Street_Day",
+      "location_name": "Park_Winter",
+      "season": "winter",
+      "weather": "snowing",
+      "floor_color": "#ffffff",
+      "wall_color": "#a8dadc",
+      "objects": [
+        "Penguin",
+        "SnowCoveredRock",
+        "Flag"
+      ]
+    },
+    {
+      "location_name": "Beach_House",
       "season": "summer",
       "weather": "sunny",
-      "floor_color": "#414652",
-      "wall_color": "#ffa07a",
+      "floor_color": "#f4a261",
+      "wall_color": "#e9c46a",
       "objects": [
-        "Car",
-        "Bench",
-        "TrashCan",
-        "StreetLight",
-        "Crosswalk"
+        "PalmTree",
+        "WoodenHut",
+        "Broom",
+        "Chair",
+        "Table",
+        "Pan",
+        "FoodPlate",
+        "WovenBracelet"
+      ]
+    },
+    {
+      "location_name": "House_LivingRoom",
+      "season": "autumn",
+      "weather": "night",
+      "floor_color": "#bc6c25",
+      "wall_color": "#dda15e",
+      "objects": [
+        "Sofa",
+        "CoffeeTable",
+        "Phone",
+        "GlassOfWater",
+        "Laptop",
+        "FloorLamp",
+        "Painting"
+      ]
+    },
+    {
+      "location_name": "Shop",
+      "season": "bright_day",
+      "weather": "clear",
+      "floor_color": "#e76f51",
+      "wall_color": "#264653",
+      "objects": [
+        "FlightsTicketSign",
+        "TicketCounter"
       ]
     }
   ],
   "visual_style": {
     "environments_seen": [
-      "House_Bedroom",
-      "Street_Day",
-      "Classroom"
+      "Classroom",
+      "Park_Winter",
+      "Beach_House",
+      "House_LivingRoom",
+      "Shop"
     ],
     "seasons_and_weather": [
+      "winter",
+      "summer",
+      "autumn",
       "bright_day",
-      "summer_sunny"
+      "snowing",
+      "sunny",
+      "night"
     ],
     "all_objects_seen": [
-      "Bed",
+      "Globe",
       "Desk",
-      "Closet",
-      "Car",
-      "Bench",
+      "Chair",
       "Chalkboard",
-      "Backpack"
+      "Lockers",
+      "PencilSharpener",
+      "Bookshelf",
+      "StorageBin",
+      "Laptop",
+      "Pencil",
+      "Backpack",
+      "Penguin",
+      "SnowCoveredRock",
+      "Flag",
+      "PalmTree",
+      "WoodenHut",
+      "Broom",
+      "Table",
+      "Pan",
+      "FoodPlate",
+      "WovenBracelet",
+      "Sofa",
+      "CoffeeTable",
+      "Phone",
+      "GlassOfWater",
+      "FloorLamp",
+      "Painting",
+      "FlightsTicketSign",
+      "TicketCounter"
     ],
     "camera_patterns": [
-      "mcu -> ins -> ws -> low -> ecu -> two"
+      "mcu",
+      "ins",
+      "ws",
+      "low",
+      "ecu",
+      "two"
     ],
     "lighting_moods": [
+      "bright_day",
       "sunny",
-      "bright_day"
+      "winter_snow",
+      "sunset",
+      "night"
     ],
     "visual_gags_and_fx": [
-      "crash_in",
-      "whoosh",
-      "boom"
+      "crown_zoom",
+      "snowflakes",
+      "smoke",
+      "pencil_sharpening_sparks"
     ]
-  }
+  },
+  "model_used": "gemini-3.5-flash-lite",
+  "frames_analyzed_count": 168,
+  "sheets_analyzed_count": 11
 }

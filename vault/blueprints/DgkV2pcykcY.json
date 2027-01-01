@@ -1,9 +1,7 @@
 {
   "reel_id": "DgkV2pcykcY",
-  "frames_analyzed_count": 38,
-  "analysis_mode": "offline_deterministic_fallback",
-  "hook_formula": "Immediate 0-3s high-stakes visual hook with crash-in zoom",
-  "story_arc": "Fast hook -> escalating micro-beats -> sudden twist -> payoff",
+  "hook_formula": "Starts with a high-intensity zombie chase sequence to immediately establish the post-apocalyptic stakes.",
+  "story_arc": "The narrative follows a group of survivors in a post-apocalyptic world, detailing their life in a bunker, their journey across a broken bridge in a school bus, and the eventual collapse of their situation, ending with a reflective scene in their shelter.",
   "pacing": {
     "words_per_sec": 3.1,
     "avg_cut_sec": 3.38,
@@ -11,65 +9,129 @@
   },
   "locations_and_objects": [
     {
-      "location_name": "House_Bedroom",
-      "season": "bright_day",
-      "weather": "clear",
-      "floor_color": "#ebcaa0",
-      "wall_color": "#fff4d6",
+      "location_name": "Street_Ruins",
+      "season": "summer",
+      "weather": "sunny",
+      "floor_color": "#5e5a52",
+      "wall_color": "#7a8a99",
       "objects": [
-        "Bed",
-        "Desk",
-        "Closet",
-        "Rug",
-        "Lamp",
-        "Phone"
+        "Zombie",
+        "Debris",
+        "BrokenBuilding",
+        "StreetLight"
       ]
     },
     {
-      "location_name": "Street_Day",
+      "location_name": "Bridge_Ruins",
       "season": "summer",
-      "weather": "sunny",
-      "floor_color": "#414652",
-      "wall_color": "#ffa07a",
+      "weather": "sunset",
+      "floor_color": "#3d3831",
+      "wall_color": "#d67a5c",
       "objects": [
-        "Car",
-        "Bench",
-        "TrashCan",
-        "StreetLight",
-        "Crosswalk"
+        "SchoolBus",
+        "BridgeCable",
+        "ConcreteBarrier",
+        "TrafficCone",
+        "ZombieHorde"
+      ]
+    },
+    {
+      "location_name": "Bunker_Exterior",
+      "season": "summer",
+      "weather": "sunset",
+      "floor_color": "#8c7b6d",
+      "wall_color": "#4a4a4a",
+      "objects": [
+        "WorkshopDoor",
+        "LaundryLine",
+        "Fence",
+        "Signage",
+        "Crate"
+      ]
+    },
+    {
+      "location_name": "Bunker_Interior",
+      "season": "summer",
+      "weather": "night",
+      "floor_color": "#d2b48c",
+      "wall_color": "#a0a0a0",
+      "objects": [
+        "Chalkboard",
+        "BunkBed",
+        "Table",
+        "Chair",
+        "Bowl",
+        "Food",
+        "Shelf",
+        "LightBulb"
+      ]
+    },
+    {
+      "location_name": "SchoolBus_Interior",
+      "season": "summer",
+      "weather": "night",
+      "floor_color": "#4a6b4a",
+      "wall_color": "#f0e68c",
+      "objects": [
+        "BusSeat",
+        "SteeringWheel",
+        "Dashboard",
+        "Window",
+        "Passenger"
       ]
     }
   ],
   "visual_style": {
     "environments_seen": [
-      "House_Bedroom",
-      "Street_Day",
-      "Classroom"
+      "Street_Ruins",
+      "Bridge_Ruins",
+      "Bunker_Exterior",
+      "Bunker_Interior",
+      "SchoolBus_Interior"
     ],
     "seasons_and_weather": [
-      "bright_day",
-      "summer_sunny"
+      "summer",
+      "sunny",
+      "sunset",
+      "night"
     ],
     "all_objects_seen": [
-      "Bed",
-      "Desk",
-      "Closet",
-      "Car",
-      "Bench",
+      "Zombie",
+      "SchoolBus",
       "Chalkboard",
-      "Backpack"
+      "BunkBed",
+      "Table",
+      "Chair",
+      "TrafficCone",
+      "StreetLight",
+      "LaundryLine",
+      "Fence",
+      "Crate",
+      "Bowl",
+      "Food",
+      "Shelf",
+      "LightBulb",
+      "BusSeat",
+      "SteeringWheel",
+      "Dashboard",
+      "BridgeCable"
     ],
     "camera_patterns": [
-      "mcu -> ins -> ws -> low -> ecu -> two"
+      "ws -> mcu -> ins -> low -> pov -> two"
     ],
     "lighting_moods": [
-      "sunny",
-      "bright_day"
+      "bright_day",
+      "sunset",
+      "night"
     ],
     "visual_gags_and_fx": [
-      "crash_in",
-      "whoosh",
-      "boom"
+      "zombie_chase",
+      "bus_crash",
+      "chalkboard_tally",
+      "sunset_lighting"
     ]
-  }
+  },
+  "model_used": "gemini-3.1-flash-lite",
+  "frames_analyzed_count": 38,
+  "sheets_analyzed_count": 3
 }

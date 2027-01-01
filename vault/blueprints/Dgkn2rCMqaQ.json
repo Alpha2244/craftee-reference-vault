@@ -1,9 +1,7 @@
 {
   "reel_id": "Dgkn2rCMqaQ",
-  "frames_analyzed_count": 121,
-  "analysis_mode": "offline_deterministic_fallback",
-  "hook_formula": "Immediate 0-3s high-stakes visual hook with crash-in zoom",
-  "story_arc": "Fast hook -> escalating micro-beats -> sudden twist -> payoff",
+  "hook_formula": "Dramatic drone establishing shot of a cathedral town shifting into an intense sci-fi medical chamber with a mysterious robotic angel figure.",
+  "story_arc": "A narrative set in a utopian town where no one suffers, maintained by transferring illnesses to a central robotic host. A young boy discovers the grim truth behind the system, confronting the robotic entity and questioning the ethics of sacrifice before a moonlit night gathering.",
   "pacing": {
     "words_per_sec": 3.1,
     "avg_cut_sec": 1.48,
@@ -11,65 +9,192 @@
   },
   "locations_and_objects": [
     {
-      "location_name": "House_Bedroom",
-      "season": "bright_day",
-      "weather": "clear",
-      "floor_color": "#ebcaa0",
-      "wall_color": "#fff4d6",
-      "objects": [
-        "Bed",
-        "Desk",
-        "Closet",
-        "Rug",
-        "Lamp",
-        "Phone"
-      ]
-    },
-    {
       "location_name": "Street_Day",
       "season": "summer",
       "weather": "sunny",
-      "floor_color": "#414652",
-      "wall_color": "#ffa07a",
+      "floor_color": "#2c2c2c",
+      "wall_color": "#87ceeb",
       "objects": [
-        "Car",
-        "Bench",
-        "TrashCan",
         "StreetLight",
-        "Crosswalk"
+        "Car",
+        "PineTree",
+        "WhiteFence",
+        "Sidewalk",
+        "Building"
+      ]
+    },
+    {
+      "location_name": "Cathedral_Exterior",
+      "season": "summer",
+      "weather": "bright_day",
+      "floor_color": "#708090",
+      "wall_color": "#778899",
+      "objects": [
+        "Fountain",
+        "Bench",
+        "StainedGlassWindow",
+        "CathedralDoors",
+        "AngelStatue",
+        "Crowd"
+      ]
+    },
+    {
+      "location_name": "MedicalLab_Interior",
+      "season": "bright_day",
+      "weather": "clear",
+      "floor_color": "#3f4c47",
+      "wall_color": "#2f3f3b",
+      "objects": [
+        "RobotAngel",
+        "ComputerMonitor",
+        "ControlPanel",
+        "MedicalBed",
+        "IVDrip",
+        "HeartRateMonitor",
+        "Cables",
+        "Chair",
+        "LabEquipment"
+      ]
+    },
+    {
+      "location_name": "House_Bedroom",
+      "season": "bright_day",
+      "weather": "night",
+      "floor_color": "#8b5a2b",
+      "wall_color": "#4682b4",
+      "objects": [
+        "Bed",
+        "BirthdayCake",
+        "Candles",
+        "Chair",
+        "Desk",
+        "Window",
+        "Bookshelf"
+      ]
+    },
+    {
+      "location_name": "Classroom",
+      "season": "bright_day",
+      "weather": "sunny",
+      "floor_color": "#d2b48c",
+      "wall_color": "#ffffe0",
+      "objects": [
+        "Desks",
+        "Chairs",
+        "Chalkboard",
+        "Poster",
+        "Students"
+      ]
+    },
+    {
+      "location_name": "IndustrialSublevel",
+      "season": "winter",
+      "weather": "dark",
+      "floor_color": "#505050",
+      "wall_color": "#3a3a3a",
+      "objects": [
+        "Elevator",
+        "Pipes",
+        "WarningSign",
+        "IndustrialGates",
+        "Candles",
+        "ControlScreens",
+        "MetalCage"
+      ]
+    },
+    {
+      "location_name": "Cathedral_Night",
+      "season": "summer",
+      "weather": "night",
+      "floor_color": "#2b2b2b",
+      "wall_color": "#191970",
+      "objects": [
+        "FullMoon",
+        "CathedralRoof",
+        "StainedGlassWindow",
+        "AngelStatue",
+        "Crowd",
+        "Candles"
       ]
     }
   ],
   "visual_style": {
     "environments_seen": [
-      "House_Bedroom",
       "Street_Day",
-      "Classroom"
+      "Cathedral_Exterior",
+      "MedicalLab_Interior",
+      "House_Bedroom",
+      "Classroom",
+      "IndustrialSublevel",
+      "Cathedral_Night"
     ],
     "seasons_and_weather": [
       "bright_day",
-      "summer_sunny"
+      "sunny",
+      "night",
+      "clear",
+      "dark"
     ],
     "all_objects_seen": [
-      "Bed",
-      "Desk",
-      "Closet",
+      "StreetLight",
       "Car",
+      "PineTree",
+      "WhiteFence",
+      "Sidewalk",
+      "Building",
+      "Fountain",
       "Bench",
+      "StainedGlassWindow",
+      "CathedralDoors",
+      "AngelStatue",
+      "Crowd",
+      "RobotAngel",
+      "ComputerMonitor",
+      "ControlPanel",
+      "MedicalBed",
+      "IVDrip",
+      "HeartRateMonitor",
+      "Cables",
+      "Chair",
+      "LabEquipment",
+      "Bed",
+      "BirthdayCake",
+      "Candles",
+      "Desk",
+      "Window",
+      "Bookshelf",
+      "Desks",
+      "Chairs",
       "Chalkboard",
-      "Backpack"
+      "Poster",
+      "Students",
+      "Elevator",
+      "Pipes",
+      "WarningSign",
+      "IndustrialGates",
+      "MetalCage",
+      "FullMoon",
+      "CathedralRoof"
     ],
     "camera_patterns": [
-      "mcu -> ins -> ws -> low -> ecu -> two"
+      "ws -> mcu -> ecu -> ins -> two -> low_angle -> high_angle -> tracking"
     ],
     "lighting_moods": [
+      "bright_day",
       "sunny",
-      "bright_day"
+      "night",
+      "industrial_glow",
+      "moonlight"
     ],
     "visual_gags_and_fx": [
-      "crash_in",
-      "whoosh",
-      "boom"
+      "heart_rate_monitor_spike",
+      "digital_display_counter",
+      "glowing_halo",
+      "elevator_descent_screen",
+      "tearful_character_zoom"
     ]
-  }
+  },
+  "model_used": "gemini-3.5-flash-lite",
+  "frames_analyzed_count": 121,
+  "sheets_analyzed_count": 8
 }
